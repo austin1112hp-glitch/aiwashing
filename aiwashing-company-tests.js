@@ -1,0 +1,32 @@
+(function(root){"use strict";
+function run(S,D){
+const results=[],test=(name,f)=>{try{f();results.push({name,pass:true});}catch(e){results.push({name,pass:false,error:e.message});}},ok=(v,m="Assertion failed")=>{if(!v)throw Error(m);},get=id=>D.companies.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x)),throws=f=>{let yes=false;try{f();}catch(_){yes=true;}ok(yes);};
+test("100 unique selectable records",()=>ok(D.companies.length===100&&new Set(D.companies.map(c=>c.id)).size===100));
+test("Every profile produces an integer score within 0–100",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(Number.isInteger(a.score)&&a.score>=0&&a.score<=100);}));
+test("Every score equals 100 minus the published deduction",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(a.score===100-S.LEVELS[a.extentLevel].deduction);}));
+test("Every record has valid type labels",()=>D.companies.forEach(c=>ok(S.assess(c).types.every(t=>!!S.TYPES[t.id]))));
+test("All source URLs and limitations survive assessment",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(JSON.stringify(a.sources)===JSON.stringify(c.sources)&&a.limitations===c.limitations&&a.evidenceStatus===c.evidence_status);}));
+test("Historical and scoring dates stay separate",()=>{const a=S.assess(get("AW001"));ok(a.sourceDate==="2024-03-18"&&a.scoringReviewDate==="2026-10-31");});
+test("Missing profile never defaults to 100",()=>{const c=clone(get("AW001"));delete c.screening;throws(()=>S.assess(c));});
+test("Missing evidence never defaults to 100",()=>{const c=clone(get("AW001"));c.sources=[];throws(()=>S.assess(c));});
+test("Invalid extent is rejected",()=>{const c=clone(get("AW001"));c.screening.extentLevel=6;throws(()=>S.assess(c));});
+test("Unknown type is rejected",()=>{const c=clone(get("AW001"));c.screening.types=["unknown"];throws(()=>S.assess(c));});
+test("100 means assessed no-concern scope, not missing evidence",()=>{const c=clone(get("AW001"));c.screening.extentLevel=0;c.screening.types=[];const a=S.assess(c);ok(a.score===100&&a.evidence.key==="none");});
+test("Greater extent never produces a higher score",()=>{const c=clone(get("AW001"));let previous=101;for(let level=0;level<=5;level++){c.screening.extentLevel=level;const n=S.assess(c).score;ok(n<previous);previous=n;}});
+test("Raw AI keyword repetition cannot change a score",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.ai_claim+=" AI ".repeat(500);ok(S.assess(c).score===before);});
+test("Renaming a company cannot change a score",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.company="Other name";ok(S.assess(c).score===before);});
+test("Overlapping pattern types do not multiply deductions",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.screening.types.push("disclosure","automation");ok(S.assess(c).score===before);});
+test("Unresolved allegation is explicitly conditional",()=>ok(S.assess(get("AW073")).conditionalScore));
+test("No-admission settlement retains qualifications",()=>{const a=S.assess(get("AW001"));ok(a.limitations.includes("without admitting"));});
+test("Mixed technical allegations do not inherit a related conviction",()=>ok(S.assess(get("AW066")).conditionalScore&&S.assess(get("AW066")).evidence.key==="mixed"));
+test("Commitments are not findings",()=>["AW050","AW051","AW052"].forEach(id=>ok(S.assess(get(id)).evidence.key==="conditional")));
+test("Registration action is not AI falsity finding",()=>ok(S.assess(get("AW065")).evidence.key==="conditional"));
+test("Voluntary advertising changes remain conditional",()=>ok(S.assess(get("AW087")).conditionalScore));
+test("Corrected research does not imply intent",()=>ok(S.assess(get("AW092")).evidence.key==="correction"));
+test("Market filter returns only requested group",()=>{const list=S.selectCompanies(D,"Public issuer");ok(list.length>0&&list.every(c=>c.market_category==="Public issuer"));});
+test("Filtering does not mutate dataset ordering",()=>{const before=D.companies.map(c=>c.id).join(",");S.selectCompanies(D);ok(before===D.companies.map(c=>c.id).join(","));});
+test("Company assessments are deterministic",()=>{const c=get("AW011");ok(JSON.stringify(S.assess(c))===JSON.stringify(S.assess(c)));});
+test("All scores include interpretation and conditionality",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(a.interpretation.includes("not proof")&&typeof a.conditionalScore==="boolean");}));
+return results;}
+root.runAICompanyTests=run;if(typeof module!=="undefined"&&module.exports)module.exports=run;
+})(typeof globalThis!=="undefined"?globalThis:this);

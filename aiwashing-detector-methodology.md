@@ -1,6 +1,6 @@
 # AI Claim Review: research prototype
 
-Built October 31, 2026. Rules version 1.0.0. Open `aiwashingdetector.html` directly in a browser. No installation, account, API key or server is required.
+Built October 31, 2026. Rules version 1.0.0. Open `aiwashingreview.html` for this optional manual evidence workflow. The default `aiwashingdetector.html` now provides company selection and automatic scoring; see `aiwashing-company-methodology.md`. No installation, account, API key or server is required.
 
 ## What it does
 
@@ -41,7 +41,7 @@ Source date, product version and matching conditions matter. Evidence gathered a
 - `aiwashing-detector.js`: forms, state, examples, report rendering, import and exports.
 - `aiwashing-detector-cases.js`: offline snapshot generated from the October 24, 2026 case JSON; refresh it when updating the main dataset.
 - `aiwashing-detector-tests.js` and `aiwashing-detector-tests.html`: deterministic engineering checks, runnable locally in a browser.
-- `aiwashingdetector.html` and `aiwashing-detector.css`: accessible, responsive interface.
+- `aiwashingreview.html` and `aiwashing-detector.css`: the manual evidence-review interface.
 
 No external scripts, analytics, model calls, scraping or automatic website monitoring are used. Source links are opened only when a user follows them. Source identifiers may be URLs or document/page references. Only conservative HTTP(S) references become clickable; text is escaped before HTML rendering.
 
