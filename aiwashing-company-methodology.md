@@ -1,5 +1,7 @@
 # Automatic company screening
 
+**November 22 interface update:** Screening is now the home page (`index.html`, also available at `aiwashingdetector.html`). Choose the S&P 500 collection or Historical cases. The rubric below continues to apply only to reviewed historical records. New S&P discovery leads remain unscored; see `sp500-research-methodology.md` for current coverage.
+
 Version 1.0.0. Scoring profiles reviewed October 31, 2026. Underlying library snapshot October 24, 2026.
 
 ## Use

@@ -1,0 +1,139 @@
+{
+  "reviewed_on": "2026-11-22",
+  "company_claims": [
+    {
+      "symbol": "NVDA",
+      "title": "NVIDIA AI inference",
+      "url": "https://www.nvidia.com/en-us/solutions/ai/inference/",
+      "published_on": null,
+      "claim": "NVIDIA advertises up to 35× lower cost per token and 50× higher throughput per megawatt for GB300 NVL72 versus Hopper in specified agentic workloads.",
+      "limits": "Company presentation citing InferenceX; not independently reproduced here. Hardware, model, latency and cost assumptions matter. The maximum is not a universal result.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "CRM",
+      "title": "Salesforce Agentforce",
+      "url": "https://www.salesforce.com/agentforce/",
+      "published_on": null,
+      "claim": "Agentforce is described as providing around-the-clock autonomous support for questions, cases, appointments and sales leads.",
+      "limits": "Company product positioning. The same page describes configured guardrails, human oversight and escalation; it does not establish universally successful or unrestricted autonomy.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "ADBE",
+      "title": "Adobe Firefly",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "published_on": null,
+      "claim": "Adobe describes its Firefly models as generating commercially usable creative content without training on users' creations or uploads.",
+      "limits": "Company assurance, not an independent assessment of each output. The app also offers third-party models; Adobe-model assurances should not automatically be extended to every partner model.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "NOW",
+      "title": "ServiceNow internal Now Assist case study",
+      "url": "https://www.servicenow.com/customers/now-on-now-now-assist.html",
+      "published_on": null,
+      "claim": "ServiceNow reports approximately 80% less time spent writing each resolution note in its own Now Assist deployment.",
+      "limits": "Company-authored internal case study about one documentation task. Employees review and refine notes; this is not an 80% reduction in all work or a guaranteed customer result.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "ACN",
+      "title": "Accenture AI Refinery marketing case study",
+      "url": "https://www.accenture.com/en/case-studies/technology/ai-refinery-smarter-faster-marketing",
+      "published_on": null,
+      "claim": "Accenture describes an agent-based marketing system and expects 25–55% faster speed to market and 6% cost savings.",
+      "limits": "Expected benefits, not independently audited realized results. Producing an initial draft differs from completing and approving a strategy.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "WMT",
+      "title": "Walmart Sparky expansion",
+      "url": "https://corporate.walmart.com/news/2026/10/sparky-shopping-assistant-expansion",
+      "published_on": "2026-10-30",
+      "claim": "Walmart says Sparky can interpret images, recommend products, turn handwritten lists into carts and prepare meal plans with ingredient lists.",
+      "limits": "Company rollout announcement, not independent testing. The footnote described chainwide voice capabilities as expected by year-end; feature availability varies.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "ORCL",
+      "title": "Oracle Fusion AI-native builder",
+      "url": "https://www.oracle.com/news/announcement/oracle-introduces-ai-native-builder-experience-2026-07-14/",
+      "published_on": "2026-07-14",
+      "claim": "Oracle describes specialized agents coordinating decisions and executing enterprise tasks through Fusion workflows.",
+      "limits": "Company capability announcement. Permissions, approvals and audit records remain part of the design; no independent reliability or ROI result is established here.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    },
+    {
+      "symbol": "JPM",
+      "title": "JPMorgan Chase COO letter",
+      "url": "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak",
+      "published_on": "2026-04-06",
+      "claim": "Management says LLM Suite simplifies employee work, gives time back and improves quality; it also describes an internal Employee Assistant.",
+      "limits": "Management's deployment account, not independent validation. This letter does not provide a controlled measurement of the benefits attributable to LLM Suite.",
+      "reviewed_on": "2026-11-22",
+      "status": "Company claim documented; independent outcome validation not assessed",
+      "score": null
+    }
+  ],
+  "related_evidence": [
+    {
+      "symbol": "GM",
+      "title": "California DMV: Cruise permit suspension",
+      "url": "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/",
+      "date": "2023-10-24",
+      "summary": "The DMV cited misrepresentation of information concerning the safety of Cruise's autonomous technology.",
+      "limits": "Historical subsidiary-level regulatory disclosure issue. It is not a measured marketing-versus-output comparison or a current finding about all GM products.",
+      "reviewed_on": "2026-11-22",
+      "score": null,
+      "status": "Related evidence; AI-washing conclusion not assessed"
+    },
+    {
+      "symbol": "GM",
+      "title": "NHTSA: Cruise crash-reporting consent order",
+      "url": "https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting",
+      "date": "2024-09-30",
+      "summary": "NHTSA addressed incomplete reporting of details after a crash involving a Cruise vehicle.",
+      "limits": "Reporting misconduct is relevant context, but does not establish a company-wide AI-washing score or a numerical autonomy performance gap.",
+      "reviewed_on": "2026-11-22",
+      "score": null,
+      "status": "Related evidence; AI-washing conclusion not assessed"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "FTC / DOJ: Alexa children's-data allegations",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2023/05/ftc-doj-charge-amazon-violating-childrens-privacy-law-keeping-kids-alexa-voice-recordings-forever",
+      "date": "2023-05-31",
+      "summary": "The agencies challenged deletion and retention practices involving children's Alexa voice recordings used for algorithm training.",
+      "limits": "Related AI data-handling disclosures, not proof that Alexa's AI capabilities were fabricated. No AI-washing score is assigned from this record.",
+      "reviewed_on": "2026-11-22",
+      "score": null,
+      "status": "Related evidence; AI-washing conclusion not assessed"
+    },
+    {
+      "symbol": "WDAY",
+      "title": "EEOC amicus brief: Mobley v. Workday",
+      "url": "https://www.eeoc.gov/sites/default/files/2024-04/Mobley%20v%20Workday%20NDCal%20am-brf%2004-24%20sjw.pdf",
+      "date": "2024-04-09",
+      "summary": "The brief discusses possible liability concerning allegedly discriminatory algorithmic hiring.",
+      "limits": "The EEOC expressly takes no position on the factual accuracy of the allegations. Related litigation is not itself a finding of misleading AI marketing.",
+      "reviewed_on": "2026-11-22",
+      "score": null,
+      "status": "Related evidence; AI-washing conclusion not assessed"
+    }
+  ]
+}

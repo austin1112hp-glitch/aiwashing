@@ -103,24 +103,23 @@
     .case-record summary { overflow-wrap: anywhere; }
     .dataset-controls[hidden] { display: none; }
   </style>
+<link rel="stylesheet" href="screening-ui.css">
 </head>
-<body>
+<body class="library-body">
   <a class="skip" href="#main">Skip to cases</a>
-  <header><div class="wrap">
+  <header class="library-header"><div class="wrap">
     <div class="eyebrow">AI washing · Case library</div>
     <h1>Claims meet evidence</h1>
     <p class="intro">100 cases across finance, consumer services and technology. Compare the AI promise with the documented outcome, and see how strong the evidence is.</p>
-    <nav class="site-tabs" aria-label="Main navigation"><a href="aiwashinginfo.html">Overview</a><a href="aiwashingcases.html" aria-current="page">Cases (100)</a><a href="aiwashingdetector.html">Screening tool</a></nav>
-    <p class="intro">40 new cases added October 24, 2026; 24 have a 2026 source event. <a style="color:inherit" href="#AW061">Jump to the new additions →</a></p>
-  </div></header>
+    <nav class="site-tabs" aria-label="Main navigation"><a href="index.html">Screening</a><a href="aiwashinginfo.html">Information</a><a href="aiwashingcases.html" aria-current="page">Case library</a></nav>
+</div></header>
   <main id="main" class="wrap"><section id="examples" aria-labelledby="examples-title">
       <h2 id="examples-title">100 cases to explore</h2>
       <p>Explore 100 company or business-operation cases. Each record identifies the industry, product, specific claim, evidence, reason for inclusion, and important limitations. “AI washing” is our analytical classification; it is not a uniform legal verdict.</p>
       <div class="actions"><a href="aiwashing-cases.csv" download>Download 100 cases · CSV</a><a href="aiwashing-cases.json" download>Download structured data · JSON</a><a href="aiwashing-case-metrics.csv" download>Download 100 comparisons · CSV</a><a href="aiwashing-dataset-methodology.md">Read methodology &amp; field definitions</a></div>
       <div class="note"><p><strong>How to read the evidence:</strong> Findings and a guilty plea carry different weight from complaints, settlements, or reporting. A settlement may resolve allegations without admitting liability. “Likely” here means an evidence-backed pattern assessment, conditional where facts remain disputed.</p><p><strong>Selection:</strong> This is a purposive international sample with substantial U.S. coverage, not a ranking or prevalence estimate. Related aliases are grouped. Delphia and Global Predictions are separate firms with separate orders. Statuses describe the cited dated records, not a certification of every current docket.</p></div>
       <div class="note chart-guide"><p><strong>Claimed benefits versus documented outcomes.</strong> Every case pairs the AI promise with evidence about delivery. Blue identifies the claim; green identifies the outcome and does not imply success. Findings, allegations, and reporting retain their labels.</p><p><strong>Numerical evidence:</strong> Workado has a claim-versus-test bar chart. The other 99 cases use evidence panels because the cited sources do not supply a matched numerical pair. Missing measurements are never treated as zero. Penalties and funding do not substitute for product output.</p></div>
-      <div class="note"><p><strong>New: 40 international and recent records.</strong> The additions include China, Hong Kong, India, South Korea, Japan, the Philippines, Türkiye, the UK and other markets. Twenty-four have a 2026 source event. A source event can be a new complaint, a decision, a publication, or an update to an older case; it is not necessarily the year of the conduct.</p><p><strong>Scope:</strong> Alongside false capability and earnings claims, the library includes disputed safety claims, corrected benchmarks and misleading AI provenance or affiliation. Genuine AI, disclosed human assistance and legitimate use of open-source components are not themselves evidence of deception. Read each assessment and response.</p></div>
-      <div class="dataset-controls" id="dataset-controls" hidden>
+<div class="dataset-controls" id="dataset-controls" hidden>
         <label>Search cases<input id="case-search" type="search" placeholder="Company, industry, country, claim, or pattern"></label>
         <label>Market connection<select id="market-filter"><option value="">All connections</option><option>Investment</option><option>Public issuer</option><option>Other</option><option>Private fundraising</option></select></label>
         <label>Evidence status<select id="status-filter"><option value="">All evidence types</option><option>Regulatory findings / settlement</option><option>Criminal guilty plea / sentencing</option><option>Regulatory allegations</option><option>Regulatory settlement</option><option>Criminal allegations</option><option>Proposed regulatory settlement</option><option>Reported / disputed</option><option>Court default judgment</option><option>Advertising self-regulation</option><option>Regulatory findings / administrative order</option><option>Criminal guilty plea</option><option>Regulatory allegations / emergency order</option><option>Regulatory findings / corrective action</option><option>Company clarification</option><option>Independent research / contested interpretation</option><option>Advocacy complaint / disputed</option><option>Mixed: guilty plea / allegations</option><option>Regulatory commitments / no infringement finding</option><option>Reported / disputed demonstration</option><option>Independent investigation / disputed</option><option>Advertising ruling upheld</option><option>Regulatory warning / risk concerns</option><option>Regulatory cease-and-desist order</option><option>Mixed: guilty plea / technical allegations</option><option>Mediated consumer complaint</option><option>Civil allegations</option><option>Police investigation / recovery update</option><option>Public correction / apology</option><option>Regulatory warning</option><option>Government eligibility decision / disputed interpretation</option><option>Civil settlement / disputed allegations</option><option>Civil allegations / procedural update</option><option>Advertising self-regulation / voluntary changes</option><option>Company comments / SEC disclosure review</option><option>Benchmark transparency criticism</option><option>Company-acknowledged research correction</option><option>Regulatory settlement / disputed allegations</option><option>Independent product review / historical availability</option><option>Investigative reporting / company clarification</option><option>Investigative reporting / blockchain analysis</option><option>Independent methodological criticism</option><option>Benchmark organizer findings</option></select></label>
@@ -2585,7 +2584,7 @@
   </div>
 </details>
 </section></main>
-  <footer><div class="wrap">100 selected historical cases, 2009–2026. Expanded October 24, 2026. Each record lists its source date and review date. Content works offline; external sources require internet access. <a href="aiwashinginfo.html">Return to overview</a>.</div></footer>
+  <footer><div class="wrap">100 selected historical cases, 2009–2026. Expanded October 24, 2026. Each record lists its source date and review date. Content works offline; external sources require internet access. <a href="aiwashinginfo.html">Information</a>.</div></footer>
   <script>
     (() => {
       const records = [...document.querySelectorAll('.case-record')];

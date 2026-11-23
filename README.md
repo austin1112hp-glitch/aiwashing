@@ -1,9 +1,14 @@
-# aiwashing
+# AI Claim Review
 
-Open `aiwashinginfo.html` for the overview, `aiwashingcases.html` for the 100-case library, or **`aiwashingdetector.html` for AI Claim Review**.
+Open **`index.html`** (or `aiwashingdetector.html`) for the company screening tool. It works locally without a server.
 
-The screening tool runs locally in a browser without installation. Select from 100 companies and operations to automatically see the recorded AI-washing types, extent, sources and a 0–100 historical claim score (higher means fewer identified concerns). No typing is required. Allegations and disputed cases have conditional scores. Read [the company scoring method](aiwashing-company-methodology.md).
+- **Screening:** choose among 500 current S&P 500 companies or 100 historical case records. Results are concise; evidence, sources and scoring details expand on demand.
+- **Information:** `aiwashinginfo.html` explains the essentials and score interpretation.
+- **Case library:** `aiwashingcases.html` preserves the documented historical records.
+- **Advanced review:** `aiwashingreview.html` retains the optional manual evidence workflow.
 
-The optional manual evidence workflow remains at `aiwashingreview.html`. Both tools support cross-jurisdiction research; they do not determine legal liability or estimate a probability of misconduct. Company selection uses the saved evidence snapshot, not a live web scan.
+The November 22, 2026 S&P 500 snapshot was reconciled against November 20 holdings. It includes public SEC metadata, annual-filing keyword matches, news discovery and eight reviewed company-source AI claims. Six companies link to historical scored cases; other companies remain unscored pending evidence assessment. Source collection is not an AI-washing verdict or a live scan on selection.
 
-Read [the detector method](aiwashing-detector-methodology.md) for the architecture, evidence rules and validation plan. Open `aiwashing-detector-tests.html` to run the engineering checks. These checks do not establish real-world detection accuracy.
+Read [collection coverage and refresh instructions](sp500-research-methodology.md), [the scoring method](aiwashing-company-methodology.md), and [the manual-review method](aiwashing-detector-methodology.md).
+
+Run engineering checks by opening `screening-directory-tests.html`, `aiwashing-company-tests.html`, and `aiwashing-detector-tests.html`. These checks do not establish real-world detection accuracy.
