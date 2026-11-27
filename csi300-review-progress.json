@@ -1,0 +1,2713 @@
+{
+    "roster_as_of":  "2026-11-25",
+    "reviewed":  300,
+    "remaining":  0,
+    "scored":  0,
+    "interpretation":  "Saved scoped public-source screens, not exhaustive audits. Search-returned evidence is labeled. Missing independent validation stays unscored. Follow-up remains open where underlying records or testing are needed.",
+    "remaining_companies":  [
+
+                            ],
+    "follow_up_count":  300,
+    "follow_up_companies":  [
+                                {
+                                    "id":  "CSI000001",
+                                    "company":  "Ping An Bank Co., Ltd.",
+                                    "name_zh":  "平安银行",
+                                    "symbols":  [
+                                                    "000001.SZ"
+                                                ],
+                                    "questions":  "Request scenario definitions, human approvals, error rates and customer-impact testing."
+                                },
+                                {
+                                    "id":  "CSI000002",
+                                    "company":  "China Vanke Co Ltd",
+                                    "name_zh":  "万科A",
+                                    "symbols":  [
+                                                    "000002.SZ"
+                                                ],
+                                    "questions":  "Obtain model-specific drawing-review validation, false negatives and measured project efficiencies; separate subsidiaries and deployment scope."
+                                },
+                                {
+                                    "id":  "CSI000063",
+                                    "company":  "ZTE Corporation",
+                                    "name_zh":  "中兴通讯",
+                                    "symbols":  [
+                                                    "000063.SZ"
+                                                ],
+                                    "questions":  "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests."
+                                },
+                                {
+                                    "id":  "CSI000100",
+                                    "company":  "TCL Technology Group Corporation",
+                                    "name_zh":  "TCL科技",
+                                    "symbols":  [
+                                                    "000100.SZ"
+                                                ],
+                                    "questions":  "Obtain evaluation tasks, held-out data, judge design, comparator versions and deployed production outcome measurements."
+                                },
+                                {
+                                    "id":  "CSI000157",
+                                    "company":  "Zoomlion Heavy Industry Science \u0026 Technology Co Ltd",
+                                    "name_zh":  "中联重科",
+                                    "symbols":  [
+                                                    "000157.SZ"
+                                                ],
+                                    "questions":  "Obtain baseline cycle definition, task success, human intervention and customer validation; distinguish prototypes from sales."
+                                },
+                                {
+                                    "id":  "CSI000166",
+                                    "company":  "Shenwan Hongyuan Group CO., LTD",
+                                    "name_zh":  "申万宏源",
+                                    "symbols":  [
+                                                    "000166.SZ"
+                                                ],
+                                    "questions":  "Obtain production inventory, document error reviews, advice controls and matched productivity measures."
+                                },
+                                {
+                                    "id":  "CSI000301",
+                                    "company":  "Jiangsu Eastern Shenghong Co.,Ltd.",
+                                    "name_zh":  "东方盛虹",
+                                    "symbols":  [
+                                                    "000301.SZ"
+                                                ],
+                                    "questions":  "Obtain plant baselines, override logs, quality failures and benefit attribution."
+                                },
+                                {
+                                    "id":  "CSI000333",
+                                    "company":  "Midea Group CO., LTD",
+                                    "name_zh":  "美的集团",
+                                    "symbols":  [
+                                                    "000333.SZ"
+                                                ],
+                                    "questions":  "Obtain workload baselines, time-savings realization, quality/rework data and attribution across automation and staffing changes."
+                                },
+                                {
+                                    "id":  "CSI000338",
+                                    "company":  "Wei Chai Power Co Ltd",
+                                    "name_zh":  "潍柴动力",
+                                    "symbols":  [
+                                                    "000338.SZ"
+                                                ],
+                                    "questions":  "Obtain task-specific validation, harvest prediction error, factory defect misses and human responsibility boundaries."
+                                },
+                                {
+                                    "id":  "CSI000408",
+                                    "company":  "ZANGGE MINING COMPANY LIMITED",
+                                    "name_zh":  "藏格矿业",
+                                    "symbols":  [
+                                                    "000408.SZ"
+                                                ],
+                                    "questions":  "Search operational procurement and subsidiary disclosures; establish a concrete AI representation before scoring."
+                                },
+                                {
+                                    "id":  "CSI000425",
+                                    "company":  "XCMG Construction Machinery Co Ltd",
+                                    "name_zh":  "徐工机械",
+                                    "symbols":  [
+                                                    "000425.SZ"
+                                                ],
+                                    "questions":  "Obtain operating-domain restrictions, intervention rates, safety incidents and comparable productivity tests."
+                                },
+                                {
+                                    "id":  "CSI000538",
+                                    "company":  "Yunnan Baiyao Group Co., Ltd.",
+                                    "name_zh":  "云南白药",
+                                    "symbols":  [
+                                                    "000538.SZ"
+                                                ],
+                                    "questions":  "Obtain crop/grading validation, system component attribution and separate clinical evidence for any medical claims."
+                                },
+                                {
+                                    "id":  "CSI000568",
+                                    "company":  "Luzhou Lao Jiao Co Ltd",
+                                    "name_zh":  "泸州老窖",
+                                    "symbols":  [
+                                                    "000568.SZ"
+                                                ],
+                                    "questions":  "Obtain comparable batches, yield and grade definitions, process changes and blind quality testing."
+                                },
+                                {
+                                    "id":  "CSI000596",
+                                    "company":  "Anhui Gujing Distillery Co Ltd",
+                                    "name_zh":  "古井贡酒",
+                                    "symbols":  [
+                                                    "000596.SZ"
+                                                ],
+                                    "questions":  "Obtain application inventory, access controls, answer accuracy and comparison with prior workflows."
+                                },
+                                {
+                                    "id":  "CSI000617",
+                                    "company":  "CNPC Capital Company Limited",
+                                    "name_zh":  "中油资本",
+                                    "symbols":  [
+                                                    "000617.SZ"
+                                                ],
+                                    "questions":  "Obtain workflow timing baselines, exception/rework rates and precise AI versus deterministic automation roles."
+                                },
+                                {
+                                    "id":  "CSI000625",
+                                    "company":  "Chongqing Changan Automobile Co Ltd",
+                                    "name_zh":  "长安汽车",
+                                    "symbols":  [
+                                                    "000625.SZ"
+                                                ],
+                                    "questions":  "Obtain operational design domains, disengagements, incident rates, driver obligations and consumer marketing comparisons."
+                                },
+                                {
+                                    "id":  "CSI000630",
+                                    "company":  "Tongling Nonferrous Metals Group Co. Ltd",
+                                    "name_zh":  "铜陵有色",
+                                    "symbols":  [
+                                                    "000630.SZ"
+                                                ],
+                                    "questions":  "Verify listed-company deployment ownership, translation accuracy, process counterfactuals and human approvals."
+                                },
+                                {
+                                    "id":  "CSI000651",
+                                    "company":  "Gree Electric Appliances,Inc. of Zhuhai",
+                                    "name_zh":  "格力电器",
+                                    "symbols":  [
+                                                    "000651.SZ"
+                                                ],
+                                    "questions":  "Obtain test standard, comparator model, climate and loading assumptions and real-world annual metering."
+                                },
+                                {
+                                    "id":  "CSI000657",
+                                    "company":  "China Tungsten and Hightech Materials Co Ltd",
+                                    "name_zh":  "中钨高新",
+                                    "symbols":  [
+                                                    "000657.SZ"
+                                                ],
+                                    "questions":  "Verify customer/end-use revenue allocation and product specifications; separately investigate internal AI uses."
+                                },
+                                {
+                                    "id":  "CSI000708",
+                                    "company":  "CITIC SPECIAL STEEL GROUP CO.,LTD",
+                                    "name_zh":  "中信特钢",
+                                    "symbols":  [
+                                                    "000708.SZ"
+                                                ],
+                                    "questions":  "Obtain evaluation cases, error severity, accuracy denominator, human correction time and independent replication."
+                                },
+                                {
+                                    "id":  "CSI000725",
+                                    "company":  "BOE Technology Group Co Ltd",
+                                    "name_zh":  "京东方A",
+                                    "symbols":  [
+                                                    "000725.SZ"
+                                                ],
+                                    "questions":  "Obtain per-product technical roles, field performance and yield/energy attribution, with controls for conventional manufacturing upgrades."
+                                },
+                                {
+                                    "id":  "CSI000768",
+                                    "company":  "AVIC XI\u0027AN AIRCRAFT INDUSTRY GROUP COMPANY LTD.",
+                                    "name_zh":  "中航西飞",
+                                    "symbols":  [
+                                                    "000768.SZ"
+                                                ],
+                                    "questions":  "Obtain surface-defect validation, human signoff, model/version controls and scope of each manufacturing use."
+                                },
+                                {
+                                    "id":  "CSI000776",
+                                    "company":  "GF Securities Co., Ltd.",
+                                    "name_zh":  "广发证券",
+                                    "symbols":  [
+                                                    "000776.SZ"
+                                                ],
+                                    "questions":  "Obtain deployed application inventory, controlled outcomes, suitability testing and human supervision."
+                                },
+                                {
+                                    "id":  "CSI000792",
+                                    "company":  "Qinghai Salt Lake Industry Co Ltd",
+                                    "name_zh":  "盐湖股份",
+                                    "symbols":  [
+                                                    "000792.SZ"
+                                                ],
+                                    "questions":  "Obtain the original investor response, pilot inventory, go-live dates, validation and measured savings."
+                                },
+                                {
+                                    "id":  "CSI000807",
+                                    "company":  "Yunnan Aluminium Co Ltd",
+                                    "name_zh":  "云铝股份",
+                                    "symbols":  [
+                                                    "000807.SZ"
+                                                ],
+                                    "questions":  "Obtain deployment coverage, false alarms, kWh-per-ton baselines and operator intervention records."
+                                },
+                                {
+                                    "id":  "CSI000858",
+                                    "company":  "Wuliangye Yibin Co Ltd",
+                                    "name_zh":  "五 粮 液",
+                                    "symbols":  [
+                                                    "000858.SZ"
+                                                ],
+                                    "questions":  "Obtain validated detection limits, model roles, lab comparator tests, false-negative rates and actual labor savings."
+                                },
+                                {
+                                    "id":  "CSI000895",
+                                    "company":  "Henan Shuanghui Investment \u0026 Development Co Ltd",
+                                    "name_zh":  "双汇发展",
+                                    "symbols":  [
+                                                    "000895.SZ"
+                                                ],
+                                    "questions":  "Obtain scheduling baseline, quality outcomes, video alert precision and exact boundaries of food-safety automation."
+                                },
+                                {
+                                    "id":  "CSI000938",
+                                    "company":  "Unisplendour Co., Ltd.",
+                                    "name_zh":  "紫光股份",
+                                    "symbols":  [
+                                                    "000938.SZ"
+                                                ],
+                                    "questions":  "Obtain labeled security tests, missed-attack rates, comparison periods and infrastructure workload benchmarks."
+                                },
+                                {
+                                    "id":  "CSI000963",
+                                    "company":  "Huadong Medicine Co Ltd",
+                                    "name_zh":  "华东医药",
+                                    "symbols":  [
+                                                    "000963.SZ"
+                                                ],
+                                    "questions":  "Obtain prospective hit rates, synthesis validation, comparator timelines and AI-attributed candidates."
+                                },
+                                {
+                                    "id":  "CSI000975",
+                                    "company":  "Shanjin International Gold Co.,Ltd.",
+                                    "name_zh":  "山金国际",
+                                    "symbols":  [
+                                                    "000975.SZ"
+                                                ],
+                                    "questions":  "Identify deployed learning systems, supplier contracts and specific public benefit claims."
+                                },
+                                {
+                                    "id":  "CSI000977",
+                                    "company":  "Inspur Electronic Information Industry Co.,Ltd",
+                                    "name_zh":  "浪潮信息",
+                                    "symbols":  [
+                                                    "000977.SZ"
+                                                ],
+                                    "questions":  "Obtain hardware topology, model and precision, context/batch size, latency distribution, power use and benchmark reproduction."
+                                },
+                                {
+                                    "id":  "CSI000988",
+                                    "company":  "Huagong Tech Co Ltd",
+                                    "name_zh":  "华工科技",
+                                    "symbols":  [
+                                                    "000988.SZ"
+                                                ],
+                                    "questions":  "Obtain defect datasets, production baseline, scheduling constraints and software deployment scope."
+                                },
+                                {
+                                    "id":  "CSI000999",
+                                    "company":  "China Resources Sanjiu Medical \u0026 Pharmaceutical Co Ltd",
+                                    "name_zh":  "华润三九",
+                                    "symbols":  [
+                                                    "000999.SZ"
+                                                ],
+                                    "questions":  "Obtain pilot validation, regulated production change controls and actual efficiency data."
+                                },
+                                {
+                                    "id":  "CSI001280",
+                                    "company":  "China National Uranium Co., Ltd.",
+                                    "name_zh":  "中国铀业",
+                                    "symbols":  [
+                                                    "001280.SZ"
+                                                ],
+                                    "questions":  "Identify deployed AI systems, vendor specifications and exact benefit representations."
+                                },
+                                {
+                                    "id":  "CSI001391",
+                                    "company":  "Air China Cargo Co., Ltd.",
+                                    "name_zh":  "国货航",
+                                    "symbols":  [
+                                                    "001391.SZ"
+                                                ],
+                                    "questions":  "Obtain model-level functionality, loading-error and delay benchmarks and revenue attribution to AI cargo."
+                                },
+                                {
+                                    "id":  "CSI001965",
+                                    "company":  "China Merchants Expressway Network Technology Holdings Co., Ltd.",
+                                    "name_zh":  "招商公路",
+                                    "symbols":  [
+                                                    "001965.SZ"
+                                                ],
+                                    "questions":  "Obtain condition-specific precision/recall, night/weather tests, operator confirmation and response times."
+                                },
+                                {
+                                    "id":  "CSI001979",
+                                    "company":  "CHINA MERCHANTS SHEKOU INDUSTRIAL ZONE HOLDINGS CO.,LTD",
+                                    "name_zh":  "招商蛇口",
+                                    "symbols":  [
+                                                    "001979.SZ"
+                                                ],
+                                    "questions":  "Obtain labeled test set, class-specific false negatives, deployment sites and independent comparison."
+                                },
+                                {
+                                    "id":  "CSI002001",
+                                    "company":  "Zhejiang NHU Co Ltd",
+                                    "name_zh":  "新和成",
+                                    "symbols":  [
+                                                    "002001.SZ"
+                                                ],
+                                    "questions":  "Obtain deployed systems, model access controls, process benchmarks and actual savings."
+                                },
+                                {
+                                    "id":  "CSI002027",
+                                    "company":  "Focus Media Information Technology Co., Ltd.",
+                                    "name_zh":  "分众传媒",
+                                    "symbols":  [
+                                                    "002027.SZ"
+                                                ],
+                                    "questions":  "Obtain campaign lift experiments, attribution windows, targeting accuracy and data-consent controls."
+                                },
+                                {
+                                    "id":  "CSI002028",
+                                    "company":  "Siyuan Electric Co., Ltd.",
+                                    "name_zh":  "思源电气",
+                                    "symbols":  [
+                                                    "002028.SZ"
+                                                ],
+                                    "questions":  "Obtain AI-related customer/end-use revenue and any actual internal or product AI claims."
+                                },
+                                {
+                                    "id":  "CSI002049",
+                                    "company":  "Unigroup Guoxin Microelectronics Co., Ltd.",
+                                    "name_zh":  "紫光国微",
+                                    "symbols":  [
+                                                    "002049.SZ"
+                                                ],
+                                    "questions":  "Obtain model function, product specifications, customer acceptance and revenue split."
+                                },
+                                {
+                                    "id":  "CSI002050",
+                                    "company":  "ZHEJIANG SANHUA INTELLIGENT CONTROLS CO.,LTD.",
+                                    "name_zh":  "三花智控",
+                                    "symbols":  [
+                                                    "002050.SZ"
+                                                ],
+                                    "questions":  "Obtain own deployed AI inventory, measured outcomes and product/customer scope."
+                                },
+                                {
+                                    "id":  "CSI002074",
+                                    "company":  "GUOXUAN HIGH-TECH CO.,LTD.",
+                                    "name_zh":  "国轩高科",
+                                    "symbols":  [
+                                                    "002074.SZ"
+                                                ],
+                                    "questions":  "Obtain fault sensitivity, false alerts, time-to-warning, production baselines and independent tests."
+                                },
+                                {
+                                    "id":  "CSI002142",
+                                    "company":  "Bank of Ningbo Co Ltd",
+                                    "name_zh":  "宁波银行",
+                                    "symbols":  [
+                                                    "002142.SZ"
+                                                ],
+                                    "questions":  "Obtain model inventory, credit fairness/error testing, service accuracy and measured operational outcomes."
+                                },
+                                {
+                                    "id":  "CSI002179",
+                                    "company":  "Jonhon Optronic Technology Co.,Ltd",
+                                    "name_zh":  "中航光电",
+                                    "symbols":  [
+                                                    "002179.SZ"
+                                                ],
+                                    "questions":  "Need robot deployment counts, intervention rates and defect outcomes; distinguish component supply from AI development."
+                                },
+                                {
+                                    "id":  "CSI002202",
+                                    "company":  "GOLDWIND SCIENCE \u0026 TECHNOLOGY CO.,LTD.",
+                                    "name_zh":  "金风科技",
+                                    "symbols":  [
+                                                    "002202.SZ"
+                                                ],
+                                    "questions":  "Obtain forecast horizon, baseline, weather/site sample, whether gain is relative or percentage points, and out-of-sample results."
+                                },
+                                {
+                                    "id":  "CSI002230",
+                                    "company":  "Iflytek Co.,Ltd.",
+                                    "name_zh":  "科大讯飞",
+                                    "symbols":  [
+                                                    "002230.SZ"
+                                                ],
+                                    "questions":  "Separate released versions from development projects; obtain task-matched independent benchmarks, hallucination/error rates and controlled education outcomes."
+                                },
+                                {
+                                    "id":  "CSI002236",
+                                    "company":  "Zhejiang Dahua Technology Co Ltd",
+                                    "name_zh":  "大华股份",
+                                    "symbols":  [
+                                                    "002236.SZ"
+                                                ],
+                                    "questions":  "Need false-positive/negative rates by setting, subgroup tests, human-review workload and project acceptance evidence."
+                                },
+                                {
+                                    "id":  "CSI002241",
+                                    "company":  "GoerTek Inc",
+                                    "name_zh":  "歌尔股份",
+                                    "symbols":  [
+                                                    "002241.SZ"
+                                                ],
+                                    "questions":  "Require plant-level throughput/yield comparisons and customer product AI attribution."
+                                },
+                                {
+                                    "id":  "CSI002294",
+                                    "company":  "Shenzhen Salubris Pharmaceuticals Co Ltd",
+                                    "name_zh":  "信立泰",
+                                    "symbols":  [
+                                                    "002294.SZ"
+                                                ],
+                                    "questions":  "Obtain candidate provenance, prospective validation and failed experiments; do not infer drug efficacy from AI discovery."
+                                },
+                                {
+                                    "id":  "CSI002304",
+                                    "company":  "Jiangsu Yanghe Brewery Joint-Stock Co Ltd",
+                                    "name_zh":  "洋河股份",
+                                    "symbols":  [
+                                                    "002304.SZ"
+                                                ],
+                                    "questions":  "Request release dates, service resolution accuracy and human escalation rates; reviewed source does not establish current rollout."
+                                },
+                                {
+                                    "id":  "CSI002311",
+                                    "company":  "Guangdong Haid Group Co Ltd",
+                                    "name_zh":  "海大集团",
+                                    "symbols":  [
+                                                    "002311.SZ"
+                                                ],
+                                    "questions":  "This limited search does not prove absence of AI. Seek full technology disclosures and distinguish Haid Group from universities called Haida."
+                                },
+                                {
+                                    "id":  "CSI002352",
+                                    "company":  "S.F. Holding Co., Ltd.",
+                                    "name_zh":  "顺丰控股",
+                                    "symbols":  [
+                                                    "002352.SZ"
+                                                ],
+                                    "questions":  "Request misrouted parcel rates, exception handling time, intervention costs and controlled operational comparison."
+                                },
+                                {
+                                    "id":  "CSI002353",
+                                    "company":  "Yantai Jereh Oilfield Services Group Co Ltd",
+                                    "name_zh":  "杰瑞股份",
+                                    "symbols":  [
+                                                    "002353.SZ"
+                                                ],
+                                    "questions":  "Verify delivered versus signed orders and AI-specific customer attribution; no model-performance score is justified."
+                                },
+                                {
+                                    "id":  "CSI002371",
+                                    "company":  "NAURA Technology Group Co.,Ltd.",
+                                    "name_zh":  "北方华创",
+                                    "symbols":  [
+                                                    "002371.SZ"
+                                                ],
+                                    "questions":  "Obtain customer/end-use order segmentation and distinguish AI demand narrative from verified revenue attribution."
+                                },
+                                {
+                                    "id":  "CSI002384",
+                                    "company":  "Suzhou Dongshan Precision Manufacturing Co Ltd",
+                                    "name_zh":  "东山精密",
+                                    "symbols":  [
+                                                    "002384.SZ"
+                                                ],
+                                    "questions":  "Need metric definition, sampling/audit methods, AI versus ordinary database functions, and process outcomes."
+                                },
+                                {
+                                    "id":  "CSI002415",
+                                    "company":  "Hangzhou Hikvision Digital Technology Co Ltd",
+                                    "name_zh":  "海康威视",
+                                    "symbols":  [
+                                                    "002415.SZ"
+                                                ],
+                                    "questions":  "Need codec comparison protocol, retrieval precision/recall, collision false negatives and customer validation."
+                                },
+                                {
+                                    "id":  "CSI002422",
+                                    "company":  "Sichuan Kelun Pharmaceutical Co Ltd",
+                                    "name_zh":  "科伦药业",
+                                    "symbols":  [
+                                                    "002422.SZ"
+                                                ],
+                                    "questions":  "Request retrieval hallucination/citation audits and quality-control error rates; separate subsidiary drug claims from enterprise tools."
+                                },
+                                {
+                                    "id":  "CSI002460",
+                                    "company":  "Ganfeng Lithium Co Ltd",
+                                    "name_zh":  "赣锋锂业",
+                                    "symbols":  [
+                                                    "002460.SZ"
+                                                ],
+                                    "questions":  "Need attributable AI-specific claims and end-use revenue; do not classify ordinary batteries as AI systems."
+                                },
+                                {
+                                    "id":  "CSI002463",
+                                    "company":  "Wus Printed Circuit (Kunshan) Co Ltd",
+                                    "name_zh":  "沪电股份",
+                                    "symbols":  [
+                                                    "002463.SZ"
+                                                ],
+                                    "questions":  "Verify AI-specific revenue, customer acceptance and sample-versus-volume dates; no algorithmic benefit claim was established."
+                                },
+                                {
+                                    "id":  "CSI002466",
+                                    "company":  "Tianqi Lithium Industries, Inc.",
+                                    "name_zh":  "天齐锂业",
+                                    "symbols":  [
+                                                    "002466.SZ"
+                                                ],
+                                    "questions":  "Obtain implementation milestones and quantified operational comparisons before assessing performance claims."
+                                },
+                                {
+                                    "id":  "CSI002475",
+                                    "company":  "Luxshare Precision Industry Co., Ltd.",
+                                    "name_zh":  "立讯精密",
+                                    "symbols":  [
+                                                    "002475.SZ"
+                                                ],
+                                    "questions":  "Request factory-specific before/after yield, process-change controls and proportion of customers genuinely using AI."
+                                },
+                                {
+                                    "id":  "CSI002493",
+                                    "company":  "Rongsheng Petro Chemical Co Ltd",
+                                    "name_zh":  "荣盛石化",
+                                    "symbols":  [
+                                                    "002493.SZ"
+                                                ],
+                                    "questions":  "Inspect process-control/model documentation and ownership boundaries; no finding of either AI absence or deception."
+                                },
+                                {
+                                    "id":  "CSI002532",
+                                    "company":  "TIANSHAN ALUMINUM GROUP CO.,LTD.",
+                                    "name_zh":  "天山铝业",
+                                    "symbols":  [
+                                                    "002532.SZ"
+                                                ],
+                                    "questions":  "Need customer end-use attribution and AI-related revenue segmentation; material specifications cannot validate AI outputs."
+                                },
+                                {
+                                    "id":  "CSI002558",
+                                    "company":  "Giant Network Group Co., Ltd.",
+                                    "name_zh":  "巨人网络",
+                                    "symbols":  [
+                                                    "002558.SZ"
+                                                ],
+                                    "questions":  "Need development time baselines, review workload and user retention by AI feature."
+                                },
+                                {
+                                    "id":  "CSI002594",
+                                    "company":  "BYD Co Ltd",
+                                    "name_zh":  "比亚迪",
+                                    "symbols":  [
+                                                    "002594.SZ"
+                                                ],
+                                    "questions":  "Request disengagement and incident exposure data, firmware/SKU boundaries and driver-supervision disclosures."
+                                },
+                                {
+                                    "id":  "CSI002600",
+                                    "company":  "LINGYI iTECH (GUANGDONG) COMPANY",
+                                    "name_zh":  "领益智造",
+                                    "symbols":  [
+                                                    "002600.SZ"
+                                                ],
+                                    "questions":  "Need revenue classification rules separating conventional components from AI-specific products."
+                                },
+                                {
+                                    "id":  "CSI002602",
+                                    "company":  "ZHEJIANG CENTURY HUATONG GROUP CO., LTD",
+                                    "name_zh":  "世纪华通",
+                                    "symbols":  [
+                                                    "002602.SZ"
+                                                ],
+                                    "questions":  "Request released game features, production metrics and separation of infrastructure from model revenues."
+                                },
+                                {
+                                    "id":  "CSI002625",
+                                    "company":  "Kuang-Chi Technologies Co., Ltd.",
+                                    "name_zh":  "光启技术",
+                                    "symbols":  [
+                                                    "002625.SZ"
+                                                ],
+                                    "questions":  "Need design-to-fabrication validation, failed designs and held-out electromagnetic performance tests."
+                                },
+                                {
+                                    "id":  "CSI002648",
+                                    "company":  "SATELLITE CHEMICAL CO., LTD.",
+                                    "name_zh":  "卫星化学",
+                                    "symbols":  [
+                                                    "002648.SZ"
+                                                ],
+                                    "questions":  "Obtain inventory/service-level baselines, downtime and independently audited scheduling results."
+                                },
+                                {
+                                    "id":  "CSI002709",
+                                    "company":  "Guangzhou Tinci Materials Technology Co., Ltd",
+                                    "name_zh":  "天赐材料",
+                                    "symbols":  [
+                                                    "002709.SZ"
+                                                ],
+                                    "questions":  "Search was limited; request digital manufacturing disclosures rather than assuming no AI activity."
+                                },
+                                {
+                                    "id":  "CSI002714",
+                                    "company":  "MUYUAN FOODS GROUP CO., LTD.",
+                                    "name_zh":  "牧原股份",
+                                    "symbols":  [
+                                                    "002714.SZ"
+                                                ],
+                                    "questions":  "Need farm-level controlled mortality/feed-conversion results and recommendation error rates."
+                                },
+                                {
+                                    "id":  "CSI002736",
+                                    "company":  "GUOSEN SECURITIES CO., LTD.",
+                                    "name_zh":  "国信证券",
+                                    "symbols":  [
+                                                    "002736.SZ"
+                                                ],
+                                    "questions":  "Need omission/error rates, professional sign-off and matched review-time comparisons; no investment performance claim is validated."
+                                },
+                                {
+                                    "id":  "CSI002837",
+                                    "company":  "SHENZHEN ENVICOOL TECHNOLOGY CO.,LTD.",
+                                    "name_zh":  "英维克",
+                                    "symbols":  [
+                                                    "002837.SZ"
+                                                ],
+                                    "questions":  "Obtain issuer product specifications and customer thermal/load tests; market commentary alone cannot validate efficiency."
+                                },
+                                {
+                                    "id":  "CSI002916",
+                                    "company":  "Shennan Circuits Co., Ltd.",
+                                    "name_zh":  "深南电路",
+                                    "symbols":  [
+                                                    "002916.SZ"
+                                                ],
+                                    "questions":  "Need end-market mix and shipment/acceptance records; manufacturing expansion is a separate driver."
+                                },
+                                {
+                                    "id":  "CSI002920",
+                                    "company":  "Huizhou Desay SV Automotive Co., Ltd.",
+                                    "name_zh":  "德赛西威",
+                                    "symbols":  [
+                                                    "002920.SZ"
+                                                ],
+                                    "questions":  "Need released vehicle/software versions, command accuracy, unsafe-action tests and driver interaction outcomes."
+                                },
+                                {
+                                    "id":  "CSI002938",
+                                    "company":  "Avary Holding (Shenzhen) Co., Limited",
+                                    "name_zh":  "鹏鼎控股",
+                                    "symbols":  [
+                                                    "002938.SZ"
+                                                ],
+                                    "questions":  "Verify construction, customer qualification, utilization and revenue milestones before treating plans as outcomes."
+                                },
+                                {
+                                    "id":  "CSI003816",
+                                    "company":  "CGN Power Co., Ltd.",
+                                    "name_zh":  "中国广核",
+                                    "symbols":  [
+                                                    "003816.SZ"
+                                                ],
+                                    "questions":  "Limited retrieved text; inspect plant inspection and maintenance technology disclosures and distinguish parent-group projects."
+                                },
+                                {
+                                    "id":  "CSI300014",
+                                    "company":  "Eve Energy Co Ltd",
+                                    "name_zh":  "亿纬锂能",
+                                    "symbols":  [
+                                                    "300014.SZ"
+                                                ],
+                                    "questions":  "Need deployment dates, cycle times and intervention rates; avoid counting2027 plans as delivered2026 benefits."
+                                },
+                                {
+                                    "id":  "CSI300015",
+                                    "company":  "Aier Eye Hospital Group Co Ltd",
+                                    "name_zh":  "爱尔眼科",
+                                    "symbols":  [
+                                                    "300015.SZ"
+                                                ],
+                                    "questions":  "Need device authorization and prospective sensitivity/specificity by disease and population, physician oversight and patient outcomes."
+                                },
+                                {
+                                    "id":  "CSI300033",
+                                    "company":  "Hithink Royalflush Information Network Co.,Ltd.",
+                                    "name_zh":  "同花顺",
+                                    "symbols":  [
+                                                    "300033.SZ"
+                                                ],
+                                    "questions":  "Need factual accuracy, source freshness, user task outcomes and product-level attribution."
+                                },
+                                {
+                                    "id":  "CSI300059",
+                                    "company":  "East Money Information Co Ltd",
+                                    "name_zh":  "东方财富",
+                                    "symbols":  [
+                                                    "300059.SZ"
+                                                ],
+                                    "questions":  "Request hallucination audits, live-data freshness, suitability safeguards and feature-level usage/outcome tests."
+                                },
+                                {
+                                    "id":  "CSI300122",
+                                    "company":  "Chongqing Zhifei Biological Products Co Ltd",
+                                    "name_zh":  "智飞生物",
+                                    "symbols":  [
+                                                    "300122.SZ"
+                                                ],
+                                    "questions":  "Need attributable AI disclosures and system details; limited search does not establish absence of AI."
+                                },
+                                {
+                                    "id":  "CSI300124",
+                                    "company":  "Shenzhen Inovance Technology Co Ltd",
+                                    "name_zh":  "汇川技术",
+                                    "symbols":  [
+                                                    "300124.SZ"
+                                                ],
+                                    "questions":  "Need accepted-code share, rework/security failures and predictive-maintenance false alarms; distinguish generated-code percentage from productivity."
+                                },
+                                {
+                                    "id":  "CSI300251",
+                                    "company":  "Beijing Enlight Media Co Ltd",
+                                    "name_zh":  "光线传媒",
+                                    "symbols":  [
+                                                    "300251.SZ"
+                                                ],
+                                    "questions":  "Obtain issuer-hosted response, model/vendor attribution, accepted-shot counts and artist rework costs."
+                                },
+                                {
+                                    "id":  "CSI300274",
+                                    "company":  "Sungrow Power Supply Co Ltd",
+                                    "name_zh":  "阳光电源",
+                                    "symbols":  [
+                                                    "300274.SZ"
+                                                ],
+                                    "questions":  "Need process-specific time/error baselines and separation of AI software benefits from electrical conversion efficiency."
+                                },
+                                {
+                                    "id":  "CSI300308",
+                                    "company":  "ZHONGJI INNOLIGHT CO., LTD.",
+                                    "name_zh":  "中际旭创",
+                                    "symbols":  [
+                                                    "300308.SZ"
+                                                ],
+                                    "questions":  "Verify orders versus cancellable guidance, customer concentration and delivery recognition; forecast uncertainty remains."
+                                },
+                                {
+                                    "id":  "CSI300316",
+                                    "company":  "Zhejiang Jingsheng Mechanical \u0026 Electrical Co., Ltd.",
+                                    "name_zh":  "晶盛机电",
+                                    "symbols":  [
+                                                    "300316.SZ"
+                                                ],
+                                    "questions":  "Need customer end-use segmentation and accepted shipment figures rather than forecasts."
+                                },
+                                {
+                                    "id":  "CSI300394",
+                                    "company":  "Suzhou TFC Optical Communication Co., Ltd.",
+                                    "name_zh":  "天孚通信",
+                                    "symbols":  [
+                                                    "300394.SZ"
+                                                ],
+                                    "questions":  "Need shipment mix, customer qualification and signed versus forecast orders."
+                                },
+                                {
+                                    "id":  "CSI300408",
+                                    "company":  "CHAOZHOU THREE-CIRCLE(GROUP)CO.,LTD",
+                                    "name_zh":  "三环集团",
+                                    "symbols":  [
+                                                    "300408.SZ"
+                                                ],
+                                    "questions":  "Need attributable model-development details and end-use revenue; do not conflate semiconductor customers with AI capability."
+                                },
+                                {
+                                    "id":  "CSI300413",
+                                    "company":  "Mango Excellent Media Co., Ltd.",
+                                    "name_zh":  "芒果超媒",
+                                    "symbols":  [
+                                                    "300413.SZ"
+                                                ],
+                                    "questions":  "Obtain comparable project budgets, revision hours, quality acceptance and underlying model attribution; mirrored text varies in platform name."
+                                },
+                                {
+                                    "id":  "CSI300418",
+                                    "company":  "Beijing Kunlun Tech Co., Ltd.",
+                                    "name_zh":  "昆仑万维",
+                                    "symbols":  [
+                                                    "300418.SZ"
+                                                ],
+                                    "questions":  "Need independent benchmark protocols, model cards, user retention and revenue allocation excluding non-AI businesses."
+                                },
+                                {
+                                    "id":  "CSI300433",
+                                    "company":  "Lens Technology Co., Ltd.",
+                                    "name_zh":  "蓝思科技",
+                                    "symbols":  [
+                                                    "300433.SZ"
+                                                ],
+                                    "questions":  "Need product-level AI revenue definitions and customer acceptance; conventional assembly should not imply autonomous capability."
+                                },
+                                {
+                                    "id":  "CSI300442",
+                                    "company":  "Range Intelligent Computing Technology Group Company Limited",
+                                    "name_zh":  "润泽科技",
+                                    "symbols":  [
+                                                    "300442.SZ"
+                                                ],
+                                    "questions":  "Need energized/contracted/utilized capacity, uptime and measured PUE under comparable load."
+                                },
+                                {
+                                    "id":  "CSI300450",
+                                    "company":  "WUXI LEAD INTELLIGENT EQUIPMENT CO., LTD.",
+                                    "name_zh":  "先导智能",
+                                    "symbols":  [
+                                                    "300450.SZ"
+                                                ],
+                                    "questions":  "Request defect prevalence, false rejects/misses, line speed and independently accepted test results."
+                                },
+                                {
+                                    "id":  "CSI300476",
+                                    "company":  "Victory Giant Technology (HuiZhou)Co.,Ltd.",
+                                    "name_zh":  "胜宏科技",
+                                    "symbols":  [
+                                                    "300476.SZ"
+                                                ],
+                                    "questions":  "Need AI-specific shipment definitions and customer mix; distinguish industry demand forecasts from contracts."
+                                },
+                                {
+                                    "id":  "CSI300498",
+                                    "company":  "GUANGDONGWENSFOODSTUFFGROUPCO.,LTD",
+                                    "name_zh":  "温氏股份",
+                                    "symbols":  [
+                                                    "300498.SZ"
+                                                ],
+                                    "questions":  "Obtain prospective farm comparisons, false alerts, veterinarian review and partner contribution attribution."
+                                },
+                                {
+                                    "id":  "CSI300502",
+                                    "company":  "Eoptolink Technology Inc., Ltd",
+                                    "name_zh":  "新易盛",
+                                    "symbols":  [
+                                                    "300502.SZ"
+                                                ],
+                                    "questions":  "Verify order conversion and AI versus telecom revenue allocation, retaining uncertainty about forecast demand."
+                                },
+                                {
+                                    "id":  "CSI300628",
+                                    "company":  "YEALINK NETWORK TECHNOLOGY CORPORATION LIMITED",
+                                    "name_zh":  "亿联网络",
+                                    "symbols":  [
+                                                    "300628.SZ"
+                                                ],
+                                    "questions":  "Need model-specific noise/speech tests, privacy boundaries and measured meeting productivity."
+                                },
+                                {
+                                    "id":  "CSI300661",
+                                    "company":  "SG Micro Corp.",
+                                    "name_zh":  "圣邦股份",
+                                    "symbols":  [
+                                                    "300661.SZ"
+                                                ],
+                                    "questions":  "Need end-use shipment attribution and specific product claims; aggregate semiconductor growth cannot validate AI benefits."
+                                },
+                                {
+                                    "id":  "CSI300750",
+                                    "company":  "Contemporary Amperex Technology Co., Limited.",
+                                    "name_zh":  "宁德时代",
+                                    "symbols":  [
+                                                    "300750.SZ"
+                                                ],
+                                    "questions":  "Request target definition, held-out designs, error tolerances, baseline labor and independent replication."
+                                },
+                                {
+                                    "id":  "CSI300760",
+                                    "company":  "Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",
+                                    "name_zh":  "迈瑞医疗",
+                                    "symbols":  [
+                                                    "300760.SZ"
+                                                ],
+                                    "questions":  "Obtain model-specific prospective validation, human review, error severity, population coverage and regulatory scope."
+                                },
+                                {
+                                    "id":  "CSI300803",
+                                    "company":  "Beijing Compass Technology Development Co., Ltd.",
+                                    "name_zh":  "指南针",
+                                    "symbols":  [
+                                                    "300803.SZ"
+                                                ],
+                                    "questions":  "Obtain current product inventory, exact investor-facing promises, strategy backtests and speech-recognition validation."
+                                },
+                                {
+                                    "id":  "CSI300832",
+                                    "company":  "Shenzhen New Industries Biomedical Engineering Co., Ltd.",
+                                    "name_zh":  "新产业",
+                                    "symbols":  [
+                                                    "300832.SZ"
+                                                ],
+                                    "questions":  "Review full technical product documentation and the complete filing for algorithm-specific applications; validate any diagnostic claims separately."
+                                },
+                                {
+                                    "id":  "CSI300866",
+                                    "company":  "Anker Innovations Technology Co., Ltd",
+                                    "name_zh":  "安克创新",
+                                    "symbols":  [
+                                                    "300866.SZ"
+                                                ],
+                                    "questions":  "Obtain comparator hardware, precision, power and thermal conditions, shipped model versions and independent task-level testing."
+                                },
+                                {
+                                    "id":  "CSI300896",
+                                    "company":  "IMEIK TECHNOLOGY DEVELOPMENT CO.,LTD.",
+                                    "name_zh":  "爱美客",
+                                    "symbols":  [
+                                                    "300896.SZ"
+                                                ],
+                                    "questions":  "Obtain specific deployed systems, customer-facing assistant boundaries, workflow baselines and clinical-versus-administrative validation."
+                                },
+                                {
+                                    "id":  "CSI300999",
+                                    "company":  "Yihai Kerry Arawana Holdings Co., Ltd",
+                                    "name_zh":  "金龙鱼",
+                                    "symbols":  [
+                                                    "300999.SZ"
+                                                ],
+                                    "questions":  "Obtain 2026 production and supply-chain technology disclosures and current product claims; do not exclude from the directory on the older response."
+                                },
+                                {
+                                    "id":  "CSI301165",
+                                    "company":  "Ruijie Networks Co., Ltd.",
+                                    "name_zh":  "锐捷网络",
+                                    "symbols":  [
+                                                    "301165.SZ"
+                                                ],
+                                    "questions":  "Obtain measured throughput/latency under stated workloads and separate validation of AI-based network operations."
+                                },
+                                {
+                                    "id":  "CSI301236",
+                                    "company":  "iSoftStone Information Technology (Group) Co., Ltd.",
+                                    "name_zh":  "软通动力",
+                                    "symbols":  [
+                                                    "301236.SZ"
+                                                ],
+                                    "questions":  "Obtain revenue-category definitions, allocation controls, customer acceptance tests, model ownership and project-level outcomes."
+                                },
+                                {
+                                    "id":  "CSI301269",
+                                    "company":  "Empyrean Technology Co., Ltd.",
+                                    "name_zh":  "华大九天",
+                                    "symbols":  [
+                                                    "301269.SZ"
+                                                ],
+                                    "questions":  "Obtain circuit/wafer datasets, independent defect and false-positive rates, runtime/compute budgets and design-rule correctness."
+                                },
+                                {
+                                    "id":  "CSI301308",
+                                    "company":  "Shenzhen Longsys Electronics Co., Ltd.",
+                                    "name_zh":  "江波龙",
+                                    "symbols":  [
+                                                    "301308.SZ"
+                                                ],
+                                    "questions":  "Obtain AI-workload shipment/revenue definitions, benchmark configurations and evidence for any internal AI productivity claim."
+                                },
+                                {
+                                    "id":  "CSI302132",
+                                    "company":  "AVIC CHENGDU AIRCRAFT COMPANY LIMITED",
+                                    "name_zh":  "中航成飞",
+                                    "symbols":  [
+                                                    "302132.SZ"
+                                                ],
+                                    "questions":  "Obtain attributable civilian/public application descriptions and performance evidence; do not infer sensitive military capabilities from a business-scope list."
+                                },
+                                {
+                                    "id":  "CSI600000",
+                                    "company":  "Shanghai Pudong Development Bank Co Ltd",
+                                    "name_zh":  "浦发银行",
+                                    "symbols":  [
+                                                    "600000.SS"
+                                                ],
+                                    "questions":  "Obtain time-equivalence assumptions, task accuracy, rework, human approvals and customer fairness testing."
+                                },
+                                {
+                                    "id":  "CSI600009",
+                                    "company":  "Shanghai International Airport Co Ltd",
+                                    "name_zh":  "上海机场",
+                                    "symbols":  [
+                                                    "600009.SS"
+                                                ],
+                                    "questions":  "Obtain application inventory, safety-case validation, false-alarm rates, passenger outcomes and operating baselines."
+                                },
+                                {
+                                    "id":  "CSI600010",
+                                    "company":  "Inner Mongolia Baotou Steel Union Co Ltd",
+                                    "name_zh":  "包钢股份",
+                                    "symbols":  [
+                                                    "600010.SS"
+                                                ],
+                                    "questions":  "Obtain event-level sensitivity, false alarms, camera coverage, worker review and incident-outcome evidence."
+                                },
+                                {
+                                    "id":  "CSI600011",
+                                    "company":  "Huaneng Power International Inc",
+                                    "name_zh":  "华能国际",
+                                    "symbols":  [
+                                                    "600011.SS"
+                                                ],
+                                    "questions":  "Obtain site-level use, detection errors, staffing boundaries, downtime baselines and operational safety evidence."
+                                },
+                                {
+                                    "id":  "CSI600015",
+                                    "company":  "Hua Xia Bank Co Ltd",
+                                    "name_zh":  "华夏银行",
+                                    "symbols":  [
+                                                    "600015.SS"
+                                                ],
+                                    "questions":  "Obtain deployed-task boundaries, retrieval accuracy, approval controls, bias tests and measured time savings."
+                                },
+                                {
+                                    "id":  "CSI600016",
+                                    "company":  "China Minsheng Banking Corp Ltd",
+                                    "name_zh":  "民生银行",
+                                    "symbols":  [
+                                                    "600016.SS"
+                                                ],
+                                    "questions":  "Obtain model-specific validation, analyst override rates, disparate-impact tests and actual credit outcomes."
+                                },
+                                {
+                                    "id":  "CSI600018",
+                                    "company":  "Shanghai International Port (Group) Co Ltd",
+                                    "name_zh":  "上港集团",
+                                    "symbols":  [
+                                                    "600018.SS"
+                                                ],
+                                    "questions":  "Obtain response accuracy, data freshness, permissions, operational overrides and measured user-task outcomes."
+                                },
+                                {
+                                    "id":  "CSI600019",
+                                    "company":  "Baoshan Iron \u0026Steel Co Ltd",
+                                    "name_zh":  "宝钢股份",
+                                    "symbols":  [
+                                                    "600019.SS"
+                                                ],
+                                    "questions":  "Obtain deployment definitions, production adoption, quality/energy baselines and financial benefit reconciliation."
+                                },
+                                {
+                                    "id":  "CSI600023",
+                                    "company":  "Zhejiang Zheneng Electric Power Co., Ltd.",
+                                    "name_zh":  "浙能电力",
+                                    "symbols":  [
+                                                    "600023.SS"
+                                                ],
+                                    "questions":  "Obtain the original tender, award and acceptance records, attack datasets and detection/false-positive tests."
+                                },
+                                {
+                                    "id":  "CSI600025",
+                                    "company":  "HuanengLancang River Hydropower Inc.",
+                                    "name_zh":  "华能水电",
+                                    "symbols":  [
+                                                    "600025.SS"
+                                                ],
+                                    "questions":  "Obtain pilot acceptance tests, forecast errors, equipment-diagnosis validation and operator approval boundaries."
+                                },
+                                {
+                                    "id":  "CSI600026",
+                                    "company":  "COSCO SHIPPING Energy Transportation Co., Ltd.",
+                                    "name_zh":  "中远海能",
+                                    "symbols":  [
+                                                    "600026.SS"
+                                                ],
+                                    "questions":  "Obtain deployed vessel-level systems, warning accuracy, human control and matched safety/efficiency comparisons."
+                                },
+                                {
+                                    "id":  "CSI600027",
+                                    "company":  "Huadian Power International Corporation Ltd",
+                                    "name_zh":  "华电国际",
+                                    "symbols":  [
+                                                    "600027.SS"
+                                                ],
+                                    "questions":  "Obtain project milestones, commissioning tests, human control and validated availability/efficiency gains."
+                                },
+                                {
+                                    "id":  "CSI600028",
+                                    "company":  "China Petroleum \u0026 Chemical Corporation",
+                                    "name_zh":  "中国石化",
+                                    "symbols":  [
+                                                    "600028.SS"
+                                                ],
+                                    "questions":  "Obtain test-set coverage, external validation, licensed-entity scope, operational guardrails and production outcomes."
+                                },
+                                {
+                                    "id":  "CSI600029",
+                                    "company":  "China Southern Airlines Co Ltd",
+                                    "name_zh":  "南方航空",
+                                    "symbols":  [
+                                                    "600029.SS"
+                                                ],
+                                    "questions":  "Obtain production scope, travel-answer accuracy, safety-alert performance and human authorization records."
+                                },
+                                {
+                                    "id":  "CSI600030",
+                                    "company":  "CITIC Securities Co Ltd",
+                                    "name_zh":  "中信证券",
+                                    "symbols":  [
+                                                    "600030.SS"
+                                                ],
+                                    "questions":  "Obtain deployed strategy/model inventory, backtesting leakage controls, out-of-sample results and customer-facing claims."
+                                },
+                                {
+                                    "id":  "CSI600031",
+                                    "company":  "Sany Heavy Industry Co Ltd",
+                                    "name_zh":  "三一重工",
+                                    "symbols":  [
+                                                    "600031.SS"
+                                                ],
+                                    "questions":  "Obtain weld-defect rates, human rework, material mix, baseline throughput and safety validation."
+                                },
+                                {
+                                    "id":  "CSI600036",
+                                    "company":  "China Merchants Bank Co Ltd",
+                                    "name_zh":  "招商银行",
+                                    "symbols":  [
+                                                    "600036.SS"
+                                                ],
+                                    "questions":  "Obtain task-level evaluations, complaint/error rates, approval boundaries and fair-lending tests."
+                                },
+                                {
+                                    "id":  "CSI600039",
+                                    "company":  "Sichuan Road\u0026Bridge Co Ltd",
+                                    "name_zh":  "四川路桥",
+                                    "symbols":  [
+                                                    "600039.SS"
+                                                ],
+                                    "questions":  "Obtain actual installations, mix-quality acceptance, operator override records and matched-site throughput."
+                                },
+                                {
+                                    "id":  "CSI600048",
+                                    "company":  "Poly Developments and Holdings Group Co., Ltd.",
+                                    "name_zh":  "保利发展",
+                                    "symbols":  [
+                                                    "600048.SS"
+                                                ],
+                                    "questions":  "Obtain deployment scope, marketing-data consent, controlled outcomes and safety-detection validation."
+                                },
+                                {
+                                    "id":  "CSI600050",
+                                    "company":  "China United Network Communications Co Ltd",
+                                    "name_zh":  "中国联通",
+                                    "symbols":  [
+                                                    "600050.SS"
+                                                ],
+                                    "questions":  "Obtain product-specific revenue definitions, independent coding/security tests and customer acceptance evidence."
+                                },
+                                {
+                                    "id":  "CSI600061",
+                                    "company":  "SDIC Capital Co., Ltd",
+                                    "name_zh":  "国投资本",
+                                    "symbols":  [
+                                                    "600061.SS"
+                                                ],
+                                    "questions":  "Obtain data provenance, hallucination testing, analyst review, client representations and out-of-sample strategy evaluation."
+                                },
+                                {
+                                    "id":  "CSI600066",
+                                    "company":  "Zhengzhou Yutong Bus Co Ltd",
+                                    "name_zh":  "宇通客车",
+                                    "symbols":  [
+                                                    "600066.SS"
+                                                ],
+                                    "questions":  "Obtain model-equipped vehicle counts, operating domain, intervention logs, and measured fleet benefits."
+                                },
+                                {
+                                    "id":  "CSI600085",
+                                    "company":  "Beijing Tongrentang Co Ltd",
+                                    "name_zh":  "同仁堂",
+                                    "symbols":  [
+                                                    "600085.SS"
+                                                ],
+                                    "questions":  "Confirm the listed entity\u0027s participation, deployed workflow and measured review accuracy; parent-group activity must not be attributed automatically to 600085."
+                                },
+                                {
+                                    "id":  "CSI600089",
+                                    "company":  "TBEA Co Ltd",
+                                    "name_zh":  "特变电工",
+                                    "symbols":  [
+                                                    "600089.SS"
+                                                ],
+                                    "questions":  "Obtain the specific manufacturing algorithm, deployment scope, baseline defect rates and attributable improvements; distinguish transformer sales into AI infrastructure from AI functionality."
+                                },
+                                {
+                                    "id":  "CSI600104",
+                                    "company":  "SAIC Motor Co Ltd",
+                                    "name_zh":  "上汽集团",
+                                    "symbols":  [
+                                                    "600104.SS"
+                                                ],
+                                    "questions":  "Verify production software versions, supported tasks, failure and intervention rates, privacy controls and whether proactive features require confirmation. Cabin intelligence does not establish autonomous-driving capability."
+                                },
+                                {
+                                    "id":  "CSI600111",
+                                    "company":  "China Northern Rare Earth (Group) High-Tech Co.,Ltd",
+                                    "name_zh":  "北方稀土",
+                                    "symbols":  [
+                                                    "600111.SS"
+                                                ],
+                                    "questions":  "Separate materials demand exposure from company-operated AI, and seek concrete customer qualification or deployed process evidence before scoring."
+                                },
+                                {
+                                    "id":  "CSI600115",
+                                    "company":  "China Eastern Airlines Co., Ltd.",
+                                    "name_zh":  "中国东航",
+                                    "symbols":  [
+                                                    "600115.SS"
+                                                ],
+                                    "questions":  "Test itinerary and fare accuracy, cancellation handling, disclosure of human support and data use. Obtain production completion and complaint rates before assessing the extent of any gap."
+                                },
+                                {
+                                    "id":  "CSI600118",
+                                    "company":  "China Spacesat Co Ltd",
+                                    "name_zh":  "中国卫星",
+                                    "symbols":  [
+                                                    "600118.SS"
+                                                ],
+                                    "questions":  "Confirm the original exchange response and current deployed systems. Do not conflate China Satellite with China Satcom or private satellite manufacturers."
+                                },
+                                {
+                                    "id":  "CSI600150",
+                                    "company":  "China CSSC Holdings Limited",
+                                    "name_zh":  "中国船舶",
+                                    "symbols":  [
+                                                    "600150.SS"
+                                                ],
+                                    "questions":  "Determine the subsidiary and vessel scope, dataset coverage, navigational conditions, intervention frequency and independent maritime validation."
+                                },
+                                {
+                                    "id":  "CSI600160",
+                                    "company":  "Zhejiang Ju Hua Co Ltd",
+                                    "name_zh":  "巨化股份",
+                                    "symbols":  [
+                                                    "600160.SS"
+                                                ],
+                                    "questions":  "Request commissioning dates, coverage, safety overrides and audited before/after process results. Distinguish AI from ordinary control automation."
+                                },
+                                {
+                                    "id":  "CSI600176",
+                                    "company":  "CHINA JUSHI CO., LTD.",
+                                    "name_zh":  "中国巨石",
+                                    "symbols":  [
+                                                    "600176.SS"
+                                                ],
+                                    "questions":  "Identify which systems are live, alert precision and false-positive rates, production baselines and human decision authority."
+                                },
+                                {
+                                    "id":  "CSI600183",
+                                    "company":  "Shengyi Technology Co.,Ltd.",
+                                    "name_zh":  "生益科技",
+                                    "symbols":  [
+                                                    "600183.SS"
+                                                ],
+                                    "questions":  "Verify product qualification, relevant sales scope and customer attribution; distinguish AI-enabled materials manufacture from materials sold into AI hardware."
+                                },
+                                {
+                                    "id":  "CSI600188",
+                                    "company":  "Yankuang Energy Group Company Limited",
+                                    "name_zh":  "兖矿能源",
+                                    "symbols":  [
+                                                    "600188.SS"
+                                                ],
+                                    "questions":  "Seek alert sensitivity, false alarms, missed incidents and exposure-adjusted incident rates; preserve the disclosed human role in any assessment."
+                                },
+                                {
+                                    "id":  "CSI600196",
+                                    "company":  "Shanghai Fosun Pharmaceutical (Group) Co Ltd",
+                                    "name_zh":  "复星医药",
+                                    "symbols":  [
+                                                    "600196.SS"
+                                                ],
+                                    "questions":  "Obtain validation against expert review, error rates and clinical-stage outcomes; distinguish preclinical candidates from approved treatments and company claims from partner claims."
+                                },
+                                {
+                                    "id":  "CSI600219",
+                                    "company":  "Shandong Nanshan Aluminium Co., Ltd.",
+                                    "name_zh":  "南山铝业",
+                                    "symbols":  [
+                                                    "600219.SS"
+                                                ],
+                                    "questions":  "Seek an explicit 600219 machine-learning deployment; do not attribute a sister company\u0027s clothing-design AI or an AI-generated investor question to this issuer."
+                                },
+                                {
+                                    "id":  "CSI600221",
+                                    "company":  "Hainan Airlines Holding Co., Ltd.",
+                                    "name_zh":  "海航控股",
+                                    "symbols":  [
+                                                    "600221.SS"
+                                                ],
+                                    "questions":  "Verify implementation dates, task scope, passenger-service accuracy, staff oversight and attributable results before scoring."
+                                },
+                                {
+                                    "id":  "CSI600233",
+                                    "company":  "YTO Express Group Co.,Ltd.",
+                                    "name_zh":  "圆通速递",
+                                    "symbols":  [
+                                                    "600233.SS"
+                                                ],
+                                    "questions":  "Obtain implementation costs, comparable non-AI baselines, customer-service error rates and causal allocation of savings; forecast figures require reconciliation to final accounts."
+                                },
+                                {
+                                    "id":  "CSI600276",
+                                    "company":  "Jiangsu Hengrui Medicine Co Ltd",
+                                    "name_zh":  "恒瑞医药",
+                                    "symbols":  [
+                                                    "600276.SS"
+                                                ],
+                                    "questions":  "Request candidate-level validation, experimental confirmation, report-error checks and human sign-off; existing approved drugs cannot automatically validate newly introduced AI workflows."
+                                },
+                                {
+                                    "id":  "CSI600309",
+                                    "company":  "Wanhua Chemical Group Co., Ltd.",
+                                    "name_zh":  "万华化学",
+                                    "symbols":  [
+                                                    "600309.SS"
+                                                ],
+                                    "questions":  "Obtain inspection false negatives, dispatch override rates and exposure-adjusted incident data. A regulatory-keyword search returned unrelated historical restructuring inquiries, not an AI finding."
+                                },
+                                {
+                                    "id":  "CSI600346",
+                                    "company":  "Hengli Petrochemical Co.,Ltd.",
+                                    "name_zh":  "恒力石化",
+                                    "symbols":  [
+                                                    "600346.SS"
+                                                ],
+                                    "questions":  "Separate policy/industry discussion from issuer deployment; obtain production model validation, scope, safety controls and incremental benefits over existing process control."
+                                },
+                                {
+                                    "id":  "CSI600362",
+                                    "company":  "Jiangxi Copper Co Ltd",
+                                    "name_zh":  "江西铜业",
+                                    "symbols":  [
+                                                    "600362.SS"
+                                                ],
+                                    "questions":  "Seek mine-specific deployment logs, mineral-grade-adjusted recovery comparisons and false-alert measures; computing capacity is an input, not an AI outcome."
+                                },
+                                {
+                                    "id":  "CSI600372",
+                                    "company":  "AVIC Airborne Systems Co., Ltd.",
+                                    "name_zh":  "中航机载",
+                                    "symbols":  [
+                                                    "600372.SS"
+                                                ],
+                                    "questions":  "Separate the listed entity from similarly named parent companies and research institutes; require product-specific flight-critical validation before inferring autonomous functionality."
+                                },
+                                {
+                                    "id":  "CSI600406",
+                                    "company":  "NARI Technology Co., Ltd.",
+                                    "name_zh":  "国电南瑞",
+                                    "symbols":  [
+                                                    "600406.SS"
+                                                ],
+                                    "questions":  "Obtain certification scope, operational constraints, dispatch override rates and comparative reliability. Preserve first-installation status and human control of critical grid actions."
+                                },
+                                {
+                                    "id":  "CSI600415",
+                                    "company":  "Zhejiang China Commodities City Group Co Ltd",
+                                    "name_zh":  "小商品城",
+                                    "symbols":  [
+                                                    "600415.SS"
+                                                ],
+                                    "questions":  "Request the efficiency definition, timed baseline, sample, accessibility performance and failed-route rate; user counts do not validate the percentage improvement."
+                                },
+                                {
+                                    "id":  "CSI600426",
+                                    "company":  "Shandong Hualu-Hengsheng Chemical Co Ltd",
+                                    "name_zh":  "华鲁恒升",
+                                    "symbols":  [
+                                                    "600426.SS"
+                                                ],
+                                    "questions":  "Identify actual deployed models and separate effects of engineering modifications and feedstock changes. The earlier ESG ethics-scope exclusion is not a categorical denial of AI use."
+                                },
+                                {
+                                    "id":  "CSI600436",
+                                    "company":  "Zhangzhou Pientzehuang Pharmaceutical Co Ltd",
+                                    "name_zh":  "片仔癀",
+                                    "symbols":  [
+                                                    "600436.SS"
+                                                ],
+                                    "questions":  "Obtain named models, experimental validation and study results; AI-generated hypotheses must not substitute for clinical evidence."
+                                },
+                                {
+                                    "id":  "CSI600438",
+                                    "company":  "Tongwei Co Ltd",
+                                    "name_zh":  "通威股份",
+                                    "symbols":  [
+                                                    "600438.SS"
+                                                ],
+                                    "questions":  "Request labeled inspection tests, missed-defect rates and deployment coverage; distinguish AI inspection gains from cloud migration and general process upgrades."
+                                },
+                                {
+                                    "id":  "CSI600460",
+                                    "company":  "Hangzhou Silan Microelectronics Co Ltd",
+                                    "name_zh":  "士兰微",
+                                    "symbols":  [
+                                                    "600460.SS"
+                                                ],
+                                    "questions":  "Inspect the specific presentation, qualified customer applications and sales contribution before attributing AI revenue or functionality."
+                                },
+                                {
+                                    "id":  "CSI600482",
+                                    "company":  "China Shipbuilding Industry Group Power Co.,Ltd",
+                                    "name_zh":  "中国动力",
+                                    "symbols":  [
+                                                    "600482.SS"
+                                                ],
+                                    "questions":  "Inspect product specifications and subsidiary disclosures for machine learning; no whole-company exclusion or score follows from sparse returned evidence."
+                                },
+                                {
+                                    "id":  "CSI600489",
+                                    "company":  "Zhongjin Gold Co Ltd",
+                                    "name_zh":  "中金黄金",
+                                    "symbols":  [
+                                                    "600489.SS"
+                                                ],
+                                    "questions":  "Obtain project acceptance, underground trial conditions, incident-detection sensitivity and human escalation records before assessing claimed benefits."
+                                },
+                                {
+                                    "id":  "CSI600515",
+                                    "company":  "Hainan Airport Infrastructure Co., Ltd",
+                                    "name_zh":  "海南机场",
+                                    "symbols":  [
+                                                    "600515.SS"
+                                                ],
+                                    "questions":  "Confirm participating subsidiaries, commissioned systems and passenger/safety performance. Do not infer that signing a laboratory agreement validates autonomous security decisions."
+                                },
+                                {
+                                    "id":  "CSI600519",
+                                    "company":  "Kweichow Moutai Co Ltd",
+                                    "name_zh":  "贵州茅台",
+                                    "symbols":  [
+                                                    "600519.SS"
+                                                ],
+                                    "questions":  "Identify delivered agents, tasks, staff review and attributable packaging or service improvements; preserve the distinction between a plan and deployed performance."
+                                },
+                                {
+                                    "id":  "CSI600522",
+                                    "company":  "Jiangsu Zhongtian Technologies Co Ltd",
+                                    "name_zh":  "中天科技",
+                                    "symbols":  [
+                                                    "600522.SS"
+                                                ],
+                                    "questions":  "Request dataset composition, held-out testing, per-defect recall, deployment coverage and human override data. Regulatory-keyword results included historical non-AI warnings, not an AI conclusion."
+                                },
+                                {
+                                    "id":  "CSI600547",
+                                    "company":  "Shandong Gold-Mining Co Ltd",
+                                    "name_zh":  "山东黄金",
+                                    "symbols":  [
+                                                    "600547.SS"
+                                                ],
+                                    "questions":  "Request blind prospective drill validation, geological baselines, unsuccessful targets and listed-subsidiary scope; separate group exploration projects from issuer results."
+                                },
+                                {
+                                    "id":  "CSI600549",
+                                    "company":  "Xiamen Tungsten Co Ltd",
+                                    "name_zh":  "厦门钨业",
+                                    "symbols":  [
+                                                    "600549.SS"
+                                                ],
+                                    "questions":  "Obtain agent-level deployment records, cross-border data controls and manufacturing benefit baselines; do not equate computing investment with successful automation."
+                                },
+                                {
+                                    "id":  "CSI600570",
+                                    "company":  "Hundsun Technologies Inc.",
+                                    "name_zh":  "恒生电子",
+                                    "symbols":  [
+                                                    "600570.SS"
+                                                ],
+                                    "questions":  "Request defect-adjusted coding output, security review and financial-client validation; distinguish internal developer assistance from autonomous investment advice."
+                                },
+                                {
+                                    "id":  "CSI600584",
+                                    "company":  "JCET Group Co., Ltd.",
+                                    "name_zh":  "长电科技",
+                                    "symbols":  [
+                                                    "600584.SS"
+                                                ],
+                                    "questions":  "Verify customer qualification and the AI share of computing revenue; do not assign all computing growth to AI or infer model capability from packaging expertise."
+                                },
+                                {
+                                    "id":  "CSI600585",
+                                    "company":  "Anhui Conch Cement Co Ltd",
+                                    "name_zh":  "海螺水泥",
+                                    "symbols":  [
+                                                    "600585.SS"
+                                                ],
+                                    "questions":  "Request the accuracy definition, test population, production sites, out-of-distribution errors and normalized fuel-saving baselines; supplier case studies are interested-party evidence."
+                                },
+                                {
+                                    "id":  "CSI600588",
+                                    "company":  "Yonyou Network Technology Co., Ltd.",
+                                    "name_zh":  "用友网络",
+                                    "symbols":  [
+                                                    "600588.SS"
+                                                ],
+                                    "questions":  "Test authorization boundaries, failed-task recovery, data leakage and defect-adjusted coding outcomes; management-system certification is not proof every generated output is correct."
+                                },
+                                {
+                                    "id":  "CSI600600",
+                                    "company":  "Tsingtao Brewery Co Ltd",
+                                    "name_zh":  "青岛啤酒",
+                                    "symbols":  [
+                                                    "600600.SS"
+                                                ],
+                                    "questions":  "Confirm listed-company contracts, human assistance, service completion and downtime; a festival demonstration cannot establish fleet-wide autonomous performance."
+                                },
+                                {
+                                    "id":  "CSI600660",
+                                    "company":  "Fuyao Glass Industry Group Co.,Ltd",
+                                    "name_zh":  "福耀玻璃",
+                                    "symbols":  [
+                                                    "600660.SS"
+                                                ],
+                                    "questions":  "Request deployed model inventory, glass-defect false negatives and controlled production comparisons; training and hiring do not establish validated capability."
+                                },
+                                {
+                                    "id":  "CSI600674",
+                                    "company":  "Sichuan Chuantou Energy Co Ltd",
+                                    "name_zh":  "川投能源",
+                                    "symbols":  [
+                                                    "600674.SS"
+                                                ],
+                                    "questions":  "Read the full entity context and subsidiary disclosures before inferring AI activity. Sparse findings do not justify exclusion as AI-free or a numeric score."
+                                },
+                                {
+                                    "id":  "CSI600690",
+                                    "company":  "Haier Smart Home Co., Ltd.",
+                                    "name_zh":  "海尔智家",
+                                    "symbols":  [
+                                                    "600690.SS"
+                                                ],
+                                    "questions":  "Verify the AI function versus conventional sensors/rules, laboratory protocols, real-home performance and user controls; standards participation is not independent validation of each model."
+                                },
+                                {
+                                    "id":  "CSI600741",
+                                    "company":  "HUAYU Automotive Systems Company Limited",
+                                    "name_zh":  "华域汽车",
+                                    "symbols":  [
+                                                    "600741.SS"
+                                                ],
+                                    "questions":  "Seek plant-level deployment and defect-validation results; supplying components to intelligent vehicles does not itself prove autonomous-driving technology."
+                                },
+                                {
+                                    "id":  "CSI600760",
+                                    "company":  "AVIC SHENYANG AIRCRAFT COMPANY LIMITED",
+                                    "name_zh":  "中航沈飞",
+                                    "symbols":  [
+                                                    "600760.SS"
+                                                ],
+                                    "questions":  "Identify manufacturing versus aircraft-system scope, operational sites, quality assurance and human supervision; security-sensitive disclosure gaps are not proof of deception."
+                                },
+                                {
+                                    "id":  "CSI600795",
+                                    "company":  "GD Power Development Co Ltd",
+                                    "name_zh":  "国电电力",
+                                    "symbols":  [
+                                                    "600795.SS"
+                                                ],
+                                    "questions":  "Request the production system inventory and plant-specific performance; competition awards and personnel credentials cannot serve as operational accuracy scores."
+                                },
+                                {
+                                    "id":  "CSI600803",
+                                    "company":  "ENN Ecological Holdings Co., Ltd.",
+                                    "name_zh":  "新奥股份",
+                                    "symbols":  [
+                                                    "600803.SS"
+                                                ],
+                                    "questions":  "Confirm model functionality, customer authorization, actual load-normalized savings and listed-entity versus ENN Energy scope; company profit changes do not measure AI efficacy."
+                                },
+                                {
+                                    "id":  "CSI600809",
+                                    "company":  "Shanxi Xinghuacun Fen Wine Factory Co Ltd",
+                                    "name_zh":  "山西汾酒",
+                                    "symbols":  [
+                                                    "600809.SS"
+                                                ],
+                                    "questions":  "Identify live tasks, retrieval error rates, sensitive-data controls and employee adoption; distinguish parent-group consumer strategy from listed-company deployments."
+                                },
+                                {
+                                    "id":  "CSI600845",
+                                    "company":  "Shanghai Baosight Software Co Ltd",
+                                    "name_zh":  "宝信软件",
+                                    "symbols":  [
+                                                    "600845.SS"
+                                                ],
+                                    "questions":  "Obtain the assessment certificate, test scope, plant baselines and deployed customer results; separate computing infrastructure and conventional software revenue from AI sales."
+                                },
+                                {
+                                    "id":  "CSI600875",
+                                    "company":  "Dongfang Electric Corporation Limited",
+                                    "name_zh":  "东方电气",
+                                    "symbols":  [
+                                                    "600875.SS"
+                                                ],
+                                    "questions":  "Inspect the accepted project scope, independent defect tests and human sign-off; do not treat unrelated power-unit commissioning results as AI output evidence."
+                                },
+                                {
+                                    "id":  "CSI600886",
+                                    "company":  "SDIC Power Holdings Co.,Ltd.",
+                                    "name_zh":  "国投电力",
+                                    "symbols":  [
+                                                    "600886.SS"
+                                                ],
+                                    "questions":  "Confirm the original investor response and plant-level systems; distinguish conventional safety monitoring, supplier promotion and operational AI before scoring."
+                                },
+                                {
+                                    "id":  "CSI600887",
+                                    "company":  "Inner Mongolia Yili Industrial Group Co Ltd",
+                                    "name_zh":  "伊利股份",
+                                    "symbols":  [
+                                                    "600887.SS"
+                                                ],
+                                    "questions":  "Seek validation datasets, experimental confirmation and formula-safety oversight; AI-assisted concept images and AI-generated advertising are different from validated nutritional benefits."
+                                },
+                                {
+                                    "id":  "CSI600893",
+                                    "company":  "AVIC AVIATION ENGINE CORPORATION PLC.",
+                                    "name_zh":  "航发动力",
+                                    "symbols":  [
+                                                    "600893.SS"
+                                                ],
+                                    "questions":  "Obtain inspection recall, defect-class coverage, human review and production qualification; avoid confusing Aviation Power with Aviation Power Control."
+                                },
+                                {
+                                    "id":  "CSI600900",
+                                    "company":  "China Yangtze Power Co Ltd",
+                                    "name_zh":  "长江电力",
+                                    "symbols":  [
+                                                    "600900.SS"
+                                                ],
+                                    "questions":  "Request operational validation under unusual inflows, dispatch constraints and human authority; research benchmarks and infrastructure capacity are not safety-performance guarantees."
+                                },
+                                {
+                                    "id":  "CSI600905",
+                                    "company":  "China Three Gorges Renewables (Group) Co.,Ltd.",
+                                    "name_zh":  "三峡能源",
+                                    "symbols":  [
+                                                    "600905.SS"
+                                                ],
+                                    "questions":  "Request failure-detection lead time, missed faults, human escalation and cost baselines across sites before attributing savings to AI."
+                                },
+                                {
+                                    "id":  "CSI600918",
+                                    "company":  "ZHONGTAI SECURITIES CO., LTD.",
+                                    "name_zh":  "中泰证券",
+                                    "symbols":  [
+                                                    "600918.SS"
+                                                ],
+                                    "questions":  "Identify the exact workflows, client-facing outputs, employee oversight and measured error rates; do not infer AI trading performance from separate market-making results."
+                                },
+                                {
+                                    "id":  "CSI600919",
+                                    "company":  "Bank of Jiangsu Co., Ltd",
+                                    "name_zh":  "江苏银行",
+                                    "symbols":  [
+                                                    "600919.SS"
+                                                ],
+                                    "questions":  "Test green-eligibility false positives, report hallucinations, policy freshness and human approval; a green-finance label must not substitute for verified environmental eligibility."
+                                },
+                                {
+                                    "id":  "CSI600926",
+                                    "company":  "BANK OF HANGZHOU CO., LTD",
+                                    "name_zh":  "杭州银行",
+                                    "symbols":  [
+                                                    "600926.SS"
+                                                ],
+                                    "questions":  "Request task-level error and escalation rates, discrimination testing and cost-adjusted productivity; general IT uptime must not be repurposed as AI accuracy."
+                                },
+                                {
+                                    "id":  "CSI600930",
+                                    "company":  "Huadian New Energy Group Corporation Limited",
+                                    "name_zh":  "华电新能",
+                                    "symbols":  [
+                                                    "600930.SS"
+                                                ],
+                                    "questions":  "Obtain missed-defect rates, drone safety conditions, maintenance verification and site coverage; group-wide platform capabilities are not automatically deployed at every listed-company asset."
+                                },
+                                {
+                                    "id":  "CSI600938",
+                                    "company":  "CNOOC Limited",
+                                    "name_zh":  "中国海油",
+                                    "symbols":  [
+                                                    "600938.SS"
+                                                ],
+                                    "questions":  "Request field-level controls, reservoir-adjusted production comparisons and operator authority; separate CNOOC Limited from CNOOC Energy Technology and the parent group."
+                                },
+                                {
+                                    "id":  "CSI600941",
+                                    "company":  "China Mobile Limited",
+                                    "name_zh":  "中国移动",
+                                    "symbols":  [
+                                                    "600941.SS"
+                                                ],
+                                    "questions":  "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results."
+                                },
+                                {
+                                    "id":  "CSI600958",
+                                    "company":  "ORIENT SECURITIES COMPANY LIMITED",
+                                    "name_zh":  "东方证券",
+                                    "symbols":  [
+                                                    "600958.SS"
+                                                ],
+                                    "questions":  "Obtain deployed-use inventory, AI versus conventional algorithm boundaries, compliance-review error rates and matched productivity comparisons; separate the issuer from acquisition targets."
+                                },
+                                {
+                                    "id":  "CSI600989",
+                                    "company":  "Ningxia Baofeng Energy Group Co., Ltd.",
+                                    "name_zh":  "宝丰能源",
+                                    "symbols":  [
+                                                    "600989.SS"
+                                                ],
+                                    "questions":  "Obtain the dated original investor reply, 47-use-case inventory, actual commissioning dates, safety overrides and matched production, energy and maintenance results."
+                                },
+                                {
+                                    "id":  "CSI600999",
+                                    "company":  "China Merchants Securities Co Ltd",
+                                    "name_zh":  "招商证券",
+                                    "symbols":  [
+                                                    "600999.SS"
+                                                ],
+                                    "questions":  "Obtain assistant function boundaries, input/output validation, human approvals, error and rework rates, and time/cost comparisons that control for business-volume growth."
+                                },
+                                {
+                                    "id":  "CSI601006",
+                                    "company":  "Daqin Railway Co Ltd",
+                                    "name_zh":  "大秦铁路",
+                                    "symbols":  [
+                                                    "601006.SS"
+                                                ],
+                                    "questions":  "Retrieve the original investor reply and named deployed systems, distinguish the listed issuer from China Railway group programs, and obtain safety-case validation and operating tests."
+                                },
+                                {
+                                    "id":  "CSI601009",
+                                    "company":  "Bank of Nanjing Co Ltd",
+                                    "name_zh":  "南京银行",
+                                    "symbols":  [
+                                                    "601009.SS"
+                                                ],
+                                    "questions":  "Obtain original model documentation, suitability and fairness tests, hallucination and escalation rates, approval logs and comparisons with non-AI service; separate pilot from scaled deployment."
+                                },
+                                {
+                                    "id":  "CSI601012",
+                                    "company":  "Longi Green Energy Technology Co., Ltd.",
+                                    "name_zh":  "隆基绿能",
+                                    "symbols":  [
+                                                    "601012.SS"
+                                                ],
+                                    "questions":  "Obtain measured roof/shading error, local weather and tariff assumptions, out-of-sample generation validation, installation-cost sensitivity and comparison with actual customer returns."
+                                },
+                                {
+                                    "id":  "CSI601018",
+                                    "company":  "Ningbo Port Co Ltd",
+                                    "name_zh":  "宁波港",
+                                    "symbols":  [
+                                                    "601018.SS"
+                                                ],
+                                    "questions":  "Obtain gate recognition errors, exception handling, human intervention, weather/lighting tests and matched queue-time results. Verify the scope of any global-first claim and distinguish port subsidiaries from customs agencies."
+                                },
+                                {
+                                    "id":  "CSI601021",
+                                    "company":  "Spring Airlines Co., Ltd.",
+                                    "name_zh":  "春秋航空",
+                                    "symbols":  [
+                                                    "601021.SS"
+                                                ],
+                                    "questions":  "Obtain conversion lift, error rates, safety-use boundaries and human approvals; marketing recommendations do not establish autonomous flight capability."
+                                },
+                                {
+                                    "id":  "CSI601058",
+                                    "company":  "Sailun Group Co.,Ltd.",
+                                    "name_zh":  "赛轮轮胎",
+                                    "symbols":  [
+                                                    "601058.SS"
+                                                ],
+                                    "questions":  "Obtain defect prevalence, false-negative/positive rates, study periods and matched factories; do not combine scheduling accuracy, service resolution and accident reductions."
+                                },
+                                {
+                                    "id":  "CSI601066",
+                                    "company":  "China Securities Co., Ltd.",
+                                    "name_zh":  "中信建投",
+                                    "symbols":  [
+                                                    "601066.SS"
+                                                ],
+                                    "questions":  "Obtain due-diligence error detection and false-positive benchmarks, code validation and investor safeguards; shorter checks do not guarantee fraud detection or investment returns."
+                                },
+                                {
+                                    "id":  "CSI601077",
+                                    "company":  "Chongqing Rural Commercial Bank Co., Ltd.",
+                                    "name_zh":  "渝农商行",
+                                    "symbols":  [
+                                                    "601077.SS"
+                                                ],
+                                    "questions":  "Obtain denominators, comparison periods and human review workload; separate document extraction from credit-decision accuracy and banking-wide outcomes."
+                                },
+                                {
+                                    "id":  "CSI601088",
+                                    "company":  "China Shenhua Energy Co Ltd",
+                                    "name_zh":  "中国神华",
+                                    "symbols":  [
+                                                    "601088.SS"
+                                                ],
+                                    "questions":  "Obtain gas-reading false-negative rates, manual reconciliation, model deployment boundaries and safety-event audits; automation is not a guarantee of mine safety."
+                                },
+                                {
+                                    "id":  "CSI601100",
+                                    "company":  "Jiangsu Hengli Hydraulic CO., Ltd.",
+                                    "name_zh":  "恒立液压",
+                                    "symbols":  [
+                                                    "601100.SS"
+                                                ],
+                                    "questions":  "Obtain machine-vision defect metrics, utilization baselines and contributions of AI versus ordinary automation; certification does not establish every claimed benefit."
+                                },
+                                {
+                                    "id":  "CSI601111",
+                                    "company":  "Air China Ltd",
+                                    "name_zh":  "中国国航",
+                                    "symbols":  [
+                                                    "601111.SS"
+                                                ],
+                                    "questions":  "Obtain task-specific answer accuracy, safety escalation and human signoff; separate group affiliates and demonstrations from listed-company deployments."
+                                },
+                                {
+                                    "id":  "CSI601117",
+                                    "company":  "China National Chemical Engineering Co Ltd",
+                                    "name_zh":  "中国化学",
+                                    "symbols":  [
+                                                    "601117.SS"
+                                                ],
+                                    "questions":  "Retrieve the original response and production logs; trial-agent availability does not validate engineering design safety or document accuracy."
+                                },
+                                {
+                                    "id":  "CSI601127",
+                                    "company":  "Seres Group Co., Ltd.",
+                                    "name_zh":  "赛力斯",
+                                    "symbols":  [
+                                                    "601127.SS"
+                                                ],
+                                    "questions":  "100% inspection coverage is not 100% defect detection; obtain escape rates, human intervention and operating limits, keeping factory testing distinct from public-road autonomy."
+                                },
+                                {
+                                    "id":  "CSI601136",
+                                    "company":  "Capital Securities Corporation Limited",
+                                    "name_zh":  "首创证券",
+                                    "symbols":  [
+                                                    "601136.SS"
+                                                ],
+                                    "questions":  "Obtain 2026 production status, biometric false accepts/rejects and coding error/review measures; third-party integration is disclosed, not concealed."
+                                },
+                                {
+                                    "id":  "CSI601138",
+                                    "company":  "Foxconn Industrial Internet Co., Ltd.",
+                                    "name_zh":  "工业富联",
+                                    "symbols":  [
+                                                    "601138.SS"
+                                                ],
+                                    "questions":  "Separate AI-server sales from internally AI-generated productivity; obtain plant-level baselines, human fallback and defect outcomes."
+                                },
+                                {
+                                    "id":  "CSI601166",
+                                    "company":  "Industrial Bank",
+                                    "name_zh":  "兴业银行",
+                                    "symbols":  [
+                                                    "601166.SS"
+                                                ],
+                                    "questions":  "Obtain document-level errors, review overrides and customer outcomes; model-call volume and awards are not quality validation."
+                                },
+                                {
+                                    "id":  "CSI601169",
+                                    "company":  "Bank of Beijing Co Ltd",
+                                    "name_zh":  "北京银行",
+                                    "symbols":  [
+                                                    "601169.SS"
+                                                ],
+                                    "questions":  "Obtain causal attribution, adverse-credit decision audits and agent-output tests; do not equate agent count with autonomous approvals."
+                                },
+                                {
+                                    "id":  "CSI601186",
+                                    "company":  "China Railway Construction Co Ltd",
+                                    "name_zh":  "中国铁建",
+                                    "symbols":  [
+                                                    "601186.SS"
+                                                ],
+                                    "questions":  "Obtain tunnel/design model benchmarks, engineer signoff and error severity; model launches and patents do not prove safer construction."
+                                },
+                                {
+                                    "id":  "CSI601211",
+                                    "company":  "GUOTAI HAITONG SECURITIES CO., LTD.",
+                                    "name_zh":  "国泰海通",
+                                    "symbols":  [
+                                                    "601211.SS"
+                                                ],
+                                    "questions":  "Obtain investment-advice suitability tests, hallucination rates, human approvals and comparable client outcomes; merger-driven financial growth is not AI performance."
+                                },
+                                {
+                                    "id":  "CSI601225",
+                                    "company":  "Shaanxi Coal Industry Company Limited",
+                                    "name_zh":  "陕西煤业",
+                                    "symbols":  [
+                                                    "601225.SS"
+                                                ],
+                                    "questions":  "Obtain hazard detection sensitivity, overrides and normalized incident/worker exposure measures."
+                                },
+                                {
+                                    "id":  "CSI601229",
+                                    "company":  "Bank of Shanghai Co., Ltd.",
+                                    "name_zh":  "上海银行",
+                                    "symbols":  [
+                                                    "601229.SS"
+                                                ],
+                                    "questions":  "Obtain task baselines, automation definitions, risk-adjusted trading outcomes and false-positive rates; compute capacity and automated trading shares are not accuracy."
+                                },
+                                {
+                                    "id":  "CSI601238",
+                                    "company":  "Guangzhou Automobile Group Co., Ltd.",
+                                    "name_zh":  "广汽集团",
+                                    "symbols":  [
+                                                    "601238.SS"
+                                                ],
+                                    "questions":  "Obtain time distributions, unresolved cases, diagnostic accuracy and human signoff; response speed differs from successful repair."
+                                },
+                                {
+                                    "id":  "CSI601288",
+                                    "company":  "Agricultural Bank of China Co Ltd",
+                                    "name_zh":  "农业银行",
+                                    "symbols":  [
+                                                    "601288.SS"
+                                                ],
+                                    "questions":  "Review confirmation safeguards, erroneous transfers, financial guidance accuracy and customer redress; availability alone does not validate benefit."
+                                },
+                                {
+                                    "id":  "CSI601318",
+                                    "company":  "Ping An Insurance (Group) Company of China Ltd",
+                                    "name_zh":  "中国平安",
+                                    "symbols":  [
+                                                    "601318.SS"
+                                                ],
+                                    "questions":  "Obtain resolution definition, reopened complaints, pilot controls and independent clinical validation; keep subsidiary and medical-service boundaries explicit."
+                                },
+                                {
+                                    "id":  "CSI601319",
+                                    "company":  "The People\u0027s Insurance Company (Group) of China Limited",
+                                    "name_zh":  "中国人保",
+                                    "symbols":  [
+                                                    "601319.SS"
+                                                ],
+                                    "questions":  "Obtain named deployed underwriting/claims applications and validation, rather than attributing every industry risk or benefit to PICC."
+                                },
+                                {
+                                    "id":  "CSI601328",
+                                    "company":  "Bank of Communications Co LTD",
+                                    "name_zh":  "交通银行",
+                                    "symbols":  [
+                                                    "601328.SS"
+                                                ],
+                                    "questions":  "Obtain deployed-use inventory, measured process costs and adverse customer outcomes; an action plan is not realized output."
+                                },
+                                {
+                                    "id":  "CSI601336",
+                                    "company":  "New China Life Insurance Co Ltd",
+                                    "name_zh":  "新华保险",
+                                    "symbols":  [
+                                                    "601336.SS"
+                                                ],
+                                    "questions":  "Verify which projects reached production and obtain claims correctness, appeals and manual escalation rates; online service percentages are not AI accuracy."
+                                },
+                                {
+                                    "id":  "CSI601360",
+                                    "company":  "360 Security Technology Inc.",
+                                    "name_zh":  "三六零",
+                                    "symbols":  [
+                                                    "601360.SS"
+                                                ],
+                                    "questions":  "Test task completion, permission boundaries, malicious prompts and human recovery; product launch and agent-tool count do not validate unrestricted autonomy."
+                                },
+                                {
+                                    "id":  "CSI601377",
+                                    "company":  "Industrial Securities Co Ltd",
+                                    "name_zh":  "兴业证券",
+                                    "symbols":  [
+                                                    "601377.SS"
+                                                ],
+                                    "questions":  "Obtain certificate, tested version and domain criteria; independently test hallucinations, suitability and downstream investment claims."
+                                },
+                                {
+                                    "id":  "CSI601390",
+                                    "company":  "China Railway Group Limited",
+                                    "name_zh":  "中国中铁",
+                                    "symbols":  [
+                                                    "601390.SS"
+                                                ],
+                                    "questions":  "Obtain engineer approval logs and task-level design error benchmarks; distinguish workflow automation from autonomous structural responsibility."
+                                },
+                                {
+                                    "id":  "CSI601398",
+                                    "company":  "Industrial and Commercial Bank of China Ltd",
+                                    "name_zh":  "工商银行",
+                                    "symbols":  [
+                                                    "601398.SS"
+                                                ],
+                                    "questions":  "Obtain task-level evaluation, human review and adverse-decision tests; keep IT availability separate from AI answer accuracy."
+                                },
+                                {
+                                    "id":  "CSI601456",
+                                    "company":  "Guolian Minsheng Securities Company Limited",
+                                    "name_zh":  "国联民生",
+                                    "symbols":  [
+                                                    "601456.SS"
+                                                ],
+                                    "questions":  "Do not attribute a covered industry\u0027s AI capabilities to the brokerage. Obtain issuer annual-report technology disclosures and service marketing before scoring."
+                                },
+                                {
+                                    "id":  "CSI601600",
+                                    "company":  "Aluminum Corporation of China Limited",
+                                    "name_zh":  "中国铝业",
+                                    "symbols":  [
+                                                    "601600.SS"
+                                                ],
+                                    "questions":  "Request named plant deployments, baseline yields, downtime and safety results. Distinguish listed issuer from controlling group."
+                                },
+                                {
+                                    "id":  "CSI601601",
+                                    "company":  "China Pacific Insurance (Group) Co Ltd",
+                                    "name_zh":  "中国太保",
+                                    "symbols":  [
+                                                    "601601.SS"
+                                                ],
+                                    "questions":  "Control for agent selection and training; obtain equal-period comparison, suitability errors and complaints. No general clean score follows from usage."
+                                },
+                                {
+                                    "id":  "CSI601607",
+                                    "company":  "Shanghai Pharmaceuticals Holding Co.,Ltd",
+                                    "name_zh":  "上海医药",
+                                    "symbols":  [
+                                                    "601607.SS"
+                                                ],
+                                    "questions":  "Request deployed systems and matched logistics or research benchmarks; do not confuse Shanghai Pharmaceuticals with other Shanghai-named drug companies."
+                                },
+                                {
+                                    "id":  "CSI601618",
+                                    "company":  "Metallurgical Corporation of China Co Ltd",
+                                    "name_zh":  "中国中冶",
+                                    "symbols":  [
+                                                    "601618.SS"
+                                                ],
+                                    "questions":  "Compare actual marketing with this research-stage qualifier; obtain engineering validation and human approval controls."
+                                },
+                                {
+                                    "id":  "CSI601628",
+                                    "company":  "China Life Insurance Company Limited",
+                                    "name_zh":  "中国人寿",
+                                    "symbols":  [
+                                                    "601628.SS"
+                                                ],
+                                    "questions":  "Test Mandarin/dialect recognition, accessibility and wrong-page routing; service-page count is not a resolution rate."
+                                },
+                                {
+                                    "id":  "CSI601633",
+                                    "company":  "Great Wall Motor Co Ltd",
+                                    "name_zh":  "长城汽车",
+                                    "symbols":  [
+                                                    "601633.SS"
+                                                ],
+                                    "questions":  "Request operational-domain limits, driver-monitoring disclosures, intervention and crash data. Promotional language alone does not prove deception."
+                                },
+                                {
+                                    "id":  "CSI601658",
+                                    "company":  "POSTAL SAVINGS BANK OF CHINA CO., LTD.",
+                                    "name_zh":  "邮储银行",
+                                    "symbols":  [
+                                                    "601658.SS"
+                                                ],
+                                    "questions":  "Require baseline timing, sample sizes, human approvals and failed transactions; do not equate sales volume with AI correctness."
+                                },
+                                {
+                                    "id":  "CSI601668",
+                                    "company":  "China State Construction Engineering Co Ltd",
+                                    "name_zh":  "中国建筑",
+                                    "symbols":  [
+                                                    "601668.SS"
+                                                ],
+                                    "questions":  "Separate parent-group and listed-issuer projects; request project-level acceptance tests and structural safety review."
+                                },
+                                {
+                                    "id":  "CSI601669",
+                                    "company":  "Power Construction Corporation of China,Ltd",
+                                    "name_zh":  "中国电建",
+                                    "symbols":  [
+                                                    "601669.SS"
+                                                ],
+                                    "questions":  "Obtain model-specific acceptance results, design-error comparisons and pilot-versus-commercial status."
+                                },
+                                {
+                                    "id":  "CSI601688",
+                                    "company":  "Huatai Securities Co Ltd",
+                                    "name_zh":  "华泰证券",
+                                    "symbols":  [
+                                                    "601688.SS"
+                                                ],
+                                    "questions":  "Review customer-facing performance promises, suitability, execution errors and human escalation. Assets under management cannot validate AI."
+                                },
+                                {
+                                    "id":  "CSI601689",
+                                    "company":  "Ningbo Tuopu Group Co., Ltd.",
+                                    "name_zh":  "拓普集团",
+                                    "symbols":  [
+                                                    "601689.SS"
+                                                ],
+                                    "questions":  "Verify delivered units and robot-related revenue separately from capacity plans; do not classify mechanical actuators as fake AI merely because inference occurs elsewhere."
+                                },
+                                {
+                                    "id":  "CSI601698",
+                                    "company":  "China Satellite Communications Co.,Ltd.",
+                                    "name_zh":  "中国卫通",
+                                    "symbols":  [
+                                                    "601698.SS"
+                                                ],
+                                    "questions":  "Require named operational models, outage or scheduling benchmarks and distinction between planned architecture and deployed functionality."
+                                },
+                                {
+                                    "id":  "CSI601727",
+                                    "company":  "Shanghai Electric Group Co Ltd",
+                                    "name_zh":  "上海电气",
+                                    "symbols":  [
+                                                    "601727.SS"
+                                                ],
+                                    "questions":  "Obtain individual agent usage, industrial acceptance and failure data; deployment count does not measure engineering accuracy."
+                                },
+                                {
+                                    "id":  "CSI601728",
+                                    "company":  "China Telecom Corporation Limited",
+                                    "name_zh":  "中国电信",
+                                    "symbols":  [
+                                                    "601728.SS"
+                                                ],
+                                    "questions":  "Verify fault denominator, excluded incidents, rollback rates and user-experience definition; preserve the human-review qualifier."
+                                },
+                                {
+                                    "id":  "CSI601766",
+                                    "company":  "CRRC Corporation Limited",
+                                    "name_zh":  "中国中车",
+                                    "symbols":  [
+                                                    "601766.SS"
+                                                ],
+                                    "questions":  "Do not infer unattended train safety from broad portfolio language; request named AI systems, rail certification and deployment-specific tests."
+                                },
+                                {
+                                    "id":  "CSI601788",
+                                    "company":  "Everbright Securities Co Ltd",
+                                    "name_zh":  "光大证券",
+                                    "symbols":  [
+                                                    "601788.SS"
+                                                ],
+                                    "questions":  "Seek customer-facing advertisements, deployed functions and error data. Brokerage profit growth is not AI performance evidence."
+                                },
+                                {
+                                    "id":  "CSI601800",
+                                    "company":  "China Communications Construction Company Limited",
+                                    "name_zh":  "中国交建",
+                                    "symbols":  [
+                                                    "601800.SS"
+                                                ],
+                                    "questions":  "Obtain 2026 deployment updates, project acceptance and task error rates; retain distinction between parent-group demonstrations and issuer revenue."
+                                },
+                                {
+                                    "id":  "CSI601816",
+                                    "company":  "Beijing-Shanghai High Speed Railway Co.,Ltd",
+                                    "name_zh":  "京沪高铁",
+                                    "symbols":  [
+                                                    "601816.SS"
+                                                ],
+                                    "questions":  "Request operational acceptance, false-negative inspection rates and ownership boundaries with maintenance contractors."
+                                },
+                                {
+                                    "id":  "CSI601818",
+                                    "company":  "China Everbright Bank Co Ltd",
+                                    "name_zh":  "光大银行",
+                                    "symbols":  [
+                                                    "601818.SS"
+                                                ],
+                                    "questions":  "Seek tool-specific hallucination tests, restricted-data controls and independent control assurance; do not treat governance plans as already effective."
+                                },
+                                {
+                                    "id":  "CSI601825",
+                                    "company":  "Shanghai Rural Commercial Bank Co.,Ltd.",
+                                    "name_zh":  "沪农商行",
+                                    "symbols":  [
+                                                    "601825.SS"
+                                                ],
+                                    "questions":  "Obtain deployed application scope, human sign-off and credit fairness/error results; do not equate AI-sector financing with proprietary AI."
+                                },
+                                {
+                                    "id":  "CSI601838",
+                                    "company":  "BANK OF CHENGDU CO., LTD.",
+                                    "name_zh":  "成都银行",
+                                    "symbols":  [
+                                                    "601838.SS"
+                                                ],
+                                    "questions":  "Recruiting is not a claim of production success. Obtain product disclosures and model deployment records before evaluating any capability-performance gap."
+                                },
+                                {
+                                    "id":  "CSI601857",
+                                    "company":  "PetroChina Co Ltd",
+                                    "name_zh":  "中国石油",
+                                    "symbols":  [
+                                                    "601857.SS"
+                                                ],
+                                    "questions":  "Confirm listed-issuer deployments versus parent and sister companies; require reservoir, refining and safety validation rather than award nominations."
+                                },
+                                {
+                                    "id":  "CSI601868",
+                                    "company":  "China Energy Engineering Corporation Limited",
+                                    "name_zh":  "中国能建",
+                                    "symbols":  [
+                                                    "601868.SS"
+                                                ],
+                                    "questions":  "Request missed-risk and false-alert rates, human review logs and precise subsidiary coverage."
+                                },
+                                {
+                                    "id":  "CSI601872",
+                                    "company":  "China Merchants Energy Shipping Co., Ltd.",
+                                    "name_zh":  "招商轮船",
+                                    "symbols":  [
+                                                    "601872.SS"
+                                                ],
+                                    "questions":  "Seek vessel-level deployments, fuel or route baselines and maritime safety controls; training alone warrants neither a washing finding nor a clean score."
+                                },
+                                {
+                                    "id":  "CSI601877",
+                                    "company":  "Zhejiang Chint Electrics Co Ltd",
+                                    "name_zh":  "正泰电器",
+                                    "symbols":  [
+                                                    "601877.SS"
+                                                ],
+                                    "questions":  "Separate listed company and wider group; request live use cases, contractual ownership and engineering benchmarks."
+                                },
+                                {
+                                    "id":  "CSI601878",
+                                    "company":  "ZHESHANG SECURITIES CO., LTD.",
+                                    "name_zh":  "浙商证券",
+                                    "symbols":  [
+                                                    "601878.SS"
+                                                ],
+                                    "questions":  "Identify specific deployed tools and separate IT budgets, investment in AI firms and brokerage AI performance."
+                                },
+                                {
+                                    "id":  "CSI601881",
+                                    "company":  "China Galaxy Securities Co., Ltd.",
+                                    "name_zh":  "中国银河",
+                                    "symbols":  [
+                                                    "601881.SS"
+                                                ],
+                                    "questions":  "Obtain tool completion, execution and suitability tests; distinguish Galaxy Securities from similarly named robotics firms."
+                                },
+                                {
+                                    "id":  "CSI601888",
+                                    "company":  "China Tourism Group Duty Free Corporation Limited",
+                                    "name_zh":  "中国中免",
+                                    "symbols":  [
+                                                    "601888.SS"
+                                                ],
+                                    "questions":  "Request chatbot resolution versus human escalation, incorrect product advice and consumer complaint data."
+                                },
+                                {
+                                    "id":  "CSI601898",
+                                    "company":  "China Coal Energy Co Ltd",
+                                    "name_zh":  "中煤能源",
+                                    "symbols":  [
+                                                    "601898.SS"
+                                                ],
+                                    "questions":  "Request procurement benchmark tasks, hazardous-event recall and production deployment boundaries separate from group tenders."
+                                },
+                                {
+                                    "id":  "CSI601899",
+                                    "company":  "Zijin Mining Group Co Ltd",
+                                    "name_zh":  "紫金矿业",
+                                    "symbols":  [
+                                                    "601899.SS"
+                                                ],
+                                    "questions":  "Preserve these qualifiers; an investment commitment is not a deployed AI product. Obtain mine-specific operational records before judging capability claims."
+                                },
+                                {
+                                    "id":  "CSI601901",
+                                    "company":  "Founder Securities Co Ltd",
+                                    "name_zh":  "方正证券",
+                                    "symbols":  [
+                                                    "601901.SS"
+                                                ],
+                                    "questions":  "Obtain pre/post error rates, code quality and human review. Market-making for an AI ETF is unrelated to this capability claim."
+                                },
+                                {
+                                    "id":  "CSI601916",
+                                    "company":  "CHINA ZHESHANG BANK CO.,LTD",
+                                    "name_zh":  "浙商银行",
+                                    "symbols":  [
+                                                    "601916.SS"
+                                                ],
+                                    "questions":  "Validate comparable scope, maintenance and security defects; fast development does not demonstrate superior investment returns."
+                                },
+                                {
+                                    "id":  "CSI601919",
+                                    "company":  "COSCO SHIPPING Holdings Co., Ltd.",
+                                    "name_zh":  "中远海控",
+                                    "symbols":  [
+                                                    "601919.SS"
+                                                ],
+                                    "questions":  "Request end-to-end completion and incorrect-order rates, payment authorization controls and real customer deployment evidence."
+                                },
+                                {
+                                    "id":  "CSI601939",
+                                    "company":  "China Construction Bank",
+                                    "name_zh":  "建设银行",
+                                    "symbols":  [
+                                                    "601939.SS"
+                                                ],
+                                    "questions":  "Obtain workload-adjusted baselines, production defects, consumer-service errors and independent control effectiveness testing."
+                                },
+                                {
+                                    "id":  "CSI601985",
+                                    "company":  "China National Nuclear Power Co.,Ltd.",
+                                    "name_zh":  "中国核电",
+                                    "symbols":  [
+                                                    "601985.SS"
+                                                ],
+                                    "questions":  "Identify issuer-specific AI deployments and safety classification; digital maturity must not be represented as nuclear AI safety approval."
+                                },
+                                {
+                                    "id":  "CSI601988",
+                                    "company":  "Bank of China Ltd",
+                                    "name_zh":  "中国银行",
+                                    "symbols":  [
+                                                    "601988.SS"
+                                                ],
+                                    "questions":  "Separate assistants from the broader 3,800 automation scenarios; request hallucination, transaction and cross-border data-control evidence."
+                                },
+                                {
+                                    "id":  "CSI601995",
+                                    "company":  "China International Capital Corporation Limited",
+                                    "name_zh":  "中金公司",
+                                    "symbols":  [
+                                                    "601995.SS"
+                                                ],
+                                    "questions":  "Inspect actual customer disclaimers, suitability and backtesting methodology; require prospective outcome evidence for any return claims."
+                                },
+                                {
+                                    "id":  "CSI601998",
+                                    "company":  "China Citic Bank Corporation Limited",
+                                    "name_zh":  "中信银行",
+                                    "symbols":  [
+                                                    "601998.SS"
+                                                ],
+                                    "questions":  "Require comparable workload and accuracy baselines; throughput and deployment counts are not credit-quality or investment-performance measures."
+                                },
+                                {
+                                    "id":  "CSI603019",
+                                    "company":  "Dawning Information Industry Co., Ltd.",
+                                    "name_zh":  "中科曙光",
+                                    "symbols":  [
+                                                    "603019.SS"
+                                                ],
+                                    "questions":  "Verify targets against delivered hardware under identical precision, model, utilization and energy boundaries; planned reductions are not achieved results."
+                                },
+                                {
+                                    "id":  "CSI603259",
+                                    "company":  "WuXi AppTec Co., Ltd.",
+                                    "name_zh":  "药明康德",
+                                    "symbols":  [
+                                                    "603259.SS"
+                                                ],
+                                    "questions":  "Request project-specific wet-lab validation and cycle-time comparisons; do not equate AI-client services with an approved AI-discovered medicine."
+                                },
+                                {
+                                    "id":  "CSI603260",
+                                    "company":  "HOSHINE SILICON INDUSTRY CO.,LTD",
+                                    "name_zh":  "合盛硅业",
+                                    "symbols":  [
+                                                    "603260.SS"
+                                                ],
+                                    "questions":  "Obtain 2026 plant-specific controls, energy per tonne and downtime benchmarks, separating conventional APC from learned models."
+                                },
+                                {
+                                    "id":  "CSI603288",
+                                    "company":  "Foshan Haitian Flavouring and Food Company Ltd.",
+                                    "name_zh":  "海天味业",
+                                    "symbols":  [
+                                                    "603288.SS"
+                                                ],
+                                    "questions":  "Obtain issuer specifications, contaminated-bean detection and false-rejection tests. The source is observational reporting rather than audited model validation."
+                                },
+                                {
+                                    "id":  "CSI603296",
+                                    "company":  "Huaqin Technology Co., Ltd.",
+                                    "name_zh":  "华勤技术",
+                                    "symbols":  [
+                                                    "603296.SS"
+                                                ],
+                                    "questions":  "Require actual deployment denominators, inspection defect recall and verified data-flow controls; distinguish ODM AI hardware from proprietary models."
+                                },
+                                {
+                                    "id":  "CSI603369",
+                                    "company":  "Jiangsu King\u0027s Luck Brewery Joint-Stock Co., Ltd.",
+                                    "name_zh":  "今世缘",
+                                    "symbols":  [
+                                                    "603369.SS"
+                                                ],
+                                    "questions":  "Request deployment and controlled conversion evidence; a recruitment posting must not be treated as established product performance."
+                                },
+                                {
+                                    "id":  "CSI603392",
+                                    "company":  "BEIJING WANTAI BIOLOGICAL PHARMACY ENTERPRISE CO., LTD.",
+                                    "name_zh":  "万泰生物",
+                                    "symbols":  [
+                                                    "603392.SS"
+                                                ],
+                                    "questions":  "Require molecule-level contribution, wet-lab and clinical evidence; distinguish research-project approval from regulatory approval of an AI-enabled vaccine."
+                                },
+                                {
+                                    "id":  "CSI603501",
+                                    "company":  "Omni Vision Integrated Circuits Group, Inc.",
+                                    "name_zh":  "豪威集团",
+                                    "symbols":  [
+                                                    "603501.SS"
+                                                ],
+                                    "questions":  "Verify SKU-level sensing specs and actual customer shipments; AI end-market exposure is not itself AI washing, and company revenue is not model accuracy."
+                                },
+                                {
+                                    "id":  "CSI603799",
+                                    "company":  "ZHEJIANG HUAYOU COBALT CO., LTD.",
+                                    "name_zh":  "华友钴业",
+                                    "symbols":  [
+                                                    "603799.SS"
+                                                ],
+                                    "questions":  "Request actual site coverage, false-negative detection, accident exposure and human response procedures."
+                                },
+                                {
+                                    "id":  "CSI603893",
+                                    "company":  "Fuzhou Rockchip Electronics Co., Ltd.",
+                                    "name_zh":  "瑞芯微",
+                                    "symbols":  [
+                                                    "603893.SS"
+                                                ],
+                                    "questions":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch."
+                                },
+                                {
+                                    "id":  "CSI603986",
+                                    "company":  "GigaDevice Semiconductor (Beijing) Inc.",
+                                    "name_zh":  "兆易创新",
+                                    "symbols":  [
+                                                    "603986.SS"
+                                                ],
+                                    "questions":  "Verify shipment and revenue timing; supplying AI-device memory does not imply the chip itself is a learned model."
+                                },
+                                {
+                                    "id":  "CSI603993",
+                                    "company":  "China Molybdenum Co., Ltd.",
+                                    "name_zh":  "洛阳钼业",
+                                    "symbols":  [
+                                                    "603993.SS"
+                                                ],
+                                    "questions":  "Obtain issuer confirmation, autonomous-mode hours, intervention records and comparative safety data; avoid treating remote operation as fully autonomous."
+                                },
+                                {
+                                    "id":  "CSI605117",
+                                    "company":  "Ningbo Deye Technology Co., Ltd.",
+                                    "name_zh":  "德业股份",
+                                    "symbols":  [
+                                                    "605117.SS"
+                                                ],
+                                    "questions":  "Review inverter energy-management documentation and software releases before exclusion; absence from this excerpt cannot establish no AI involvement."
+                                },
+                                {
+                                    "id":  "CSI605499",
+                                    "company":  "Eastroc Beverage (Group) Co.,Ltd.",
+                                    "name_zh":  "东鹏饮料",
+                                    "symbols":  [
+                                                    "605499.SS"
+                                                ],
+                                    "questions":  "Request response correctness, escalation and complaint outcomes. Third-party AI-generated attacks on the brand are not issuer AI-washing evidence."
+                                },
+                                {
+                                    "id":  "CSI688008",
+                                    "company":  "Montage Technology Co., Ltd.",
+                                    "name_zh":  "澜起科技",
+                                    "symbols":  [
+                                                    "688008.SS"
+                                                ],
+                                    "questions":  "Require SKU-level bandwidth, power and customer qualification evidence; AI demand exposure alone cannot substantiate or disprove AI washing."
+                                },
+                                {
+                                    "id":  "CSI688009",
+                                    "company":  "China Railway Signal \u0026 Communication Corporation Limited",
+                                    "name_zh":  "中国通号",
+                                    "symbols":  [
+                                                    "688009.SS"
+                                                ],
+                                    "questions":  "Obtain safety case, operating domains and missed-obstacle tests; do not equate deterministic automatic train control with AI."
+                                },
+                                {
+                                    "id":  "CSI688012",
+                                    "company":  "Advanced Micro-Fabrication Equipment Inc. China",
+                                    "name_zh":  "中微公司",
+                                    "symbols":  [
+                                                    "688012.SS"
+                                                ],
+                                    "questions":  "Separate AI-market exposure from machine-learning functionality; require product specifications if autonomous process-optimization claims emerge."
+                                },
+                                {
+                                    "id":  "CSI688036",
+                                    "company":  "SHENZHEN TRANSSION HOLDINGS CO., LTD.",
+                                    "name_zh":  "传音控股",
+                                    "symbols":  [
+                                                    "688036.SS"
+                                                ],
+                                    "questions":  "Test named languages, low-end hardware and offline/cloud conditions; device fluidity certification is not proof of translation or answer accuracy."
+                                },
+                                {
+                                    "id":  "CSI688041",
+                                    "company":  "Hygon Information Technology Co., Ltd.",
+                                    "name_zh":  "海光信息",
+                                    "symbols":  [
+                                                    "688041.SS"
+                                                ],
+                                    "questions":  "Require reproducible inference/training benchmarks, precision and software-version details, rather than infer a score from revenue growth."
+                                },
+                                {
+                                    "id":  "CSI688047",
+                                    "company":  "Loongson Technology Corporation Limited",
+                                    "name_zh":  "龙芯中科",
+                                    "symbols":  [
+                                                    "688047.SS"
+                                                ],
+                                    "questions":  "Verify supported accelerators, frameworks and task benchmarks; CPU participation in an AI server is not equivalent to accelerator performance."
+                                },
+                                {
+                                    "id":  "CSI688072",
+                                    "company":  "Piotech Inc.",
+                                    "name_zh":  "拓荆科技",
+                                    "symbols":  [
+                                                    "688072.SS"
+                                                ],
+                                    "questions":  "Request holdout performance, machine types, drift monitoring and maintenance outcomes; distinguish analysis assistance from autonomous control."
+                                },
+                                {
+                                    "id":  "CSI688082",
+                                    "company":  "ACM Research (Shanghai) ,Inc.",
+                                    "name_zh":  "盛美上海",
+                                    "symbols":  [
+                                                    "688082.SS"
+                                                ],
+                                    "questions":  "Obtain issuer filings and separate AI-specific orders from general wafer-fabrication equipment; commercial exposure does not establish misleading AI functionality."
+                                },
+                                {
+                                    "id":  "CSI688111",
+                                    "company":  "Beijing Kingsoft Office Software, Inc.",
+                                    "name_zh":  "金山办公",
+                                    "symbols":  [
+                                                    "688111.SS"
+                                                ],
+                                    "questions":  "Verify leaderboard version, independent reproduction, contamination controls and live-product parity before scoring any broad superiority claim."
+                                },
+                                {
+                                    "id":  "CSI688126",
+                                    "company":  "National Silicon Industry Group Co.,Ltd.",
+                                    "name_zh":  "沪硅产业",
+                                    "symbols":  [
+                                                    "688126.SS"
+                                                ],
+                                    "questions":  "Require customer qualification and wafer yield data; AI market demand is not evidence that the wafer vendor operates an AI model."
+                                },
+                                {
+                                    "id":  "CSI688183",
+                                    "company":  "SHENGYI ELECTRONICS CO., LTD.",
+                                    "name_zh":  "生益电子",
+                                    "symbols":  [
+                                                    "688183.SS"
+                                                ],
+                                    "questions":  "Validate customer shipments and distinguish construction from production capacity; do not attribute parent Shengyi Technology\u0027s activities to this issuer."
+                                },
+                                {
+                                    "id":  "CSI688223",
+                                    "company":  "Jinko Solar Co., Ltd.",
+                                    "name_zh":  "晶科能源",
+                                    "symbols":  [
+                                                    "688223.SS"
+                                                ],
+                                    "questions":  "Request forecasting error, realized energy optimization, degradation and dispatch safety evidence; separate solar supply to AI centers from AI-enabled control."
+                                },
+                                {
+                                    "id":  "CSI688256",
+                                    "company":  "Cambricon Technologies Corporation Limited",
+                                    "name_zh":  "寒武纪",
+                                    "symbols":  [
+                                                    "688256.SS"
+                                                ],
+                                    "questions":  "Require versioned benchmarks. A separate search found third-party fabricated purchase rumors and enforcement against a publisher, not proof the issuer made the false claim."
+                                },
+                                {
+                                    "id":  "CSI688271",
+                                    "company":  "Shanghai United Imaging Healthcare Co., Ltd.",
+                                    "name_zh":  "联影医疗",
+                                    "symbols":  [
+                                                    "688271.SS"
+                                                ],
+                                    "questions":  "Request device-specific approvals, clinical study population, reader comparison and post-market performance; avoid attributing sister-company algorithms automatically."
+                                },
+                                {
+                                    "id":  "CSI688303",
+                                    "company":  "XinJiang Daqo New Energy Co.,Ltd",
+                                    "name_zh":  "大全能源",
+                                    "symbols":  [
+                                                    "688303.SS"
+                                                ],
+                                    "questions":  "Verify investment milestones, contracts and whether control software actually uses learned models; proposed capacity is not realized AI revenue."
+                                },
+                                {
+                                    "id":  "CSI688396",
+                                    "company":  "China Resources Microelectronics Limited",
+                                    "name_zh":  "华润微",
+                                    "symbols":  [
+                                                    "688396.SS"
+                                                ],
+                                    "questions":  "Obtain power-device qualification, design wins and AI-specific sales; do not confuse enabling power electronics with autonomous software."
+                                },
+                                {
+                                    "id":  "CSI688472",
+                                    "company":  "CSI Solar Co., Ltd.",
+                                    "name_zh":  "阿特斯",
+                                    "symbols":  [
+                                                    "688472.SS"
+                                                ],
+                                    "questions":  "Request deployment versions, baseline costs and maintenance prediction accuracy; smart-factory recognition is not independent AI validation."
+                                },
+                                {
+                                    "id":  "CSI688506",
+                                    "company":  "Sichuan Biokin Pharmaceutical Co.,Ltd.",
+                                    "name_zh":  "百利天恒",
+                                    "symbols":  [
+                                                    "688506.SS"
+                                                ],
+                                    "questions":  "AI relevance remains unresolved. Examine original annual reports and SystImmune research before exclusion or scoring; sparse search results do not prove no AI activity."
+                                },
+                                {
+                                    "id":  "CSI688521",
+                                    "company":  "VeriSilicon Microelectronics (Shanghai) Co., Ltd.",
+                                    "name_zh":  "芯原股份",
+                                    "symbols":  [
+                                                    "688521.SS"
+                                                ],
+                                    "questions":  "Require device power and workload tests; AI-related order share differs from recognized revenue and does not validate model task accuracy."
+                                },
+                                {
+                                    "id":  "CSI688981",
+                                    "company":  "Semiconductor Manufacturing International Corporation",
+                                    "name_zh":  "中芯国际",
+                                    "symbols":  [
+                                                    "688981.SS"
+                                                ],
+                                    "questions":  "Separate customer-designed AI chips from SMIC\u0027s process capability and verify shipment attribution; macro AI demand is not an AI-output guarantee."
+                                }
+                            ]
+}

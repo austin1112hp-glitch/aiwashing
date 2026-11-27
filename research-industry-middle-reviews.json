@@ -1,0 +1,857 @@
+[
+    {
+        "id":  "SP0001024478",
+        "company":  "Rockwell Automation",
+        "symbols":  [
+                        "ROK"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001024478",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Singapore maintenance copilot deployment and reported operational benefits.",
+        "searches":  [
+                         "site.rockwellautomation.com AI 2026 Copilot claims",
+                         "\"Rockwell\" \"Maintenance Copilot\" independent performance",
+                         "\"Rockwell\" \"Maintenance Copilot\" 33% downtime independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Maintenance Copilot helps technicians troubleshoot; Microsoft reports 33% less downtime and about 25% lower maintenance costs.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The partner report identifies a live Singapore deployment, underlying manuals and worker knowledge, and attributes cost figures to internal tracking. Follow-up: PYMNTS repeats the nine-to-three-month training estimate and attributes the downtime improvement to the plant director via Microsoft. Multiple articles therefore do not constitute multiple independent measurements.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The provenance gap is now specifically documented: apparent corroboration is repeated reporting of the same underlying company figures. That is insufficient for a score but is not evidence that the numbers are false.",
+                           "confidence":  "limited",
+                           "limitations":  "Need the plant\u0027s measurement period, downtime denominator, maintenance costs and comparator workload. Technician training-time estimates do not establish reliability or enterprise-wide effects."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The provenance gap is now specifically documented: apparent corroboration is repeated reporting of the same underlying company figures. That is insufficient for a score but is not evidence that the numbers are false.",
+        "exclusion_note":  null,
+        "limitations":  "Need the plant\u0027s measurement period, downtime denominator, maintenance costs and comparator workload. Technician training-time estimates do not establish reliability or enterprise-wide effects.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Microsoft: Rockwell maintenance copilot",
+                            "url":  "https://news.microsoft.com/source/features/digital-transformation/rockwell-automation-pairs-ai-with-decades-of-shop-floor-know-how-so-workers-can-solve-glitches-faster",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "PYMNTS Rockwell maintenance reporting",
+                            "url":  "https://www.pymnts.com/news/artificial-intelligence/2026/ford-and-rockwell-fast-track-rookie-technicians-with-ai/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "One site and partner-reported measurements; no controlled evaluation or enterprise-wide audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Rechecked Microsoft\u0027s Singapore maintenance-copilot report.",
+                                         "Opened PYMNTS reporting and searched the specific downtime metric; the coverage traces the figures back to the Microsoft/company account rather than an independent experiment."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need the plant\u0027s measurement period, downtime denominator, maintenance costs and comparator workload.",
+                                                      "Technician training-time estimates do not establish reliability or enterprise-wide effects."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000084839",
+        "company":  "Rollins, Inc.",
+        "symbols":  [
+                        "ROL"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000084839",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 investor disclosures about AI-driven changes to marketing.",
+        "searches":  [
+                         "site.rollins.com AI 2026",
+                         "Rollins AI marketing digital leads 2026",
+                         "\"Rollins\" \"AI\" marketing 2026 leads"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Rollins discusses AI and language models changing customer discovery and marketing allocation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Third-quarter results describe evolving marketing; this is not a quantified claim that AI improves pest extermination. Follow-up: The Q3 disclosure qualifies anticipated marketing benefits. October reporting of RBC\u0027s assessment describes tentative lead recovery, not demonstrated AI pest-control capability.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "AI exposure in customer acquisition does not establish an AI performance representation. No numerical washing score is supported by these disclosures.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain channel-level experiments before attributing changes in customer leads to LLM search. Subsidiary advertising and service technology remain outside this focused disclosure review."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "AI exposure in customer acquisition does not establish an AI performance representation. No numerical washing score is supported by these disclosures.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain channel-level experiments before attributing changes in customer leads to LLM search. Subsidiary advertising and service technology remain outside this focused disclosure review.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Rollins third-quarter 2026 results",
+                            "url":  "https://www.rollins.com/investors/press-releases/detail/444/rollins-inc-reports-third-quarter-2026-financial-results",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "MT Newswires: RBC lead-recovery assessment",
+                            "url":  "https://www.itiger.com/news/2677976011",
+                            "source_type":  "independent reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "Limited investor-disclosure review, not an audit of subsidiaries\u0027 advertising or service technology.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened Q3 2026 disclosure: AI refers to customer discovery, and expected marketing benefits are forward-looking.",
+                                         "Checked external reporting of RBC\u0027s lead-recovery assessment; it describes uncertainty rather than a measured AI service benefit."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain channel-level experiments before attributing changes in customer leads to LLM search.",
+                                                      "Subsidiary advertising and service technology remain outside this focused disclosure review."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000101829",
+        "company":  "RTX Corporation",
+        "symbols":  [
+                        "RTX"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000101829",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Shield AI partnership and proposed autonomous defense capability.",
+        "searches":  [
+                         "site.rtx.com AI Shield partnership",
+                         "\"RTX\" \"AI\" 2026 Raytheon autonomy",
+                         "\"RTX\" \"Shield AI\" \"partnership\" Reuters"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "RTX and Shield AI announced collaboration to integrate autonomous capabilities into defense systems.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement describes development and integration plans rather than completed deployment across RTX products. Follow-up: The announcement describes planned integration in selected defense products. Privacy International discusses the partnership but does not supply RTX-specific performance testing.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A development partnership is not a claim that all autonomy functions are already fielded or independently validated. Public evidence remains insufficient for a numerical washing assessment.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain product-specific integration milestones and representative operational tests. Other Shield AI trials cannot validate RTX\u0027s selected products; classified evidence remains unavailable."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A development partnership is not a claim that all autonomy functions are already fielded or independently validated. Public evidence remains insufficient for a numerical washing assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain product-specific integration milestones and representative operational tests. Other Shield AI trials cannot validate RTX\u0027s selected products; classified evidence remains unavailable.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "RTX and Shield AI partnership",
+                            "url":  "https://www.rtx.com/news/news-center/2025/07/01/rtx-and-shield-ai-partner-to-develop-new-defense-capabilities",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Privacy International: Shield AI research",
+                            "url":  "https://privacyinternational.org/report/5721/dual-use-tech-shield-ai-example/",
+                            "source_type":  "independent research",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No operational test results, classified-system assessment, or complete product review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the original RTX collaboration announcement and checked subsequent independent discussion.",
+                                         "Privacy International identifies the RTX relationship but links back to partner announcements; this is not operational validation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain product-specific integration milestones and representative operational tests.",
+                                                      "Other Shield AI trials cannot validate RTX\u0027s selected products; classified evidence remains unavailable."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000087347",
+        "company":  "Schlumberger",
+        "symbols":  [
+                        "SLB"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0000087347",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 description of autonomous drilling and its limits.",
+        "searches":  [
+                         "site.slb.com autonomous drilling 2026",
+                         "SLB autonomous drilling performance limitations",
+                         "\"Azule\" \"192\" \"31\" drilling SLB 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "SLB describes closed-loop autonomous drilling beyond fixed automation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The article explicitly notes interoperability, data quality, telemetry and latency limits and continued need for human expertise in abnormal events. Follow-up: SLB reports one Angola application with planning reduced from 192 to 31 hours and a 2,000-meter autonomous section yielding a 16% rate-of-penetration improvement against a field benchmark.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "This is specific operational evidence attributed to the supplier. Without the underlying comparator, a representative performance judgment remains unresolved; one successful section does not demonstrate universal autonomy.",
+                           "confidence":  "limited",
+                           "limitations":  "Request comparable-well selection, geology, intervention logs and baseline definitions. Separate well planning automation, autonomous drilling and engineering task counts; no fleet-wide generalization."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is specific operational evidence attributed to the supplier. Without the underlying comparator, a representative performance judgment remains unresolved; one successful section does not demonstrate universal autonomy.",
+        "exclusion_note":  null,
+        "limitations":  "Request comparable-well selection, geology, intervention logs and baseline definitions. Separate well planning automation, autonomous drilling and engineering task counts; no fleet-wide generalization.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "SLB: where automation ends and autonomous drilling begins",
+                            "url":  "https://www.slb.com/insights/where-automation-ends-and-truly-autonomous-drilling-begins",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "SLB Q3 2026 results, Azule operating highlights",
+                            "url":  "https://investorcenter.slb.com/static-files/7045f96e-ee28-4096-934c-49eb4b37e66f",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "Company-authored explanation; no independent representative field dataset obtained.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened Q3 2026 operating highlights for a concrete Azule Energy well.",
+                                         "Searched the distinctive planning-time numbers for independent corroboration; located issuer syndication, not an independent replication."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request comparable-well selection, geology, intervention logs and baseline definitions.",
+                                                      "Separate well planning automation, autonomous drilling and engineering task counts; no fleet-wide generalization."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000089800",
+        "company":  "Sherwin-Williams",
+        "symbols":  [
+                        "SHW"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0000089800",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Consumer Color Expert AI visualization claims.",
+        "searches":  [
+                         "site.sherwin-williams.com AI color expert",
+                         "Sherwin Williams AI color visualization accuracy",
+                         "Sherwin Williams Color Expert AI actual paint colors disclaimer",
+                         "\"Color Expert\" Sherwin Williams review accuracy AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Color Expert uses AI to visualize paint colors in photographed spaces.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The product page describes photo uploads, individual surface tinting and color previews; it does not supply a measured color-fidelity benchmark. Follow-up: Color Expert promotes room-photo recommendations and previews, and offers physical samples. The related web visualizer explicitly warns that screen colors can differ and recommends checking a physical sample. App Store users report color and object-selection mismatches; a developer response attributes display differences to screens and lighting. These accounts are unverified and version-specific.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "These qualifications matter when interpreting visualization promises. Without controlled testing or documented contrary behavior, the reviewed promotional wording does not support a washing score.",
+                           "confidence":  "limited",
+                           "limitations":  "Test representative devices, lighting, wall materials and paint finishes. Confirm the warning\u0027s prominence within the app itself; the website disclaimer does not prove every app user sees it."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "These qualifications matter when interpreting visualization promises. Without controlled testing or documented contrary behavior, the reviewed promotional wording does not support a washing score.",
+        "exclusion_note":  null,
+        "limitations":  "Test representative devices, lighting, wall materials and paint finishes. Confirm the warning\u0027s prominence within the app itself; the website disclaimer does not prove every app user sees it.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Sherwin-Williams Color Expert",
+                            "url":  "https://www.sherwin-williams.com/en-us/color/color-tools/color-expert",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Sherwin-Williams visualizer color disclaimer",
+                            "url":  "https://www.sherwin-williams.com/en-us/color/color-tools/color-visualizer/active?lpcolor=sw-6089",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Color Expert App Store user reviews and developer replies",
+                            "url":  "https://apps.apple.com/us/app/sherwin-williams-color-expert/id6466933712?platform=ipad\u0026see-all=reviews",
+                            "source_type":  "user reports and company replies",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened review text. Anonymous user accounts are unverified and not a representative accuracy study; dates and versions vary."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No device, lighting or real-paint comparison testing; other enterprise AI uses remain outside this scope.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Reopened the Color Expert page and the related color visualizer\u0027s physical-sample warning.",
+                                         "Searched independent app-review results; no controlled comparison of app previews against real painted surfaces was established.",
+                                         "Read App Store complaints and developer responses; retained them as investigation leads, not a measured failure rate or proof of current defects."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Test representative devices, lighting, wall materials and paint finishes.",
+                                                      "Confirm the warning\u0027s prominence within the app itself; the website disclaimer does not prove every app user sees it."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0002005951",
+        "company":  "Smurfit Westrock",
+        "symbols":  [
+                        "SW"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0002005951",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 packaging AI tools announced alongside ActiBlu.",
+        "searches":  [
+                         "Smurfit Westrock AI tools 2026",
+                         "Smurfit Westrock packaging AI performance",
+                         "\"Smurfit Westrock\" \"AI\" packaging tools 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Smurfit Westrock introduced three AI-based tools intended to improve packaging performance using market data.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release separately describes an adhesive prototype and AI tools; its up-to-60% adhesive reduction is not presented as an AI performance result. Follow-up: The tools page describes AI combined with expert judgment and a large packaging dataset. ShelfSmart trade coverage relays claims of predicted shelf performance and comparison against competitors.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Named tools establish AI relevance; dataset size and republished supplier claims do not establish prediction accuracy or customer outcomes. Public substantiation remains incomplete rather than demonstrably false.",
+                           "confidence":  "limited",
+                           "limitations":  "Request held-out shopper-attention and packaging-strength validation with error rates. Separate training-data scale, design simulations and actual sales or material savings; do not attribute adhesive innovation automatically to AI."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Named tools establish AI relevance; dataset size and republished supplier claims do not establish prediction accuracy or customer outcomes. Public substantiation remains incomplete rather than demonstrably false.",
+        "exclusion_note":  null,
+        "limitations":  "Request held-out shopper-attention and packaging-strength validation with error rates. Separate training-data scale, design simulations and actual sales or material savings; do not attribute adhesive innovation automatically to AI.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Smurfit Westrock 2026 innovation announcement",
+                            "url":  "https://www.us.smurfitwestrock.com/newsroom/press-releases/2026/smurfit-westrock-launches-prototype-of-glueline-free-packaging-solution",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Smurfit Westrock innovation tools",
+                            "url":  "https://www.smurfitwestrock.com/innovation/innovation-tools",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Packaging Journal: ShelfSmart.AI, company-sourced report",
+                            "url":  "https://packaging-journal.de/en/ai-based-solution-for-better-shelf-visibility/",
+                            "source_type":  "company-sourced trade reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No model documentation or customer outcome evaluation obtained; adhesive pilot and AI tools are distinct.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Located product-level Paper2Box and ShelfSmart descriptions beyond the original packaging-prototype announcement.",
+                                         "Opened trade coverage of ShelfSmart.AI; its stated source is Smurfit Westrock, so it is not an independent test."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request held-out shopper-attention and packaging-strength validation with error rates.",
+                                                      "Separate training-data scale, design simulations and actual sales or material savings; do not attribute adhesive innovation automatically to AI."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000091440",
+        "company":  "Snap-on",
+        "symbols":  [
+                        "SNA"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000091440",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Fiscal 2025 annual filing, including 2026 strategy.",
+        "searches":  [
+                         "site.snapon.com \"AI\" \"2026\" parts",
+                         "Snap-on artificial intelligence annual report",
+                         "\"Snap-on\" \"artificial intelligence\" diagnostics validation",
+                         "\"Snap-on\" \"Predii\" diagnostics"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Snap-on plans to use AI to expand proprietary databases and enhance software solutions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The annual filing identifies AI as part of database expansion strategy and discusses competitive technology risks. Follow-up: The filing describes AI-supported expansion of proprietary databases. Older Emerj reporting identifies the Predii relationship and Zeus diagnostic workflow, offering a historical implementation lead rather than current validation.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The development statement is not an accuracy guarantee. Neither the strategic plan nor historical product reporting supports a numerical current washing assessment.",
+                           "confidence":  "limited",
+                           "limitations":  "Request current product/version documentation, vehicle coverage and independently labeled diagnostic test sets. Historical partner reporting cannot establish 2026 accuracy or present deployment scope."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The development statement is not an accuracy guarantee. Neither the strategic plan nor historical product reporting supports a numerical current washing assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Request current product/version documentation, vehicle coverage and independently labeled diagnostic test sets. Historical partner reporting cannot establish 2026 accuracy or present deployment scope.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Snap-on fiscal 2025 Form 10-K",
+                            "url":  "https://www.snapon.com/Snap-on-Files/Investors/2025-Q4/SNA-FY25-10K-Document_Filed.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Emerj: Snap-on repair intelligence application",
+                            "url":  "https://emerj.com/automotive-repair-equipment-oem-uses-ai-monetize-repair-service-data/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No diagnostic accuracy, parts-catalog benchmark or independent deployment assessment.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened FY2025 10-K and distinguished future database-development strategy from measured diagnostic outcomes.",
+                                         "Searched the historical Predii relationship and reviewed reporting on embedded repair intelligence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request current product/version documentation, vehicle coverage and independently labeled diagnostic test sets.",
+                                                      "Historical partner reporting cannot establish 2026 accuracy or present deployment scope."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000092380",
+        "company":  "Southwest Airlines",
+        "symbols":  [
+                        "LUV"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000092380",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "October 2026 ChatGPT flight-shopping announcement.",
+        "searches":  [
+                         "Southwest ChatGPT plugin October 2026",
+                         "Southwest AI booking claims limitations",
+                         "Southwest ChatGPT plugin 2026 flight booking limitations review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Southwest announced a ChatGPT plugin for discovering and shopping for flights.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release calls it the first step of a phased booking approach with OpenAI and AWS; full autonomous booking is not established by the announcement. Follow-up: Independent travel coverage describes destination, schedule and fare search followed by a Southwest.com booking handoff. The announcement calls this an initial phase. The test report also describes publicly available fares mislabeled as corporate-negotiated, unavailable points pricing and failed calendar panels; these are bounded reliability/availability leads, not an audited failure rate.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The inspected descriptions are consistent about the transaction boundary. That weighs against concealed end-to-end autonomy in this claim, but a representative reliability evaluation remains outstanding.",
+                           "confidence":  "limited",
+                           "limitations":  "Test live fares, baggage conditions and handoff consistency across representative itineraries. The US-airline first-of-kind qualifier requires a bounded competitor chronology; no global-first inference."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The inspected descriptions are consistent about the transaction boundary. That weighs against concealed end-to-end autonomy in this claim, but a representative reliability evaluation remains outstanding.",
+        "exclusion_note":  null,
+        "limitations":  "Test live fares, baggage conditions and handoff consistency across representative itineraries. The US-airline first-of-kind qualifier requires a bounded competitor chronology; no global-first inference.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Southwest ChatGPT plugin announcement",
+                            "url":  "https://investors.southwest.com/news-events/press-releases/detail/1945/southwest-airlines-launches-first-of-its-kind-u-s-airline-plugin-in-chatgpt",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Upgraded Points travel-tool test report",
+                            "url":  "https://upgradedpoints.com/news/testing-ai-travel-tools/",
+                            "source_type":  "independent testing report",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No live booking tests or comprehensive competitor comparison; airline operations AI not fully reviewed.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Reopened Southwest\u0027s October 2026 launch announcement and independent travel-tool coverage.",
+                                         "Verified the distinction between searching flights in ChatGPT and completing payment on Southwest.com.",
+                                         "Checked a multi-tool test report; did not convert its small sample into a general reliability rate.",
+                                         "Retained the tester\u0027s adverse observations about fare descriptions and calendar availability alongside the successful handoff."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Test live fares, baggage conditions and handoff consistency across representative itineraries.",
+                                                      "The US-airline first-of-kind qualifier requires a bounded competitor chronology; no global-first inference.",
+                                                      "Retest reported fare-label and calendar failures and compare them with dated product promises before scoring a misleading-claim concern."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000093556",
+        "company":  "Stanley Black \u0026 Decker",
+        "symbols":  [
+                        "SWK"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000093556",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Partner case study of internal ChatSBD+ assistant.",
+        "searches":  [
+                         "\"Stanley Black \u0026 Decker\" AI manufacturing microsoft case study",
+                         "Stanley Black Decker ChatSBD AI productivity",
+                         "\"Stanley Black\" ChatSBD independent evaluation",
+                         "\"Stanley Black\" \"ChatSBD\" \"Griffiths\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Celebal reports 8,000 users, 95 NPS and 60% less manual processing time for targeted workflows.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The partner names the Azure architecture, Teams integration and a company executive testimonial, but supplies no representative evaluation protocol. Follow-up: The partner describes an Azure/Teams assistant and reports targeted manual-processing savings. The CTO account corroborates an internal GenAI program but does not independently validate the same outcome measure.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Concrete architecture and customer adoption support implementation, not the claimed savings magnitude. NPS and user counts cannot substitute for a controlled task-quality/time evaluation.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the task sample, baseline, completion quality and time-measurement method behind the 60% figure. Distinguish user adoption and satisfaction from accuracy, productivity and company-wide savings."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Concrete architecture and customer adoption support implementation, not the claimed savings magnitude. NPS and user counts cannot substitute for a controlled task-quality/time evaluation.",
+        "exclusion_note":  null,
+        "limitations":  "Request the task sample, baseline, completion quality and time-measurement method behind the 60% figure. Distinguish user adoption and satisfaction from accuracy, productivity and company-wide savings.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Celebal: Stanley Black \u0026 Decker ChatSBD+",
+                            "url":  "https://celebaltech.com/about-us/resources/case-studies/stanley-black-decker",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Evanta: Stanley Black \u0026 Decker CTO\u0027s GenAI account",
+                            "url":  "https://www.evanta.com/resources/cdao/peer-practices/how-stanley-black-and-decker-is-harnessing-genai-for-competitive",
+                            "source_type":  "executive interview",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "Vendor-authored case study; baseline, sampling, error rates and independent replication unavailable.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened Celebal\u0027s ChatSBD+ implementation account and searched separately for customer/external evaluation.",
+                                         "Located the CTO\u0027s account of internal ChatSBD adoption; this is a customer statement, not an independent performance experiment."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request the task sample, baseline, completion quality and time-measurement method behind the 60% figure.",
+                                                      "Distinguish user adoption and satisfaction from accuracy, productivity and company-wide savings."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001022671",
+        "company":  "Steel Dynamics",
+        "symbols":  [
+                        "STLD"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0001022671",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 proxy AI-risk disclosure and entity verification of a steelmaking conference search result.; historical Smart Ladle development and Butler deployment evidence.",
+        "searches":  [
+                         "\"Steel Dynamics\" \"machine learning\"",
+                         "site.steeldynamics.com \"artificial intelligence\" 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The proxy identifies AI among emerging risks reported to the board; no concrete AI-benefit claim was established in this scope.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "An AI steelmaking paper search hit lists a Steel Dynamics employee as session chair, not paper author or evidence of Steel Dynamics deployment. Follow-up: The consortium describes collaboration at SDI Butler on machine-learning casting forecasts. The public repository describes testing and deployment with database integration and a user interface.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The new evidence establishes historical AI relevance, so a no-AI exclusion would be inappropriate. Claimed process benefits remain insufficiently validated for a numerical washing score.",
+                           "confidence":  "limited",
+                           "limitations":  "Verify present production use and versions at Butler and other mills. Obtain held-out temperature prediction errors and matched operational results; repository availability alone does not establish benefit."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The new evidence establishes historical AI relevance, so a no-AI exclusion would be inappropriate. Claimed process benefits remain insufficiently validated for a numerical washing score.",
+        "exclusion_note":  null,
+        "limitations":  "Verify present production use and versions at Butler and other mills. Obtain held-out temperature prediction errors and matched operational results; repository availability alone does not establish benefit.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Steel Dynamics 2026 proxy",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1022671/000110465926035826/stld-20260506xdef14a.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AISTech machine-learning paper and session chairs",
+                            "url":  "https://aistech.secure-platform.com/site/gallery/rounds/82011/details/14799",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Steel consortium Smart Ladle implementation report",
+                            "url":  "https://steelconsortium.org/steel-dynamics-plant-trip-for-smart-ladle-implementation-2/",
+                            "source_type":  "research partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Smart Ladle developer repository",
+                            "url":  "https://github.com/dassein/smart_ladle",
+                            "source_type":  "developer primary material",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "AI relevance remains unclear; subsidiaries, procurement and operational systems require further research.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Expanded the search beyond proxy risk factors to the Smart Ladle project.",
+                                         "Opened the research consortium\u0027s plant-implementation report and the developer\u0027s public deployment repository.",
+                                         "Distinguished research-partner confirmation from an independent production-outcome audit."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Verify present production use and versions at Butler and other mills.",
+                                                      "Obtain held-out temperature prediction errors and matched operational results; repository availability alone does not establish benefit."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    }
+]

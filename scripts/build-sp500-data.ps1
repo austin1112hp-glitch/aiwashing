@@ -5,6 +5,13 @@ $roster=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-roster.json')|Co
 $research=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-research.json')|ConvertFrom-Json
 if($roster.retrieved_on -ne $AsOf -or $research.collected_on -ne $AsOf){throw 'Roster and research snapshot dates must match AsOf. Refresh and reconcile the roster before advancing the snapshot date.'}
 $reviewed=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-reviewed-sources.json')|ConvertFrom-Json
+$assessments=@(Get-ChildItem -LiteralPath $root -Filter 'research-*-reviews.json' | ForEach-Object { Get-Content -Raw -Encoding UTF8 $_.FullName | ConvertFrom-Json | ForEach-Object { $_ } })
+$assessmentMap=@{}
+foreach($a in $assessments) {
+  if($assessmentMap.ContainsKey($a.id)){throw "Duplicate company review: $($a.id)"}
+  if($a.id -notin $roster.companies.id){throw "Review outside frozen roster: $($a.id)"}
+  $assessmentMap[$a.id]=$a
+}
 function Is-AINews([string]$Title) {
   return $Title -match '(?i)\bAI\b|artificial intelligence|machine learning|generative|agentic|autonomous|automation|ChatGPT'
 }
@@ -22,6 +29,7 @@ $records=@($roster.companies|ForEach-Object {
   [ordered]@{
     id=$c.id;kind='sp500';company=$c.company;symbols=@($c.symbols);sector=$c.sector;industry=$c.industry;headquarters=$c.headquarters;cik=$c.cik
     historical_case_ids=$caseIds;research=$r
+    company_review=$assessmentMap[$c.id]
     primary_claims=@($reviewed.company_claims|Where-Object {$c.symbols -contains $_.symbol})
     related_evidence=@($reviewed.related_evidence|Where-Object {$c.symbols -contains $_.symbol})
   }
@@ -35,6 +43,12 @@ $coverage=[ordered]@{
   primary_claims=@($records|Where-Object {$_.primary_claims.Count -gt 0}).Count
   historical_links=@($records|Where-Object {$_.historical_case_ids.Count -gt 0}).Count
   with_errors=@($records|Where-Object {$_.research.errors.Count -gt 0}).Count
+  reviewed=@($records|Where-Object {$null -ne $_.company_review}).Count
+  follow_up_addressed=@($assessments|Where-Object {$_.follow_up.status -eq 'addressed'}).Count
+  follow_up_pending=@($assessments|Where-Object {($_.review_status -eq 'limited' -or @($_.claims|Where-Object {$null -eq $_.score -or $_.conditional}).Count -gt 0) -and $_.follow_up.status -ne 'addressed'}).Count
+  follow_up=@($assessments|Where-Object {$_.review_status -eq 'limited' -or @($_.claims|Where-Object {$null -eq $_.score -or $_.conditional}).Count -gt 0}).Count
+  review_scored=@($records|Where-Object {$null -ne $_.company_review.overall_score}).Count
+  excluded=@($records|Where-Object {$_.company_review.review_status -eq 'excluded'}).Count
 }
 $data=[ordered]@{
   schema='sp500-screening/1';as_of=$AsOf;holdings_as_of=$roster.holdings_as_of;coverage=$coverage

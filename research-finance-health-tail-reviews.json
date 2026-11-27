@@ -1,0 +1,1168 @@
+[
+    {
+        "id":  "SP0000092230",
+        "company":  "Truist Financial",
+        "symbols":  [
+                        "TFC"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0000092230",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "September 2026 care-center summary deployment and time-saving figures.",
+        "searches":  [
+                         "site.truist.com AI 2026 claims assistant",
+                         "\"Truist\" \"AI Call Summaries\" accuracy errors",
+                         "Truist AI summaries 36000 hours errors 2026",
+                         "site.ir.truist.com \"AI Call Summaries\" \"review\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Truist reports over 4.5 million AI summaries in Q2 2026, supporting over 70% of inbound interactions and saving over 36,000 staff hours.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The savings calculation uses approximately 30 seconds per call. Multiplying 4.5 million by 30 seconds gives 37,500 hours, broadly consistent with the disclosed estimate. Follow-up: The indexed disclosure bases the savings on approximately 30 seconds per call; volume-times-rate arithmetic is broadly consistent, but cannot verify the input estimate or net benefit after corrections.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The arithmetic does not expose a contradiction, yet internal extrapolation is insufficient to certify realized efficiency. Preserve the estimate qualifier and unscored status.",
+                           "confidence":  "limited",
+                           "limitations":  "Request sampled before/after call wrap-up times, correction workload, summary completeness and whether time was actually redeployed. An extrapolated time estimate is not audited cash savings or a randomized productivity effect."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The arithmetic does not expose a contradiction, yet internal extrapolation is insufficient to certify realized efficiency. Preserve the estimate qualifier and unscored status.",
+        "exclusion_note":  null,
+        "limitations":  "Request sampled before/after call wrap-up times, correction workload, summary completeness and whether time was actually redeployed. An extrapolated time estimate is not audited cash savings or a randomized productivity effect.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI Call Summaries deployment",
+                            "url":  "https://ir.truist.com/2026-09-09-Truist-advances-AI-to-create-more-meaningful-client-interactions",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Company-reported volumes and estimates; no independent productivity trial or completeness/accuracy audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched for the measurement method behind saved hours and checked the per-call arithmetic.",
+                                         "Tried reopening the source, which returned 403; indexed company text remained available."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request sampled before/after call wrap-up times, correction workload, summary completeness and whether time was actually redeployed.",
+                                                      "An extrapolated time estimate is not audited cash savings or a randomized productivity effect."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000036104",
+        "company":  "U.S. Bancorp",
+        "symbols":  [
+                        "USB"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0000036104",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "February 2026 Smart Assistant demonstration and October digital-services terms.",
+        "searches":  [
+                         "site.usbank.com \"Smart Assistant\" \"2026\"",
+                         "\"U.S. Bank\" \"Smart Assistant\" time half test",
+                         "\"U.S. Bank\" \"Smart Assistant\" \"time\" study",
+                         "\"Smart Assistant\" \"U.S. Bank\" \"half\" \"tasks\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "U.S. Bank says Smart Assistant cuts common banking-task time in half in most instances.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The demonstration shows voice/text transfers with confirmation. Terms identify AI use, supported actions and limitations, but the reviewed material supplies no matched time study. Follow-up: The agreement requires users to confirm that on-screen actions match requests and verify payment instructions. It also warns that AI outputs are not guaranteed accurate or suitable.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The tool supports real actions with a human confirmation duty. Terms clarify its limits but supply no representative timed comparator; retain an unscored benefit claim.",
+                           "confidence":  "limited",
+                           "limitations":  "Request timed usability tests by task, device and user group, including failed commands and confirmation time. A warning that outputs may be inaccurate neither proves misleading performance nor substantiates the half-time comparison."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The tool supports real actions with a human confirmation duty. Terms clarify its limits but supply no representative timed comparator; retain an unscored benefit claim.",
+        "exclusion_note":  null,
+        "limitations":  "Request timed usability tests by task, device and user group, including failed commands and confirmation time. A warning that outputs may be inaccurate neither proves misleading performance nor substantiates the half-time comparison.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Smart Assistant demonstration transcript",
+                            "url":  "https://digitalexplorer.usbank.com/content/17/bank-with-your-voice-with-u.s.-bank-smart-assistant%25C2%25AE",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Digital Services Agreement",
+                            "url":  "https://www.usbank.com/caas/digital-services-agreement.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No direct account testing or representative usability study. Annual-report PDF retrieval exceeded tool size limits.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Smart Assistant-specific terms and the general AI-output limitation.",
+                                         "Searched for the claimed task-time comparison beyond the demonstration."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request timed usability tests by task, device and user group, including failed commands and confirmation time.",
+                                                      "A warning that outputs may be inaccurate neither proves misleading performance nor substantiates the half-time comparison."
+                                                  ],
+                          "source_ids":  [
+                                             "S2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000731766",
+        "company":  "UnitedHealth Group",
+        "symbols":  [
+                        "UNH"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0000731766",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "nH Predict post-acute coverage dispute, March 2026 discovery order and company response.",
+        "searches":  [
+                         "UnitedHealth nH predict lawsuit 2026 AI denial ruling",
+                         "site.govinfo.gov \"Lokken\" \"2026\" nH Predict",
+                         "Lokken UnitedHealth nH Predict November 2026 court discovery"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Coverage documents promise clinical-staff/physician decisions; Optum says nH Predict supports care planning and does not make adverse coverage decisions.",
+                           "source_ids":  [
+                                              "S1",
+                                              "S2"
+                                          ],
+                           "evidence":  "Plaintiffs allege AI displaced physician judgment. The court allowed contract-based claims and broader discovery, not a finding that the allegations were proved. Optum disputes use for denials. Follow-up: The November 5 order coordinates common-witness depositions in Lokken and Barrows. The September order sets a trial-ready date in February 2028. These procedural developments do not adjudicate whether the alleged physician displacement occurred.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  40,
+                           "types":  [
+                                         "disclosure",
+                                         "safety"
+                                     ],
+                           "evidence_status":  "Pending allegations; discovery ruling is procedural, not a liability finding.",
+                           "conditional":  true,
+                           "reasoning":  "The contested historical claim remains conditional. New discovery procedures strengthen the evidence-gathering pathway but provide no basis to upgrade allegations into proved misconduct.",
+                           "confidence":  "limited",
+                           "limitations":  "Monitor class certification, merits rulings and expert evidence; the reviewed scheduling order extends discovery into 2027. Appeal reversals are not a validated nH Predict error rate; preserve Optum\u0027s denial of using the tool to make adverse coverage decisions."
+                       }
+                   ],
+        "overall_score":  40,
+        "overall_reasoning":  "The contested historical claim remains conditional. New discovery procedures strengthen the evidence-gathering pathway but provide no basis to upgrade allegations into proved misconduct.",
+        "exclusion_note":  null,
+        "limitations":  "Monitor class certification, merits rulings and expert evidence; the reviewed scheduling order extends discovery into 2027. Appeal reversals are not a validated nH Predict error rate; preserve Optum\u0027s denial of using the tool to make adverse coverage decisions.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lokken discovery order, March 9 2026",
+                            "url":  "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_23-cv-03514/pdf/USCOURTS-mnd-0_23-cv-03514-3.pdf",
+                            "source_type":  "court",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Company response and procedural reporting",
+                            "url":  "https://www.beckershospitalreview.com/legal-regulatory-issues/judge-orders-unitedhealth-to-hand-over-broad-discovery-in-ai-coverage-denial-case/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Lokken November 5 coordinated-deposition order",
+                            "url":  "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2023/11/Estate-of-Gene-B.-Lokken_2026.11.05_DISCOVERY-RELATED-ORDER.pdf",
+                            "source_type":  "court",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Lokken September 18 scheduling order",
+                            "url":  "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2023/11/Estate-of-Gene-B.-Lokken-The-et-al-v.-UnitedHealth-Group-Inc.-et-al_2026.09.18_SCHEDULING-ORDER.pdf",
+                            "source_type":  "court",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Unresolved allegations in the reviewed order; no merits determination verified. Appeal reversal figures are not model accuracy measurements. Scope excludes other UnitedHealth products.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Checked the updated Georgetown docket collection and opened the September scheduling and November discovery orders.",
+                                         "Distinguished coordinated depositions from findings on the merits."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Monitor class certification, merits rulings and expert evidence; the reviewed scheduling order extends discovery into 2027.",
+                                                      "Appeal reversals are not a validated nH Predict error rate; preserve Optum\u0027s denial of using the tool to make adverse coverage decisions."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001393052",
+        "company":  "Veeva Systems",
+        "symbols":  [
+                        "VEEV"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0001393052",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "October 2025 agent roadmap and March 2026 reported rollout.",
+        "searches":  [
+                         "\"Veeva\" AI agents 2026 available",
+                         "\"Veeva\" agents availability errors limitations 2026",
+                         "site.veeva.com \"AI\" \"November\" \"2026\" agents released"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Veeva planned staged AI-agent availability, beginning with commercial functions and extending across applications in 2026.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "March results say first CRM/content agents released in December with some customers live, while additional agents were still planned. Follow-up: Vault 26R3 is dated November 20 and December 4, with an AI tab for AI-enabled Vaults and agent tracing. Documentation explicitly describes best-effort enforcement when a model cannot force tool calls.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Current release documentation substantiates specific availability more strongly than the old roadmap. It also narrows control guarantees; it does not certify all applications or regulated workflows.",
+                           "confidence":  "limited",
+                           "limitations":  "Confirm customer-specific enablement and the December 4 release wave after it occurs. Request agent evaluation results and failure handling; Required tool evaluation can fall back to Auto for models that cannot force calls."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Current release documentation substantiates specific availability more strongly than the old roadmap. It also narrows control guarantees; it does not certify all applications or regulated workflows.",
+        "exclusion_note":  null,
+        "limitations":  "Confirm customer-specific enablement and the December 4 release wave after it occurs. Request agent evaluation results and failure handling; Required tool evaluation can fall back to Auto for models that cannot force calls.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Staged AI-agent roadmap",
+                            "url":  "https://www.veeva.com/eu/resources/veeva-ai-agents-to-be-released-across-all-veeva-applications/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "March 2026 results filed with SEC",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000007/veev-20260131q426xex991.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Veeva Vault 26R3 release notes",
+                            "url":  "https://rn.veevavault.help/en/gr/whats-new-in-26r3/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No exhaustive November release verification or regulated-workflow validation; fiscal 2026 results are not a calendar-year-end status.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked November release notes rather than relying on March earnings.",
+                                         "Read agent-tracing and best-effort tool-enforcement disclosures and distinguished release waves."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Confirm customer-specific enablement and the December 4 release wave after it occurs.",
+                                                      "Request agent evaluation results and failure handling; Required tool evaluation can fall back to Auto for models that cannot force calls."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001792044",
+        "company":  "Viatris",
+        "symbols":  [
+                        "VTRS"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0001792044",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2025 sustainability report published May 2026, AI use and governance.",
+        "searches":  [
+                         "\"Viatris\" \"AI\" 2026",
+                         "\"Viatris\" \"artificial intelligence\" responsible",
+                         "\"Viatris\" AI chatbot 2026 governance accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Viatris describes chatbot-style generative AI, document translation and policy-search tools, with risk-based oversight.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Report distinguishes deployed internal tools from exploratory product-safety uses and describes staged regional compliance-chatbot availability. Follow-up: The report describes expanded Compliance ChatViatris coverage with Europe and China still framed as early-2026 implementation plans, plus AI translation in the reporting channel.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Specific deployed and planned functions are distinguishable. The document does not establish completion of the remaining rollout or the reliability of policy advice, so no numeric score is warranted.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain actual Europe/China launch dates, policy-answer accuracy and translation escalation tests. A third-party assessment of the overall compliance program is not an audit of generative responses."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Specific deployed and planned functions are distinguishable. The document does not establish completion of the remaining rollout or the reliability of policy advice, so no numeric score is warranted.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain actual Europe/China launch dates, policy-answer accuracy and translation escalation tests. A third-party assessment of the overall compliance program is not an audit of generative responses.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 sustainability report, company-document mirror",
+                            "url":  "https://financialfilings.com/filings/viatris-inc/environmental-social-information/2026/74201680/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No tool accuracy, governance execution or current regional rollout audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the detailed compliance-chatbot passage in the sustainability report.",
+                                         "Checked geographic rollout qualifiers and separated general compliance assessment from chatbot evaluation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain actual Europe/China launch dates, policy-answer accuracy and translation escalation tests.",
+                                                      "A third-party assessment of the overall compliance program is not an audit of generative responses."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000875320",
+        "company":  "Vertex Pharmaceuticals",
+        "symbols":  [
+                        "VRTX"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0000875320",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "November 2026 Genomics collaboration extension.",
+        "searches":  [
+                         "\"Vertex Pharmaceuticals\" machine learning discovery partnership",
+                         "site.genomics.com Vertex 2026 collaboration",
+                         "\"Vertex\" \"Genomics\" collaboration targets validated 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Vertex\u0027s partner describes using genetic data and data science to accelerate target discovery and validation through an extended collaboration.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The partner reports a four-year extension and identifies the research relationship. This does not establish that an approved Vertex medicine was generated by AI or quantify faster discovery. Follow-up: The renewed collaboration concerns genetic target discovery, validation and biomarker selection. Neither the extension nor the earlier partnership description supplies a public target-level causal evaluation.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The partnership is concrete, but continuation and partner praise do not establish faster clinical development. Keep the scientific contribution distinct from clinical approval or commercial success.",
+                           "confidence":  "limited",
+                           "limitations":  "Request attributable targets, validation milestones and matched discovery timelines; commercially confidential targets remain unavailable. A multi-year collaboration or contingent deal value is not an approved AI-discovered medicine."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The partnership is concrete, but continuation and partner praise do not establish faster clinical development. Keep the scientific contribution distinct from clinical approval or commercial success.",
+        "exclusion_note":  null,
+        "limitations":  "Request attributable targets, validation milestones and matched discovery timelines; commercially confidential targets remain unavailable. A multi-year collaboration or contingent deal value is not an approved AI-discovered medicine.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Genomics collaboration extension",
+                            "url":  "https://www.genomics.com/newsroom/genomics-ltd-announces-extension-of-strategic-drug-discovery-collaboration-with-vertex-pharmaceuticals",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No disclosed target-level causal contribution or independent development-speed benchmark; older Vertex-hosted PDF was inaccessible.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the November 18 collaboration extension and compared its scope with earlier target-discovery announcements.",
+                                         "Searched for named targets and validated development-speed outcomes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request attributable targets, validation milestones and matched discovery timelines; commercially confidential targets remain unavailable.",
+                                                      "A multi-year collaboration or contingent deal value is not an approved AI-discovered medicine."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000352915",
+        "company":  "Universal Health Services",
+        "symbols":  [
+                        "UHS"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0000352915",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Post-discharge AI agents, 2025 launch and 2026 corporate fact sheet.",
+        "searches":  [
+                         "\"Universal Health Services\" \"AI\" 2026",
+                         "\"UHS\" \"Hippocratic\" AI readmissions evidence study",
+                         "\"Universal Health Services\" \"Hippocratic\" readmissions results",
+                         "site.uhs.com \"Hippocratic\" \"readmissions\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "UHS says AI outreach supports clinicians after discharge and aims to reduce readmissions; launch reports average patient engagement ratings of 9/10.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company identifies initial hospitals and clinician escalation goals. Satisfaction scores establish reported experience, not clinical safety, effectiveness or reduced readmissions. Follow-up: The supplier advertises a UHS readmission case study, but the accessible page contains a registration form rather than outcome methods. UHS\u0027s current fact sheet continues to describe the rollout and its intended reduction of readmissions.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Satisfaction and call engagement are not clinical efficacy. The gated study is a concrete evidence request, not evidence that outcomes were either successful or misleading.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the full study, cohort sizes, baseline risk, control group, follow-up period and adverse-event/escalation records. UHS\u0027s investment in the supplier and supplier-authored case studies must be disclosed when weighing independence."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Satisfaction and call engagement are not clinical efficacy. The gated study is a concrete evidence request, not evidence that outcomes were either successful or misleading.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the full study, cohort sizes, baseline risk, control group, follow-up period and adverse-event/escalation records. UHS\u0027s investment in the supplier and supplier-authored case studies must be disclosed when weighing independence.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Post-discharge agent launch",
+                            "url":  "https://uhs.com/news/universal-health-services-launches-hippocratic-ais-generative-ai-healthcare-agents-to-assist-with-post-discharge-patient-engagement/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "2026 fact sheet",
+                            "url":  "https://uhs.com/fact-sheet/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Hippocratic AI UHS readmission case-study landing page",
+                            "url":  "https://hippocraticai.com/gated-case-study-content-3/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened public landing page; full study not available without registration."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Vendor readmission claims require separate denominator and comparator checks. Talkspace\u0027s Tee and revenue-cycle tools were not technically evaluated.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched post-discharge readmission evidence beyond the initial satisfaction rating.",
+                                         "Located and opened the supplier\u0027s UHS case-study landing page; the actual study requires registration."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the full study, cohort sizes, baseline risk, control group, follow-up period and adverse-event/escalation records.",
+                                                      "UHS\u0027s investment in the supplier and supplier-authored case studies must be disclosed when weighing independence."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001403161",
+        "company":  "Visa Inc.",
+        "symbols":  [
+                        "V"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0001403161",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Visa Intelligent Commerce pilot and developer integration controls.",
+        "searches":  [
+                         "site.visa.com \"Intelligent Commerce\" 2026",
+                         "\"Visa\" \"Intelligent Commerce\" security independent testing 2026",
+                         "\"Visa\" \"Intelligent Commerce\" pilot November 2026 results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Visa presents AI-agent payments as trusted, controlled transactions on behalf of consumers.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Developer documentation describes consumer-approved purchase instructions, agent validation and tokenization; the October commercial-payments announcement calls the activity a pilot. Follow-up: The pilot specifically executes eligible invoices already approved by the buyer, with tokenized credentials and instructions tied to a particular invoice. Its FAQ says the agent is not making payment decisions.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Concrete controls support a bounded execution pilot. Broad trust claims still need operational testing; describing this as unrestricted autonomous spending would misstate the source.",
+                           "confidence":  "limited",
+                           "limitations":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Concrete controls support a bounded execution pilot. Broad trust claims still need operational testing; describing this as unrestricted autonomous spending would misstate the source.",
+        "exclusion_note":  null,
+        "limitations":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Trusted AI-payment pilot",
+                            "url":  "https://www.visa.com/en-us/thought-leadership/innovation/first-live-pilot-for-ai-payments",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Developer integration documentation",
+                            "url":  "https://developer.visa.com/docs/visa-intelligent-commerce",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Visa/BILL/Billtrust approved-invoice pilot",
+                            "url":  "https://s202.q4cdn.com/561055838/files/doc_news/2026/Visa-BILL-Billtrust-Trusted-AI-Agent-Payments.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No consumer authorization dispute testing or audit of every agent provider. Tokenization alone does not guarantee agent behavior.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the October Visa/BILL/Billtrust pilot details and its payment-decision FAQ.",
+                                         "Distinguished authenticated execution from autonomous authorization."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests.",
+                                                      "Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000011544",
+        "company":  "W. R. Berkley Corporation",
+        "symbols":  [
+                        "WRB"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0000011544",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "January 2026 earnings discussion of AI-assisted underwriting intake.",
+        "searches":  [
+                         "\"W. R. Berkley\" \"AI\" 2026 underwriting",
+                         "\"Berkley\" insurance AI underwriting 2026 claims efficiency",
+                         "\"Berkley\" \"AI\" \"submission\" 2026 results",
+                         "\"Berkley\" \"Q3\" \"2026\" \"submissions\" \"20\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Berkley says technology dramatically improves submission intake efficiency and prioritization.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The earnings discussion identifies the intake workflow and improved use of staff time, without providing a matched quantitative evaluation in the reviewed passage. Follow-up: In Q3 commentary, management clarifies that the 20%-plus improvement refers to ability to intake and quote submissions, increasing chances to win business. It is not a disclosed 20% reduction in claims cost or headcount.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The newer clarification narrows an otherwise ambiguous efficiency claim. It remains company-reported capacity without a matched external evaluation, so the score remains unresolved.",
+                           "confidence":  "limited",
+                           "limitations":  "Request baseline submission/quote counts, staffing, quality and rollout coverage. Management says deployment is in selected areas; do not apply 20% to every subsidiary or the expense ratio."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The newer clarification narrows an otherwise ambiguous efficiency claim. It remains company-reported capacity without a matched external evaluation, so the score remains unresolved.",
+        "exclusion_note":  null,
+        "limitations":  "Request baseline submission/quote counts, staffing, quality and rollout coverage. Management says deployment is in selected areas; do not apply 20% to every subsidiary or the expense ratio.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "January 2026 earnings call",
+                            "url":  "https://s21.q4cdn.com/514440399/files/doc_financials/2025/q4/4Q25-Earnings-2026-1-26.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "W. R. Berkley Q3 2026 earnings-call transcript",
+                            "url":  "https://newsfilter.io/articles/w-r-berkley-corporation-third-quarter-2026-earnings-call-berkley-w-r-corp-3bca97de61e3566997bd261fed4b3620/transcript",
+                            "source_type":  "company transcript",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No time-and-motion study or insurer-wide model audit; later subsidiary deployments require further review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Located and read the October earnings-call clarification of the 20% efficiency figure.",
+                                         "Checked whether the percentage represented savings, underwriting accuracy or submission capacity."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request baseline submission/quote counts, staffing, quality and rollout coverage.",
+                                                      "Management says deployment is in selected areas; do not apply 20% to every subsidiary or the expense ratio."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001000697",
+        "company":  "Waters Corporation",
+        "symbols":  [
+                        "WAT"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0001000697",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "October 2026 AI Link launch and access timetable.",
+        "searches":  [
+                         "\"Waters\" \"AI\" 2026 laboratory",
+                         "\"Waters\" \"AI Link\" limitations early access",
+                         "site.waters.com \"AI Link\" \"November\" 2026 available"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Waters says AI Link connects AI agents to its informatics platform through MCP and supports laboratory workflows.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Announcement distinguishes early access from general availability planned in November and separately describes participation in a hardware research program. Follow-up: The launch describes early access and anticipated November availability. It separately promises reduced integration time through hardware research; external coverage located still describes the release prospectively.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Named integration capabilities substantiate development, but planned release and research participation are not proof of validated autonomous laboratory operation.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the actual general-release notice, supported instrument/version matrix, authorization controls and validated audit-trail tests. The passage of the announced launch month does not establish that every customer has access."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Named integration capabilities substantiate development, but planned release and research participation are not proof of validated autonomous laboratory operation.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the actual general-release notice, supported instrument/version matrix, authorization controls and validated audit-trail tests. The passage of the announced launch month does not establish that every customer has access.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI Link launch",
+                            "url":  "https://ir.waters.com/News--Events/newsroom/news-details/2026/Waters-Launches-AI-Link-Advancing-AI-Enabled-LC-MS-Workflows-from-Research-to-Release/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No regulated-workflow validation, deployment test or verification of the separate peak-integration product.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the launch and searched for November general-availability confirmation.",
+                                         "Separated the MCP software connector from the distinct MHS hardware research program."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the actual general-release notice, supported instrument/version matrix, authorization controls and validated audit-trail tests.",
+                                                      "The passage of the announced launch month does not establish that every customer has access."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000072971",
+        "company":  "Wells Fargo",
+        "symbols":  [
+                        "WFC"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0000072971",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "March 2026 Fargo interaction milestone.",
+        "searches":  [
+                         "site.wellsfargo.com AI 2026 Fargo assistant",
+                         "\"Wells Fargo\" \"Fargo\" \"billion\" 2026 accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Wells Fargo reports more than one billion Fargo interactions and links adoption to trust, personalization and time savings.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release describes transaction-support tasks and aggregate usage. Its app-rating figure concerns the whole app, not a controlled evaluation of Fargo. Follow-up: The one-billion figure is cumulative since launch, not an annual total. The release separately reports Spanish-language use and a rating for the entire mobile app.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Usage supports adoption but cannot establish that each interaction was useful, correct or faster. Trust and benefit claims remain insufficiently measured for scoring.",
+                           "confidence":  "limited",
+                           "limitations":  "Request unique users, successful task resolution, repeat attempts, time saved and language-specific error rates. Whole-app ratings and cumulative interactions cannot serve as Fargo\u0027s answer-accuracy score."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Usage supports adoption but cannot establish that each interaction was useful, correct or faster. Trust and benefit claims remain insufficiently measured for scoring.",
+        "exclusion_note":  null,
+        "limitations":  "Request unique users, successful task resolution, repeat attempts, time saved and language-specific error rates. Whole-app ratings and cumulative interactions cannot serve as Fargo\u0027s answer-accuracy score.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Digital milestones release",
+                            "url":  "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No interaction logs or outcome study; advisor AI Teammate and other banking models remain outside this scope.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the milestone announcement and checked time period and language-specific counts.",
+                                         "Searched for outcome validation distinct from interaction totals."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request unique users, successful task resolution, repeat attempts, time saved and language-specific error rates.",
+                                                      "Whole-app ratings and cumulative interactions cannot serve as Fargo\u0027s answer-accuracy score."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000105770",
+        "company":  "West Pharmaceutical Services",
+        "symbols":  [
+                        "WST"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0000105770",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Public AI/privacy disclosures and digital-technology search.",
+        "searches":  [
+                         "site.westpharma.com artificial intelligence 2026",
+                         "\"West Pharmaceutical\" AI inspection Microsoft evidence",
+                         "site.westpharma.com \"AI\" \"inspection\" 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "West says it may use AI for quality improvement and user experience, with human oversight for legally significant decisions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The privacy notice qualifies AI use and addresses automated decisions, but supplies no measured outcome or verification of actual oversight. Follow-up: The January article describes upstream robotic correction as a future capability. Industry inspection experience is not evidence of West-wide autonomous production.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI use merits review, but an explicitly future manufacturing scenario does not establish misrepresentation or measured current performance.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain West-specific deployment inventory, defect miss and false-positive rates, validation protocols and human override records."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The identified AI use merits review, but an explicitly future manufacturing scenario does not establish misrepresentation or measured current performance.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain West-specific deployment inventory, defect miss and false-positive rates, validation protocols and human override records.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Privacy policy AI section",
+                            "url":  "https://www.westpharma.com/privacy-policy",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Robotics and AI in pharma manufacturing",
+                            "url":  "https://www.westpharma.com/blog/2026/january/robotics-ai-pharma-manufacturing-innovation",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No operational inspection-model or governance audit; hiring evidence is not proof of deployed capabilities.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the January 2026 robotics article and distinguished proposed feedback loops from deployed validation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain West-specific deployment inventory, defect miss and false-positive rates, validation protocols and human override records."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001140536",
+        "company":  "Willis Towers Watson",
+        "symbols":  [
+                        "WTW"
+                    ],
+        "sector":  "Financials",
+        "cik":  "0001140536",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "September 2026 Radar AI Assistant launch.",
+        "searches":  [
+                         "site.wtwco.com 2026 artificial intelligence accuracy",
+                         "\"WTW\" \"AI\" \"2026\" launch Radar",
+                         "\"WTW\" \"Radar AI Assistant\" validation 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "WTW promotes accurate, actionable insurance insights and recommended pricing/underwriting actions using domain expertise.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Release describes natural-language access and combining weak signals, but does not provide comparative accuracy or economic-outcome measurements. Follow-up: The launch attributes accuracy to embedded insurance expertise and combines weak signals into recommendations. It supplies no quantitative comparative validation for the new assistant.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Expertise and the broader Radar customer count do not quantify the new assistant\u0027s accuracy. This is a substantiation gap, not an established finding that its recommendations are false.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain out-of-sample backtests, false-signal rates, explanations of pricing recommendations, fairness checks and human approval controls."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Expertise and the broader Radar customer count do not quantify the new assistant\u0027s accuracy. This is a substantiation gap, not an established finding that its recommendations are false.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain out-of-sample backtests, false-signal rates, explanations of pricing recommendations, fairness checks and human approval controls.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Radar AI Assistant launch",
+                            "url":  "https://www.wtwco.com/en-id/news/2026/09/wtw-releases-game-changing-ai-assistant-for-insurance-portfolio-management-to-unlock-faster-insights",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Radar AI Assistant launch",
+                            "url":  "https://www.wtwco.com/en-bm/news/2026/09/wtw-releases-game-changing-ai-assistant-for-insurance-portfolio-management-to-unlock-faster-insights",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No insurer data, benchmark protocol, false-positive rate or independent model testing.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the September 2026 Radar AI Assistant launch and checked the basis of its accuracy language."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain out-of-sample backtests, false-signal rates, explanations of pricing recommendations, fairness checks and human approval controls."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001136869",
+        "company":  "Zimmer Biomet",
+        "symbols":  [
+                        "ZBH"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0001136869",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "November 6 2026 Surgeon-Guided Autonomy announcement; availability and control wording only.",
+        "searches":  [
+                         "site.zimmerbiomet.com AI 2026 claims",
+                         "\"Zimmer\" \"Surgeon-Guided Autonomy\" cleared 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Zimmer Biomet introduces a future framework for systems acting on surgeon-defined intent while keeping surgeons in control.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement expressly says the category is aspirational, is not a product and does not describe currently available systems in development.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "No availability or hidden-autonomy mismatch identified in this narrow announcement: future status and continued surgeon control are explicit. This does not validate clinical performance or other products.",
+                           "confidence":  "limited",
+                           "limitations":  "Score only covers the announcement\u0027s qualifications. Clinical outcomes, ROSA and other marketed AI functions need independent product-specific review."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "No availability or hidden-autonomy mismatch identified in this narrow announcement: future status and continued surgeon control are explicit. This does not validate clinical performance or other products.",
+        "exclusion_note":  null,
+        "limitations":  "Score only covers the announcement\u0027s qualifications. Clinical outcomes, ROSA and other marketed AI functions need independent product-specific review.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Surgeon-Guided Autonomy announcement",
+                            "url":  "https://investor.zimmerbiomet.com/news-and-events/news/2026/11-06-2026-123050288",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ]
+    },
+    {
+        "id":  "SP0001555280",
+        "company":  "Zoetis",
+        "symbols":  [
+                        "ZTS"
+                    ],
+        "sector":  "Health Care",
+        "cik":  "0001555280",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Vetscan Imagyst blood-smear validation summary and published fecal study.",
+        "searches":  [
+                         "site.zoetis.com Vetscan Imagyst AI accuracy 2026",
+                         "\"Zoetis\" \"Imagyst\" accuracy study independent limitations",
+                         "Vetscan Imagyst blood smear independent validation canine lymphocytes 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Zoetis reports blood-smear comparisons with pathologists, including 96.6% of canine lymphocyte results within an expert-derived prediction interval.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The page discloses 59 dog and 60 cat samples. A separate fecal study reports performance varying by parasite/scanner and author industry affiliations; those results cannot validate blood-smear claims. Follow-up: The performance page cites company data on file. The 96.6% canine lymphocyte result concerns agreement within an expert prediction interval, not overall diagnostic accuracy across species and diseases.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A bounded cell-count agreement result cannot substantiate universal diagnostic accuracy. The public references do not provide the full independent validation needed for a company-wide conclusion.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain underlying study protocols, model versions, blinded expert comparisons, disease-case composition and field drift results."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A bounded cell-count agreement result cannot substantiate universal diagnostic accuracy. The public references do not provide the full independent validation needed for a company-wide conclusion.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain underlying study protocols, model versions, blinded expert comparisons, disease-case composition and field drift results.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Blood-smear data and study design",
+                            "url":  "https://www.zoetisdiagnostics.com/us/point-of-care/vetscan-imagyst/imagyst-ai-blood-smear/data",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Published multicenter fecal study, company-hosted copy",
+                            "url":  "https://www.zoetisdiagnostics.com/assets/pdf/Qualitative-Performance-of-the-Vetscan-Imagyst-AI-Fecal-Application.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Different application versions and species cannot be pooled. Study has Zoetis-affiliated authors; unverified online complaints were not treated as findings.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked the blood-smear performance page and its study references; attempted to retrieve the conference abstract, which was unavailable."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain underlying study protocols, model versions, blinded expert comparisons, disease-case composition and field drift results."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    }
+]

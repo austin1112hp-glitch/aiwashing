@@ -1,0 +1,1797 @@
+﻿[
+    {
+        "id":  "SP0000019617",
+        "company":  "JPMorgan Chase",
+        "symbols":  [
+                        "JPM"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "LLM Suite and employee assistants in 2025 annual-report letter.",
+        "searches":  [
+                         "JPMorgan LLMSuite productivity independent evaluation 2026",
+                         "\"JPMorgan\" \"LLM Suite\" \"productivity\" 2026 study"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "JPMorgan describes LLM Suite and employee AI assistance as supporting productivity and better internal workflows.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The previously reviewed shareholder letter identifies company deployments. CIO reports on the voluntary rollout and employee use, but adoption anecdotes do not independently validate net time savings or operational cost reductions. Follow-up: The primary letter identifies LLM Suite and Employee Assistant deployments. Bloomberg\u0027s earlier memo-based report corroborates rollout, while explicitly identifying general-purpose rather than division-specific knowledge.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company deployment account and attributed reporting",
+                           "conditional":  false,
+                           "reasoning":  "This extends the prior source review without converting adoption into measured effectiveness. No matched independent outcome evaluation was established.",
+                           "confidence":  "limited",
+                           "limitations":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "exclusion_note":  null,
+        "limitations":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Jennifer Piepszak shareholder letter",
+                            "url":  "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak",
+                            "source_type":  "company",
+                            "published_on":  "2026-04-06",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "JPMorgan AI deployment analysis",
+                            "url":  "https://www.cio.com/article/4208197/what-jpmorgan-does-differently-in-ai-and-how-any-company-can-apply-these-strategies.html",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-09-04",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "JPMorgan employee assistance letter",
+                            "url":  "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak",
+                            "source_type":  "company",
+                            "published_on":  "2026-04-06",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Bloomberg: internal memo on LLM Suite",
+                            "url":  "https://news.bloomberglaw.com/banking-law/jpmorgan-gives-staff-ai-powered-research-analyst-chatbot-1",
+                            "source_type":  "reporting",
+                            "published_on":  "2024-07-26",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Reuses the existing JPMorgan primary-source review. No score for all bank AI, credit models or trading results.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the 2025 shareholder letter\u0027s employee-assistant section.",
+                                         "Opened Bloomberg\u0027s memo-based rollout account and searched for independent productivity studies."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained.",
+                                                      "The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001418135",
+        "company":  "Keurig Dr Pepper",
+        "symbols":  [
+                        "KDP"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0001418135",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Marketing AI discussion",
+        "searches":  [
+                         "\"Keurig Dr Pepper\" AI operations",
+                         "\"Keurig Dr Pepper\" \"AI\" marketing results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Keurig Dr Pepper\u0027s marketing executive discusses AI opportunities.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Podcast interview considers how AI changes marketing and beverage businesses. Follow-up: The earnings transcript describes sometimes AI-enabled content and expected higher ROI as part of a wider marketing transformation, not an isolated measured AI return.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Executive discussion alone cannot substantiate deployed output or savings.",
+                           "confidence":  "limited",
+                           "limitations":  "AI\u0027s incremental contribution to marketing ROI remains unmeasured in the reviewed evidence."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Executive discussion alone cannot substantiate deployed output or savings.",
+        "exclusion_note":  null,
+        "limitations":  "AI\u0027s incremental contribution to marketing ROI remains unmeasured in the reviewed evidence.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CMO interview transcript",
+                            "url":  "https://bettercmos.com/drewpanayiotou-transcript",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "KDP Q2 2025 earnings transcript",
+                            "url":  "https://filecache.investorroom.com/mr5ir_keurig_drpepper/427/download/Keurig%20Dr%20Pepper%20Inc._Second%20Quarter%202025%20Earnings_Transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the company-hosted Q2 2025 earnings transcript\u0027s marketing discussion.",
+                                         "Searched for external marketing outcomes; found campaign reporting and company-attributed marketing claims rather than a controlled AI evaluation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "AI\u0027s incremental contribution to marketing ROI remains unmeasured in the reviewed evidence."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000091576",
+        "company":  "KeyCorp",
+        "symbols":  [
+                        "KEY"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "KeyCorp AI pilots and explicit 2026 financial-benefit uncertainty.",
+        "searches":  [
+                         "site.key.com 2026 artificial intelligence bank",
+                         "KeyBank AI underwriting validation limitations",
+                         "\"KeyCorp\" \"AI\" benefits 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Key describes investing in AI for future growth while saying quantifiable 2026 profit-and-loss benefits are too early to identify.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The annual-report Q\u0026A expressly qualifies realized financial impact. Trade reporting identifies numerous proof-of-concept projects, which are distinct from production-wide benefit. Follow-up: The ethics code assigns employees responsibility for lawful, responsible AI use. This supplies governance context, not proof of operational savings or replacement of the report\u0027s explicit benefit uncertainty.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company-qualified expectations and pilot reporting",
+                           "conditional":  false,
+                           "reasoning":  "Explicit uncertainty avoids treating plans as booked savings. The evidence does not support scoring either realized benefit or a mismatch.",
+                           "confidence":  "limited",
+                           "limitations":  "Actual implementation of AI governance and independent P\u0026L benefit measurement remain unverified."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Actual implementation of AI governance and independent P\u0026L benefit measurement remain unverified.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Key annual-report Q\u0026A",
+                            "url":  "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000091576/fd17cf46-d214-45a6-b9cf-9962e1ec4f3d.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "KeyBank AI proof-of-concepts",
+                            "url":  "https://bankautomationnews.com/lending/keybank-identifies-40-ai-proofs-of-concept/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "KeyCorp 2026 ethics code",
+                            "url":  "https://www.key.com/content/dam/kco/documents/about/keycorp-code-of-ethics.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2026",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Pilot count is not deployed-product count. No independent underwriting fairness or productivity assessment reviewed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Tried the existing annual-report PDF; browser retrieval timed out.",
+                                         "Opened Key\u0027s 2026 ethics code and reviewed its AI-policy section; searched for quantified external benefit evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Actual implementation of AI governance and independent P\u0026L benefit measurement remain unverified."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000055785",
+        "company":  "Kimberly-Clark",
+        "symbols":  [
+                        "KMB"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000055785",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Procuree 3.0",
+        "searches":  [
+                         "\"Kimberly-Clark\" AI operations",
+                         "\"Kimberly-Clark\" \"Procuree\" results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Kimberly-Clark describes a multilingual generative procurement chatbot.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company release reports operation in 42 countries and 14 languages. Follow-up: Current supplier instructions direct French purchase-order exceptions through Procuree, supporting an actual supplier workflow. This corroborates use but does not quantify accuracy or efficiency.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Deployment breadth is not independent accuracy or productivity validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Procuree\u0027s response quality and time savings have no independent benchmark in the reviewed sources."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Deployment breadth is not independent accuracy or productivity validation.",
+        "exclusion_note":  null,
+        "limitations":  "Procuree\u0027s response quality and time savings have no independent benchmark in the reviewed sources.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Digital hub announcement",
+                            "url":  "https://www.investor.kimberly-clark.com/node/37741/pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Kimberly-Clark digital hub announcement",
+                            "url":  "https://www.investor.kimberly-clark.com/node/37741/pdf",
+                            "source_type":  "company",
+                            "published_on":  "2024-12-26",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Kimberly-Clark supplier purchase orders",
+                            "url":  "https://www.kimberly-clark.com/en/suppliers/purchase-orders",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the Procuree 3.0 announcement.",
+                                         "Opened current supplier purchase-order instructions and searched for external Procuree outcome tests."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Procuree\u0027s response quality and time savings have no independent benchmark in the reviewed sources."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000879101",
+        "company":  "Kimco Realty",
+        "symbols":  [
+                        "KIM"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0000879101",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Document review and property chatbot",
+        "searches":  [
+                         "\"Kimco\" \"AI\" \"operations\"",
+                         "\"Kimco\" AI chatbot document review accuracy",
+                         "site.kimcorealty.com \"AI\" \"Teichman\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Kimco executives report AI-assisted merger document review and property-data querying.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Trade-association reporting attributes a three-week saving on a large document set to executives. Follow-up: The previously partial ICSC article is readable and attributes the merger estimate to the CEO via CoStar. Company remarks separately describe targeted deployment and tenant-prospecting pilots.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A reported time saving lacks a reviewed counterfactual or accuracy check.",
+                           "confidence":  "limited",
+                           "limitations":  "Three-week saving lacks a matched manual baseline and error review. The opened company transcript corroborates targeted AI use, not the specific merger saving."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A reported time saving lacks a reviewed counterfactual or accuracy check.",
+        "exclusion_note":  null,
+        "limitations":  "Three-week saving lacks a matched manual baseline and error review. The opened company transcript corroborates targeted AI use, not the specific merger saving.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Retail landlord AI reporting",
+                            "url":  "https://www.icsc.com/news-and-views/icsc-exchange/where-ai-is-proving-its-value-for-retail-landlords",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Kimco Q2 2025 transcript",
+                            "url":  "https://d1io3yog0oux5.cloudfront.net/_3dd725d9938c968d2bdaa08f4232d6f1/kimcorealty/db/938/9464/webcast_transcript/CORRECTED-TRANSCRIPT_-Kimco-Realty-Corp-KIM-US-Q2-2025-Earnings-Call-31-July-2025-8_30-AM-ET.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-07-31",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "ICSC landlord AI article",
+                            "url":  "https://www.icsc.com/news-and-views/icsc-exchange/where-ai-is-proving-its-value-for-retail-landlords",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Management account relayed by industry publication; source body was only partially accessible.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the ICSC article body and opened company-hosted Q2 2025 remarks.",
+                                         "Searched for external document-review validation; results primarily relay management estimates."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Three-week saving lacks a matched manual baseline and error review.",
+                                                      "The opened company transcript corroborates targeted AI use, not the specific merger saving."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001506307",
+        "company":  "Kinder Morgan",
+        "symbols":  [
+                        "KMI"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0001506307",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "June 2025 GROW group AI transportation-model evaluation",
+        "searches":  [
+                         "site.kindermorgan.com artificial intelligence",
+                         "\"Kinder Morgan\" AI independent evaluation",
+                         "\"Kinder Morgan\" AI transportation GROW results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Kinder Morgan says its GROW group is evaluating AI tools to model product transportation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The one-page company case study presents evaluation activity alongside other emissions projects, not deployed AI performance or achieved AI savings. Independent searches did not locate a matched test or correction. Follow-up: Later company disclosures describe testing a Flyscan unit in 2025, showing a specific trial beyond the original evaluation statement but not completing the transportation-model evidence gap.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No completed transportation-model evaluation or savings estimate found. Flyscan testing cannot substantiate transport-optimization outcomes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "No completed transportation-model evaluation or savings estimate found. Flyscan testing cannot substantiate transport-optimization outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Kinder Morgan GROW group case study",
+                            "url":  "https://www2.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2025-GROW-Group-Case-Study_FINAL.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-06",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "GROW case study",
+                            "url":  "https://www2.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2025-GROW-Group-Case-Study_FINAL.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-06",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Kinder Morgan 2025 sustainability disclosure mirror",
+                            "url":  "https://financialfilings.com/filings/kinder-morgan-inc/environmental-social-information/2026/74206493/",
+                            "source_type":  "company",
+                            "published_on":  "2026",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Evaluation intent is not evidence of operational deployment, and general pipeline incidents are unrelated to this claim.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened GROW\u0027s one-page case study and checked later company sustainability disclosures.",
+                                         "Searched for transportation-model outcomes; later Flyscan testing concerns a different application."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No completed transportation-model evaluation or savings estimate found.",
+                                                      "Flyscan testing cannot substantiate transport-optimization outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001404912",
+        "company":  "KKR \u0026 Co.",
+        "symbols":  [
+                        "KKR"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "KKR KARA and ChatGPT Enterprise internal use.",
+        "searches":  [
+                         "site.kkr.com 2026 AI internal operations",
+                         "KKR KARA AI evaluation limitations productivity",
+                         "site.kkr.com KARA AI accuracy human review",
+                         "\"KKR\" KARA AI independent productivity results",
+                         "site.kkr.com \"KARA\" \"AI\"",
+                         "\"KKR\" \"KARA\" -site:keywordsstudios.com -site:linkedin.com -site:kkr.com"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "KKR says it deployed ChatGPT Enterprise and added features to KARA, its proprietary platform built on leading external language models.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The shareholder letter explicitly discloses underlying LLM dependence and frames better investment, distribution and operations support as a goal. No independent KARA evaluation was found in the targeted search. Follow-up: KKR describes cross-functional approval of AI use cases and a responsible-AI policy. These governance assertions add context without proving KARA performance or investment alpha.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company deployment and provenance disclosure",
+                           "conditional":  false,
+                           "reasoning":  "Calling the platform proprietary does not conceal third-party models in this source, but adoption and feature launches do not establish research quality or investment alpha.",
+                           "confidence":  "limited",
+                           "limitations":  "KARA investment-quality, productivity and control-effectiveness outcomes remain unverified. External verification in the sustainability document covers emissions, not AI."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "exclusion_note":  null,
+        "limitations":  "KARA investment-quality, productivity and control-effectiveness outcomes remain unverified. External verification in the sustainability document covers emissions, not AI.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "KKR 2025 shareholder letter",
+                            "url":  "https://ir.kkr.com/media/document/642a4d7e-5983-4afa-a1a5-3e0c3b301501/assets/KKR_2025_Letter_to_Shareholders.pdf?disposition=inline",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "KKR 2025 corporate sustainability disclosures",
+                            "url":  "https://financialfilings.com/filings/kkr-co-inc/environmental-social-information/2026/74185280/",
+                            "source_type":  "company",
+                            "published_on":  "2026",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No internal performance data or portfolio-company audits. Investment in AI businesses is not itself proof that KKR\u0027s own tools outperform.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "The shareholder-letter PDF exceeded browser retrieval limits; checked a readable company sustainability disclosure mirror.",
+                                         "Read the responsible-AI policy summary and searched for KARA performance evaluations."
+                                     ],
+                          "remaining_questions":  [
+                                                      "KARA investment-quality, productivity and control-effectiveness outcomes remain unverified.",
+                                                      "External verification in the sustainability document covers emissions, not AI."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000319201",
+        "company":  "KLA Corporation",
+        "symbols":  [
+                        "KLAC"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "DefectWise inspection claims",
+        "searches":  [
+                         "KLA Corporation AI inspection AI artificial intelligence",
+                         "\"KLA Corporation\" AI inspection AI limitations review failure",
+                         "site.kla.com \"AI\" \"defect\" \"Kronos\"",
+                         "\"KLA\" \"DefectWise\" accuracy evaluation",
+                         "\"KLA\" \"DefectWise\" \"SPIE\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "KLA says DefectWise integrates AI to improve defect sensitivity, throughput and classification accuracy.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The packaging-equipment release identifies the Kronos system and related inspection architecture but does not independently quantify the AI-specific improvement. Follow-up: The release specifies Kronos 1190 and ICOS systems, while its forward-looking section expressly qualifies expected performance and economic effects. No new measured contradiction was established.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Concrete equipment integration establishes relevance, while comparative accuracy gains remain unverified in this review.",
+                           "confidence":  "limited",
+                           "limitations":  "No matched-wafer dataset comparing defect sensitivity and false alarms was obtained. Integration claims cannot establish AI-specific gains across all wafer types."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Evidence insufficient to score this claim.",
+        "exclusion_note":  null,
+        "limitations":  "No matched-wafer dataset comparing defect sensitivity and false alarms was obtained. Integration claims cannot establish AI-specific gains across all wafer types.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "KLA packaging systems and DefectWise",
+                            "url":  "https://ir.kla.com/news-events/press-releases/detail/9/kla-announces-enhanced-portfolio-of-systems-for-advanced",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "KLA advanced-packaging systems release",
+                            "url":  "https://ir.kla.com/news-events/press-releases/detail/9/kla-announces-enhanced-portfolio-of-systems-for-advanced",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No matched-wafer defect benchmark; 2026 annual-report AI risk factors are not evidence of washing.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read KLA\u0027s advanced-packaging release and its expected-performance qualifications.",
+                                         "Searched for independent DefectWise benchmarks; additional fact-sheet text was not readable on opening."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No matched-wafer dataset comparing defect sensitivity and false alarms was obtained.",
+                                                      "Integration claims cannot establish AI-specific gains across all wafer types."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001637459",
+        "company":  "Kraft Heinz",
+        "symbols":  [
+                        "KHC"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0001637459",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "TasteMaker marketing AI",
+        "searches":  [
+                         "\"Kraft Heinz\" AI operations",
+                         "\"Kraft Heinz\" \"TasteMaker\" results evaluation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Kraft Heinz and Google claim faster product/content development.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Google case study describes internal data-grounded generation and large time savings. Follow-up: The implementation partner confirms Gemini/Imagen/Veo-backed content generation with human refinement. Google\u0027s eight-hour figure concerns initial concept production; these partner accounts do not establish a universal end-to-end product-development time.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Vendor-reported hours saved lack a reviewed measurement protocol.",
+                           "confidence":  "limited",
+                           "limitations":  "Eight-weeks-to-eight-hours scope and sampling are not independently validated. Human review and refinement remain part of the workflow; creative production is not completed product development."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Vendor-reported hours saved lack a reviewed measurement protocol.",
+        "exclusion_note":  null,
+        "limitations":  "Eight-weeks-to-eight-hours scope and sampling are not independently validated. Human review and refinement remain part of the workflow; creative production is not completed product development.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Google customer case study",
+                            "url":  "https://cloud.google.com/customers/kraftheinz",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Google Cloud Kraft Heinz case study",
+                            "url":  "https://cloud.google.com/customers/kraftheinz",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Apply Digital TasteMaker workflow",
+                            "url":  "https://www.applydigital.com/work/kraft-heinz-tastemaker/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Google Cloud\u0027s case study and implementation partner Apply Digital\u0027s detailed workflow.",
+                                         "Searched for external TasteMaker evaluations; award recognition did not provide performance testing."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Eight-weeks-to-eight-hours scope and sampling are not independently validated.",
+                                                      "Human review and refinement remain part of the workflow; creative production is not completed product development."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000056873",
+        "company":  "Kroger",
+        "symbols":  [
+                        "KR"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000056873",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Google Cloud commerce AI",
+        "searches":  [
+                         "\"Kroger\" \"AI\" customer strategy site:ir.kroger.com",
+                         "\"Kroger\" \"Google Cloud\" \"2026\" AI results evaluation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Kroger describes generative/agentic personalization and a digital concierge.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2026 joint announcement identifies the platform and roadmap. Follow-up: The announcement says Kroger will use Gemini Enterprise and Agent Studio; meal/cart assistance is described as an intended integrated experience. It supplies no completed task-success benchmark.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "No independent review establishes promised customer or financial improvements.",
+                           "confidence":  "limited",
+                           "limitations":  "Current rollout coverage, task-completion accuracy and customer benefit remain unverified."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No independent review establishes promised customer or financial improvements.",
+        "exclusion_note":  null,
+        "limitations":  "Current rollout coverage, task-completion accuracy and customer benefit remain unverified.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Commerce AI announcement",
+                            "url":  "https://ir.kroger.com/news/news-details/2026/Kroger-Scales-Generative-AI-Strategy-with-Google-Cloud-to-Drive-Digital-Growth-and-Personalization/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Kroger generative AI strategy",
+                            "url":  "https://ir.kroger.com/news/news-details/2026/Kroger-Scales-Generative-AI-Strategy-with-Google-Cloud-to-Drive-Digital-Growth-and-Personalization/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-01-11",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened Kroger\u0027s January 2026 announcement and checked its deployment wording.",
+                                         "Searched for independent concierge results; reviewed results did not establish controlled customer-outcome metrics."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Current rollout coverage, task-completion accuracy and customer benefit remain unverified."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000202058",
+        "company":  "L3Harris",
+        "symbols":  [
+                        "LHX"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000202058",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Palantir/L3Harris production and troubleshooting workflows",
+        "searches":  [
+                         "site.l3harris.com AI 2026",
+                         "\"L3Harris\" AI independent evaluation",
+                         "site.l3harris.com \"Palantir\" \"2025\"",
+                         "\"L3Harris\" \"Palantir\" production AI results validation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "L3Harris and Palantir say AI processes shipping documents and recommends troubleshooting steps from historical production knowledge.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The joint account names data flows and technician assistance, giving a concrete implementation description. Searches found company-derived production-gain reporting, but no independently measured troubleshooting-time or document-accuracy comparison. Follow-up: The joint account specifies shipping-document processing and historical-knowledge support. It does not eliminate technician involvement or provide an independent comparative test.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No controlled troubleshooting accuracy or production-time study was obtained. Supplier scale statements do not independently measure AI\u0027s causal operational benefit."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "No controlled troubleshooting accuracy or production-time study was obtained. Supplier scale statements do not independently measure AI\u0027s causal operational benefit.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Palantir and L3Harris joint production account",
+                            "url":  "https://blog.palantir.com/palantir-and-l3harris-b79b3e95dce7",
+                            "source_type":  "partner",
+                            "published_on":  "2025-12-16",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Palantir and L3Harris workflow account",
+                            "url":  "https://blog.palantir.com/palantir-and-l3harris-b79b3e95dce7",
+                            "source_type":  "partner",
+                            "published_on":  "2025-12-16",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Supplier/customer joint testimony is not independent validation of gains. Human technicians are part of the disclosed workflow.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened Palantir\u0027s joint workflow description.",
+                                         "Searched for independent production/troubleshooting evaluation; newer supplier announcements also rely on customer testimony."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No controlled troubleshooting accuracy or production-time study was obtained.",
+                                                      "Supplier scale statements do not independently measure AI\u0027s causal operational benefit."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000920148",
+        "company":  "Labcorp",
+        "symbols":  [
+                        "LH"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 Optum.ai laboratory operations collaboration and digital-pathology plans.",
+        "searches":  [
+                         "site.labcorp.com 2026 artificial intelligence",
+                         "Labcorp AI pathology independent validation limitations",
+                         "\"Labcorp\" \"Optum.ai\" validation patient laboratory"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Labcorp says its Optum.ai collaboration will simplify laboratory operations and improve patient/provider experience.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement is prospective. Its separate pathology interview describes expanding digital capabilities and a future AI role; neither reports a controlled improvement from the Optum collaboration. Follow-up: The full release identifies three initial areas: communication, authorization support and laboratory workflow automation. It frames benefits prospectively and identifies governance commitments without providing outcome data.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company collaboration and expansion plans",
+                           "conditional":  false,
+                           "reasoning":  "Digital image management is not automatically AI, and promised operational improvements lack matched outcome evidence in this review.",
+                           "confidence":  "limited",
+                           "limitations":  "No independent patient-outcome, turnaround-time or authorization-error evaluation located. Prior electronic exchange work predates and does not validate the new AI collaboration."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "exclusion_note":  null,
+        "limitations":  "No independent patient-outcome, turnaround-time or authorization-error evaluation located. Prior electronic exchange work predates and does not validate the new AI collaboration.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Labcorp Optum.ai collaboration",
+                            "url":  "https://www.labcorp.com/education-events/articles/optumai-and-labcorp-announce-strategic-collaboration-advance-laboratory-operations-and-patient",
+                            "source_type":  "company",
+                            "published_on":  "2026-04-23",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Labcorp digital pathology expansion",
+                            "url":  "https://www.labcorp.com/education-events/articles/labcorp-planning-expand-its-digital-pathology-capabilities-across-its-network",
+                            "source_type":  "company",
+                            "published_on":  "2026-09-29",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Labcorp collaboration announcement",
+                            "url":  "https://www.labcorp.com/education-events/articles/optumai-and-labcorp-announce-strategic-collaboration-advance-laboratory-operations-and-patient",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Optum full collaboration release",
+                            "url":  "https://www.optum.com/en/newsroom/health-tech/optumai-labcorp-advance-laboratory-operations-patient-experience.html",
+                            "source_type":  "partner",
+                            "published_on":  "2026",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No extrapolation from general pathology-AI studies to Labcorp\u0027s deployed tools. No independent trial of this collaboration located.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened both Labcorp\u0027s account and Optum\u0027s full collaboration release.",
+                                         "Searched for patient and laboratory validation tied to this collaboration rather than general pathology studies."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No independent patient-outcome, turnaround-time or authorization-error evaluation located.",
+                                                      "Prior electronic exchange work predates and does not validate the new AI collaboration."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000707549",
+        "company":  "Lam Research",
+        "symbols":  [
+                        "LRCX"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Semiverse virtual semiconductor development",
+        "searches":  [
+                         "Lam Research AI Semiverse AI artificial intelligence",
+                         "\"Lam Research\" AI Semiverse AI limitations review failure",
+                         "site.lamresearch.com \"Semiverse\" \"50%\"",
+                         "\"Lam Research\" \"Semiverse\" validation results independent",
+                         "\"Lam Research\" \"Semiverse\" validation simulation study"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Lam says simulation, virtual technologies and AI can reduce physical development burdens.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its sustainability page describes exploration and use of virtual tools; the annual report distinguishes current AI use from areas it is seeking to adopt. Follow-up: The technical example uses a 2,000-run Monte Carlo simulation and tests a derived tolerance in another simulation. It demonstrates modeling methodology, not a physical-fab outcome trial.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A broad development-efficiency proposition lacks a verified AI-attributable outcome in reviewed evidence.",
+                           "confidence":  "limited",
+                           "limitations":  "Simulated yield and modeled tolerances have not been independently matched to production outcomes in this review. AI-specific energy/material savings remain unquantified."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Evidence insufficient to score this claim.",
+        "exclusion_note":  null,
+        "limitations":  "Simulated yield and modeled tolerances have not been independently matched to production outcomes in this review. AI-specific energy/material savings remain unquantified.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lam sustainable product innovation",
+                            "url":  "https://www.lamresearch.com/company/environmental-social-and-governance/sustainable-product-innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Lam sustainable product innovation",
+                            "url":  "https://www.lamresearch.com/company/environmental-social-and-governance/sustainable-product-innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Lam within-wafer virtual fabrication example",
+                            "url":  "https://newsroom.lamresearch.com/understanding-within-wafer-variations-a-virtual-fabrication-approach",
+                            "source_type":  "company",
+                            "published_on":  "2026",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No inference that simulation is fake AI; measured savings and causal attribution remain unknown.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the sustainability claim and a specific within-wafer virtual-fabrication study.",
+                                         "Searched for external validation; university training use does not measure environmental savings."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Simulated yield and modeled tolerances have not been independently matched to production outcomes in this review.",
+                                                      "AI-specific energy/material savings remain unquantified."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001336920",
+        "company":  "Leidos",
+        "symbols":  [
+                        "LDOS"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001336920",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Parcata autonomous vulnerability operations and internal pilot",
+        "searches":  [
+                         "site.leidos.com AI 2026",
+                         "\"Leidos\" AI independent evaluation",
+                         "\"Leidos\" \"Parcata\" evaluation",
+                         "\"Leidos\" \"Parcata\" evaluation vulnerabilities false positives"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Leidos describes Parcata as discovering, validating and helping remediate software vulnerabilities while teams retain control, with results labeled an internal pilot.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The product page identifies a model-swappable harness and Kudu\u0027s DARPA evaluation-framework experience. That prior evaluator role does not mean DARPA independently certified Parcata\u0027s current performance; trade coverage concerns pre-commercial internal use. Follow-up: The FAQ explicitly retains human oversight for critical decisions and frames the platform as augmentation. Its DARPA statement concerns the team\u0027s evaluation-framework work, not a product certification.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No external representative Parcata benchmark or patch-regression data obtained. DARPA evaluator credentials do not certify the commercial platform."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "No external representative Parcata benchmark or patch-regression data obtained. DARPA evaluator credentials do not certify the commercial platform.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Leidos Parcata product and pilot",
+                            "url":  "https://www.leidos.com/markets/intelligence/parcata",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Washington Technology Kudu and Parcata report",
+                            "url":  "https://www.washingtontechnology.com/companies/2026/11/kudu-has-given-leidos-cyber-boost-and-ai-surprise/417205/?oref=wt-category-lander-top-story",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Leidos Parcata product FAQ",
+                            "url":  "https://www.leidos.com/markets/intelligence/parcata",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Internal benchmark and team credentials do not establish independent security assurance or universal autonomous patching.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Parcata\u0027s current FAQ and internal-pilot framing.",
+                                         "Searched for independent false-positive and patch-quality evaluations."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No external representative Parcata benchmark or patch-regression data obtained.",
+                                                      "DARPA evaluator credentials do not certify the commercial platform."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000920760",
+        "company":  "Lennar",
+        "symbols":  [
+                        "LEN"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI-assisted customer engagement",
+        "searches":  [
+                         "Lennar AI AI artificial intelligence",
+                         "\"Lennar\" AI AI limitations review failure",
+                         "\"Lennar\" \"AI\" \"pricing\"",
+                         "\"Lennar\" \"AI\" customer engagement results 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Lennar reports 7% improvement in engagement quality scores alongside coaching and AI-assisted analysis.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its Q1 2026 earnings call also describes faster responses and digital agents; multiple process changes are involved and no experimental AI-only comparison is provided. Follow-up: The transcript attributes quality improvement jointly to coaching and AI-assisted analysis. Salesforce describes deployed LISA SMS/web-chat tour booking, corroborating workflow but not the quality-score methodology.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Company-reported composite improvements cannot establish AI\u0027s independent causal contribution.",
+                           "confidence":  "limited",
+                           "limitations":  "Definition and audit of the reported 7% quality-score improvement remain unavailable. Coaching, targeting and AI contributions are not separately measured."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Evidence insufficient to score this claim.",
+        "exclusion_note":  null,
+        "limitations":  "Definition and audit of the reported 7% quality-score improvement remain unavailable. Coaching, targeting and AI contributions are not separately measured.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lennar Q1 2026 earnings call",
+                            "url":  "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/q1-2026-len-earnings-call-transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Lennar Q1 2026 transcript",
+                            "url":  "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/q1-2026-len-earnings-call-transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2026-03-13",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Salesforce Lennar customer story",
+                            "url":  "https://www.salesforce.com/customer-stories/lennar/?bc=OTH",
+                            "source_type":  "partner",
+                            "published_on":  "2025-11-25",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No audit of quality-score definition or comparison period; do not treat AI as sole cause.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the earnings transcript\u0027s engagement-quality paragraph.",
+                                         "Opened Salesforce\u0027s LISA customer story and searched for independent customer-outcome evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Definition and audit of the reported 7% quality-score improvement remain unavailable.",
+                                                      "Coaching, targeting and AI contributions are not separately measured."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001069202",
+        "company":  "Lennox International",
+        "symbols":  [
+                        "LII"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001069202",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Lennox technician and homeowner support agents announced September 2025.",
+        "searches":  [
+                         "site.lennox.com artificial intelligence",
+                         "\"Lennox\" AI independent evaluation",
+                         "\"Lennox\" \"Technical Support\" AI accuracy evaluation",
+                         "\"Lennox\" \"AI\" \"accuracy\" technician review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Lennox says its support agents provide equipment guidance and save technicians time; its release reports 96% positive session feedback.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Beta terms warn that plausible outputs can be materially inaccurate. Session feedback is not an accuracy benchmark or measured time saving. Follow-up: The release\u0027s 96% figure is positive feedback among sessions, not a tested accuracy rate. The agreement explicitly warns of plausible but materially inaccurate outputs and assigns decision responsibility to users.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No controlled troubleshooting-accuracy or net repair-time comparison located. Positive session feedback is not correctness; terms do not quantify error frequency."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "No controlled troubleshooting-accuracy or net repair-time comparison located. Positive session feedback is not correctness; terms do not quantify error frequency.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lennox invests in AI agents",
+                            "url":  "https://lennox.gcs-web.com/node/29546",
+                            "source_type":  "company",
+                            "published_on":  "2025-09-10",
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AI chatbot beta terms",
+                            "url":  "https://www.lennox.com/dA/125246ec54/fileAsset/AIBetaChatbotTerms.pdf?language_id=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Lennox support-agent launch",
+                            "url":  "https://lennox.gcs-web.com/node/29546",
+                            "source_type":  "company",
+                            "published_on":  "2025-09-10",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Lennox AI participation terms",
+                            "url":  "https://www.lennox.com/dA/125246ec54/fileAsset/AIBetaChatbotTerms.pdf?language_id=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No independent task-level accuracy or controlled time-saving evaluation located. Risk disclosures do not establish that the advertised workflow fails.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the support-agent release and beta participation agreement.",
+                                         "Searched technician accuracy reporting; available trade coverage restates launch claims rather than conducting a task benchmark."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No controlled troubleshooting-accuracy or net repair-time comparison located.",
+                                                      "Positive session feedback is not correctness; terms do not quantify error frequency."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000059478",
+        "company":  "Lilly (Eli)",
+        "symbols":  [
+                        "LLY"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "LillyPod AI supercomputer and drug-discovery acceleration.",
+        "searches":  [
+                         "site.lilly.com 2026 NVIDIA AI supercomputer",
+                         "Lilly AI drug discovery validation limitations NVIDIA 2026",
+                         "\"Lilly\" \"AI supercomputer\" \"benchmark\" NVIDIA",
+                         "site.nvidianews.nvidia.com Lilly \"1016\" supercomputer",
+                         "site.lilly.com \"LillyPod\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Lilly announced an AI supercomputer to accelerate molecular research and related pharmaceutical workflows.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "NVIDIA\u0027s February 2026 account says LillyPod is live, updating the earlier construction plan. Computational hypothesis screening does not establish clinical success; Lilly\u0027s AI policy acknowledges validation and monitoring needs. Follow-up: NVIDIA reports LillyPod operational in February 2026 and distinguishes computational molecule screening from wet-lab testing. R\u0026D World noted no disclosed Linpack results at announcement; that dated observation is not proof none exist today.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Partner-confirmed computing deployment; therapeutic benefit unproven",
+                           "conditional":  false,
+                           "reasoning":  "Hardware deployment supports real AI investment, but cannot by itself substantiate faster approved medicines or better patient outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "No independently comparable system benchmark established the hardware superlative. Drug-discovery acceleration and clinical benefit remain separate unverified outcomes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "exclusion_note":  null,
+        "limitations":  "No independently comparable system benchmark established the hardware superlative. Drug-discovery acceleration and clinical benefit remain separate unverified outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lilly supercomputer announcement",
+                            "url":  "https://investor.lilly.com/news-releases/news-release-details/lilly-partners-nvidia-build-industrys-most-powerful-ai",
+                            "source_type":  "company",
+                            "published_on":  "2025-10-28",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Lilly AI factory live",
+                            "url":  "https://blogs.nvidia.com/blog/lilly-ai-factory-live/",
+                            "source_type":  "partner",
+                            "published_on":  "2026-02-26",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Lilly AI policy",
+                            "url":  "https://assets.ctfassets.net/srys4ukjcerm/75Oml4SBwhtmzXxW7irpEG/6ffa56123ada723a6004c61c730cf2dd/Lilly_AI_Policy_and_Implications_for_Digital_Health_and_Drug_Development.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "NVIDIA LillyPod operational launch",
+                            "url":  "https://blogs.nvidia.com/blog/lilly-ai-factory-live/",
+                            "source_type":  "partner",
+                            "published_on":  "2026-02-26",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "R\u0026D World Lilly supercomputer reporting",
+                            "url":  "https://www.rdworldonline.com/lilly-says-its-building-pharmas-most-powerful-ai-supercomputer-with-nvidia/",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-10-28",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "The hardware superlative was not independently benchmarked. Wet-lab and clinical validation remain separate from simulated molecular screening.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "The original Lilly release returned 403; opened NVIDIA\u0027s February 2026 operational-launch account.",
+                                         "Opened R\u0026D World reporting on benchmark limitations and distinguished simulation from physical testing."
+                                     ],
+                          "remaining_questions":  [
+                                                      "No independently comparable system benchmark established the hardware superlative.",
+                                                      "Drug-discovery acceleration and clinical benefit remain separate unverified outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001707925",
+        "company":  "Linde plc",
+        "symbols":  [
+                        "LIN"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0001707925",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Linde industrial-gas plant optimization; separate from Linde Material Handling.",
+        "searches":  [
+                         "site.linde.com artificial intelligence",
+                         "\"Linde\" AI independent evaluation",
+                         "\"Linde\" \"PowerOptimizer\" official",
+                         "\"Linde\" \"appliedAI\"",
+                         "\"Linde\" \"PowerOptimizer\" results independent savings"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Linde describes PowerOptimizer adjusting production to electricity prices within plant constraints; it reports savings and rollout after a German pilot.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Partner appliedAI documents a reinforcement-learning AIPlantControl prototype at an actual production plant. This supports related AI development, but does not independently validate PowerOptimizer savings. Follow-up: Linde describes hourly planning under weekly production constraints and bulk-storage requirements. That supplies operational boundaries but no independently auditable savings calculation.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Power-cost savings by plant and counterfactual operating schedule remain unpublished in the reviewed evidence. AIPlantControl results cannot be substituted for PowerOptimizer outcomes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "Power-cost savings by plant and counterfactual operating schedule remain unpublished in the reviewed evidence. AIPlantControl results cannot be substituted for PowerOptimizer outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Linde energy management with AI",
+                            "url":  "https://www.linde-gas.com/whats-happening/how-linde-is-transforming-energy-management-with-ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Linde AI plant control",
+                            "url":  "https://www.appliedai.de/en/success-stories/linde-ai-based-plant-control/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Linde PowerOptimizer operating constraints",
+                            "url":  "https://www.linde-gas.com/whats-happening/how-linde-is-transforming-energy-management-with-ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Different systems and development stages. PowerOptimizer flexibility requires storage; pipeline-fed plants may not qualify. Partner testimony is not an independent comparative evaluation.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the PowerOptimizer explanation including named pilot and rollout countries.",
+                                         "Searched for independent savings data; surfaced company-attributed operational descriptions, not matched economic tests."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Power-cost savings by plant and counterfactual operating schedule remain unpublished in the reviewed evidence.",
+                                                      "AIPlantControl results cannot be substituted for PowerOptimizer outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001335258",
+        "company":  "Live Nation Entertainment",
+        "symbols":  [
+                        "LYV"
+                    ],
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Ticketmaster AI transformation plans",
+        "searches":  [
+                         "Live Nation Entertainment AI AI artificial intelligence",
+                         "\"Live Nation Entertainment\" AI AI limitations review failure",
+                         "\"Live Nation\" \"Ragie\" AI results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Live Nation describes new leadership and Ragie.ai expertise intended to develop agentic ticketing tools and AI-first operations.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The October 2026 announcement specifies investments and prospective development, not measured fan-experience or bot-defense outcomes. Follow-up: Trade reporting corroborates that Ragie joined Ticketmaster and identifies retrieval infrastructure expertise. Live Nation\u0027s release frames new agentic tools as development work rather than demonstrated results.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "An organizational roadmap does not establish realized autonomous functionality or better ticketing results.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployed agent functionality, completion rates and fan/client outcomes remain unverified. Recruiting and acquisition evidence does not establish that future ticketing tools are completed."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Evidence insufficient to score this claim.",
+        "exclusion_note":  null,
+        "limitations":  "Deployed agent functionality, completion rates and fan/client outcomes remain unverified. Recruiting and acquisition evidence does not establish that future ticketing tools are completed.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Investing in the Teams and Technology Behind Global Ticketing",
+                            "url":  "https://news.livenationentertainment.com/news/investing-in-the-teams-and-technology-behind-global-ticketing",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Live Nation ticketing technology announcement",
+                            "url":  "https://news.livenationentertainment.com/news/investing-in-the-teams-and-technology-behind-global-ticketing",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-19",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Music Business Worldwide Ticketmaster appointments",
+                            "url":  "https://www.musicbusinessworldwide.com/jim-freeman-ex-amazon-prime-video-vp-joins-ticketmaster-as-cto-to-lead-ai-first-push/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-10-19",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Ticket-pricing and antitrust disputes are not themselves evidence of false AI claims.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Live Nation\u0027s staffing and AI-development announcement.",
+                                         "Opened Music Business Worldwide reporting checking the Ragie team\u0027s prior joining announcement."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Deployed agent functionality, completion rates and fan/client outcomes remain unverified.",
+                                                      "Recruiting and acquisition evidence does not establish that future ticketing tools are completed."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000936468",
+        "company":  "Lockheed Martin",
+        "symbols":  [
+                        "LMT"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000936468",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "August 2026 X-62 live-sensor autonomous intercept demonstration.",
+        "searches":  [
+                         "site.lockheedmartin.com AI 2026",
+                         "\"Lockheed Martin\" AI independent evaluation",
+                         "site.af.mil \"2026\" \"27\" \"intercepts\" X-62",
+                         "\"Lockheed\" \"2026\" \"intercept\" AI evaluation safety",
+                         "site.af.mil \"X-62\" \"HAVE HEAT\"",
+                         "\"X-62 VISTA sets precedents\" \"af.mil\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Lockheed reports 27 AI-controlled intercepts across eight X-62 test flights, using a Legion Pod to track a live T-38, and describes potential survivability benefits.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Air \u0026 Space Forces reports the Air Force acknowledged the live-target test campaign. Public accounts describe a demonstration rather than operational combat effectiveness or quantified survivability. Follow-up: The company source confirms its bounded 27-intercept/eight-flight claim. A separate government account was located, but retrieval failure leaves the prior performance uncertainty unresolved.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Independent mission-effectiveness and unrestricted-combat reliability data remain unavailable. The Air Force report needs successful retrieval for a detailed protocol comparison."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "exclusion_note":  null,
+        "limitations":  "Independent mission-effectiveness and unrestricted-combat reliability data remain unavailable. The Air Force report needs successful retrieval for a detailed protocol comparison.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Skunk Works sensor-powered AI intercept",
+                            "url":  "https://news.lockheedmartin.com/2026-08-04-Skunk-Works-R-Advances-Sensor-Powered-AI-Fighter-Intercept",
+                            "source_type":  "company",
+                            "published_on":  "2026-08-04",
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AI-driven X-62 intercepts crewed jets",
+                            "url":  "https://www.airandspaceforces.com/ai-driven-x-62-intercepts-crewed-jets-in-test/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-08-04",
+                            "accessed_on":  "2026-11-24"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Lockheed live-sensor intercept demonstration",
+                            "url":  "https://news.lockheedmartin.com/2026-08-04-Skunk-Works-R-Advances-Sensor-Powered-AI-Fighter-Intercept",
+                            "source_type":  "company",
+                            "published_on":  "2026-08-04",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Air Force X-62 upgrade account",
+                            "url":  "https://www.edwards.af.mil/News/AFMC-News/Article/4565350/x-62-vista-sets-precedents-with-mission-systems-upgrades-aligns-human-researche/",
+                            "source_type":  "regulator",
+                            "published_on":  "2026-08-04",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search result located; opening failed. Not relied on as fully reviewed evidence."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No independent quantitative mission-effectiveness comparison reviewed. Test success does not establish reliability in unrestricted combat; no documented claim-output mismatch found.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened Lockheed\u0027s exact intercept-test claim.",
+                                         "Located an Air Force test-program account through search, but opening failed; did not treat its search excerpt as a fully reviewed benchmark."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Independent mission-effectiveness and unrestricted-combat reliability data remain unavailable.",
+                                                      "The Air Force report needs successful retrieval for a detailed protocol comparison."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    }
+]

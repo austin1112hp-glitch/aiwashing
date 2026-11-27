@@ -1,0 +1,50 @@
+$ErrorActionPreference='Stop'
+$root=Split-Path -Parent $PSScriptRoot
+$utf8=New-Object Text.UTF8Encoding($false)
+$datasetPath=Join-Path $root 'aiwashing-cases.json'
+$htmlPath=Join-Path $root 'aiwashingcases.html'
+$dataset=Get-Content -Raw -Encoding UTF8 $datasetPath|ConvertFrom-Json
+$training=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'historical-case-training.json')|ConvertFrom-Json
+$notes=@{}
+foreach($n in $training.cases){
+ if($notes.ContainsKey($n.id)){throw "Duplicate training record $($n.id)"}
+ if(!$n.analysis -or $n.records_to_check.Count -lt 3 -or !$n.review_exercise -or !$n.teaching_point){throw "Incomplete training record $($n.id)"}
+ $notes[$n.id]=$n
+}
+if($dataset.cases.Count -ne 100 -or $notes.Count -ne 100){throw 'Expected exactly 100 cases and training records'}
+function Encode([string]$s){[System.Net.WebUtility]::HtmlEncode($s)}
+$html=Get-Content -Raw -Encoding UTF8 $htmlPath
+$html=[regex]::Replace($html,'(?s)<!-- training-start:AW\d{3} -->.*?<!-- training-end:AW\d{3} -->','')
+foreach($c in $dataset.cases){
+ if(!$notes.ContainsKey($c.id)){throw "Missing training material $($c.id)"}
+ $n=$notes[$c.id]
+ $detail=[ordered]@{expanded_on=$training.expanded_on;basis=$training.basis;analysis=$n.analysis;records_to_check=$n.records_to_check;review_exercise=$n.review_exercise;teaching_point=$n.teaching_point;source_case_id=$c.id}
+ $c|Add-Member -NotePropertyName training -NotePropertyValue $detail -Force
+ $start=$html.IndexOf('<details class="case-record" id="'+$c.id+'"')
+ if($start -lt 0){throw "HTML case missing $($c.id)"}
+ $next=$html.IndexOf('<details class="case-record"',($start+1))
+ if($next -lt 0){$next=$html.IndexOf('</section></main>',$start)}
+ if($next -lt 0){throw "Case boundary missing $($c.id)"}
+ $block=$html.Substring($start,$next-$start)
+ $end=$block.LastIndexOf('</details>')
+ if($end -lt 0){throw "Case closing element missing $($c.id)"}
+ $items=($n.records_to_check|ForEach-Object {'<li>'+(Encode $_)+'</li>'}) -join ''
+ $addition='<!-- training-start:'+$c.id+' --><div class="training-notes" aria-labelledby="'+$c.id+'-training"><h3 id="'+$c.id+'-training">Case analysis and policy training</h3><p>'+(Encode $n.analysis)+'</p><div class="training-grid"><div><h4>Evidence to examine</h4><p class="sources">Suggested investigative records; not additional evidence obtained for this case.</p><ul>'+$items+'</ul></div><div><h4>Review exercise</h4><p>'+(Encode $n.review_exercise)+'</p><details class="discussion-guide"><summary>Discussion guide</summary><p>'+(Encode $n.teaching_point)+'</p></details></div></div><p class="sources">Editorial expansion: '+$training.expanded_on+'. Based on the cited historical record above; its evidence status, response and limitations still apply.</p></div><!-- training-end:'+$c.id+' -->'
+ $html=$html.Insert($start+$end,$addition)
+}
+$dataset|Add-Member -NotePropertyName training_expanded_on -NotePropertyValue $training.expanded_on -Force
+$dataset|Add-Member -NotePropertyName training_basis -NotePropertyValue $training.basis -Force
+$csvPath=Join-Path $root 'aiwashing-cases.csv'
+$csv=@(Import-Csv -LiteralPath $csvPath -Encoding UTF8)
+if($csv.Count -ne 100){throw 'Expected 100 CSV cases'}
+foreach($r in $csv){
+ if(!$notes.ContainsKey($r.id)){throw "Missing CSV training record $($r.id)"}
+ $n=$notes[$r.id]
+ foreach($key in @('analysis','review_exercise','teaching_point')){$r|Add-Member -NotePropertyName ('training_'+$key) -NotePropertyValue $n.$key -Force}
+ $r|Add-Member -NotePropertyName training_records_to_check -NotePropertyValue ($n.records_to_check -join '; ') -Force
+ $r|Add-Member -NotePropertyName training_expanded_on -NotePropertyValue $training.expanded_on -Force
+}
+[IO.File]::WriteAllText($datasetPath,($dataset|ConvertTo-Json -Depth 20),$utf8)
+[IO.File]::WriteAllText($htmlPath,$html,$utf8)
+[IO.File]::WriteAllText($csvPath,(($csv|ConvertTo-Csv -NoTypeInformation) -join "`r`n"),$utf8)
+Write-Output 'Expanded 100 case-library records, JSON records and CSV rows. Original evidence and chart fields retained.'

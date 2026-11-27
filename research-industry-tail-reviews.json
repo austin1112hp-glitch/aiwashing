@@ -1,0 +1,1635 @@
+[
+    {
+        "id":  "SP0001811074",
+        "company":  "Texas Pacific Land Corporation",
+        "symbols":  [
+                        "TPL"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0001811074",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "December 2025 Bolt investment and 2025 annual filing; planned AI infrastructure.",
+        "searches":  [
+                         "Texas Pacific Land Bolt data centers risks 2026",
+                         "\"Texas Pacific\" \"Bolt\" November 2026 tenant"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "TPL describes a $50 million minority investment to pursue data centers and associated water supply.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Announcement explicitly says anchor customers are being pursued. Annual filing identifies minority-investment control and liquidity risks; neither establishes operating AI capacity. Follow-up: The filing discloses a minority preferred investment, one of seven board seats, no operational control and no obligation for Bolt to build on TPL land. At December 2025, warrant milestones had not commenced.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A disclosed speculative investment is not delivered AI capacity. The investment\u0027s real existence does not validate its projected economic or environmental benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain executed tenant agreements, interconnection milestones and commissioned capacity before treating prospective infrastructure as delivered. December 2025 warrant status is not a November 2026 construction update."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A disclosed speculative investment is not delivered AI capacity. The investment\u0027s real existence does not validate its projected economic or environmental benefits.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain executed tenant agreements, interconnection milestones and commissioned capacity before treating prospective infrastructure as delivered. December 2025 warrant status is not a November 2026 construction update.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Bolt strategic agreement",
+                            "url":  "https://www.texaspacific.com/investors/news-events/press-releases/detail/176/bolt-and-tpl-announce-strategic-agreement-to-pursue-data",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "2025 annual filing",
+                            "url":  "https://www.texaspacific.com/investors/sec-filings/all-sec-filings/content/0001811074-26-000018/tpl-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Bolt investment accounting and commitments",
+                            "url":  "https://www.texaspacific.com/investors/sec-filings/all-sec-filings/xbrl_doc_only/2467",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review; no project delivery, water-impact or financial audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the Bolt investment note for actual control, commitments and milestone dates.",
+                                         "Searched November 2026 tenant/project progress."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain executed tenant agreements, interconnection milestones and commissioned capacity before treating prospective infrastructure as delivered.",
+                                                      "December 2025 warrant status is not a November 2026 construction update."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000217346",
+        "company":  "Textron",
+        "symbols":  [
+                        "TXT"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000217346",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Textron Systems autonomy marketing and demonstration descriptions.",
+        "searches":  [
+                         "Textron TSUNAMI autonomy limitations independent demonstration",
+                         "Textron TSUNAMI autonomous Navy 2026 demonstration results",
+                         "site.navy.mil Textron TSUNAMI FLEX 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Textron markets autonomous maritime vessels and AI-powered electronic-warfare readiness.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its product page describes TSUNAMI demonstrations and A2PATS testing functions, but offers no independently reproducible reliability benchmark. Follow-up: Textron describes integrated command-and-control and a multi-system FLEX demonstration with Navy/SOUTHCOM participants. The account is a company report, not an independent operational acceptance dataset.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Specific systems and a bounded demonstration substantiate activity, but not generalized autonomy or safety performance. No matched false representation was established.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the customer\u0027s evaluation protocol, intervention logs and operational envelope; exercise participation alone cannot verify autonomous reliability."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Specific systems and a bounded demonstration substantiate activity, but not generalized autonomy or safety performance. No matched false representation was established.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the customer\u0027s evaluation protocol, intervention logs and operational envelope; exercise participation alone cannot verify autonomous reliability.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Autonomy at Work",
+                            "url":  "https://www.textronsystems.com/autonomy-work",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Aerosonde and TSUNAMI FLEX demonstration",
+                            "url":  "https://www.textronsystems.com/our-company/news-events/articles/news/aerosonde-uas-and-tsunami-usv-demonstrate-innovative",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Demonstration descriptions are company assertions; operational testing and classified capabilities were not inspected.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reviewed the May 2026 Aerosonde/TSUNAMI exercise report.",
+                                         "Searched Navy corroboration and distinguished a demonstration from representative reliability testing."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the customer\u0027s evaluation protocol, intervention logs and operational envelope; exercise participation alone cannot verify autonomous reliability."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001466258",
+        "company":  "Trane Technologies",
+        "symbols":  [
+                        "TT"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001466258",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "BrainBox AI laboratory and autonomous building-control claims.",
+        "searches":  [
+                         "Trane BrainBox AI energy savings independent study limitations",
+                         "\"Trane\" \"BrainBox\" independent savings study"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Trane describes AI-supported building operation and energy optimization through its BrainBox AI lab.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company material identifies dedicated research and engineering capabilities. This establishes an AI activity, not a verified portfolio-wide energy saving. Follow-up: Focus on Energy describes a field evaluation of BrainBox and Monaire controls designed to test energy-saving claims. Its study page is an independent evaluation plan, not a completed validation of Trane\u0027s portfolio.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Independent evaluation activity strengthens the research path but cannot yet substantiate projected savings. Company case studies and forthcoming results must remain distinct.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain completed weather/occupancy-normalized savings measurements and persistence by building. The June–December 2026 field study describes recruitment and evaluation objectives, not achieved savings."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Independent evaluation activity strengthens the research path but cannot yet substantiate projected savings. Company case studies and forthcoming results must remain distinct.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain completed weather/occupancy-normalized savings measurements and persistence by building. The June–December 2026 field study describes recruitment and evaluation objectives, not achieved savings.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "BrainBox AI lab",
+                            "url":  "https://www.tranetechnologies.com/en/index/innovation/digital-solutions/brainboxai-lab.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Focus on Energy AI-enabled HVAC controls field study",
+                            "url":  "https://focusonenergy.com/about/future-focus/ai-enabled-hvac-controls-field-study",
+                            "source_type":  "research",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Trane 2025 sustainability report",
+                            "url":  "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2025-Sustainability-Report.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Specific customer baselines, savings persistence and deployment coverage need further review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reviewed the sustainability report and searched independent BrainBox savings studies.",
+                                         "Opened Focus on Energy\u0027s 2026 HVAC-control field-study description and checked whether it contained results."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain completed weather/occupancy-normalized savings measurements and persistence by building.",
+                                                      "The June–December 2026 field study describes recruitment and evaluation objectives, not achieved savings."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001389170",
+        "company":  "Targa Resources",
+        "symbols":  [
+                        "TRGP"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0001389170",
+        "reviewed_on":  "2026-11-24",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2025 sustainability report published September 2026; pipeline maintenance pilot.",
+        "searches":  [
+                         "\"Targa\" \"predictive maintenance\" 2026",
+                         "\"Targa Resources\" \"artificial intelligence\"",
+                         "\"Targa\" \"AI-based vibration\" results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Targa describes testing AI-based vibration analysis on some NGL pipeline pumps in 2026.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Report distinguishes the limited pilot from established maintenance programs and says it is testing early deficiency detection. Follow-up: The company report describes a 2026 pilot on part of the NGL pipeline pump system following 2025 planning. It frames continuous AI vibration analysis as a test for earlier deficiency detection.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The limited pilot wording does not represent proven fleet-wide reliability. The follow-up clarifies maturity but leaves efficacy unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Request pilot sensor data, false alarms, detection lead times and actual maintenance outcomes. Identify the provider and pump sample before generalizing to the whole transportation system."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The limited pilot wording does not represent proven fleet-wide reliability. The follow-up clarifies maturity but leaves efficacy unscored.",
+        "exclusion_note":  null,
+        "limitations":  "Request pilot sensor data, false alarms, detection lead times and actual maintenance outcomes. Identify the provider and pump sample before generalizing to the whole transportation system.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 Sustainability Report, mirrored company document",
+                            "url":  "https://financialfilings.com/filings/targa-resources-corp/environmental-social-information/2026/74203902/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-24",
+                          "original_questions":  "No independent pilot evaluation or full operating-system audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the sustainability report\u0027s asset-integrity section.",
+                                         "Checked the pilot\u0027s stated timing, limited pump population and third-party role.",
+                                         "Searched for published vibration-pilot results; no independently verified outcome was established."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request pilot sensor data, false alarms, detection lead times and actual maintenance outcomes.",
+                                                      "Identify the provider and pump sample before generalizing to the whole transportation system."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001260221",
+        "company":  "TransDigm Group",
+        "symbols":  [
+                        "TDG"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001260221",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 annual-report AI references and targeted operational-claim searches.",
+        "searches":  [
+                         "\"TransDigm\" \"artificial intelligence\" operations",
+                         "\"TransDigm\" \"AI\" operations aerospace 2026",
+                         "\"TransDigm\" subsidiary \"artificial intelligence\"",
+                         "site.calspan.com VISTA AI X-62"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The reviewed filing discusses AI adoption as a potential privacy/compliance risk; a specific AI benefit claim was not established.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The located passage concerns risk exposure, not a representation of delivered AI functionality. Follow-up: Calspan identifies its X-62A VISTA testbed work; the Air Force also identifies Calspan support for 2026 test flights. This is concrete subsidiary involvement that the parent risk passage alone did not establish.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "AI relevance is now identified at the subsidiary level. It does not justify exclusion as non-AI, a blanket clean score, or an inference that TransDigm authored the aircraft\u0027s AI.",
+                           "confidence":  "limited",
+                           "limitations":  "Request subsidiary-specific AI representations, contractual responsibilities and customer acceptance results. Operating an AI research testbed does not establish ownership of the AI agent or validate all autonomous flight capabilities."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "AI relevance is now identified at the subsidiary level. It does not justify exclusion as non-AI, a blanket clean score, or an inference that TransDigm authored the aircraft\u0027s AI.",
+        "exclusion_note":  null,
+        "limitations":  "Request subsidiary-specific AI representations, contractual responsibilities and customer acceptance results. Operating an AI research testbed does not establish ownership of the AI agent or validate all autonomous flight capabilities.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 annual report",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Calspan capable airborne testbeds",
+                            "url":  "https://calspan.com/flight-testing/capable-airborne-testbeds",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Air Force VISTA test-flight support photo record",
+                            "url":  "https://www.afmc.af.mil/News/Photos/igphoto/2003975541/",
+                            "source_type":  "government",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned official caption reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Search coverage is insufficient to exclude the company or its many operating units.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Expanded the search from parent risk disclosures to subsidiary Calspan.",
+                                         "Opened Calspan\u0027s airborne-testbed catalogue and located Air Force documentation of its VISTA support."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request subsidiary-specific AI representations, contractual responsibilities and customer acceptance results.",
+                                                      "Operating an AI research testbed does not establish ownership of the AI agent or validate all autonomous flight capabilities."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001067701",
+        "company":  "United Rentals",
+        "symbols":  [
+                        "URI"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001067701",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Equipment Agent marketing, innovation page and website AI terms.",
+        "searches":  [
+                         "\"United Rentals\" \"artificial intelligence\"",
+                         "\"United Rentals\" equipment agent limitations accuracy",
+                         "site.unitedrentals.com AI equipment recommendation agent limitations 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "United Rentals promotes AI equipment recommendations that help customers select appropriate equipment.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its terms disclose hallucinations, unscreened output and the need for customers to verify equipment suitability with their own judgment or company representatives. Follow-up: The March launch says the agent uses real customer questions and was refined by sales and equipment experts. It gives no test-set composition, error distribution or pass threshold.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A concrete launched product and expert testing are relevant substantiation, but the public record does not quantify safe recommendation performance. Existing terms preserve user verification duties.",
+                           "confidence":  "limited",
+                           "limitations":  "Request representative suitability benchmarks, unsafe-recommendation rates and point-of-use disclosure screenshots. Expert involvement and product-page links do not demonstrate accurate recommendations for every jobsite."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A concrete launched product and expert testing are relevant substantiation, but the public record does not quantify safe recommendation performance. Existing terms preserve user verification duties.",
+        "exclusion_note":  null,
+        "limitations":  "Request representative suitability benchmarks, unsafe-recommendation rates and point-of-use disclosure screenshots. Expert involvement and product-page links do not demonstrate accurate recommendations for every jobsite.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Innovation and AI agents",
+                            "url":  "https://www.unitedrentals.com/our-company/about-us/innovation",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Website terms: AI limitations",
+                            "url":  "https://www.unitedrentals.com/legal/website-terms-of-use-us-eng",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "United Rentals Equipment Agent launch",
+                            "url":  "https://investor-relations.unitedrentals.com/press-releases/press-releases-details/2026/United-Rentals-Introduces-AI-Powered-Equipment-Agent/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No direct agent testing; terms are not proof of adequate disclosure at every point of sale.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the Equipment Agent launch to identify how recommendations were tested.",
+                                         "Compared expert-testing assertions with the previously reviewed hallucination and suitability limitations."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request representative suitability benchmarks, unsafe-recommendation rates and point-of-use disclosure screenshots.",
+                                                      "Expert involvement and product-page links do not demonstrate accurate recommendations for every jobsite."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000100517",
+        "company":  "United Airlines Holdings",
+        "symbols":  [
+                        "UAL"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000100517",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "ConnectionSaver and June 2025 mobile-app launch metrics.",
+        "searches":  [
+                         "\"United Airlines\" \"ConnectionSaver\" AI 2026",
+                         "\"United\" \"ConnectionSaver\" independent results 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "United reports over 3.3 million saved connections since 2019 and 98% connection success among more than 350,000 spring app-beta users.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release ties 98% to beta customers making a connection, not model accuracy. It says holds are selected to preserve on-time arrival. Follow-up: The 98% figure applies to spring-beta customers using a package of app features, including directions and status information. It is not a classifier-accuracy metric or a comparison with untreated passengers.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "An observed passenger outcome supports a bounded company report, but the lack of a comparable baseline prevents causal attribution to AI. Cumulative saved-connection counts remain company-defined.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the connection success rate for a comparable group without these features and the incremental effect of holds versus directions. Audit downstream arrival delays and the definition of a saved connection before comparing cumulative counts."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "An observed passenger outcome supports a bounded company report, but the lack of a comparable baseline prevents causal attribution to AI. Cumulative saved-connection counts remain company-defined.",
+        "exclusion_note":  null,
+        "limitations":  "Request the connection success rate for a comparable group without these features and the incremental effect of holds versus directions. Audit downstream arrival delays and the definition of a saved connection before comparing cumulative counts.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Connecting-flight app launch",
+                            "url":  "https://united.mediaroom.com/2025-06-25-United-Mobile-App-Now-Gives-People-More-Information-About-Their-Connecting-Flight",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No underlying passenger logs, causal evaluation or independent verification of cumulative saved connections.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the launch disclosure to identify the 98% denominator and feature scope.",
+                                         "Searched 2026 ConnectionSaver reporting for independently measured outcomes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request the connection success rate for a comparable group without these features and the incremental effect of holds versus directions.",
+                                                      "Audit downstream arrival delays and the definition of a saved connection before comparing cumulative counts."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000100885",
+        "company":  "Union Pacific Corporation",
+        "symbols":  [
+                        "UNP"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000100885",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 Machine Vision and Automated Track Inspection safety descriptions.",
+        "searches":  [
+                         "\"Union Pacific\" machine vision track independent accuracy",
+                         "\"Union Pacific\" AI track inspection AP 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Union Pacific says AI-supported inspection identifies changing track conditions and assists human inspectors.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company distinguishes geometry detection from visual inspections and says humans make safety decisions. Later safety figures concern designated ATI waiver routes, not universal AI accuracy. Follow-up: FRA\u0027s 2020 notice approves a bounded test program with a temporary rule suspension; it is not blanket certification of machine vision. Indexed AP reporting raises broader inspection-policy concerns but does not alone establish this AI claim false.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The regulatory framework and ongoing inspection debate require a scoped comparison. Company safety figures and a historic test approval do not validate replacement of every human inspection.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the 2026 waiver conditions, defect classifications, human-inspection frequency and exposure-adjusted incident data. Separate geometry defects detected by ATI from visual defects and from all-cause derailment rates."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The regulatory framework and ongoing inspection debate require a scoped comparison. Company safety figures and a historic test approval do not validate replacement of every human inspection.",
+        "exclusion_note":  null,
+        "limitations":  "Request the 2026 waiver conditions, defect classifications, human-inspection frequency and exposure-adjusted incident data. Separate geometry defects detected by ATI from visual defects and from all-cause derailment rates.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI-powered Machine Vision",
+                            "url":  "https://www.up.com/news/safety/ai-powered-vision-inspects-track-260522",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Track inspection data and scope",
+                            "url":  "https://www.up.com/news/safety/what-data-shows-about-modern-track-inspections-and-rail-safety",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "FRA Union Pacific test-program approval",
+                            "url":  "https://railroads.dot.gov/regulations/federal-register-documents/2020-09281",
+                            "source_type":  "regulator",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "AP investigation: inspection and safety policy",
+                            "url":  "https://apnews.com/article/dbe773c97ba11e6d36fdc1c976423b51",
+                            "source_type":  "independent reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned text only; full article retrieval unavailable."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Relevant AP safety reporting surfaced but could not be opened. Regulatory inspection disputes and comparative safety outcomes require further examination.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Located the FRA\u0027s original test-program approval and checked its limited scope.",
+                                         "Retried the AP investigation; full retrieval remains unavailable, so its indexed text is treated as a lead."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request the 2026 waiver conditions, defect classifications, human-inspection frequency and exposure-adjusted incident data.",
+                                                      "Separate geometry defects detected by ATI from visual defects and from all-cause derailment rates."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001090727",
+        "company":  "United Parcel Service",
+        "symbols":  [
+                        "UPS"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001090727",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "June 2026 AI strategy and customer-service coverage target.",
+        "searches":  [
+                         "site.about.ups.com AI MeRA ORION 2026",
+                         "\"UPS\" ORION artificial intelligence savings critique",
+                         "site.about.ups.com 2026 AI customer service 98% results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "UPS targets support for over 98% of customer service requests by year-end 2026 through AI and human expertise.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release explicitly includes humans, multiple channels and a future deadline; it does not claim 98% autonomous resolution or accuracy. Follow-up: The release explicitly combines AI with human expertise and sets a future year-end service target. The separate first-day customs-clearance figure is an operating result, not an AI accuracy measure.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The scope and timing qualifiers prevent interpreting the announcement as present 98% autonomous resolution. No verified end-of-year result is available at this review date.",
+                           "confidence":  "limited",
+                           "limitations":  "Request year-end service coverage, autonomous resolution, handoff and repeat-contact rates separately. Customs-clearance performance combines human brokerage and other systems; isolate AI\u0027s incremental effect."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The scope and timing qualifiers prevent interpreting the announcement as present 98% autonomous resolution. No verified end-of-year result is available at this review date.",
+        "exclusion_note":  null,
+        "limitations":  "Request year-end service coverage, autonomous resolution, handoff and repeat-contact rates separately. Customs-clearance performance combines human brokerage and other systems; isolate AI\u0027s incremental effect.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "June 2026 AI initiatives",
+                            "url":  "https://about.ups.com/us/en/newsroom/press-releases/innovation-driven/proof-over-promises--ups-s-bold-ai-initiatives-enhance-products-.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No underlying service-resolution records or network efficiency audit; older ORION savings require separate measurement.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the full June roadmap and searched for later service-coverage results.",
+                                         "Separated the 98% year-end target from the 97% customs-clearance observation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request year-end service coverage, autonomous resolution, handoff and repeat-contact rates separately.",
+                                                      "Customs-clearance performance combines human brokerage and other systems; isolate AI\u0027s incremental effect."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001035002",
+        "company":  "Valero Energy",
+        "symbols":  [
+                        "VLO"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0001035002",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 guiding-principles report and AI governance description.",
+        "searches":  [
+                         "site.valero.com \"artificial intelligence\"",
+                         "\"Valero\" AI governance misleading",
+                         "\"Valero\" AI refining deployment 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Valero says a cross-functional team assesses conventional and generative AI risks and opportunities and reports to its board.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Report describes governance activity in 2024 and 2025, not a quantified operational AI benefit. Follow-up: The report says a cross-functional team assessed risks and opportunities in 2024 and 2025 and reported to the board. Audit-committee discussion is an oversight assertion, not an assurance of model performance.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The additional search supports governance relevance but does not reveal a measurable claim-output pair. Scoring absence of a quantified claim as either washing or 100 would be unjustified.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the inventory of assessed AI use cases, approval records and implementation audits before evaluating governance execution. No specific quantified AI operating-benefit claim was established in these materials; do not exclude all AI activity."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The additional search supports governance relevance but does not reveal a measurable claim-output pair. Scoring absence of a quantified claim as either washing or 100 would be unjustified.",
+        "exclusion_note":  null,
+        "limitations":  "Request the inventory of assessed AI use cases, approval records and implementation audits before evaluating governance execution. No specific quantified AI operating-benefit claim was established in these materials; do not exclude all AI activity.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 Guiding Principles report, company document mirror",
+                            "url":  "https://financialfilings.com/filings/valero-energy-corptx/environmental-social-information/2026/75596943/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Valero 2026 proxy",
+                            "url":  "https://s23.q4cdn.com/587626645/files/doc_downloads/2026/03/DEF-14A.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Relevant indexed text reviewed; full PDF exceeded retrieval limit."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No assessment of internal deployments or governance execution; no inference that Valero does not use AI.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the 2026 guiding-principles report and checked the exact AI-governance passage.",
+                                         "Searched refinery deployment claims and checked proxy-indexed oversight language; proxy full retrieval exceeded size limits."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request the inventory of assessed AI use cases, approval records and implementation audits before evaluating governance execution.",
+                                                      "No specific quantified AI operating-benefit claim was established in these materials; do not exclude all AI activity."
+                                                  ],
+                          "source_ids":  [
+                                             "S1",
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001967680",
+        "company":  "Veralto",
+        "symbols":  [
+                        "VLTO"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001967680",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Public responsible-AI policy, enterprise and subsidiary governance.",
+        "searches":  [
+                         "site.veralto.com \"artificial intelligence\"",
+                         "\"Veralto\" AI Claros machine learning",
+                         "\"Veralto\" AI Hach machine learning 2026",
+                         "site.esko.com \"AI\" \"Inspection\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Veralto describes AI productivity opportunities and responsible development, procurement and deployment.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The policy specifies board oversight, an enterprise panel and operating-company responsibilities; it is a policy statement rather than an audit of safeguards. Follow-up: Esko\u0027s November 2025 release describes Verify Comply as beta for WebCenter SaaS, combining rule-based validation, AI inspection and human oversight.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The subsidiary product provides substantive AI activity beyond governance policy. Its compliance ambitions require product-specific validation; mixed rules, AI and human review are explicitly disclosed.",
+                           "confidence":  "limited",
+                           "limitations":  "Request current Verify Comply rollout status, false-negative/false-positive rates and validation against packaging rules. Do not generalize a beta packaging module to every Veralto water or quality product."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The subsidiary product provides substantive AI activity beyond governance policy. Its compliance ambitions require product-specific validation; mixed rules, AI and human review are explicitly disclosed.",
+        "exclusion_note":  null,
+        "limitations":  "Request current Verify Comply rollout status, false-negative/false-positive rates and validation against packaging rules. Do not generalize a beta packaging module to every Veralto water or quality product.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Responsible AI policy",
+                            "url":  "https://investors.veralto.com/download/Veralto_ResponsibleAI_Policy.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Esko 25.11 product release",
+                            "url":  "https://www.esko.com/en/blog/25-11-whats-new",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Product-specific claims across water and quality businesses need further review. A job listing found in search had been removed and was not used as deployment evidence.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Expanded the policy-only review to subsidiary Esko\u0027s release documentation.",
+                                         "Checked whether quality-assurance functionality was general release or beta and whether humans remained involved."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request current Verify Comply rollout status, false-negative/false-positive rates and validation against packaging rules.",
+                                                      "Do not generalize a beta packaging module to every Veralto water or quality product."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001442145",
+        "company":  "Verisk Analytics",
+        "symbols":  [
+                        "VRSK"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001442145",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Discovery Navigator historical platform metrics and February 2024 generative-summary launch.",
+        "searches":  [
+                         "\"Verisk\" \"Discovery Navigator\" \"95%\"",
+                         "\"Verisk\" \"Discovery Navigator\" independent accuracy evaluation",
+                         "site.verisk.com \"Discovery Navigator\" \"accuracy\" 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Verisk advertises up to 90% faster record review and up to 95% accuracy for Discovery Navigator.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The launch attributes these figures to the existing platform, then introduces a Bedrock-based summary feature. It does not isolate the new feature\u0027s incremental effect. Follow-up: The brochure\u0027s up-to 10:1 ROI is conditioned on an adjuster earning $55,000 and reviewing 100 pages in about two hours. This is an assumption-based illustration, not a demonstrated universal customer return.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The footnote materially narrows the benefit claim. It does not establish the older 95% accuracy denominator or the generative feature\u0027s incremental effect; no score change is supported.",
+                           "confidence":  "limited",
+                           "limitations":  "Request accuracy denominator, error severity and representative validation for each product version. Validate the ROI model using actual salaries, review time, licensing costs and human correction effort."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The footnote materially narrows the benefit claim. It does not establish the older 95% accuracy denominator or the generative feature\u0027s incremental effect; no score change is supported.",
+        "exclusion_note":  null,
+        "limitations":  "Request accuracy denominator, error severity and representative validation for each product version. Validate the ROI model using actual salaries, review time, licensing costs and human correction effort.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Generative-summary launch",
+                            "url":  "https://s29.q4cdn.com/767340216/files/doc_news/Verisk-Launches-Generative-AI-Tool-to-Support-Faster-Insurance-Claim-Processing-2024.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "2023 Discovery Navigator presentation",
+                            "url":  "https://www.verisk.com/49e45e/siteassets/monday-web-seminars/2023/pdfs/06-15-dnav.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Discovery Navigator brochure and ROI assumptions",
+                            "url":  "https://www.verisk.com/49eaf6/siteassets/iso-claims-partners/downloads/discovery-navigator.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Request accuracy denominator, sampling, error severity, comparator and current product-version validation. No complete 2026 product audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the current Discovery Navigator brochure and inspected the ROI footnote.",
+                                         "Kept the old up-to accuracy/speed claims separate from the new summary feature."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request accuracy denominator, error severity and representative validation for each product version.",
+                                                      "Validate the ROI model using actual salaries, review time, licensing costs and human correction effort."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001674101",
+        "company":  "Vertiv",
+        "symbols":  [
+                        "VRT"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001674101",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "January 2026 infrastructure trends: digital twins and adaptive cooling.",
+        "searches":  [
+                         "\"Vertiv\" AI claims cooling 2026 digital twin",
+                         "site.vertiv.com 2026 AI cooling digital twin results measured"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Vertiv forecasts AI-driven infrastructure changes and digital-twin/adaptive-cooling adoption.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The source is a forward-looking industry-trends release, not a controlled test of cooling savings or proof that every installation uses AI. Follow-up: RISE identifies Vertiv as a project partner contributing cooling expertise and hardware. Component tests, calibration and a later integrated demonstrator are planned, with public validation deliverables forthcoming.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The research confirms substantive engineering activity while making the evidence timeline explicit. It does not validate portfolio-wide savings or turn future deliverables into current outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Track the planned public protocols and measured reference cases from the September 2026–August 2029 project. Require installed-site power, water and reliability baselines; a cooling-system digital twin is not necessarily an AI model."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The research confirms substantive engineering activity while making the evidence timeline explicit. It does not validate portfolio-wide savings or turn future deliverables into current outcomes.",
+        "exclusion_note":  null,
+        "limitations":  "Track the planned public protocols and measured reference cases from the September 2026–August 2029 project. Require installed-site power, water and reliability baselines; a cooling-system digital twin is not necessarily an AI model.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 infrastructure trends",
+                            "url":  "https://www.vertiv.com/en-emea/about/news-and-events/news-releases/2026/vertiv-expects-powering-up-for-ai-digital-twins-and-adaptive-liquid-cooling-to-shape-data-center-design-and-operations/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "RISE COLLINS cooling digital-twin research",
+                            "url":  "https://www.ri.se/en/building-a-validated-digital-twin-for-liquid-cooled-ai-data-centers",
+                            "source_type":  "research partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Specific installed-system performance, environmental baselines and customer deployment claims remain outside this limited review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Located RISE\u0027s October 2026 description of the COLLINS research consortium.",
+                                         "Checked its dates and whether validation results were already published."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Track the planned public protocols and measured reference cases from the September 2026–August 2029 project.",
+                                                      "Require installed-site power, water and reliability baselines; a cooling-system digital twin is not necessarily an AI model."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001396009",
+        "company":  "Vulcan Materials Company",
+        "symbols":  [
+                        "VMC"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0001396009",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "August 2026 CIO interview on data and AI transformation.",
+        "searches":  [
+                         "\"Vulcan Materials\" \"artificial intelligence\"",
+                         "\"Vulcan Materials\" \"AI\" Soltan results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Vulcan\u0027s CIO describes simplifying data and technology foundations to support AI at scale.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Interview establishes an operational technology strategy, not a measured AI accuracy or savings outcome. Process intelligence must not automatically be classified as AI. Follow-up: The interview summary describes multi-year system simplification, data governance and selective AI opportunities across a highly operational business. It does not publish plant-level performance measures.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The strategy has concrete organizational context, but modernization and executive testimony cannot quantify AI benefit or prove washing. Retain the unscored, scoped assessment.",
+                           "confidence":  "limited",
+                           "limitations":  "Request named deployed models, operating-site coverage and measured outcomes versus pre-AI processes. The reviewed page provides an interview summary, not an independently reproducible plant evaluation."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The strategy has concrete organizational context, but modernization and executive testimony cannot quantify AI benefit or prove washing. Retain the unscored, scoped assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Request named deployed models, operating-site coverage and measured outcomes versus pre-AI processes. The reviewed page provides an interview summary, not an independently reproducible plant evaluation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CIO interview: Simplify First, Scale AI Next",
+                            "url":  "https://www.metisstrategy.com/interview/krzysztof-soltan/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Company executive interview is not independent technical validation; plant systems and all investor claims not audited.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the CIO interview page and searched reporting on operational versus exploratory AI.",
+                                         "Separated AI infrastructure preparation from demonstrated production results."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request named deployed models, operating-site coverage and measured outcomes versus pre-AI processes.",
+                                                      "The reviewed page provides an interview summary, not an independently reproducible plant evaluation."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001543151",
+        "company":  "Uber",
+        "symbols":  [
+                        "UBER"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001543151",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 Cart Assistant beta and November earnings commentary.",
+        "searches":  [
+                         "\"Uber\" \"Cart Assistant\" errors 2026",
+                         "\"Uber\" \"Cart Assistant\" review 2026 errors"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Uber promotes faster grocery basket creation with a user-editable AI assistant; management reports early baskets roughly twice average size.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The launch labels the feature beta and permits substitutions by users. Earnings commentary distinguishes its own assistant from third-party agents. Follow-up: Prepared remarks say early Cart Assistant users undertake more complex grocery shops and have baskets roughly twice the average Grocery \u0026 Retail order. That is a selected-use cohort, not measured causal doubling.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Larger baskets do not establish faster or more accurate shopping. Explicit early-use and beta qualifiers matter; the observed association cannot alone support a clean score or a washing finding.",
+                           "confidence":  "limited",
+                           "limitations":  "Request matched grocery-task completion time, incorrect substitutions, abandoned carts and purchase-size baselines. Review pricing and autonomous-partner representations separately; fleet targets are not deployed fleet counts."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Larger baskets do not establish faster or more accurate shopping. Explicit early-use and beta qualifiers matter; the observed association cannot alone support a clean score or a washing finding.",
+        "exclusion_note":  null,
+        "limitations":  "Request matched grocery-task completion time, incorrect substitutions, abandoned carts and purchase-size baselines. Review pricing and autonomous-partner representations separately; fleet targets are not deployed fleet counts.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cart Assistant beta",
+                            "url":  "https://www.uber.com/us/en/newsroom/the-shortcut-your-grocery-lists-been-waiting-for/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Q3 2026 earnings transcript",
+                            "url":  "https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Uber Q3 2026 prepared remarks",
+                            "url":  "https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q3/transcript/Uber-Q3-26-Prepared-Remarks.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited to grocery assistant; autonomous vehicle partners, pricing and other AI activities need separate review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the November prepared remarks for basket-size and autonomous-vehicle rollout context.",
+                                         "Searched Cart Assistant review/error evidence and separated self-selected users from a controlled comparison."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request matched grocery-task completion time, incorrect substitutions, abandoned carts and purchase-size baselines.",
+                                                      "Review pricing and autonomous-partner representations separately; fleet targets are not deployed fleet counts."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000277135",
+        "company":  "W. W. Grainger",
+        "symbols":  [
+                        "GWW"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000277135",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "February 2026 earnings presentation and June CTO conference report.",
+        "searches":  [
+                         "\"Grainger\" \"generative AI\" 2026",
+                         "\"W.W. Grainger\" \"AI\" 2026 search",
+                         "site.grainger.com \"semantic\" \"AI\" 2026 search",
+                         "\"Grainger\" \"semantic search\" model 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Grainger describes semantic search using its trained model, ML inventory tools and experiments with agentic sales administration.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The presentation distinguishes experiments, deployed tools and third-party back-office assistance. Conference reporting describes incremental adoption rather than universal autonomy. Follow-up: The conference account says Grainger assists human customer-service representatives with retrieval rather than automating their customer calls. This narrows the interpretation of agentic experimentation.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Human assistance is explicitly part of the operating model. The record supports incremental deployment but still lacks representative search-quality or ROI evidence.",
+                           "confidence":  "limited",
+                           "limitations":  "Request relevance benchmarks, failed-query rates and measured human-agent productivity including verification time. Do not conflate Grainger the distributor with unrelated AI-search author Trey Grainger."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Human assistance is explicitly part of the operating model. The record supports incremental deployment but still lacks representative search-quality or ROI evidence.",
+        "exclusion_note":  null,
+        "limitations":  "Request relevance benchmarks, failed-query rates and measured human-agent productivity including verification time. Do not conflate Grainger the distributor with unrelated AI-search author Trey Grainger.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Q4 2025 earnings presentation, February 2026",
+                            "url":  "https://s1.q4cdn.com/422144722/files/doc_earnings/2025/q4/presentation/2025-Q4_Earnings-Deck-Final.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "CTO conference account",
+                            "url":  "https://distributionstrategy.com/2026/06/graingers-bit-by-bit-approach-balances-the-risks-and-rewards-of-ai/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No search relevance benchmark, internal agent testing or independent ROI audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked the CTO conference account for what is automated and what remains human-led.",
+                                         "Searched semantic-search evidence; the original earnings PDF timed out on repeat retrieval."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request relevance benchmarks, failed-query rates and measured human-agent productivity including verification time.",
+                                                      "Do not conflate Grainger the distributor with unrelated AI-search author Trey Grainger."
+                                                  ],
+                          "source_ids":  [
+                                             "S2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000943452",
+        "company":  "Wabtec",
+        "symbols":  [
+                        "WAB"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000943452",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Trip Optimizer automation and January 2024 cumulative fuel/emissions claims.",
+        "searches":  [
+                         "\"Wabtec\" \"artificial intelligence\" 2026",
+                         "\"Wabtec\" \"Trip Optimizer\" fuel independent",
+                         "\"Wabtec\" \"Trip Optimizer\" site:epa.gov",
+                         "site.epa.gov \"Trip Optimizer\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Wabtec reports over one billion automatic operating miles and substantial cumulative fuel savings from its train energy-management software.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "It explains throttle/brake optimization and reports EPA certification for a 10% emissions reduction. That certification assertion was not independently checked in this review. Follow-up: FRA\u0027s proposed-rule discussion identifies Trip Optimizer as fuel-saving assistance intended to be overridden by engineers when needed. It does not verify Wabtec\u0027s particular 10% certification assertion.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Official context supports the limited cruise-control role and fuel-saving purpose. The exact quantitative certification remains an evidence request, not an independently verified conclusion.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the exact EPA certificate, conditions and underlying fuel-test protocol. Compare fuel use by route, consist, load and operator; cumulative auto-control miles do not establish driverless safety."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Official context supports the limited cruise-control role and fuel-saving purpose. The exact quantitative certification remains an evidence request, not an independently verified conclusion.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the exact EPA certificate, conditions and underlying fuel-test protocol. Compare fuel use by route, consist, load and operator; cumulative auto-control miles do not establish driverless safety.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Trip Optimizer billion-mile announcement",
+                            "url":  "https://ir.wabteccorp.com/news-releases/news-release-details/wabtecs-trip-optimizertm-surpasses-1-billion-miles-significantly/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "FRA July 2026 energy-management and engineer-override discussion",
+                            "url":  "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15605.htm",
+                            "source_type":  "regulator",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Company presentation hosted by a regulator is not itself independent endorsement. No train-level baseline audit or comprehensive current product review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched EPA material for the claimed certification and checked the product description.",
+                                         "Read FRA\u0027s July 2026 discussion of energy-management systems and engineer overrides."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the exact EPA certificate, conditions and underlying fuel-test protocol.",
+                                                      "Compare fuel use by route, consist, load and operator; cumulative auto-control miles do not establish driverless safety."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000823768",
+        "company":  "Waste Management",
+        "symbols":  [
+                        "WM"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000823768",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "July 2026 earnings discussion of Smart Truck and recycling modernization.",
+        "searches":  [
+                         "\"Waste Management\" \"AI\" recycling 2026",
+                         "\"WM\" \"Smart Truck\" AI incorrect charges",
+                         "\"Waste Management\" \"Smart Truck\" contamination AI false fees 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "WM links Smart Truck to a $300 million EBITDA run rate and broader technology investments to operational performance.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Management explicitly says the platform combines AI with other technology and avoids assigning all technology benefits solely to AI. Follow-up: Eastvale\u0027s indexed program notice confirms contamination/overfill monitoring can lead to charges after repeat incidents. Oro Loma\u0027s indexed agenda identifies camera monitoring, route review and revisions to address implementation issues.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Municipal records establish a concrete enforcement context for accuracy review. They do not substantiate a fraud finding or show that all Smart Truck earnings arise from AI.",
+                           "confidence":  "limited",
+                           "limitations":  "Request photo-level validation, human-review rules, false-positive rates and fee-reversal/appeal records. Program fees and complaints are not themselves proof of AI error; distinguish operational EBITDA from customer welfare."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Municipal records establish a concrete enforcement context for accuracy review. They do not substantiate a fraud finding or show that all Smart Truck earnings arise from AI.",
+        "exclusion_note":  null,
+        "limitations":  "Request photo-level validation, human-review rules, false-positive rates and fee-reversal/appeal records. Program fees and complaints are not themselves proof of AI error; distinguish operational EBITDA from customer welfare.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Q2 2026 earnings transcript",
+                            "url":  "https://investors.wm.com/static-files/e46ed829-66cd-4c4b-9782-0b08457d03c8",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Eastvale cart-monitoring program",
+                            "url":  "https://www.eastvaleca.gov/services/recycling-and-waste-disposal/waste-management-wm-cart-monitoring-and-enforcement-program",
+                            "source_type":  "customer government",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Official indexed text reviewed; full retrieval returned 403."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Oro Loma May 26, 2026 Smart Truck amendment agenda",
+                            "url":  "https://orolomasanitarydistrict.ca.gov/files/72610fda4/Board%2BAgenda%2BPacket%2B-%2BMay%2B26%2C%2B2026.pdf",
+                            "source_type":  "customer government",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Relevant indexed agenda text reviewed; full PDF exceeded size limit."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Customer fee complaints surfaced but were not verified as AI misclassification or misleading AI representations. No fraud conclusion.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked municipal program material for the connection between monitoring and customer charges.",
+                                         "Located an Oro Loma board agenda describing implementation issues and proposed agreement revisions; full PDF exceeded retrieval limits."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request photo-level validation, human-review rules, false-positive rates and fee-reversal/appeal records.",
+                                                      "Program fees and complaints are not themselves proof of AI error; distinguish operational EBITDA from customer welfare."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0000107263",
+        "company":  "Williams Companies",
+        "symbols":  [
+                        "WMB"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0000107263",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "June 2026 operational AI examples and software-development metrics.",
+        "searches":  [
+                         "site.williams.com artificial intelligence operational efficiency",
+                         "\"Williams\" \"7 million\" AI verification",
+                         "site.williams.com \"AI\" \"55%\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Williams reports a maintenance checklist reduced to about 1.5 hours and one software project with 55% lower implementation cost and 60% faster delivery.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company identifies specific examples, approved tools and continued employee responsibility; these are not portfolio-wide averages. Follow-up: The 1.5-hour task is preparing a checklist, not executing maintenance. Cost and delivery percentages refer to one software modernization project; the $7m storage-business uplift also involves improved shared data.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "These scoped internal examples do not demonstrate company-wide gains. Human responsibility remains explicit, and the public story does not isolate AI\u0027s causal contribution.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain matched project cost/time baselines, defect and rework data, checklist approval records and attribution of financial uplift to AI versus workflow changes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "These scoped internal examples do not demonstrate company-wide gains. Human responsibility remains explicit, and the public story does not isolate AI\u0027s causal contribution.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain matched project cost/time baselines, defect and rework data, checklist approval records and attribution of financial uplift to AI versus workflow changes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI field-work and delivery examples",
+                            "url":  "https://www.williams.com/2026/06/17/how-ai-helped-williams-cut-field-work-from-days-to-hours-and-speed-software-delivery/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No control group or quality-adjusted time study; Williams Companies is distinct from Williams F1.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the June 2026 operational story, including the checklist task, project scope and FAQ."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain matched project cost/time baselines, defect and rework data, checklist approval records and attribution of financial uplift to AI versus workflow changes."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      }
+    },
+    {
+        "id":  "SP0001524472",
+        "company":  "Xylem Inc.",
+        "symbols":  [
+                        "XYL"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001524472",
+        "reviewed_on":  "2026-11-25",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Xylem Vue AI decision-support claims and wastewater case-study summaries.",
+        "searches":  [
+                         "\"Xylem\" \"AI\" 2026 verified savings",
+                         "\"Xylem Vue\" independent validation energy savings",
+                         "site.xylem.com Trier 20% aeration energy AI case study",
+                         "site.swt.de \"Xylem\" \"20\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Xylem says Vue supports water operations with domain-specific AI and human oversight; its Trier summary reports over 20% aeration energy savings.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The page describes a modular platform and names the customer/site. Aeration savings are narrower than whole-plant or fleet-wide energy savings. Follow-up: The case study reports over 20% aeration energy savings, equivalent to 200,000 kWh annually, while maintaining effluent limits. This is a company-published customer example.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The stated reduction concerns aeration at one plant, not total plant energy or fleet-wide savings. Independent matched operating data are needed to substantiate attribution.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain operator logs normalized for influent load, weather and process changes, with paired energy and effluent compliance measurements over time."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The stated reduction concerns aeration at one plant, not total plant energy or fleet-wide savings. Independent matched operating data are needed to substantiate attribution.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain operator logs normalized for influent load, weather and process changes, with paired energy and effluent compliance measurements over time.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Xylem Vue platform and case summaries",
+                            "url":  "https://www.xylem.com/en-us/brand/xylem-vue/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Xylem Vue at Stadtwerke Trier",
+                            "url":  "https://www.xylem.com/en-150/resources/case-studies/xylem-vue-stadtwerke-trier/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Customer case summaries are vendor publications. Effluent compliance, changing loads and long-run savings require verification.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the Trier wastewater case study and checked the energy denominator and effluent qualification."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain operator logs normalized for influent load, weather and process changes, with paired energy and effluent compliance measurements over time."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      }
+    }
+]

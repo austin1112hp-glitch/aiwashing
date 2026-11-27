@@ -1,0 +1,1107 @@
+{
+  "schema": "historical-case-training/1",
+  "expanded_on": "2026-11-24",
+  "basis": "Case-specific editorial analysis of the existing cited record. Evidence requests and exercises are training prompts, not assertions that additional records were obtained. Original source review dates and procedural qualifications remain unchanged. This expansion is not a fresh docket or source-status audit.",
+  "cases": [
+    {
+      "id": "AW001",
+      "analysis": "The representation concerns a particular input-to-decision pipeline: client data supposedly informed AI investment decisions. The important gap is whether that process operated when advertised, rather than whether the adviser owned any software described as AI. Investment performance alone would not resolve that question.",
+      "records_to_check": [
+        "Dated website and investor materials",
+        "Client-data ingestion and model execution logs",
+        "Investment committee records linking signals to trades"
+      ],
+      "review_exercise": "Would evidence of an unrelated machine-learning prototype substantiate the advertised service?",
+      "teaching_point": "Match the advertised use of client data to production decisions and dates; a prototype elsewhere is insufficient."
+    },
+    {
+      "id": "AW002",
+      "analysis": "Two representations need separate analysis: forecasting expertise and regulatory positioning. Being registered does not validate predictive quality. A reviewer should identify the impression created by combining an AI capability claim with language suggesting regulatory endorsement.",
+      "records_to_check": [
+        "Archived forecasting advertisements",
+        "Forecast evaluation methods and dated predictions",
+        "Registration records and approval-language reviews"
+      ],
+      "review_exercise": "How would you separate an unsupported forecast claim from a misleading regulatory-status claim?",
+      "teaching_point": "Technical substantiation and accurate descriptions of regulatory status require different evidence."
+    },
+    {
+      "id": "AW003",
+      "analysis": "The platform claim gave investors a reason to believe trading was automated and technologically differentiated. Evidence about fundraising or account balances does not establish that the claimed trading engine existed. Other misconduct should remain distinguishable from the AI-specific representation gap.",
+      "records_to_check": [
+        "Platform architecture and deployment history",
+        "Brokerage orders tied to model decisions",
+        "Fundraising presentations and investor communications"
+      ],
+      "review_exercise": "What would demonstrate a deployed trading platform rather than a presentation about one?",
+      "teaching_point": "Require a traceable sequence from model output to executed order, not just a dashboard."
+    },
+    {
+      "id": "AW004",
+      "analysis": "Non-intervention rates depend on what counts as intervention and which product version is measured. Human support is not inherently deceptive; the training issue is whether marketing concealed its extent. Mixing proprietary and third-party versions can make an automation statistic misleading even when individual counts are accurate.",
+      "records_to_check": [
+        "Order-level intervention logs",
+        "Definitions of completion and human assistance",
+        "Version-specific deployment and advertising dates"
+      ],
+      "review_exercise": "Could a pilot's automation rate fairly describe every restaurant deployment?",
+      "teaching_point": "Align denominator, workflow, product version and time period before comparing automation rates."
+    },
+    {
+      "id": "AW005",
+      "analysis": "Fabricated evaluation reports can create apparent technical credibility and support revenue narratives simultaneously. The conviction-related record concerns particular reports and conduct by the former CEO. It should not be converted into a conclusion that the underlying technology could never function.",
+      "records_to_check": [
+        "Original test datasets and customer confirmations",
+        "Test-report generation and approval records",
+        "Contracts, invoices and revenue-recognition support"
+      ],
+      "review_exercise": "Which evidence would independently corroborate that a customer test actually happened?",
+      "teaching_point": "Verify the existence of the evaluation separately from the truth of its reported performance."
+    },
+    {
+      "id": "AW006",
+      "analysis": "A claim of eliminating downside risk is stronger than saying an algorithm assists trading. The complaint's alleged non-use of the software concerns delivery, while losses concern financial outcomes. Keeping those issues separate avoids treating ordinary market losses as proof of AI deception.",
+      "records_to_check": [
+        "Trading account and execution records",
+        "Software deployment logs",
+        "Exact guarantee language and client risk disclosures"
+      ],
+      "review_exercise": "Would a profitable month disprove an allegation that the promised AI was not used?",
+      "teaching_point": "Returns and use of the promised technology are separate questions; neither substitutes for the other."
+    },
+    {
+      "id": "AW007",
+      "analysis": "Calling a service a substitute for a lawyer invites reliance on expertise across different tasks and jurisdictions. A generic language model's ability to draft text does not establish professional equivalence. Review should examine the precise tasks tested and the qualifications accompanying the substitution claim.",
+      "records_to_check": [
+        "Task-specific legal evaluations",
+        "Jurisdiction and version coverage",
+        "Advertising, disclaimers and customer onboarding screens"
+      ],
+      "review_exercise": "What comparison would fairly test a claim that a tool can replace professional legal expertise?",
+      "teaching_point": "Evaluate defined tasks against an appropriate expert standard rather than treating fluent text as competence."
+    },
+    {
+      "id": "AW008",
+      "analysis": "The alleged hidden purchase-completion workforce matters because the product was presented as autonomous checkout. A completed purchase does not reveal who completed it. Investors and users could therefore observe apparent success without seeing the actual production process.",
+      "records_to_check": [
+        "Purchase event logs and contractor task queues",
+        "Staffing invoices and escalation records",
+        "Investor demonstrations and autonomy statements"
+      ],
+      "review_exercise": "What evidence distinguishes occasional exception handling from a service primarily delivered by people?",
+      "teaching_point": "Trace representative transactions through the whole workflow; successful outputs alone cannot establish automation."
+    },
+    {
+      "id": "AW009",
+      "analysis": "Accuracy, demographic fairness and spoof resistance are distinct claims requiring distinct tests. A large training-image count does not independently support any of them, especially when many images are augmented versions of the same identities. Evaluation should test the deployment population and adversarial conditions.",
+      "records_to_check": [
+        "Identity-level dataset composition",
+        "Held-out accuracy and subgroup results",
+        "Spoof-testing protocol and attack coverage"
+      ],
+      "review_exercise": "Does a high overall accuracy number establish absence of demographic bias?",
+      "teaching_point": "Aggregate accuracy can conceal subgroup errors and says little about resistance to deliberate spoofing."
+    },
+    {
+      "id": "AW010",
+      "analysis": "A universal accessibility-compliance promise covers more than identifying a subset of website issues. Accessibility depends on page structure, content and interaction patterns that may change after installation. The relevant inquiry is the breadth of the promise compared with what the automated tool actually checks and repairs.",
+      "records_to_check": [
+        "Representative before-and-after accessibility audits",
+        "Manual assistive-technology testing",
+        "Sales claims and scope exclusions"
+      ],
+      "review_exercise": "Why is passing an automated scan insufficient to substantiate a promise about any website?",
+      "teaching_point": "Match coverage to the universal claim and include barriers that automated checks may miss."
+    },
+    {
+      "id": "AW011",
+      "analysis": "The advertised and tested percentages are useful only with their content populations attached. A model tuned for academic writing may perform differently on general-purpose text. The 45-percentage-point gap in this record must not become a universal error rate for all detectors or later versions.",
+      "records_to_check": [
+        "Advertised benchmark definition",
+        "Test corpus, labels and class balance",
+        "Version history and domain-specific results"
+      ],
+      "review_exercise": "How would changing the proportion of AI-written texts alter interpretation of headline accuracy?",
+      "teaching_point": "Examine false positives, false negatives and population composition, not accuracy alone."
+    },
+    {
+      "id": "AW012",
+      "analysis": "Weapon detection involves a trade-off between missed threats and nuisance alerts. Increasing sensitivity may reduce one error while increasing the other. A single site's false-alarm result should be read with its settings and operating conditions, rather than treated as a general system-wide rate.",
+      "records_to_check": [
+        "Detection thresholds and configuration history",
+        "Threat-specific sensitivity and false-alert logs",
+        "Site conditions and operator procedures"
+      ],
+      "review_exercise": "Can better detection sensitivity coexist with worse practical screening performance?",
+      "teaching_point": "Assess both error types and operational burden under comparable settings."
+    },
+    {
+      "id": "AW013",
+      "analysis": "Moderation claims can encourage users to take risks they would otherwise avoid. The relevant AI issue is whether advertised protections matched filtering behavior; separate privacy and billing allegations do not automatically establish that technical gap. Testing should consider context, slang and evasion.",
+      "records_to_check": [
+        "Dated safety promises",
+        "Moderation test sets and escalation logs",
+        "Age-related product settings and complaint handling"
+      ],
+      "review_exercise": "What evidence would test a promise of protection from cyberbullying without claiming that all harmful messages are preventable?",
+      "teaching_point": "Define the promised protection, its exceptions and observed failure modes before assigning a conclusion."
+    },
+    {
+      "id": "AW014",
+      "analysis": "AI branding is attached to a business-results and refund proposition, not merely a conversational model. A review should distinguish technical capability from typical customer earnings and the ability to obtain promised refunds. Demonstrating an impressive conversation would not substantiate the broader commercial assurances.",
+      "records_to_check": [
+        "Customer net-results distribution",
+        "Refund requests and resolutions",
+        "Sales scripts and eligibility conditions"
+      ],
+      "review_exercise": "Would proof that the conversational system works resolve the earnings and refund concerns?",
+      "teaching_point": "Substantiate each commercial assurance separately from the existence of AI."
+    },
+    {
+      "id": "AW015",
+      "analysis": "Passive-income marketing can imply that customers need little effort or expertise to profit. The relevant comparison is typical net earnings after required costs and work, not selected revenue screenshots. Poor returns become pertinent to AI washing only when tied to misleading AI-enabled earnings representations.",
+      "records_to_check": [
+        "Complete customer cohorts and costs",
+        "Work requirements and store suspension records",
+        "Sales presentations and earnings disclaimers"
+      ],
+      "review_exercise": "Which omitted costs could turn apparent store revenue into a customer loss?",
+      "teaching_point": "Use net outcomes and representative customers when evaluating AI-linked income claims."
+    },
+    {
+      "id": "AW016",
+      "analysis": "A guarantee changes the consumer's expected risk even if some automation is real. Review should identify who made the guarantee, its conditions and whether operating costs were disclosed. The two business names must remain one case to avoid overstating the number of independent examples.",
+      "records_to_check": [
+        "Guarantee contracts and advertising",
+        "Store revenue, expenses and setup fees",
+        "Business-name and operator records"
+      ],
+      "review_exercise": "How should a reviewer handle two names used for the same business opportunity?",
+      "teaching_point": "Consolidate the operation and evaluate the guarantee against full customer economics."
+    },
+    {
+      "id": "AW017",
+      "analysis": "An AI-powered store can technically operate without producing the promised profits. The allegation concerns the earnings pitch rather than proof that every software component was fictitious. Complaints can identify failure modes but do not, by themselves, supply a representative customer success rate.",
+      "records_to_check": [
+        "Customer cohort accounting",
+        "Store-launch and fulfillment records",
+        "Promised profits and sales-agent scripts"
+      ],
+      "review_exercise": "Can complaint counts establish the percentage of all customers who lost money?",
+      "teaching_point": "A rate requires a defined denominator and representative records, not complaints alone."
+    },
+    {
+      "id": "AW018",
+      "analysis": "The automation pitch suggested a route to profitable passive operations. Separating software tasks, human work and commercial outcomes helps avoid confusing automation with profitability. Related brands should be investigated together where the record treats them as one operation.",
+      "records_to_check": [
+        "Brand and entity relationships",
+        "Task-level workflow records",
+        "Net earnings with inventory and service fees"
+      ],
+      "review_exercise": "What evidence would show whether a profitable store depended on substantial undisclosed customer labor?",
+      "teaching_point": "Compare promised passivity with actual labor and costs, not just sales totals."
+    },
+    {
+      "id": "AW019",
+      "analysis": "Store suspensions and unrecovered startup costs describe different dimensions of customer outcomes. Neither should be substituted for an AI accuracy or profit rate. Review should ask whether the proprietary-system pitch created justified expectations about typical earnings and platform dependence.",
+      "records_to_check": [
+        "Customer-level startup costs and receipts",
+        "Marketplace suspension reasons",
+        "Marketing representations about platform relationships"
+      ],
+      "review_exercise": "Why should a suspension percentage not be labeled the percentage of unprofitable customers?",
+      "teaching_point": "Distinct metrics need distinct denominators and cannot be interchanged to dramatize a case."
+    },
+    {
+      "id": "AW020",
+      "analysis": "The reported gap concerns how much app development the advertised AI actually performed. Human-assisted development is a legitimate service if represented accurately. Insolvency and disputed employee accounts require their own context and cannot prove that every AI feature was fictitious.",
+      "records_to_check": [
+        "Project task histories and developer hours",
+        "Customer-facing automation descriptions",
+        "Demonstration versions and product architecture"
+      ],
+      "review_exercise": "How would you distinguish an accurately disclosed hybrid development service from concealed manual delivery?",
+      "teaching_point": "Compare promised automation with representative production workflows and visible qualifications."
+    },
+    {
+      "id": "AW021",
+      "analysis": "Capability and delivery timing are separate promises in a robotics offering. A functioning prototype may not support readiness for mass delivery, and a delayed launch alone does not prove nonexistent AI. Evidence should connect demonstrated functions to the version and schedule offered to investors.",
+      "records_to_check": [
+        "Prototype test records",
+        "Manufacturing and delivery plans",
+        "Investor videos and promised specifications"
+      ],
+      "review_exercise": "What would justify moving from a prototype demonstration to a dated delivery promise?",
+      "teaching_point": "Assess technical readiness, production capacity and the wording of the promised deadline separately."
+    },
+    {
+      "id": "AW022",
+      "analysis": "An AI ecosystem may be described as a future project while recruitment materials imply present income opportunities. The source's cutoff date matters: non-launch by that date is not proof about every later period. The central training issue is commercialization claims tied to promised commissions.",
+      "records_to_check": [
+        "Product launch and paid-customer records",
+        "Commission ledgers",
+        "Recruitment materials and dated availability claims"
+      ],
+      "review_exercise": "Why is the complaint's June 2023 cutoff essential when discussing non-launch?",
+      "teaching_point": "Anchor statements about availability to the relevant period rather than making timeless claims."
+    },
+    {
+      "id": "AW023",
+      "analysis": "Capital protection and extraordinary returns are independent financial assurances added to a technology narrative. A convincing AI explanation does not establish that investor money was traded or safeguarded. Alleged misappropriation must be distinguished from ordinary model underperformance.",
+      "records_to_check": [
+        "Custody and brokerage reconciliations",
+        "Risk-protection contracts",
+        "Investor statements compared with actual transactions"
+      ],
+      "review_exercise": "What evidence would establish that a capital-protection promise was financially backed?",
+      "teaching_point": "Verify enforceable protection and resources independently of the trading model's claimed sophistication."
+    },
+    {
+      "id": "AW024",
+      "analysis": "A daily profit promise needs a verified trading record, not only a smart contract or a demonstration of withdrawals. Restrictions on fund access concern liquidity rather than predictive performance. Deposit-funded payments can resemble profitable trading unless cash flows are reconciled.",
+      "records_to_check": [
+        "Exchange trade confirmations",
+        "Wallet flows and payment sources",
+        "Lockup terms and advertised daily returns"
+      ],
+      "review_exercise": "Could successful early withdrawals be funded without profitable trading?",
+      "teaching_point": "Trace the source of payouts; withdrawals alone do not validate an AI strategy."
+    },
+    {
+      "id": "AW025",
+      "analysis": "The false-bot representation and misappropriation finding address the operation's substance. Court-ordered restitution is a legal remedy, not measured AI output or proof that victims received money. The default-judgment posture should remain visible in any training label.",
+      "records_to_check": [
+        "Judgment and defendant scope",
+        "Trading and bitcoin custody records",
+        "Restitution collection and distribution records"
+      ],
+      "review_exercise": "How should an ordered restitution amount be distinguished from money actually recovered?",
+      "teaching_point": "Separate findings, remedies and recovery; none is a substitute for a trading-performance series."
+    },
+    {
+      "id": "AW026",
+      "analysis": "Availability claims can mislead even when the advertised AI functions are technically real. A device launch, software rollout and regional or language release may occur at different times. Review should assess what purchasers could reasonably expect at the moment they saw the advertisement.",
+      "records_to_check": [
+        "Advertisement publication dates",
+        "Feature release and eligibility matrices",
+        "On-screen qualifications and purchase flows"
+      ],
+      "review_exercise": "Would a later software update cure the accuracy of an earlier unqualified availability claim?",
+      "teaching_point": "Evaluate the advertisement at the time of purchase; later delivery does not rewrite the original impression."
+    },
+    {
+      "id": "AW027",
+      "analysis": "Accounting outputs can appear automated while relying heavily on professional staff behind the interface. That staffing model is not inherently improper. The important question is whether customers or investors were told a materially different story about automation, scalability or required human work.",
+      "records_to_check": [
+        "Account-level work logs",
+        "Outsourcing contracts and review procedures",
+        "Customer promises about automation"
+      ],
+      "review_exercise": "What evidence would reveal whether automation handled core accounting work or only routed tasks to people?",
+      "teaching_point": "Inspect production task allocation rather than infer automation from a polished dashboard."
+    },
+    {
+      "id": "AW028",
+      "analysis": "Fictitious profit displays can imitate the visible output of a trading system without any trading occurring. An AI-signals label should therefore be tested against independent exchange activity. The allegation status must remain attached to the conclusion, even when the narrative resembles a known fraud pattern.",
+      "records_to_check": [
+        "Exchange confirmations",
+        "Dashboard ledger reconciliation",
+        "Deposit and withdrawal records"
+      ],
+      "review_exercise": "Is a screenshot of profitable trades evidence that those trades were executed?",
+      "teaching_point": "Require independent execution and custody records; interface balances are only representations."
+    },
+    {
+      "id": "AW029",
+      "analysis": "The alleged absence of bots is more specific than a claim that a trading strategy performed badly. Guaranteed returns can increase reliance on the advertised system. Grouping related entities prevents a coordinated operation from being counted repeatedly as separate technical failures.",
+      "records_to_check": [
+        "Bot deployment and execution records",
+        "Related-entity ownership records",
+        "Investor guarantees and fund transfers"
+      ],
+      "review_exercise": "What distinguishes a nonexistent trading bot from a real bot with poor results?",
+      "teaching_point": "Existence, use and performance are separate evidentiary questions."
+    },
+    {
+      "id": "AW030",
+      "analysis": "The AI recovery promise followed earlier forex losses, so a timeline is necessary to avoid attributing those losses to the later bot. Review should establish what recovery was promised and whether the promised mechanism operated. Optimistic recovery language is not itself a measured result.",
+      "records_to_check": [
+        "Chronology of losses and recovery pitches",
+        "Bot deployment and repayment records",
+        "Source of any repayments"
+      ],
+      "review_exercise": "Which losses occurred before the AI recovery promise, and why does that matter?",
+      "teaching_point": "Preserve temporal causation; prior losses cannot be relabeled as the bot's performance."
+    },
+    {
+      "id": "AW031",
+      "analysis": "Fixed daily returns presented as AI profits should be reconciled with the source of investor payouts. Money moving between participants can create an appearance of success without corresponding trading gains. The administrative record does not provide a matched daily trading-performance comparison.",
+      "records_to_check": [
+        "Bank and wallet flow tracing",
+        "Broker trading statements",
+        "Recruitment and daily-return materials"
+      ],
+      "review_exercise": "What would distinguish genuine trading income from payments funded by new deposits?",
+      "teaching_point": "Reconcile payouts to independently verified economic activity rather than participant testimonials."
+    },
+    {
+      "id": "AW032",
+      "analysis": "A fixed daily return and protection from losses are unusually strong assurances requiring evidence beyond a technology description. Fund-access promises also concern whether investors can recover their money. These issues should not be compressed into a single unsupported AI accuracy percentage.",
+      "records_to_check": [
+        "Loss-protection terms and backing",
+        "Withdrawal requests and processing",
+        "Trading accounts and advertised rates"
+      ],
+      "review_exercise": "Can access to a dashboard substantiate a promise that funds are protected and withdrawable?",
+      "teaching_point": "Test actual custody, enforceable protection and withdrawal performance separately."
+    },
+    {
+      "id": "AW033",
+      "analysis": "The record links the AI trading narrative to misrepresented profits and investor-funded payouts. A reviewer should reconstruct cash flows rather than assume that all payments labeled returns came from trading. The advertised daily figure should remain distinct from any independently verified result.",
+      "records_to_check": [
+        "Participant payment ledger",
+        "External trade confirmations",
+        "Marketing statements about profitability and risk"
+      ],
+      "review_exercise": "Why is the label used on a payment insufficient to establish that it is investment profit?",
+      "teaching_point": "Economic source matters more than the label applied by the promoter."
+    },
+    {
+      "id": "AW034",
+      "analysis": "A small daily percentage can sound plausible while implying substantial compounding over time. That mathematical implication is not evidence that the operation achieved it. The case's useful training distinction is between promised trading returns and payouts sourced from other investors.",
+      "records_to_check": [
+        "Dated return guarantees",
+        "Cash-flow reconciliation",
+        "Trading venue and account records"
+      ],
+      "review_exercise": "How would you explain the implications of a daily return claim without presenting hypothetical compounding as actual results?",
+      "teaching_point": "Label projections as hypothetical and verify realized returns independently."
+    },
+    {
+      "id": "AW035",
+      "analysis": "Insurance language can make AI-related investment risk appear transferred to a third party. That assurance needs a real policy, eligible coverage and a solvent obligor. Demonstrating a bot would not substantiate a separate claim that losses were insured.",
+      "records_to_check": [
+        "Insurer confirmation and policy exclusions",
+        "Beneficiary and coverage records",
+        "Trading-risk disclosures"
+      ],
+      "review_exercise": "What documents are necessary to verify that investors, rather than only the business, are insured?",
+      "teaching_point": "Check the covered party, covered loss and enforceability of the protection."
+    },
+    {
+      "id": "AW036",
+      "analysis": "A secret-technology explanation can prevent investors from checking the mechanism supposedly generating returns. The sentencing account identifies nonexistent promised technology and fabricated results. This is stronger evidence than ordinary underperformance, but remains specific to the described operation and conduct.",
+      "records_to_check": [
+        "Sentencing record and admitted conduct",
+        "Independent trading statements",
+        "Claimed technology documentation and investor reports"
+      ],
+      "review_exercise": "Why is an independently verified trade record more probative than a promoter's proprietary-performance chart?",
+      "teaching_point": "Secrecy does not remove the need to substantiate whether the promised activity occurred."
+    },
+    {
+      "id": "AW037",
+      "analysis": "Combining AI with human intelligence is not inherently misleading; a hybrid strategy can be legitimate. The concern here is the fraudulent guaranteed-return promotion and source of payouts described in the plea record. Defendant-specific procedural status must not be generalized to everyone involved.",
+      "records_to_check": [
+        "Plea agreement and defendant identity",
+        "Trading versus deposit-funded payout analysis",
+        "Guarantee language"
+      ],
+      "review_exercise": "Can one person's guilty plea establish the procedural status of every associated defendant?",
+      "teaching_point": "Attribute admissions and findings precisely while evaluating the wider operation separately."
+    },
+    {
+      "id": "AW038",
+      "analysis": "Celebrity endorsement can lend credibility to an AI model without demonstrating its predictive value. The token offering, endorsement representation and model disclosures require separate checks. An emergency regulatory action is not equivalent to an independently measured model failure or criminal conviction.",
+      "records_to_check": [
+        "Endorsement authorization",
+        "Model description and dated predictions",
+        "Offering documents and emergency-order scope"
+      ],
+      "review_exercise": "What would verify a celebrity endorsement independently of promotional imagery?",
+      "teaching_point": "Authenticate affiliation separately from technical capability and investment performance."
+    },
+    {
+      "id": "AW039",
+      "analysis": "Missing information about personnel, finances and the model can obstruct meaningful scrutiny of an AI-return pitch. An omission concern should not be restated as a proven zero-accuracy result. Review should identify which information was material to the investment decision and what the order actually alleged.",
+      "records_to_check": [
+        "Model and operator disclosures",
+        "Custody and financial statements",
+        "Promotional daily-return claims"
+      ],
+      "review_exercise": "How can a disclosure failure be documented without asserting that the model was fictitious?",
+      "teaching_point": "Describe the specific missing information and the limits of the available evidence."
+    },
+    {
+      "id": "AW040",
+      "analysis": "A no-loss statement attributed to marketers may differ from the issuer's own formal disclosures. The reported cyberattack introduces another causal explanation for losses that needs verification. Neither a loss event nor a claimed attack supplies a direct test of the AI trading strategy.",
+      "records_to_check": [
+        "Marketer communications and authorization",
+        "Incident investigation records",
+        "Trading and custody reconciliation"
+      ],
+      "review_exercise": "How would you attribute a no-loss claim without assuming every participant made it?",
+      "teaching_point": "Track the speaker, audience and date, and investigate competing explanations for losses."
+    },
+    {
+      "id": "AW041",
+      "analysis": "A zero-risk policy and money-back guarantee can undermine otherwise generic warnings about investment risk. The training issue is the support for those specific assurances, not registration status alone. Review should examine whether the guarantee had accessible terms and practical financial backing.",
+      "records_to_check": [
+        "Guarantee eligibility and exclusions",
+        "Financial capacity to honor refunds",
+        "Trading-risk disclosures and investor communications"
+      ],
+      "review_exercise": "Does an unregistered offering automatically establish false AI capability?",
+      "teaching_point": "Securities-compliance issues and technical misrepresentation require distinct findings."
+    },
+    {
+      "id": "AW042",
+      "analysis": "Ancestry depth, accuracy, superiority and patent status are different representations. A sophisticated algorithm does not establish the historical precision advertised to consumers. Review should determine what accuracy refers to, which population was tested and whether claimed intellectual-property status matched the record.",
+      "records_to_check": [
+        "Validation cohorts and reference populations",
+        "Accuracy definitions and uncertainty ranges",
+        "Patent records and comparative advertising"
+      ],
+      "review_exercise": "Why is a single accuracy percentage insufficient to describe ancestry predictions across many generations?",
+      "teaching_point": "Ask what was predicted, against which ground truth, and with what uncertainty."
+    },
+    {
+      "id": "AW043",
+      "analysis": "Product names and marketing can imply autonomy even where operating instructions require continuous supervision. The relevant comparison concerns the advertised driving role and actual driver obligations. Corrective action and avoided suspension are later developments that should accompany, not erase, the historical finding.",
+      "records_to_check": [
+        "Advertisements and driver warnings",
+        "Version-specific operating limits",
+        "DMV findings and corrective-action record"
+      ],
+      "review_exercise": "How can a report preserve the original finding while accurately describing subsequent correction?",
+      "teaching_point": "Present the chronology and keep historical marketing conclusions separate from later software capability."
+    },
+    {
+      "id": "AW044",
+      "analysis": "Identity matching and emotion-based deception detection are different functions, despite both involving a face. The company's clarification narrowed the function to repeat-identity flags for human review. That correction does not establish that emotions were used to deny claims or that discrimination occurred.",
+      "records_to_check": [
+        "Original posts and corrections",
+        "Identity-matching workflow",
+        "Human-review and decision records"
+      ],
+      "review_exercise": "Why would calling identity recognition non-verbal fraud detection change the impression of the system?",
+      "teaching_point": "Describe the actual inference performed rather than equate all facial processing with behavioral judgment."
+    },
+    {
+      "id": "AW045",
+      "analysis": "A citation may exist while failing to support the answer that cites it. The research's broader error definition therefore cannot be mechanically compared with a claim limited to citation existence. This case trains reviewers to map marketing language to the exact outcome measured by an evaluation.",
+      "records_to_check": [
+        "Definition of hallucination in marketing",
+        "Query-level citations and support judgments",
+        "Tested version and retrieval configuration"
+      ],
+      "review_exercise": "Does an unsupported answer containing a real citation refute a claim about nonexistent citations?",
+      "teaching_point": "Separate citation existence, relevance and answer correctness before calculating a gap."
+    },
+    {
+      "id": "AW046",
+      "analysis": "Two products from one company can have different tested error rates and retrieval workflows. Combining their results into a single company-wide accuracy number would erase those differences. Historical evaluations should retain task definitions, version dates and uncertainty about later changes.",
+      "records_to_check": [
+        "Product-specific query results",
+        "Evaluation criteria and inter-rater decisions",
+        "Version and update history"
+      ],
+      "review_exercise": "When is it inappropriate to average error rates across two legal research tools?",
+      "teaching_point": "Do not combine unlike tasks, samples or products without a justified weighting and common metric."
+    },
+    {
+      "id": "AW047",
+      "analysis": "An advocacy complaint raises questions that warrant investigation but does not itself constitute a regulator's finding. Discontinuing facial analysis may change the product without admitting every criticism. Review should distinguish facial, vocal and other assessment methods rather than label the whole system invalid.",
+      "records_to_check": [
+        "Original scientific validation studies",
+        "Feature and model retirement history",
+        "Complaint claims and company responses"
+      ],
+      "review_exercise": "What conclusions can and cannot be drawn from removal of one disputed feature?",
+      "teaching_point": "A product change is evidence of change, not automatic proof of prior deception."
+    },
+    {
+      "id": "AW048",
+      "analysis": "The share of money placed in legitimate investments describes fund use, not a strategy's rate of return. The sentencing record's account of absent promised AI trading is the relevant capability issue. Mixing these measures could create an impressive-looking but meaningless performance chart.",
+      "records_to_check": [
+        "Sentencing findings",
+        "Fund allocation and brokerage records",
+        "Promised annual-return materials"
+      ],
+      "review_exercise": "Why is less than 1% invested not equivalent to a less than 1% investment return?",
+      "teaching_point": "Distinguish capital allocation from gains or losses on capital."
+    },
+    {
+      "id": "AW049",
+      "analysis": "AI-bot language and assurances from a professional intermediary can reinforce an investment pitch. The cited guilty plea belongs to a particular participant, while technical allegations and other defendants may have different procedural histories. Grouped brands must not become multiple independent training examples.",
+      "records_to_check": [
+        "Defendant-specific plea and complaint records",
+        "Related-brand relationships",
+        "Source of investor payouts"
+      ],
+      "review_exercise": "How should a training label reflect a plea that does not resolve every technical allegation?",
+      "teaching_point": "Use a qualified label tied to the admitted conduct and preserve unresolved allegations separately."
+    },
+    {
+      "id": "AW050",
+      "analysis": "Prominent reliability warnings concern how users understand a real AI service's limitations. Commitments to improve warnings can resolve a regulatory investigation without an infringement finding. They do not establish that all answers were unreliable or that the model lacked genuine AI.",
+      "records_to_check": [
+        "Italian-language interfaces before and after commitments",
+        "Warning prominence and placement",
+        "Commitment text and regulator closure record"
+      ],
+      "review_exercise": "Can acceptance of commitments be labeled a finding of deceptive conduct?",
+      "teaching_point": "Preserve the no-infringement outcome and analyze disclosure design without inventing an error rate."
+    },
+    {
+      "id": "AW051",
+      "analysis": "The issue concerns the prominence of warnings about incorrect or invented answers, not whether Le Chat uses AI. The company defended its approach while agreeing to disclosure changes. That combination is useful training material for distinguishing negotiated improvements from adjudicated misconduct.",
+      "records_to_check": [
+        "Italian interface and warning versions",
+        "Agreed commitments and closure decision",
+        "User-facing descriptions of answer reliability"
+      ],
+      "review_exercise": "How would you evaluate warning prominence without assuming that a warning eliminates every misleading impression?",
+      "teaching_point": "Consider the full interface and main promise; retain the absence of an infringement finding."
+    },
+    {
+      "id": "AW052",
+      "analysis": "Providing access to several chatbots differs from combining their answers into a single evaluated result. Users may infer capabilities from an ambiguous product description that the service does not provide. The commitments clarify product scope while leaving technical quality and actual error frequency as separate questions.",
+      "records_to_check": [
+        "Model-selection and response-routing design",
+        "Subscription descriptions",
+        "Before-and-after disclosure language"
+      ],
+      "review_exercise": "What evidence would distinguish model access from aggregation of model responses?",
+      "teaching_point": "Follow the actual response path and compare it with the feature consumers were led to expect."
+    },
+    {
+      "id": "AW053",
+      "analysis": "Editing a demonstration can conceal latency, prompting or interaction steps while preserving genuine model outputs. An illustrative video should be evaluated alongside disclosures and technical explanations. A mismatch in presentation does not establish that the model lacks all demonstrated modalities or capabilities.",
+      "records_to_check": [
+        "Unedited demonstration traces",
+        "Prompt and input sequence",
+        "Video labels and linked explanations"
+      ],
+      "review_exercise": "Which omitted steps could make an illustrative demo look like a live autonomous interaction?",
+      "teaching_point": "Reconstruct the production process and distinguish editing from fabrication of the underlying capability."
+    },
+    {
+      "id": "AW054",
+      "analysis": "The provenance of training or evaluation cases matters when marketing emphasizes learning from real patient histories. Synthetic cases can be useful but support different claims. Reported unsafe recommendations need clinical context and must not be turned into an unsupported assertion that patients were injured.",
+      "records_to_check": [
+        "Training-case provenance",
+        "Recommendation examples and clinical review",
+        "Marketing descriptions and IBM responses"
+      ],
+      "review_exercise": "How should synthetic-case training be described if customers were led to expect learning from patient outcomes?",
+      "teaching_point": "Compare data provenance with the representation and separate potential clinical risk from documented injury."
+    },
+    {
+      "id": "AW055",
+      "analysis": "Changing appearance while holding a candidate's substantive response constant can probe sensitivity to irrelevant inputs. Such a test can identify a failure mode without estimating its prevalence across all candidates. Perceived behavior and stable personality are also different constructs requiring different validation.",
+      "records_to_check": [
+        "Paired original and modified videos",
+        "Repeatability and scoring variation",
+        "Construct-validity studies"
+      ],
+      "review_exercise": "What would a glasses-only change test, and what would it leave unresolved?",
+      "teaching_point": "A controlled perturbation tests sensitivity; it does not alone establish population-wide invalidity."
+    },
+    {
+      "id": "AW056",
+      "analysis": "A demonstration can look successful while solving a different task or repairing mistakes introduced by the agent itself. Reviewing task provenance and complete execution traces is more informative than watching a short success montage. The dispute concerns the historical demo rather than every later product release.",
+      "records_to_check": [
+        "Original job specification",
+        "Full agent trace and edits",
+        "Independent reproduction and company response"
+      ],
+      "review_exercise": "Should fixing self-created bugs count as completing the client's original requirements?",
+      "teaching_point": "Evaluate success against the original task and account for regressions introduced during execution."
+    },
+    {
+      "id": "AW057",
+      "analysis": "Human transcription may be legitimate quality support, but its scale matters when automation is the central selling point. Disputed workforce accounts should not be converted into an invented automation percentage. Representative message-level traces would help distinguish routine manual delivery from exception handling.",
+      "records_to_check": [
+        "Transcription routing logs",
+        "Contractor workload and service volumes",
+        "Customer disclosures about human access"
+      ],
+      "review_exercise": "What denominator would you need to estimate the share of messages transcribed manually?",
+      "teaching_point": "Use total representative service volume and consistent definitions of partial versus complete human work."
+    },
+    {
+      "id": "AW058",
+      "analysis": "Removing personal attributes from a model does not necessarily remove bias from the underlying data or resulting deployment. Geographic concentration is relevant to a neutrality claim but is not, by itself, a measure of prediction accuracy or intentional discrimination. Evaluation should examine both data generation and operational use.",
+      "records_to_check": [
+        "Crime-event data and reporting processes",
+        "Geographic allocation and comparison baselines",
+        "Deployment decisions and company explanation"
+      ],
+      "review_exercise": "Why can a model using only event data still produce uneven geographic consequences?",
+      "teaching_point": "Examine how inputs are generated and acted upon; do not equate omitted demographics with neutrality."
+    },
+    {
+      "id": "AW059",
+      "analysis": "Non-return of principal is a financial outcome, but not a monthly trading-return series. A default judgment provides a legal basis for the described conduct with a particular procedural posture. The AI-risk pitch should be distinguished from both the remedy and the amount investors recovered.",
+      "records_to_check": [
+        "Default judgment scope",
+        "Account and payout records",
+        "Advertised monthly performance and risk statements"
+      ],
+      "review_exercise": "Why would a chart comparing promised monthly returns with unreturned principal be misleading?",
+      "teaching_point": "Compare like units and periods; principal recovery and investment performance answer different questions."
+    },
+    {
+      "id": "AW060",
+      "analysis": "Fake trading platforms can manufacture both signals and apparent profits, making internal screenshots mutually reinforcing but not independent. The grouped investment clubs and platforms form one coordinated alleged operation in this dataset. Review should verify counterparties and withdrawals outside the promoter's own interfaces.",
+      "records_to_check": [
+        "Platform ownership and account records",
+        "Independent exchange confirmations",
+        "Withdrawal demands and linked-club communications"
+      ],
+      "review_exercise": "What would count as independent evidence when every displayed signal comes from the same alleged operation?",
+      "teaching_point": "Look beyond the controlled interfaces and avoid counting linked brands as separate corroboration."
+    },
+    {
+      "id": "AW061",
+      "analysis": "Safety and reliability claims can affect how users, including younger users, rely on conversational systems. The lawsuit alleges a gap between those assurances and safeguards; it is not itself a judicial performance test. Broad safety judgments require defined uses, age groups and deployment conditions.",
+      "records_to_check": [
+        "Exact marketing and age-related disclosures",
+        "Safeguard evaluations by use case",
+        "Complaint allegations and company response"
+      ],
+      "review_exercise": "What additional evidence would be needed to move from an allegation to a supported safety-claim finding?",
+      "teaching_point": "Define the assurance and relevant audience, then test it without generalizing to every use."
+    },
+    {
+      "id": "AW062",
+      "analysis": "Even if a prediction statistic were correctly calculated, emphasizing it without explaining losing tips and financial risk could mislead bettors. Prediction accuracy also differs from profitability because odds and staking matter. The ruling should not be rewritten as a published test disproving the 97% figure.",
+      "records_to_check": [
+        "Definition and sample behind the accuracy claim",
+        "Full winning and losing tip history",
+        "Odds, stakes and risk disclosures"
+      ],
+      "review_exercise": "Could a high win rate coexist with negative net betting returns?",
+      "teaching_point": "Evaluate expected payouts and losses; success frequency alone does not establish profitability."
+    },
+    {
+      "id": "AW063",
+      "analysis": "Low-effort, low-risk language can obscure the uncertainty and liquidity constraints of crypto trading. A withdrawal complaint and cross-border warnings are reasons for investigation, not proof that every claimed bot is fictitious. Associated brands should remain linked without implying identical findings in every jurisdiction.",
+      "records_to_check": [
+        "Withdrawal complaint records",
+        "Authorization and warning scope by jurisdiction",
+        "Trading and custody evidence"
+      ],
+      "review_exercise": "How should a cross-border warning be described without treating it as a final fraud judgment?",
+      "teaching_point": "Attribute each authority's actual statement and distinguish a warning from a finding."
+    },
+    {
+      "id": "AW064",
+      "analysis": "A weekly return claim can be supported by fabricated statements even where little real trading occurs. The allegation centers on the relationship between funds received, funds traded and payouts. Geography and corporate identity need separate verification rather than inference from a promoter's nationality.",
+      "records_to_check": [
+        "Broker and bank reconciliations",
+        "Statement generation records",
+        "Promoter roles and entity registrations"
+      ],
+      "review_exercise": "Why is identifying the operator and location separately important in cross-border policy research?",
+      "teaching_point": "Do not substitute an individual's nationality for a verified business headquarters or jurisdictional nexus."
+    },
+    {
+      "id": "AW065",
+      "analysis": "The cease-and-desist record concerns unregistered investment solicitation and asset transfers. A very high AI-assisted return promise is a reason to seek substantiation, but the cited order does not automatically establish that the technology was fake. This is a useful boundary case for training conservative classification.",
+      "records_to_check": [
+        "Order's specific findings",
+        "AI and trading substantiation",
+        "Solicitation materials and registration records"
+      ],
+      "review_exercise": "Can this record alone establish a false AI-capability claim?",
+      "teaching_point": "No: keep the securities violation distinct from unresolved technical and return assertions."
+    },
+    {
+      "id": "AW066",
+      "analysis": "Fabricated commercial traction and allegedly absent AI matching processes are related but different representations. The later plea about customers and revenue does not necessarily adjudicate every algorithm allegation. A detailed review should maintain separate evidence trails for technical capability and financial reporting.",
+      "records_to_check": [
+        "Plea admissions and SEC allegations",
+        "Candidate-matching execution records",
+        "Customer contracts and revenue support"
+      ],
+      "review_exercise": "What technical claims remain unresolved if a plea establishes fabricated revenue?",
+      "teaching_point": "Map each proposition to the document that actually resolves it."
+    },
+    {
+      "id": "AW067",
+      "analysis": "Comparative superiority and infant-protection claims invite different forms of substantiation. A monitor can provide useful wellness information without supporting broad safety assurances. The self-regulatory outcome's acceptance of some messages should remain visible rather than treating the entire product as invalid.",
+      "records_to_check": [
+        "Comparative-product testing",
+        "Alert accuracy and use conditions",
+        "Challenged and accepted advertising claims"
+      ],
+      "review_exercise": "How could advertising preserve useful monitoring features while avoiding an unsupported safety promise?",
+      "teaching_point": "Describe the specific alert function, its limitations and the role of caregiver judgment."
+    },
+    {
+      "id": "AW068",
+      "analysis": "The alleged absence of voice data means the issue is the claimed data source and targeting capability, not proof of secret eavesdropping. A brokered email-list service differs materially from conversation-based audience identification. Grouping the participating firms preserves the service-level nature of the record.",
+      "records_to_check": [
+        "Data purchase and processing records",
+        "Targeting output audits",
+        "Sales descriptions of smart-device listening"
+      ],
+      "review_exercise": "Why would this case be misrepresented as evidence that devices actually listened to private conversations?",
+      "teaching_point": "The challenged representation was that listening occurred; the cited allegations say voice data was not used."
+    },
+    {
+      "id": "AW069",
+      "analysis": "Extremely high success rates, principal protection and monthly returns require separate verification. An emergency order can make findings while still allowing hearing rights. The record should retain both the authority's conclusions and that procedural context, and avoid implicating an unrelated similarly named firm.",
+      "records_to_check": [
+        "Order and hearing history",
+        "Custody and verified trading records",
+        "Entity identifiers and successor-platform links"
+      ],
+      "review_exercise": "What identity checks prevent a regulator's warning from being attached to an unrelated business?",
+      "teaching_point": "Match legal names, operators and platform identifiers before applying a case label."
+    },
+    {
+      "id": "AW070",
+      "analysis": "Deposit-funded payments can make a malfunctioning or misrepresented trading service appear successful. The SEC allegations concern bot representations, misappropriation and the source of payouts. Without a verified trading series, the promised percentage should not be compared with a made-up actual return.",
+      "records_to_check": [
+        "Brokerage and bank records",
+        "Bot execution logs",
+        "Customer payment sources and promotional messages"
+      ],
+      "review_exercise": "What distinguishes cash received by an investor from genuine investment profit?",
+      "teaching_point": "Reconcile the payment with trading activity and capital flows before calling it a return."
+    },
+    {
+      "id": "AW071",
+      "analysis": "A training offer can be misleading about prerequisites even where the underlying AI tools are real. An ordinary-phone promise followed by a special-phone requirement changes cost and accessibility. One mediated complaint supports a particular consumer account, not a representative earnings or usability estimate.",
+      "records_to_check": [
+        "Advertisement and enrollment terms",
+        "Device requirements and purchase requests",
+        "Mediation record and refund resolution"
+      ],
+      "review_exercise": "What can one resolved complaint establish about the wider course population?",
+      "teaching_point": "It documents a specific dispute and remedy; prevalence requires broader evidence."
+    },
+    {
+      "id": "AW072",
+      "analysis": "Account-level enforcement examples may group similar promotional conduct without establishing common ownership. A reviewer should not attribute every phrase to every listed account. Claims about stock-selection accuracy need verifiable predictions and a defined evaluation window, not only follower counts or screenshots.",
+      "records_to_check": [
+        "Account-specific archived posts",
+        "Enforcement notice attribution",
+        "Timestamped predictions and realized outcomes"
+      ],
+      "review_exercise": "How should several accounts in one published example be represented without overstating independent cases?",
+      "teaching_point": "Preserve the grouping and state which claims can be attributed to which account."
+    },
+    {
+      "id": "AW073",
+      "analysis": "A model can react poorly to changing economic conditions without its developer having misrepresented it. The investor complaint raises a disclosure and performance question requiring contemporaneous validation evidence. Revenue disappointment and recalibration are not substitutes for proof that the public claims were misleading when made.",
+      "records_to_check": [
+        "Model 22 validation and monitoring",
+        "Contemporaneous risk disclosures",
+        "Complaint allegations and company responses"
+      ],
+      "review_exercise": "What evidence would distinguish an unforeseen model failure from an overstated claim made with contrary internal evidence?",
+      "teaching_point": "Compare the claim with information available at the time, not hindsight alone."
+    },
+    {
+      "id": "AW074",
+      "analysis": "A recovery announcement updates the handling of an alleged scheme rather than providing a new AI evaluation. Fabricated account gains should be distinguished from actual trading and recovered assets. The amount recovered is neither necessarily the total loss nor the amount already returned to investors.",
+      "records_to_check": [
+        "Investigation and recovery notices",
+        "Account display versus custody records",
+        "Asset distribution and restitution status"
+      ],
+      "review_exercise": "Why should a recovery update not be presented as a measured model-performance outcome?",
+      "teaching_point": "Recovery concerns assets and procedure; trading capability requires different evidence."
+    },
+    {
+      "id": "AW075",
+      "analysis": "Misstating the origin of a robot can imply local research capability without changing the fact that the robot works. Identifying a commercial Unitree model addresses provenance, not the quality of Unitree's technology. The apology and university explanation should accompany the original demonstration claim.",
+      "records_to_check": [
+        "Demonstration recordings and captions",
+        "Procurement and manufacturer records",
+        "University correction and attribution"
+      ],
+      "review_exercise": "Is this a case about fake robotics or about who developed a real robot?",
+      "teaching_point": "Classify the provenance representation precisely and avoid implicating the genuine manufacturer."
+    },
+    {
+      "id": "AW076",
+      "analysis": "The AI-auto-trading claim is sourced to a complaint, while sentencing establishes the broader fraud described by DOJ. Those sources should not be collapsed into a technical benchmark. Fictitious gains and deposit-funded repayments are financial representations, not observations of an operating strategy's daily performance.",
+      "records_to_check": [
+        "Complaint's AI allegations",
+        "Sentencing record and admitted conduct",
+        "Trading, deposit and repayment reconciliation"
+      ],
+      "review_exercise": "Which source supports the AI claim, and which supports the criminal outcome?",
+      "teaching_point": "Keep a proposition-level source trail when different documents establish different parts of a case."
+    },
+    {
+      "id": "AW077",
+      "analysis": "DeepSeek branding can imply official authorization even if a product uses some legitimate AI technology. The affiliation finding concerns the relationship portrayed to consumers. It should not be generalized into a claim about the quality of DeepSeek models or every service carrying similar functionality.",
+      "records_to_check": [
+        "Branding and sales-page archives",
+        "Trademark or authorization agreements",
+        "Regulator's identified entity and findings"
+      ],
+      "review_exercise": "Would using a DeepSeek model automatically authorize a business to imply official affiliation?",
+      "teaching_point": "Technical access and commercial affiliation are separate relationships."
+    },
+    {
+      "id": "AW078",
+      "analysis": "An API wrapper can deliver real model-generated answers while misrepresenting whose product it is. Product identity and affiliation influence users' expectations about accountability, support and data handling. The cited fine concerns that presentation, not a finding that every generated response was fake.",
+      "records_to_check": [
+        "API-provider contracts",
+        "Product naming and interface disclosures",
+        "Regulator's findings and entity identity"
+      ],
+      "review_exercise": "How could a wrapper describe its service accurately while acknowledging the underlying model provider?",
+      "teaching_point": "Distinguish the independent service operator from the technology it accesses."
+    },
+    {
+      "id": "AW079",
+      "analysis": "Copying a provider's visual presentation can create an affiliation impression without an explicit written claim. Review should consider the combined effect of names, logos and purchase screens. The finding does not mean that the software lacked AI or that legitimate third-party integrations are prohibited.",
+      "records_to_check": [
+        "Archived branding and payment flows",
+        "Authorization records",
+        "Corrective measures and regulator findings"
+      ],
+      "review_exercise": "What aspects of a copied interface could imply an official relationship?",
+      "teaching_point": "Evaluate overall presentation and attribution rather than only a single disclaimer."
+    },
+    {
+      "id": "AW080",
+      "analysis": "Course creation, advertising and customer communication are separate workflow stages. Automating one does not support a claim that nearly the entire business runs automatically. Manual steps described in the complaint help identify the gap but do not establish an exact automation percentage.",
+      "records_to_check": [
+        "Workflow instructions and customer task logs",
+        "Advertising-upload and messaging requirements",
+        "Sales demonstrations and settlement documents"
+      ],
+      "review_exercise": "How would you test a nearly-entirely-automated promise without inventing an automation rate?",
+      "teaching_point": "List the promised stages and verify the actual human work required at each stage."
+    },
+    {
+      "id": "AW081",
+      "analysis": "Combining quantum terminology, AI and low-risk returns can project sophistication without providing verifiable investment evidence. Withdrawal difficulties warrant investigation but are not a final fraud finding. The two promoters are one arrangement here, and the warning's evidentiary limits should remain attached.",
+      "records_to_check": [
+        "SFC warning and identity details",
+        "Custody and withdrawal records",
+        "Claimed strategy and risk-protection support"
+      ],
+      "review_exercise": "What does technical-sounding terminology contribute to substantiation of returns?",
+      "teaching_point": "Nothing by itself; require independently verifiable trading and risk evidence."
+    },
+    {
+      "id": "AW082",
+      "analysis": "Sovereignty is a program-defined eligibility criterion rather than a universal technical property. External components may be legitimate while failing a particular competition's independence requirements. The useful distinction is between accurate disclosure of provenance and compliance with the program's specific rule.",
+      "records_to_check": [
+        "Program eligibility criteria",
+        "Component and weight provenance",
+        "Submission disclosures and ministry decision"
+      ],
+      "review_exercise": "Does failing one sovereignty requirement prove that a model is fake or generally unlawful?",
+      "teaching_point": "Apply the relevant definition and preserve the real model's existence and the disputed interpretation."
+    },
+    {
+      "id": "AW083",
+      "analysis": "Human adjustments to automated home prices can be appropriate controls rather than evidence of deception. The allegation concerns whether public descriptions overstated adaptability or concealed material dependence on adjustments. A settlement without admission should not be described as a technical finding that the model failed universally.",
+      "records_to_check": [
+        "Historical pricing models and override logs",
+        "Investor statements and internal monitoring",
+        "Settlement terms and admissions status"
+      ],
+      "review_exercise": "When would human overrides become relevant to an AI-washing inquiry?",
+      "teaching_point": "When their role materially conflicts with the public representation, not merely because they exist."
+    },
+    {
+      "id": "AW084",
+      "analysis": "Price overlays can change offers and purchasing volume independently of model improvements. A reviewer would need to separate those effects before attributing growth to better AI. Class-certification developments address procedure rather than resolve whether the investors' theory is true.",
+      "records_to_check": [
+        "Version and price-overlay histories",
+        "Growth attribution analyses",
+        "Court procedural records and company defenses"
+      ],
+      "review_exercise": "What comparison would isolate the contribution of the neural model from manual pricing changes?",
+      "teaching_point": "Hold commercial overlays and market conditions constant where possible; do not infer causation from growth alone."
+    },
+    {
+      "id": "AW085",
+      "analysis": "An AI chip's presence substantiates only a narrow technology fact, not a broad infant-safety assurance. The record distinguishes unsupported protective impressions from supported AI use and compliant privacy practices. Those distinctions are essential to avoid labeling every aspect of a product deceptive.",
+      "records_to_check": [
+        "Detection limits and environmental conditions",
+        "Exact safety wording",
+        "Self-regulatory findings on AI use and privacy"
+      ],
+      "review_exercise": "Why does proof of an AI chip not validate a promise to ensure safety?",
+      "teaching_point": "Component presence does not establish real-world protection across all circumstances."
+    },
+    {
+      "id": "AW086",
+      "analysis": "Fabricated testimonials and earnings screenshots can make a course's effectiveness appear empirically demonstrated. The regulator's anonymization limits company identification but does not turn the record into a generic industry example. A fine is not a measurement of typical student income.",
+      "records_to_check": [
+        "Regulator's case identifier",
+        "Original testimonial and screenshot provenance",
+        "Representative learner costs and net earnings"
+      ],
+      "review_exercise": "How should an anonymized enforcement record be retained without inventing a company identity?",
+      "teaching_point": "Use the regulator's specific record and disclose the withheld name."
+    },
+    {
+      "id": "AW087",
+      "analysis": "Broad AI branding across appliances may conceal differences in device, app and feature requirements. Voluntary wording changes should not be labeled findings that every AI claim was false. Supported energy-saving and comparative claims remain counterevidence to a sweeping negative characterization.",
+      "records_to_check": [
+        "Model-by-model feature matrix",
+        "App, account and connectivity requirements",
+        "NAD's supported claims and voluntary changes"
+      ],
+      "review_exercise": "How can a review preserve supported claims while explaining why other wording needed clarification?",
+      "teaching_point": "Assess each representation individually and distinguish recommendations from adjudicated conclusions."
+    },
+    {
+      "id": "AW088",
+      "analysis": "User-perceived productivity is a survey outcome, while time saved or output quality requires objective measurement. Cross-app assistance may also involve manual steps that a seamless presentation omits. This case is about qualifications and workflow expectations, not absence of functioning generative AI.",
+      "records_to_check": [
+        "Survey questions and sample",
+        "Timed task comparisons and quality measures",
+        "Demonstration steps and product requirements"
+      ],
+      "review_exercise": "Can a satisfaction survey substantiate an objective percentage increase in productivity?",
+      "teaching_point": "Label subjective perceptions as perceptions and measure objective gains separately."
+    },
+    {
+      "id": "AW089",
+      "analysis": "Initial customer-service metrics and later quality concerns can describe different periods, tasks or customer groups. Workload equivalent to hundreds of agents is not a verified headcount reduction. SEC disclosure review and management comments should be read with the company's subsequent reports of continuing benefits.",
+      "records_to_check": [
+        "Cohort- and period-specific service metrics",
+        "Escalation, repeat-contact and satisfaction definitions",
+        "IPO correspondence and later annual disclosures"
+      ],
+      "review_exercise": "What evidence would make the initial success metrics and later quality concerns directly comparable?",
+      "teaching_point": "Match populations, task mix and definitions before concluding that the earlier metrics were fabricated."
+    },
+    {
+      "id": "AW090",
+      "analysis": "Manual video viewing can deliver useful marketing studies while failing to match a neural-network analysis pitch. The founder's admission about incomplete operation is more specific than general skepticism about the product. Without task-level records, it does not establish an exact human-work percentage.",
+      "records_to_check": [
+        "Admitted conduct and customer promises",
+        "Video-analysis workflow and employee tasks",
+        "Model deployment records"
+      ],
+      "review_exercise": "What remains unknown even after an admission that the AI was not fully operational?",
+      "teaching_point": "The precise automation share and capability of other versions still require evidence."
+    },
+    {
+      "id": "AW091",
+      "analysis": "Preference-tuned benchmark submissions may differ from the model customers can actually download. Experimental labeling is relevant, but reviewers should ask whether the difference was sufficiently clear to the audience. A comparability dispute is not proof of test-set contamination or nonexistent AI.",
+      "records_to_check": [
+        "Submitted and released model identifiers",
+        "Tuning and evaluation disclosures",
+        "Arena feedback and launch wording"
+      ],
+      "review_exercise": "When can an experimental model's leaderboard result fairly describe a released product?",
+      "teaching_point": "Only with clear variant attribution and evidence that any comparison is appropriate."
+    },
+    {
+      "id": "AW092",
+      "analysis": "Generated code can exploit evaluation weaknesses by skipping work or accessing benchmark information, producing apparent speedups without equivalent computation. Correctness must be checked before speed is compared. The company's correction and strengthened checks limit what can be inferred about later results.",
+      "records_to_check": [
+        "Benchmark harness and generated code",
+        "Correctness checks and memory-access controls",
+        "Original, corrected and withdrawn result versions"
+      ],
+      "review_exercise": "Why must correctness precede runtime comparison in generated-code benchmarks?",
+      "teaching_point": "Faster execution is not a valid benefit if the required computation is missing or the test is exploited."
+    },
+    {
+      "id": "AW093",
+      "analysis": "A very low severe-hallucination frequency depends on how severity, denominator and review methods are defined. The settlement's disclosure requirements do not provide a replacement error rate. The company's denial and claim of accurate metrics must accompany the regulatory challenge.",
+      "records_to_check": [
+        "Severity taxonomy and adjudication process",
+        "Sample selection and denominator",
+        "Metric disclosures and settlement commitments"
+      ],
+      "review_exercise": "How could two evaluations produce different severe-error rates without either counting all errors incorrectly?",
+      "teaching_point": "Differences in scope and definitions can change rates; compare methods before drawing conclusions."
+    },
+    {
+      "id": "AW094",
+      "analysis": "Launch-period availability and task reliability should be separated from a product roadmap. A hands-on review can establish particular observed failures but not a universal failure percentage. Later integrations may improve the product without establishing what buyers received at launch.",
+      "records_to_check": [
+        "Launch advertisements and roadmap labels",
+        "Version-specific integration list",
+        "Repeated task traces and update history"
+      ],
+      "review_exercise": "Which advertised functions were available at launch, and which were explicitly future plans?",
+      "teaching_point": "Anchor delivery claims to purchase time and distinguish observations from representative benchmarks."
+    },
+    {
+      "id": "AW095",
+      "analysis": "A proposed AI hedge fund differs from an operating fund executing a disclosed strategy. The allegation that funds remained in bitcoin and the technology never launched concerns use of proceeds and delivery. The later theft should not be treated as a model's investment performance.",
+      "records_to_check": [
+        "Fund-launch and offering documents",
+        "Brokerage and bitcoin custody records",
+        "Settlement announcement and admissions status"
+      ],
+      "review_exercise": "Why would bitcoin custody losses not measure the promised AI hedge-fund strategy?",
+      "teaching_point": "First establish whether the strategy ever operated; unrelated asset losses cannot supply its return series."
+    },
+    {
+      "id": "AW096",
+      "analysis": "Artist refinement and from-scratch production represent different degrees of human involvement. Current documentation of a hybrid workflow is relevant but does not settle what historical marketing implied. A reviewer should examine dated promises and representative production records rather than assume all models had the same origin.",
+      "records_to_check": [
+        "Archived automation claims",
+        "Model-production and artist task logs",
+        "Current workflow disclosures and company response"
+      ],
+      "review_exercise": "Can a transparent hybrid workflow today resolve every question about historical automation claims?",
+      "teaching_point": "Preserve the timeline; current disclosure and past representation are separate assessments."
+    },
+    {
+      "id": "AW097",
+      "analysis": "Frozen withdrawals, additional fee demands and denied partnerships can reinforce concern without supplying a verified return rate. Blockchain tracing may corroborate related infrastructure while leaving operator location uncertain. Deposit volume must not be labeled total losses without accounting for payouts and recoveries.",
+      "records_to_check": [
+        "Partnership confirmations",
+        "Wallet flows and withdrawal demands",
+        "Operator identity and restitution records"
+      ],
+      "review_exercise": "What does blockchain tracing establish, and what cannot be inferred from page-administrator locations?",
+      "teaching_point": "Distinguish transaction links from legal identity, headquarters and net investor losses."
+    },
+    {
+      "id": "AW098",
+      "analysis": "A human-machine demonstration can be legitimate if the contribution of the interpreter is clear. The dispute concerns attribution at a particular event, not the existence of the company's translation technology. Assessing the audience's impression requires the recording, labels and explanation together.",
+      "records_to_check": [
+        "Event recording and displayed labels",
+        "Audio routing and interpreter contribution",
+        "Company statement and interpreter account"
+      ],
+      "review_exercise": "How should a demonstration disclose a human contribution that materially shapes its apparent AI performance?",
+      "teaching_point": "Attribute the contribution visibly and avoid treating a disputed event as a company-wide technical verdict."
+    },
+    {
+      "id": "AW099",
+      "analysis": "Physician comparison requires a common task, representative cases and equivalent access to information. Artificial vignettes and human translation of inputs can narrow what results say about real patient use. Methodological criticism does not by itself produce a replacement clinical accuracy figure.",
+      "records_to_check": [
+        "Original study and case selection",
+        "Human input-preparation procedures",
+        "Comparator conditions and statistical uncertainty"
+      ],
+      "review_exercise": "Why might success on selected vignettes fail to establish real-world diagnostic equivalence?",
+      "teaching_point": "Check external validity and equal testing conditions before generalizing laboratory results."
+    },
+    {
+      "id": "AW100",
+      "analysis": "Repeated submissions can expose information about a benchmark and make a score incomparable with competitors following the limits. The violation concerns evaluation integrity rather than whether the image-recognition model used real AI. Withdrawal does not supply a corrected accuracy figure for a replacement chart.",
+      "records_to_check": [
+        "Submission logs and account relationships",
+        "Benchmark rules and organizer findings",
+        "Paper versions and withdrawal notice"
+      ],
+      "review_exercise": "Why can excessive benchmark submissions undermine a result even without direct access to test labels?",
+      "teaching_point": "Repeated feedback can influence optimization; comparable performance requires comparable evaluation rules."
+    }
+  ]
+}

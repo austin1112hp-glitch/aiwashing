@@ -1,14 +1,14 @@
 # Automatic company screening
 
-**November 22 interface update:** Screening is now the home page (`index.html`, also available at `aiwashingdetector.html`). Choose the S&P 500 collection or Historical cases. The rubric below continues to apply only to reviewed historical records. New S&P discovery leads remain unscored; see `sp500-research-methodology.md` for current coverage.
+**Company review update:** Screening is the home page (`index.html`, also available at `aiwashingdetector.html`). It offers only S&P 500 companies. Historical examples are training material in `aiwashingcases.html`, not selectable screening targets. Relevant historical evidence remains linked to an S&P company where applicable. The rubric applies to supported reviewed claims; discovery leads alone remain unscored.
 
 Version 1.0.0. Scoring profiles reviewed October 31, 2026. Underlying library snapshot October 24, 2026.
 
 ## Use
 
-Open `aiwashingdetector.html`. Select a company from the dropdown; the assessment appears automatically. An optional market dropdown narrows the list. No typed information or evidence entry is required. Download the assessment as JSON or standalone HTML, or print it.
+Open `aiwashingdetector.html`. Type a company name or ticker and select a suggestion; the assessment appears automatically. Use arrow keys and Enter or select with a pointer. No evidence entry is required. Download the assessment as JSON or standalone HTML, or print it.
 
-The selector includes the 100 companies, grouped operations and specific enforcement examples already in the library. This is not a comprehensive registry of current companies. Existing original claim summaries, source dates, evidence statuses and responses are preserved.
+The selector includes 500 companies from the dated S&P roster. The separate case library preserves all 100 historical company, grouped-operation and enforcement examples, with expanded case analysis, suggested investigative records, review exercises and discussion guides. Historical summaries, dates, statuses and responses are preserved.
 
 The earlier manual workflow remains at `aiwashingreview.html` for optional investigation of new material.
 
@@ -36,6 +36,12 @@ This makes the process reproducible and inspectable, but not an independently va
 The strongest described gap sets the extent category. These broad editorial anchors are designed to avoid false numerical precision. They are not calibrated to measured losses, fraud prevalence or probability. Overlapping type labels are not summed. Company size, penalties, valuation and number of news articles do not affect the score.
 
 100 means no identified concern in the reviewed scope, not proof that a company never engages in AI washing. A company with missing or unreviewed evidence gets no score, rather than a default 100. The current selected concern library has no level-0 records. That is selection bias, not an industry-wide result.
+
+## Aggregating S&P company reviews
+
+Each company review identifies the exact claims examined, evidence, source references, reasoning and limits. Only claims with a permitted score, reasoning, evidence and valid source references enter the aggregate. The lowest supported score determines the company display, retaining linked historical concerns. Unknown claims do not become 100 and cannot cancel a concern. An aggregate of 100 only describes the reviewed scope, even when other claims remain unresolved.
+
+The score is a transparent editorial screening judgment, not a validated statistical model. A sparse review or missing public benchmark does not itself establish washing. A no-claim exclusion requires an explicit scope disclaimer and remains unscored. The displayed date is the review date, not a guarantee that all sources describe current behavior.
 
 ## Evidence status is separate from extent
 

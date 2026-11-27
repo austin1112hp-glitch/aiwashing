@@ -13,8 +13,20 @@ Snapshot: November 22, 2026. Holdings comparison: November 20, 2026. The website
 - 1,429 initially retained news leads; 801 displayed after filtering titles for explicit AI-related language.
 - Eight manually reviewed primary company AI claims: NVIDIA, Salesforce, Adobe, ServiceNow, Accenture, Walmart, Oracle and JPMorgan Chase.
 - Related regulatory/legal records for GM/Cruise, Amazon and Workday are clearly separated from established AI-washing findings.
-- Six index companies link to prior historical assessments: Apple, Microsoft, Alphabet, IBM, Meta and Tesla. The remaining 494 have no automated numerical score.
+- Six index companies link to prior historical assessments: Apple, Microsoft, Alphabet, IBM, Meta and Tesla. Additional company reviews are stored in `research-*-reviews.json` and incorporated by the builder. Current counts and the remaining company queue are in `company-review-progress.json`; the website calculates scored coverage from supported claims and linked history.
 - 33 companies have at least one collection error: 11 SEC search HTTP 500 responses and 23 news HTTP 429 responses, with one company overlapping. These are recorded rather than treated as negative search findings.
+
+## Individual company reviews and scores
+
+As of November 24, 2026, all 500 roster companies have an initial scoped record. This is not completion of exhaustive company-wide research. The final screening batch explicitly records whether evidence was reviewed as search-returned text or on an opened source page. Limited and conditional records remain in the follow-up queue even when every company has an initial record. A generic AI policy or risk disclosure does not establish a deployed product or justify excluding the company as having no AI activity.
+
+Reviews prioritize specific AI-oriented claims, identify sources and compare the claimed scope with available evidence. Sources may establish that a product or pilot exists without validating its benefits. Company and partner statements are distinguished from independent tests, reporting and official findings. Each record retains searches, access dates, uncertainty and review scope. Limited reviews are not exhaustive audits of every subsidiary, product or internal system.
+
+The aggregate is the lowest supported claim score under the 0/20/40/60/80/100 rubric, including linked historical concerns. Stronger new claims do not erase older concerns. Conditional allegations remain conditional. Scores describe the extent of the reviewed representation gap, not a probability, prevalence estimate or legal determination. Missing substantiation available to this researcher alone does not justify a deduction. Unknown claims stay null and are not counted as clean.
+
+An exclusion requires an explicit note that no relevant claim was found in the reviewed scope. It never asserts that the company uses no AI anywhere. Sparse searches and generic risk disclosures are insufficient to establish that assertion. Full scoring details are in `aiwashing-company-methodology.md`.
+
+Run `scripts/validate-company-reviews.ps1` before rebuilding. It checks roster membership, duplicate reviews, source references, supported score anchors, aggregate consistency and exclusion notes. These are structural checks, not validation of the detector's real-world accuracy.
 
 ## Roster reconciliation
 
@@ -66,7 +78,7 @@ The execution-policy argument affects that process only. The collector needs per
 
 ## Scoring and interpretation
 
-New metadata, headlines and company statements never create an AI-washing score. Only explicitly mapped, reviewed historical case profiles supply scores. A parent company is not automatically assigned liability for a subsidiary's case. Related litigation, privacy issues and registration violations remain separate from proven AI-capability misrepresentation.
+Metadata and headlines never automatically create an AI-washing score. Supported individual claim reviews and explicitly linked historical profiles supply scores under the published rubric. A company statement alone does not independently verify a benefit or establish misrepresentation. A parent company is not automatically assigned liability for a subsidiary's case. Related litigation, privacy issues and registration violations remain separate from proven AI-capability misrepresentation.
 
 Existing case profiles remain unchanged. The six S&P links show the original claim, outcome, procedural status, qualifications and dates. Fresh discovery results do not automatically alter those historical scores.
 
@@ -74,4 +86,10 @@ The scan is not an exhaustive legal review, current product audit or validated c
 
 ## Release verification
 
-All 84 engineering checks passed: 19 directory/data checks plus the 65 existing scoring and evidence-rule checks. Simulated UI checks rendered all 500 S&P companies and 100 historical selections, including collection switching, expandable coverage, collapsed evidence, JSON/HTML exports, printing and empty states. Native checks confirmed local asset links, valid source URL schemes, no news beyond the snapshot date and valid PowerShell syntax. The original 100 case records and scoring profiles were preserved. Rendered-browser and accessibility audits were unavailable in this workspace.
+The updated engineering suites contain 91 checks: 26 directory/data checks plus 65 existing scoring and evidence-rule checks. They passed using the saved roster and a projection preserving actual claim scores, conditionality and source references; review prose was replaced with placeholders in the test projection only. Structural validation separately checks the complete saved review files. Earlier simulated UI checks covered 500 S&P selections and 100 historical selections, exports and printing. These checks do not validate the research conclusions or establish detection accuracy. The original 100 historical case records and scoring profiles were preserved. No rendered-browser or accessibility audit was performed.
+# Follow-up research status
+
+An `addressed` follow-up means an additional, documented public-source research pass was saved. It does not mean every question was resolved. Each pass retains the original question, checks performed, evidence sources, disposition and remaining questions. `external_evidence_needed` identifies missing substantiation; `monitoring_contested_record` retains adverse or disputed evidence requiring further review; `resolved_in_scope` is reserved for a question actually answered within its stated scope. None is a company-wide certification.
+
+The progress file reports pending research passes separately from residual limitations. Missing benchmarks do not create a misconduct finding or a default score of 100. Historical vulnerabilities retain their version scope and remediation; vendor-republished figures are not treated as independent replications. Roster and collection snapshot dates remain unchanged when an individual review is updated.
+
