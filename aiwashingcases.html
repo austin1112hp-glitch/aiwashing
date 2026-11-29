@@ -113,16 +113,11 @@
     @media(max-width: 700px) { .training-grid { grid-template-columns: 1fr; } .training-notes { margin: 0 12px 16px; padding: 18px; } }
   </style>
 <link rel="stylesheet" href="screening-ui.css">
-</head>
+<link rel="stylesheet" href="research-design.css"><script defer src="company-logos.js"></script><script defer src="site-interactions.js"></script></head>
 <body class="library-body">
   <a class="skip" href="#main">Skip to cases</a>
-  <header class="library-header"><div class="wrap">
-    <div class="eyebrow">AI washing · Case library</div>
-    <h1>Claims meet evidence</h1>
-    <p class="intro">100 historical cases for policy and investigation training. Examine the claim, the evidence, the limits of the conclusion and the questions a reviewer should ask next.</p>
-    <nav class="site-tabs" aria-label="Main navigation"><a href="index.html">Screening</a><a href="aiwashinginfo.html">Information</a><a href="aiwashingcases.html" aria-current="page">Case library</a></nav>
-</div></header>
-  <main id="main" class="wrap"><section id="examples" aria-labelledby="examples-title">
+  <header class="app-header"><div class="shell"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ai/</span><span>AI Claim Review<small>Evidence &amp; accountability</small></span></a><nav class="app-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="aiwashingdetector.html">Screening</a><a href="aiwashinginfo.html">Understanding</a><a href="aiwashingcases.html" aria-current="page">Case library</a><a href="methodology.html">Methodology</a><a href="aiwashingreview.html">Advanced review</a></nav></div></header>
+  <main id="main" class="wrap"><div class="page-intro"><p class="eyebrow">Historical evidence / policy training</p><h1>Claims meet evidence.</h1><p>100 historical cases. Examine the claim, the evidence, the limits of the conclusion and the questions a reviewer should ask next.</p></div><section id="examples" aria-labelledby="examples-title">
       <h2 id="examples-title">100 cases to explore</h2>
       <p>Explore 100 company or business-operation cases. Each record identifies the industry, product, specific claim, evidence, reason for inclusion, and important limitations. “AI washing” is our analytical classification; it is not a uniform legal verdict.</p>
       <div class="note"><p><strong>How to use this training library:</strong> Read the claim and outcome, examine the case analysis, then try the review exercise before opening its discussion guide. Each case includes specific records an investigator could seek.</p><p>These are selected historical examples, including allegations, disputed claims and corrections—not 100 proven violations or a validated machine-learning training set. The expanded analysis uses the existing cited record. Suggested evidence requests are exercises, not additional findings, and source-status dates have not been refreshed.</p></div>
@@ -2593,8 +2588,8 @@
     </figure>
   </div>
 <!-- training-start:AW100 --><div class="training-notes" aria-labelledby="AW100-training"><h3 id="AW100-training">Case analysis and policy training</h3><p>Repeated submissions can expose information about a benchmark and make a score incomparable with competitors following the limits. The violation concerns evaluation integrity rather than whether the image-recognition model used real AI. Withdrawal does not supply a corrected accuracy figure for a replacement chart.</p><div class="training-grid"><div><h4>Evidence to examine</h4><p class="sources">Suggested investigative records; not additional evidence obtained for this case.</p><ul><li>Submission logs and account relationships</li><li>Benchmark rules and organizer findings</li><li>Paper versions and withdrawal notice</li></ul></div><div><h4>Review exercise</h4><p>Why can excessive benchmark submissions undermine a result even without direct access to test labels?</p><details class="discussion-guide"><summary>Discussion guide</summary><p>Repeated feedback can influence optimization; comparable performance requires comparable evaluation rules.</p></details></div></div><p class="sources">Editorial expansion: 2026-11-24. Based on the cited historical record above; its evidence status, response and limitations still apply.</p></div><!-- training-end:AW100 --></details>
-</section></main>
-  <footer><div class="wrap">100 selected historical cases, 2009–2026. Training analysis expanded November 24, 2026. Original source and review dates remain attached to each record. Content works offline; external sources require internet access. <a href="aiwashinginfo.html">Information</a>.</div></footer>
+</section><p class="meta">100 selected historical cases, 2009&#8211;2026. Training analysis expanded November 24, 2026. Original source and review dates remain attached to each record. Content works offline; external sources require internet access.</p></main>
+  <footer class="app-footer"><div class="shell footer-row"><div><strong>AI Claim Review</strong><p>An academic research tool. Scores summarize reviewed evidence, not legal liability or the probability of fraud. Logos identify companies and do not imply endorsement or wrongdoing.</p></div><div class="footer-links"><a href="methodology.html">Research method</a><a href="assets/logos/README.md">Logo credits</a></div></div></footer>
   <script>
     (() => {
       const records = [...document.querySelectorAll('.case-record')];

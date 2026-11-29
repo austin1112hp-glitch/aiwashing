@@ -2,6 +2,7 @@
 "use strict";
 const D=globalThis.ScreeningDirectory,S=globalThis.AICompanyScreening,C=globalThis.AICompanyData,P=globalThis.SP500Data,Q=globalThis.CSI300Data,H=globalThis.AIReview,$=id=>document.getElementById(id),e=H.escapeHTML;
 let current=null,visible=[];
+const V=globalThis.ResearchVisuals,L=globalThis.CompanyLogos;
 function link(title,url){const safe=H.safeURL(url);return safe?'<a href="'+e(safe)+'" target="_blank" rel="noopener noreferrer">'+e(title)+'</a>':e(title);}
 function sources(list){return '<ul class="source-list">'+list.map(s=>'<li>'+link(s.title,s.url)+(s.source_type||s.accessed_on?'<small>'+e(s.source_type||'Source')+(s.published_on?' · Published '+e(s.published_on):'')+(s.accessed_on?' · Accessed '+e(s.accessed_on):'')+'</small>':'')+(s.review_basis?'<small>'+e(s.review_basis)+'</small>':'')+'</li>').join("")+'</ul>';}
 function discovery(a){
@@ -28,11 +29,8 @@ function render(a){
 if(a.review)return renderReview(a);
 const h=a.historical;
 const title=h?h.evidence.label:a.assessment;
-let html='<article class="result-card"><div class="result-heading"><div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+(a.symbols.length?" · ":"")+e(a.sector||a.industry)+'</p></div><span class="status-tag">'+(h?"Historical assessment":"Research pending")+'</span></div>';
-html+='<div class="assessment"><div class="score-tile"><strong>'+(h?h.score+'<small> / 100</small>':"—")+'</strong><span class="score-caption">'+(h?(h.conditionalScore?"Conditional historical score":"Historical claim score"):"Not assessed")+'</span></div><div><h3>'+e(title)+'</h3><p>'+e(h?h.rationale:a.explanation)+'</p>';
-if(h)html+='<p><strong>Extent:</strong> '+e(h.extent)+'</p><div>'+h.types.map(t=>'<span class="type-chip">'+e(t.name)+'</span>').join("")+'</div><p class="meta">'+(h.conditionalScore?"The score describes the concern if the reported gap is accurate. ":"")+"It concerns this historical claim, not all current company activity.</p>";
-else html+='<p class="meta">No misconduct conclusion or numerical score is assigned from a search match, company statement or headline alone.</p>';
-html+='</div></div>';
+let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+(a.symbols.length?" · ":"")+e(a.sector||a.industry)+'</p></div></div><span class="status-tag">'+(h?"Historical assessment":"Research pending")+'</span></div>';
+html+=V.dashboard(a);
 if(h)html+='<details><summary>Claim, evidence and company response</summary><div><div class="compare"><div><h4>Claim</h4><p>'+e(h.claim)+'</p></div><div><h4>Documented evidence</h4><p>'+e(h.outcome)+'</p></div></div><h3>Qualifications and response</h3><p>'+e(h.limitations)+'</p><p class="meta">'+e(h.evidenceStatus)+' · Source event '+e(h.sourceDate)+'<br>'+e(h.dateBasis)+'</p>'+sources(h.sources)+'<p><a href="aiwashingcases.html#'+e(h.caseId)+'">Full historical case</a></p></div></details>';
 if(a.research||a.primaryClaims.length||a.relatedEvidence.length)html+='<details><summary>Collected sources and research leads</summary><div>'+discovery(a)+'</div></details>';
 if(h)html+='<details><summary>Why this score?</summary><div><p>'+e(h.calculation)+'</p><p>'+e(h.extentDefinition)+'</p><p class="meta">'+e(h.interpretation)+'</p><p><a href="aiwashinginfo.html#scores">Score guide</a> · <a href="aiwashing-company-methodology.md">Full methodology</a></p></div></details>';
@@ -41,9 +39,8 @@ return html+'</article>';
 function renderReview(a){
 const r=a.review,h=a.historical;
 const cited=ids=>sources((r.sources||[]).filter(s=>(ids||[]).includes(s.id)));
-let html='<article class="result-card"><div class="result-heading"><div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+' · '+e(a.sector)+'</p></div><span class="status-tag">Reviewed '+e(r.reviewed_on)+'</span></div>';
-html+='<div class="assessment"><div class="score-tile"><strong>'+(a.score===null?'—':a.score+'<small> / 100</small>')+'</strong><span class="score-caption">'+(a.score===null?'Insufficient evidence':a.conditional?'Conditional aggregate':'Reviewed-claim aggregate')+'</span></div><div><h3>'+e(a.assessment)+'</h3><p>'+e(a.explanation)+'</p><p class="meta">The lowest supported claim score determines the aggregate. Unknown claims are not counted as clean. This is not a company-wide certification or a probability of misconduct.</p></div></div>';
-if(a.score!==null)html+='<p><strong>Extent in reviewed evidence:</strong> '+e(S.LEVELS[(100-a.score)/20]?.name||'See claim reasoning')+'</p>';
+let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+' · '+e(a.sector)+'</p></div></div><span class="status-tag">Reviewed '+e(r.reviewed_on)+'</span></div>';
+html+=V.dashboard(a);
 html+='<p><strong>Review scope:</strong> '+e(r.scope)+'</p>';
 if(r.exclusion_note)html+='<p class="evidence-callout">'+e(r.exclusion_note)+' This does not establish that the company never uses AI.</p>';
 if(r.follow_up){
@@ -53,7 +50,7 @@ if(f.remaining_questions?.length)html+='<h4>Evidence still needed</h4><ul>'+f.re
 html+=cited(f.source_ids)+'</div></details>';
 }
 for(const [i,c] of (r.claims||[]).entries()){
-html+='<details'+(i===0?' open':'')+'><summary>Claim '+(i+1)+' · '+(c.score===null?'Unscored':e(c.score)+'/100')+' · '+e(c.confidence)+' confidence</summary><div><div class="compare"><div><h4>Public claim</h4><p>'+e(c.claim)+'</p>'+cited(c.source_ids)+'</div><div><h4>Evidence and outcome</h4><p>'+e(c.evidence)+'</p>'+cited(c.evidence_source_ids)+'</div></div><h4>Score reasoning</h4><p>'+e(c.reasoning)+'</p><p><strong>Concern types:</strong> '+e(c.types?.length?c.types.join(', '):'None established in this claim review')+'</p><p class="meta">'+e(c.evidence_status)+(c.conditional?' · Conditional allegation':'')+'</p><p class="meta">'+e(c.limitations)+'</p></div></details>';
+html+='<details id="review-claim-'+i+'"'+(i===0?' open':'')+'><summary>Claim '+(i+1)+' · '+(c.score===null?'Unscored':e(c.score)+'/100')+' · '+e(c.confidence)+' confidence</summary><div><div class="compare"><div><h4>Public claim</h4><p>'+e(c.claim)+'</p>'+cited(c.source_ids)+'</div><div><h4>Evidence and outcome</h4><p>'+e(c.evidence)+'</p>'+cited(c.evidence_source_ids)+'</div></div><h4>Score reasoning</h4><p>'+e(c.reasoning)+'</p><p><strong>Concern types:</strong> '+e(c.types?.length?c.types.join(', '):'None established in this claim review')+'</p><p class="meta">'+e(c.evidence_status)+(c.conditional?' · Conditional allegation':'')+'</p><p class="meta">'+e(c.limitations)+'</p></div></details>';
 }
 if(h)html+='<details><summary>Retained historical concern · '+h.score+'/100</summary><div><p>'+e(h.claim)+'</p><p>'+e(h.outcome)+'</p><p>'+e(h.rationale)+'</p><p class="meta">'+e(h.evidenceStatus)+' · '+e(h.sourceDate)+'</p><p>'+e(h.limitations)+'</p>'+sources(h.sources)+'</div></details>';
 html+='<details><summary>Coverage, limitations and search record</summary><div><p>'+e(r.limitations)+'</p><p>'+a.assessedClaims+' of '+r.claims.length+' reviewed claims have scores. Unreviewed products and internal systems remain outside this assessment.</p><ul>'+r.searches.map(q=>'<li>'+e(q)+'</li>').join('')+'</ul>'+sources(r.sources)+'<p><a href="'+(a.collection==='CSI 300'?'csi300-research-methodology.md':'sp500-research-methodology.md')+'">Research and scoring method</a></p></div></details>';
@@ -69,7 +66,7 @@ clear();$("company-status").textContent="";
 function analyze(entry){
 if(!entry){clear();$("company-status").textContent="";return;}
 current={...D.assess(entry,C,S),membershipAsOf:entry.kind==="sp500"?P.as_of:Q?.as_of,generatedAt:new Date().toISOString()};
-$("company-result").innerHTML=render(current);$("company-result-section").hidden=false;$("empty-state").hidden=true;
+$("company-result").innerHTML=render(current);L.mount($("company-result"));$("company-result-section").hidden=false;$("empty-state").hidden=true;
 $("company-status").textContent=current.company+" selected. "+(current.score===null?current.assessment:"Reviewed evidence score "+current.score+" out of 100.");
 }
 
@@ -90,7 +87,8 @@ const query=normalize(search.value);
 if(!query){matches=[];suggestions.innerHTML='';closeSuggestions();$("company-search-status").textContent='';return;}
 const found=D.search(visible,query);
 matches=found.slice(0,10);active=-1;
-suggestions.innerHTML=matches.length?matches.map((c,i)=>'<li id="company-option-'+i+'" role="option" aria-selected="false" data-index="'+i+'"><span>'+e(c.company)+(c.name_zh?' · '+e(c.name_zh):'')+'</span><small>'+e(c.symbols.join(' / '))+' · '+(c.kind==='csi300'?'CSI 300':'S&P 500')+'</small></li>').join(''):'<li class="no-company-match">No matching companies. Try another name or ticker.</li>';
+suggestions.innerHTML=matches.length?matches.map((c,i)=>'<li id="company-option-'+i+'" role="option" aria-selected="false" data-index="'+i+'"><span class="suggestion-identity">'+L.html(c.id,c.company)+'<span>'+e(c.company)+(c.name_zh?' · '+e(c.name_zh):'')+'</span></span><small>'+e(c.symbols.join(' / '))+' · '+(c.kind==='csi300'?'CSI 300':'S&P 500')+'</small></li>').join(''):'<li class="no-company-match">No matching companies. Try another name or ticker.</li>';
+L.mount(suggestions);
 suggestions.hidden=false;search.setAttribute('aria-expanded','true');search.removeAttribute('aria-activedescendant');
 $("company-search-status").textContent=found.length?(found.length+' matching companies. Showing '+matches.length+'.'):'No matching companies.';
 }
@@ -123,7 +121,9 @@ $("coverage-content").innerHTML+='<h3>CSI 300 · China</h3><div class="coverage-
 function download(value,type,extension){const url=URL.createObjectURL(new Blob([value],{type})),a=document.createElement("a");a.href=url;a.download="ai-screening-"+current.id+"."+extension;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $("company-json").addEventListener("click",()=>{if(current)download(JSON.stringify(current,null,2),"application/json","json");});
 $("company-html").addEventListener("click",()=>{if(!current)return;const style='body{max-width:1000px;margin:30px auto;padding:20px;font:16px/1.6 system-ui;color:#172b3a}h2{font-size:28px}a{color:#155c8b}.score-tile strong{font-size:42px}.score-tile small{font-size:18px}.score-caption{display:block}.type-chip{display:inline-block;padding:5px 9px;background:#edf3f8;margin:5px}.meta{color:#526473;font-size:14px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}details{border-top:1px solid #ddd;padding:15px 0}li{margin-bottom:12px}p,li{overflow-wrap:anywhere}.source-list small{display:block}@media(max-width:650px){.compare{display:block}}';
-download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+'</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+render(current).replaceAll("<details>","<details open>")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});
+download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+V.reportStyle+'</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+render(current).replace(/<details(?![^>]*\bopen\b)([^>]*)>/g,"<details$1 open>").replace(/<img\b[^>]*>/g,"")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});
 $("company-print").addEventListener("click",()=>{if(!current)return;const details=[...$("company-result").querySelectorAll("details")],before=details.map(d=>d.open);details.forEach(d=>d.open=true);try{window.print();}finally{details.forEach((d,i)=>d.open=before[i]);}});
 populate();
+const initialQuery=new URLSearchParams(location.search).get('company');
+if(initialQuery){const found=D.search(visible,initialQuery);if(found.length===1){search.value=found[0].company;analyze(found[0]);}else{search.value=initialQuery;showSuggestions();}}
 })();

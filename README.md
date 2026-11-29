@@ -1,6 +1,14 @@
 # AI Claim Review
 
-Open **`index.html`** (or `aiwashingdetector.html`) for the company screening tool. It works locally without a server.
+Open **`index.html`** for the research homepage, or **`aiwashingdetector.html`** for company screening. Both work locally without a server.
+
+The redesigned interface uses `research-design.css` across the six main pages. `methodology.html` provides a readable research guide. `research-visuals.js` renders score gauges, the rubric spectrum and evidence counts without changing the scoring core. `company-logos.js` maps verified local logos by stable ID and supplies initials elsewhere; source credits are in `assets/logos/README.md`. The homepage illustration is an original conceptual SVG, not company data.
+
+After updating datasets, run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/update-home-stats.ps1` to rebuild the homepage counts from the saved JSON. The homepage does not load the large company datasets. Run `scripts/update-site-shell.ps1` to synchronize shared navigation and footers, and `scripts/validate-site-pages.ps1` for static page checks. These scripts are idempotent.
+
+Deployment remains buildless: commit the changed HTML, CSS, JavaScript, assets and scripts, then push to the repository's existing GitHub Pages publishing branch. Keep relative paths and the folder structure. No API key, server or subscription is required. Open the published homepage after Pages finishes, then check screening, case filters and exports. No deployment was performed as part of the local redesign.
+
+Redesign verification: all 112 existing scoring/directory checks and 15 new score-presentation checks passed. Simulated DOM checks selected all 800 companies and generated 800 JSON plus 800 HTML reports. All 100 historical case records and training notes remain present; datasets, scoring cores and methodology documents were unchanged. Browser rendering at desktop/mobile sizes and manual screen-reader testing remain unverified in this environment. Open `research-visuals-tests.html` for the presentation checks; numerical tests are not validation of research conclusions.
 
 - **Screening:** search 800 companies across the dated S&P 500 and CSI 300 rosters. Search supports English names, Chinese names and stock codes, including leading zeroes. Historical cases are not screening options. Results are concise; evidence, sources and scoring details expand on demand.
 - **Information:** `aiwashinginfo.html` explains the essentials and score interpretation.

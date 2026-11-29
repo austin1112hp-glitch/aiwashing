@@ -1,0 +1,15 @@
+(function(root){'use strict';
+function run(V){const out=[],test=(name,f)=>{try{if(!f())throw Error('Assertion failed');out.push({name,pass:true});}catch(error){out.push({name,pass:false,error:error.message});}};
+for(const score of [0,20,40,60,80,100])test('Gauge and spectrum retain score '+score,()=>V.gauge(score,false).includes('stroke-dasharray="'+score+' 100"')&&V.spectrum(score).includes('left:'+score+'%'));
+test('Missing score has no spectrum marker',()=>!V.spectrum(null).includes('class="spectrum-marker"'));
+test('Missing score is explicitly not assessed',()=>V.gauge(null,false).includes('Not assessed')&&!V.gauge(null,false).includes('out of 100'));
+test('Zero is a scored result, not missing',()=>V.gauge(0,false).includes('0 out of 100')&&!V.gauge(0,false).includes('Not assessed'));
+test('Conditional state is explicit',()=>V.gauge(40,true).includes('Conditional assessment'));
+test('Invalid value is not plotted',()=>V.gauge(99,false).includes('Not assessed')&&!V.spectrum(101).includes('class="spectrum-marker"'));
+const record={score:null,conditional:false,assessment:'Evidence insufficient',explanation:'<unsafe>',assessedClaims:0,review:{claims:[{score:null}],sources:[{url:'https://example.org/a'},{url:'https://example.org/a'}]}};
+test('Unscored claims never become clean bars',()=>V.dashboard(record).includes('claim-bar-track unscored')&&!V.dashboard(record).includes('width:100%'));
+test('Source metric deduplicates URLs',()=>V.dashboard(record).includes('<strong>1</strong><span>Distinct cited source URLs'));
+test('Source text is escaped',()=>V.dashboard(record).includes('&lt;unsafe&gt;')&&!V.dashboard(record).includes('<unsafe>'));
+test('Historical concern stays separate from claim count',()=>V.dashboard({...record,score:40,historical:{caseId:'AW001',score:40,sources:[],types:[]}}).includes('Historical scores are distinct from the 1 claims counted'));
+return out;}root.runResearchVisualTests=run;
+})(globalThis);
