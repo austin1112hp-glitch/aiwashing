@@ -1,0 +1,22 @@
+(function(root){'use strict';
+function run(D,C,P,Q,T,S){const out=[],test=(name,f)=>{try{if(!f())throw Error('Assertion failed');out.push({name,pass:true});}catch(error){out.push({name,pass:false,error:error.message});}};
+test('TSX roster has 664 distinct issuer IDs',()=>T.companies.length===664&&new Set(T.companies.map(c=>c.id)).size===664);
+test('Combined directory includes all three universes',()=>D.entries('all',C,P,Q,T).length===P.companies.length+Q.companies.length+T.companies.length);
+test('TSX-only collection preserves the roster',()=>D.entries('tsx',C,P,Q,T).length===664);
+test('Legacy four-argument directory is unchanged',()=>D.entries('all',C,P,Q).length===800);
+test('Canadian ticker and qualified ticker resolve',()=>['RY','RY.TO','TSX:RY'].every(q=>D.search(T.companies,q)[0]?.company==='Royal Bank of Canada'));
+test('Multiple instruments remain grouped',()=>T.companies.find(c=>c.symbols.includes('TD')).symbols.includes('TD.PF.A'));
+test('Empty query has no starting suggestions',()=>D.search(T.companies,'').length===0);
+test('All TSX assessments have correct market label',()=>T.companies.every(c=>D.assess(c,C,S).collection==='TSX'));
+test('Pending evidence does not become 100 or zero',()=>T.companies.filter(c=>!c.company_review&&!c.historical_case_ids.length).every(c=>D.assess(c,C,S).score===null));
+test('Saved primary-source-only screens remain unscored',()=>T.companies.filter(c=>c.company_review).every(c=>D.assess(c,C,S).score===null));
+test('Thomson Reuters retains the exact historical score',()=>D.assess(T.companies.find(c=>c.symbols.includes('TRI')),C,S).score===S.assess(C.companies.find(c=>c.id==='AW046')).score);
+test('Roster membership alone never implies reviewed',()=>T.coverage.reviewed===T.companies.filter(c=>c.company_review).length&&T.coverage.review_pending===T.companies.filter(c=>!c.company_review).length);
+test('Every reviewed source has a transparent review basis',()=>T.companies.filter(c=>c.company_review).every(c=>c.company_review.sources.every(s=>s.review_basis&&s.url.startsWith('https://'))));
+test('Product exclusions are explicitly counted',()=>T.coverage.excluded_products===1702);
+test('Every issuer has searchable symbol or alias',()=>T.companies.every(c=>D.search(T.companies,c.aliases[1]).some(r=>r.id===c.id)));
+test('Unverified web candidates never change a score',()=>T.companies.filter(c=>c.research?.web_discovery).every(c=>D.assess(c,C,S).score===D.assess({...c,research:null},C,S).score));
+test('Web candidates remain explicitly unreviewed',()=>T.companies.filter(c=>c.research?.web_discovery).every(c=>c.research.web_discovery.review_status==='not_reviewed'&&c.research.web_discovery.leads.every(l=>l.article_reviewed===false&&l.entity_verified===false)));
+return out;}
+root.runTSXTests=run;
+})(globalThis);

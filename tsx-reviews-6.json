@@ -1,0 +1,254 @@
+[
+  {
+    "id": "TSXATR0002",
+    "company": "Atrium Mortgage Investment Corporation",
+    "symbols": [
+      "AI",
+      "AI.DB.F",
+      "AI.DB.G"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Alternative mortgage lending in Canada.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Ticker false positive; no specific AI promise in examined homepage",
+    "scope": "Focused initial screen of the named source and issuer identity. Not an exhaustive investigation or independent product test.",
+    "searches": [
+      "\"Atrium Mortgage Investment Corporation\" artificial intelligence",
+      "https://www.atriummic.com/"
+    ],
+    "claims": [
+      {
+        "claim": "The examined homepage makes no AI capability claim; AI is Atrium's TSX ticker.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The company explicitly identifies its ticker and describes commercial/residential lending and human underwriting expertise.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary source reviewed; no supported numerical claim-outcome gap",
+        "conditional": false,
+        "reasoning": "Stock-symbol matches are not evidence of AI deployment or AI washing. No matched performance representation is established.",
+        "confidence": "Limited",
+        "limitations": "Review underwriting systems and lending disclosures before excluding internal AI use."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Atrium corporate overview",
+        "url": "https://www.atriummic.com/",
+        "source_type": "Issuer website or SEC-hosted issuer filing",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened document and inspected the relevant business, acquisition or AI passage; no independent outcome testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Stock-symbol matches are not evidence of AI deployment or AI washing. No matched performance representation is established.",
+    "limitations": "Review underwriting systems and lending disclosures before excluding internal AI use."
+  },
+  {
+    "id": "TSXATS0001",
+    "company": "ATS Corporation",
+    "symbols": [
+      "ATS"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Industrial automation systems and services.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI-related disclosure; outcome substantiation incomplete",
+    "scope": "Focused initial screen of the named source and issuer identity. Not an exhaustive investigation or independent product test.",
+    "searches": [
+      "\"ATS Corporation\" artificial intelligence",
+      "https://www.sec.gov/Archives/edgar/data/1394832/000139483226000015/ats-annualinformationformx.htm"
+    ],
+    "claims": [
+      {
+        "claim": "The 2026 AIF describes acquired Yazzoom AI and machine-learning tools for industrial production.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The filing identifies the acquisition and integration into Process Automation Solutions. It supports the existence of an AI-related business, not independent validation of customer gains.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary source reviewed; no supported numerical claim-outcome gap",
+        "conditional": false,
+        "reasoning": "An identifiable acquired capability is more specific than generic AI branding, but acquisition records do not prove effectiveness or support a company-wide clean score.",
+        "confidence": "Limited",
+        "limitations": "Inspect current Yazzoom product promises, customer baselines, deployment results and human intervention."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "ATS 2026 Annual Information Form, acquisitions",
+        "url": "https://www.sec.gov/Archives/edgar/data/1394832/000139483226000015/ats-annualinformationformx.htm",
+        "source_type": "Issuer website or SEC-hosted issuer filing",
+        "published_on": "2026-05-28",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened document and inspected the relevant business, acquisition or AI passage; no independent outcome testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An identifiable acquired capability is more specific than generic AI branding, but acquisition records do not prove effectiveness or support a company-wide clean score.",
+    "limitations": "Inspect current Yazzoom product promises, customer baselines, deployment results and human intervention."
+  },
+  {
+    "id": "TSXAUR0019",
+    "company": "Aurora Cannabis Inc.",
+    "symbols": [
+      "ACB"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Cannabis production and related products.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI-related disclosure; outcome substantiation incomplete",
+    "scope": "Focused initial screen of the named source and issuer identity. Not an exhaustive investigation or independent product test.",
+    "searches": [
+      "\"Aurora Cannabis Inc.\" artificial intelligence",
+      "https://www.sec.gov/Archives/edgar/data/1683541/000162828026042364/a9972026annualinformatio.htm"
+    ],
+    "claims": [
+      {
+        "claim": "The 2026 AIF discusses cybersecurity risks from AI use by Aurora, vendors and service providers.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The risk passage identifies potential exposure; it does not specify a validated cultivation model or quantified AI benefit.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary source reviewed; no supported numerical claim-outcome gap",
+        "conditional": false,
+        "reasoning": "Risk disclosure does not establish deceptive promotion. A provider's AI use should not be attributed to all Aurora products.",
+        "confidence": "Limited",
+        "limitations": "Review cultivation analytics and recruitment claims separately, including deployment evidence and benefit measurements."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Aurora 2026 Annual Information Form, technology risks",
+        "url": "https://www.sec.gov/Archives/edgar/data/1683541/000162828026042364/a9972026annualinformatio.htm",
+        "source_type": "Issuer website or SEC-hosted issuer filing",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened document and inspected the relevant business, acquisition or AI passage; no independent outcome testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Risk disclosure does not establish deceptive promotion. A provider's AI use should not be attributed to all Aurora products.",
+    "limitations": "Review cultivation analytics and recruitment claims separately, including deployment evidence and benefit measurements."
+  },
+  {
+    "id": "TSXAVI0002",
+    "company": "Avino Silver & Gold Mines Ltd.",
+    "symbols": [
+      "ASM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Silver, gold and copper mining.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI-related disclosure; outcome substantiation incomplete",
+    "scope": "Focused initial screen of the named source and issuer identity. Not an exhaustive investigation or independent product test.",
+    "searches": [
+      "\"Avino Silver & Gold Mines Ltd.\" artificial intelligence",
+      "https://www.sec.gov/Archives/edgar/data/316888/000147793226000892/avino_ex991.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Avino's February 2026 outlook lists using AI to integrate data for resource expansion and exploration discoveries.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The announcement presents AI as a planned tool alongside development and production guidance; it supplies no independent comparison isolating AI-driven discoveries.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary source reviewed; no supported numerical claim-outcome gap",
+        "conditional": false,
+        "reasoning": "A stated plan is not a delivered result. The reviewed evidence cannot quantify inflated capability or confirm a clean company-wide outcome.",
+        "confidence": "Limited",
+        "limitations": "Obtain deployment dates, prediction records fixed before drilling, and exploration results compared with conventional targeting."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Avino February 19, 2026 outlook",
+        "url": "https://www.sec.gov/Archives/edgar/data/316888/000147793226000892/avino_ex991.htm",
+        "source_type": "Issuer website or SEC-hosted issuer filing",
+        "published_on": "2026-02-19",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened document and inspected the relevant business, acquisition or AI passage; no independent outcome testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A stated plan is not a delivered result. The reviewed evidence cannot quantify inflated capability or confirm a clean company-wide outcome.",
+    "limitations": "Obtain deployment dates, prediction records fixed before drilling, and exploration results compared with conventional targeting."
+  },
+  {
+    "id": "TSXMAY0003",
+    "company": "Aya Gold & Silver Inc.",
+    "symbols": [
+      "AYA"
+    ],
+    "sector": "Mining",
+    "business_summary": "Precious-metals mining and development, including operations in Morocco.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI-related disclosure; outcome substantiation incomplete",
+    "scope": "Focused initial screen of the named source and issuer identity. Not an exhaustive investigation or independent product test.",
+    "searches": [
+      "\"Aya Gold & Silver Inc.\" artificial intelligence",
+      "https://www.sec.gov/Archives/edgar/data/1826836/000162828026073143/q32026ayagoldsilverinc-mda.htm"
+    ],
+    "claims": [
+      {
+        "claim": "The Q3 2026 MD&A includes AI use among risks affecting forward-looking statements.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The examined risk list does not identify a measurable AI product or substantiate an AI-attributable operational benefit.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary source reviewed; no supported numerical claim-outcome gap",
+        "conditional": false,
+        "reasoning": "A general risk reference cannot establish either misleading AI promotion or validated performance.",
+        "confidence": "Limited",
+        "limitations": "Inspect exploration and mine-management AI applications, supplier claims and actual validation before assessing performance."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Aya Q3 2026 MD&A, forward-looking risk discussion",
+        "url": "https://www.sec.gov/Archives/edgar/data/1826836/000162828026073143/q32026ayagoldsilverinc-mda.htm",
+        "source_type": "Issuer website or SEC-hosted issuer filing",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened document and inspected the relevant business, acquisition or AI passage; no independent outcome testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A general risk reference cannot establish either misleading AI promotion or validated performance.",
+    "limitations": "Inspect exploration and mine-management AI applications, supplier claims and actual validation before assessing performance."
+  }
+]

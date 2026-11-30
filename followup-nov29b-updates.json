@@ -1,0 +1,267 @@
+[
+  {
+    "id": "SP0000912595",
+    "company": "Mid-America Apartment Communities",
+    "symbols": [
+      "MAA"
+    ],
+    "sector": "Real Estate",
+    "cik": "0000912595",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Leasing lead generation",
+    "searches": [
+      "\"MAA\" \"AI\" \"leasing\" investor",
+      "\"MAA\" \"AI\" \"conversion\" 2026 leasing"
+    ],
+    "claims": [
+      {
+        "claim": "MAA describes always-available AI/chat tools.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The May presentation reports 50%+ of leads from search at about one-third ILS cost per lead. The separate 30,000+ annual hours figure relates to centralized lease administration, not a controlled chatbot test.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "The cited administrative savings cannot all be attributed to AI.",
+        "confidence": "limited",
+        "limitations": "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The cited administrative savings cannot all be attributed to AI.",
+    "exclusion_note": null,
+    "limitations": "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "May 2026 capital-markets update",
+        "url": "https://s1.q4cdn.com/498755859/files/doc_presentations/2026/May/04/MAA-Capital-Markets-May-2026-Final-5-4-26.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened issuer May 2026 PDF and inspected PDF page 31; searched for chat-specific conversion outcomes."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "No reviewed chat accuracy/conversion experiment.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Reopened the source and resolved which figures relate to marketing channels versus centralized administration. No chat-specific causal benefit test was established."
+      ],
+      "remaining_questions": [
+        "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  {
+    "id": "SP0001045609",
+    "company": "Prologis",
+    "symbols": [
+      "PLD"
+    ],
+    "sector": "Real Estate",
+    "cik": "0001045609",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "PLD GPT and building analytics; October 2026 data-centre power pipeline disclosures.",
+    "searches": [
+      "\"Prologis\" \"AI\" operations claims",
+      "site.prologis.com 2026 data centers power capacity AI operational"
+    ],
+    "claims": [
+      {
+        "claim": "Prologis describes an OpenAI-based employee assistant and customer optimization tools.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Impact report identifies technology and intended efficiency uses.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Company deployment descriptions do not isolate AI benefits.",
+        "confidence": "limited",
+        "limitations": "Data-center development and power-impact claims outside this review."
+      },
+      {
+        "claim": "Prologis reports a 5.8 GW power pipeline as of September 30, 2026.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "The deck separates 1.7 GW secured by binding utility agreements from 4.1 GW in advanced discussions; 680 MW is under development. Secured does not mean energized.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Issuer-reported figures; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The disclosed distinctions counter an inference that the entire pipeline is operating. No independently verified operational-capacity or environmental discrepancy was established.",
+        "confidence": "limited",
+        "limitations": "Verify utility energization, permits, tenant commissioning, actual power draw, water use and site-level environmental conditions."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The reviewed pipeline distinguishes commitments from development potential. Public disclosure alone does not independently verify operational delivery or company-wide AI performance.",
+    "exclusion_note": null,
+    "limitations": "Capacity definitions reviewed; operational and environmental verification remains outstanding, alongside independent employee-assistant and building-analytics tests.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "2024–25 impact report",
+        "url": "https://prologis.getbynder.com/m/4e832274a5346909/original/Prologis-2024-25-Global-Impact-Sustainability-Report.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "October 2026 investor presentation",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9c00249764c385b113c83a1f83ada16d/prologis/db/2327/24117/pdf/Prologis_Investor_Presentation_Oct_2026.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened issuer presentation; inspected slides 8-9 and capacity definitions. Company data-centre landing page returned HTTP 405."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Data-center development and power-impact claims outside this review.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Expanded the original scope to data-centre power claims; inspected issuer definitions and separated secured, under-development and advanced-discussion capacity."
+      ],
+      "remaining_questions": [
+        "Capacity definitions reviewed; operational and environmental verification remains outstanding, alongside independent employee-assistant and building-analytics tests."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    }
+  },
+  {
+    "id": "SP0001393311",
+    "company": "Public Storage",
+    "symbols": [
+      "PSA"
+    ],
+    "sector": "Real Estate",
+    "cik": "0001393311",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Agent summaries and knowledge search; Q3 2026 Ellie and acquisition-process statements.",
+    "searches": [
+      "\"Public Storage\" \"AI\" customer service",
+      "\"Public Storage\" \"Ellie\" \"2026\" investor"
+    ],
+    "claims": [
+      {
+        "claim": "Public Storage uses AI assistance in customer care.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "NiCE describes AutoSummary and generative knowledge search deployment.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Vendor case study does not independently validate service improvements.",
+        "confidence": "limited",
+        "limitations": "Ellie and other customer-facing tools need additional testing."
+      },
+      {
+        "claim": "Management reports Ellie handled more than 300,000 customer interactions.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "The Q3 call gives cumulative usage, not independently tested correct resolutions or reduced escalation.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Issuer-reported figures; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Interaction volume supports deployment scale but does not establish accuracy or customer benefit.",
+        "confidence": "limited",
+        "limitations": "Obtain conversation samples, successful-resolution denominator, repeat contacts, error rates and escalation outcomes."
+      },
+      {
+        "claim": "Management says sourcing, AI-informed underwriting and approvals cut deal timelines in half.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "The statement combines several process changes and provides no matched transaction cohort or baseline duration.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Issuer-reported figures; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "A combined-process improvement cannot isolate AI's contribution; no contradicted outcome was established.",
+        "confidence": "limited",
+        "limitations": "Request transaction cohorts, elapsed-time definitions, non-AI process changes and underwriting-quality comparisons."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Vendor case study does not independently validate service improvements.",
+    "exclusion_note": null,
+    "limitations": "Ellie scale and deal-timeline claims now documented; accuracy, causal benefit and comparable baseline evidence remain unverified.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "NiCE customer case study",
+        "url": "https://www.nice.com/resources/public-storage-built-the-platform-first-so-the-ai-could-land-on-solid-ground",
+        "source_type": "partner",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "Q3 2026 earnings call transcript",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/public-storage-psa-q3-2026-earnings-call-transcript/",
+        "source_type": "management transcript reproduced by third party",
+        "published_on": "2026-10-27",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened reproduced management transcript; inspected Ellie usage and AI-informed underwriting passages. Not an independently audited result."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Ellie and other customer-facing tools need additional testing.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Expanded the vendor-assistance review to the Q3 management account of customer-facing Ellie and AI-informed transaction workflows; separated usage from performance."
+      ],
+      "remaining_questions": [
+        "Ellie scale and deal-timeline claims now documented; accuracy, causal benefit and comparable baseline evidence remain unverified."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    }
+  }
+]

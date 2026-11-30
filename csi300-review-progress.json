@@ -16,7 +16,7 @@
                                     "symbols":  [
                                                     "000001.SZ"
                                                 ],
-                                    "questions":  "Request scenario definitions, human approvals, error rates and customer-impact testing."
+                                    "questions":  "Request scenario definitions, calculation and baseline for the reported 57% efficiency improvement, human approvals, error rates and customer-impact testing."
                                 },
                                 {
                                     "id":  "CSI000002",
@@ -34,7 +34,7 @@
                                     "symbols":  [
                                                     "000063.SZ"
                                                 ],
-                                    "questions":  "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests."
+                                    "questions":  "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction."
                                 },
                                 {
                                     "id":  "CSI000100",

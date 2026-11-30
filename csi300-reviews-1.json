@@ -29,6 +29,23 @@
         "reasoning": "Token consumption and scenario counts establish activity, not advice accuracy or improved customer outcomes.",
         "confidence": "limited",
         "limitations": "Request scenario definitions, human approvals, error rates and customer-impact testing."
+      },
+      {
+        "claim": "Ping An Bank reports approximately 57% average operational efficiency improvement across 67 scenarios supported by 164 operational-review agents in January–September 2026.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Printed page 13 supplies the reported percentage and deployment counts. The reviewed passage does not define the efficiency denominator, counterfactual, sample selection or independent validation.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company-reported outcome; underlying test records not obtained.",
+        "conditional": false,
+        "reasoning": "This is a measurable benefit representation to investigate, not independent proof of its accuracy or an established contradiction.",
+        "confidence": "limited",
+        "limitations": "Request task definitions, baseline periods, case-level timings, human rework, error rates and independent validation."
       }
     ],
     "sources": [
@@ -37,15 +54,31 @@
         "title": "Ping An Bank Q3 2026 report",
         "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225621667.PDF",
         "source_type": "company filing",
-        "published_on": null,
-        "accessed_on": "2026-11-25",
-        "review_basis": "Search-returned source text reviewed; full document not opened."
+        "published_on": "2026-10-24",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened CNINFO filing; inspected printed pages 13–14 and verified Chinese numerical units. Issuer assertions, not independent performance validation."
       }
     ],
     "overall_score": null,
     "overall_reasoning": "Token consumption and scenario counts establish activity, not advice accuracy or improved customer outcomes.",
-    "limitations": "Request scenario definitions, human approvals, error rates and customer-impact testing.",
-    "sector": "Banking"
+    "limitations": "Request scenario definitions, calculation and baseline for the reported 57% efficiency improvement, human approvals, error rates and customer-impact testing.",
+    "sector": "Banking",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Request scenario definitions, human approvals, error rates and customer-impact testing.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the primary filing and confirmed that 217 hundred-million tokens equals 21.7 billion daily tokens.",
+        "Identified a separate approximately 57% efficiency claim with 164 agents across 67 scenarios; separated it from adoption counts."
+      ],
+      "remaining_questions": [
+        "Obtain the efficiency calculation, matched baseline and human-rework/error data; independent customer-impact validation is still missing."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
   },
   {
     "id": "CSI000002",
@@ -87,7 +120,7 @@
         "source_type": "company filing",
         "published_on": null,
         "accessed_on": "2026-11-25",
-        "review_basis": "Search-returned source text reviewed; full document not opened."
+        "review_basis": "Search-returned source text reviewed; full document not opened. Direct retrieval attempted on 2026-11-29 but timed out; full-text verification remains incomplete."
       }
     ],
     "overall_score": null,
@@ -112,11 +145,11 @@
       {
         "claim": "ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS.",
         "source_ids": [
-          "S1"
+          "F1"
         ],
-        "evidence": "Its April technical publication describes inference optimization; the annual report separately reports network fault-location results.",
+        "evidence": "The issuer article describes laboratory testing with a domestic operator in the second half of 2025, using domestic GPUs and DeepSeek-R1 671B with Int8 quantization. It reports the peak per-card throughput improvement but does not provide an independently reproduced benchmark in the examined passage.",
         "evidence_source_ids": [
-          "S1"
+          "F1"
         ],
         "score": null,
         "types": [],
@@ -124,7 +157,7 @@
         "conditional": false,
         "reasoning": "Peak throughput is workload-dependent and does not mean equivalent output accuracy or lower total cost across deployments.",
         "confidence": "limited",
-        "limitations": "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests."
+        "limitations": "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction."
       }
     ],
     "sources": [
@@ -136,12 +169,38 @@
         "published_on": null,
         "accessed_on": "2026-11-25",
         "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "F1",
+        "title": "ZTE: Efficient inference accelerates AI deployment (April 2026 article)",
+        "url": "https://www.zte.com.cn/china/about/magazine/zte-technologies/2026/4/3/6.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Search-returned issuer article passage reviewed. Direct article request timed out; opened magazine PDF text did not return the numeric phrase through find."
       }
     ],
     "overall_score": null,
     "overall_reasoning": "Peak throughput is workload-dependent and does not mean equivalent output accuracy or lower total cost across deployments.",
-    "limitations": "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests.",
-    "sector": "Telecommunications equipment"
+    "limitations": "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction.",
+    "sector": "Telecommunications equipment",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the magazine PDF and checked for the numeric claim; the extracted text did not locate it.",
+        "Located a matching primary issuer article through search and identified model, quantization and laboratory-test period.",
+        "Removed the uncited network fault-location comparison from this claim's evidence."
+      ],
+      "remaining_questions": [
+        "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    }
   },
   {
     "id": "CSI000100",

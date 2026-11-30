@@ -1,0 +1,150 @@
+[
+  {
+    "id": "TSXV-04001",
+    "company": "Xtract One Technologies Inc.",
+    "symbols": [
+      "XTRA",
+      "XTRA.WT"
+    ],
+    "sector": "Technology",
+    "reviewed_on": "2026-11-28",
+    "ai_relevance": "AI-oriented public claim identified",
+    "review_status": "limited",
+    "scope": "Focused review of the cited product or corporate representation; not an exhaustive company investigation.",
+    "searches": [
+      "Xtract One Technologies Inc. 2026 AI claims",
+      "https://xtractone.com/products/smartgateway/"
+    ],
+    "claims": [
+      {
+        "claim": "Xtract One markets SmartGateway as AI-assisted weapon detection with throughput up to 4,000 people per hour per lane.",
+        "source_ids": [
+          "primary"
+        ],
+        "evidence": "The product page limits the fast-lane setting to minimal belongings, directs larger bags to separate screening and describes alerts for security staff. It explains magnetic-sensor pattern analysis rather than merely applying an AI label.",
+        "evidence_source_ids": [
+          "primary"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary-source claim / independent validation incomplete",
+        "conditional": false,
+        "reasoning": "The stated throughput is not a detection-accuracy rate. Operator and baggage qualifications matter when assessing automation promises. Without independent detection and false-alarm tests for the relevant deployment, this review cannot establish an extent score.",
+        "confidence": "Limited",
+        "limitations": "Request weapon-class sensitivity, false-positive rates, trial conditions, secondary-screening time and version-specific evaluations. Do not generalize findings about other weapons-screening vendors to this issuer."
+      }
+    ],
+    "sources": [
+      {
+        "id": "primary",
+        "title": "Xtract One SmartGateway product specifications",
+        "url": "https://xtractone.com/products/smartgateway/",
+        "source_type": "Issuer primary source",
+        "published_on": null,
+        "accessed_on": "2026-11-28",
+        "review_basis": "Opened source text and examined the stated representation and qualifications; not independent product testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The stated throughput is not a detection-accuracy rate. Operator and baggage qualifications matter when assessing automation promises. Without independent detection and false-alarm tests for the relevant deployment, this review cannot establish an extent score.",
+    "limitations": "Request weapon-class sensitivity, false-positive rates, trial conditions, secondary-screening time and version-specific evaluations. Do not generalize findings about other weapons-screening vendors to this issuer."
+  },
+  {
+    "id": "TSXRES0002",
+    "company": "BlackBerry Limited",
+    "symbols": [
+      "BB"
+    ],
+    "sector": "Technology",
+    "reviewed_on": "2026-11-28",
+    "ai_relevance": "AI-oriented public claim identified",
+    "review_status": "limited",
+    "scope": "Focused review of the cited product or corporate representation; not an exhaustive company investigation.",
+    "searches": [
+      "BlackBerry Limited 2026 AI claims",
+      "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000112/q2fy27ex-991.htm"
+    ],
+    "claims": [
+      {
+        "claim": "BlackBerry describes QNX as foundational software for physical-AI and automotive deployments.",
+        "source_ids": [
+          "primary"
+        ],
+        "evidence": "The September 2026 filed results discuss QNX commercial progress and physical-AI opportunities. This is an infrastructure positioning claim, not a claim that QNX itself replaces all vehicle perception or reasoning models.",
+        "evidence_source_ids": [
+          "primary"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary-source claim / independent validation incomplete",
+        "conditional": false,
+        "reasoning": "Selling enabling operating-system software is distinct from claiming to supply the complete AI system. Product certification and business results do not independently validate every end-to-end autonomous system. No numerical AI-washing assessment follows from this bounded filing review.",
+        "confidence": "Limited",
+        "limitations": "Match any safety or determinism claim to the certified software component and operating conditions. Obtain customer system evaluations before drawing conclusions about overall autonomy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "primary",
+        "title": "BlackBerry second-quarter fiscal 2027 results, Exhibit 99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000112/q2fy27ex-991.htm",
+        "source_type": "Issuer primary source",
+        "published_on": "2026-09-24",
+        "accessed_on": "2026-11-28",
+        "review_basis": "Opened source text and examined the stated representation and qualifications; not independent product testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Selling enabling operating-system software is distinct from claiming to supply the complete AI system. Product certification and business results do not independently validate every end-to-end autonomous system. No numerical AI-washing assessment follows from this bounded filing review.",
+    "limitations": "Match any safety or determinism claim to the certified software component and operating conditions. Obtain customer system evaluations before drawing conclusions about overall autonomy."
+  },
+  {
+    "id": "TSXCEL0003",
+    "company": "Celestica Inc.",
+    "symbols": [
+      "CLS"
+    ],
+    "sector": "Technology",
+    "reviewed_on": "2026-11-28",
+    "ai_relevance": "AI-oriented public claim identified",
+    "review_status": "limited",
+    "scope": "Focused review of the cited product or corporate representation; not an exhaustive company investigation.",
+    "searches": [
+      "Celestica Inc. 2026 AI claims",
+      "https://celestica.gcs-web.com/news-releases/news-release-details/celestica-and-amd-announce-collaboration-advance-next-era-ai"
+    ],
+    "claims": [
+      {
+        "claim": "Celestica describes a collaboration to design and manufacture networking switches for AMD's Helios AI platform.",
+        "source_ids": [
+          "primary"
+        ],
+        "evidence": "The March 2026 announcement specifies a hardware role and gives late 2026 as the planned customer availability period. It does not claim that Celestica owns the underlying AI models.",
+        "evidence_source_ids": [
+          "primary"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Primary-source claim / independent validation incomplete",
+        "conditional": false,
+        "reasoning": "An explicitly described hardware contribution is not misrepresented model ownership. A dated launch plan needs a subsequent shipment check before any availability concern can be evaluated. The source alone supports neither a misleading-claim score nor 100.",
+        "confidence": "Limited",
+        "limitations": "Verify shipments, exact product versions and interconnect performance against the announced schedule. Sector growth forecasts and fundraising figures are not product-output measurements."
+      }
+    ],
+    "sources": [
+      {
+        "id": "primary",
+        "title": "Celestica and AMD Helios collaboration announcement",
+        "url": "https://celestica.gcs-web.com/news-releases/news-release-details/celestica-and-amd-announce-collaboration-advance-next-era-ai",
+        "source_type": "Issuer primary source",
+        "published_on": "2026-03-16",
+        "accessed_on": "2026-11-28",
+        "review_basis": "Opened source text and examined the stated representation and qualifications; not independent product testing."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An explicitly described hardware contribution is not misrepresented model ownership. A dated launch plan needs a subsequent shipment check before any availability concern can be evaluated. The source alone supports neither a misleading-claim score nor 100.",
+    "limitations": "Verify shipments, exact product versions and interconnect performance against the announced schedule. Sector growth forecasts and fundraising figures are not product-output measurements."
+  }
+]

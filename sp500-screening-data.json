@@ -13,8 +13,8 @@
                      "historical_links":  6,
                      "with_errors":  33,
                      "reviewed":  500,
-                     "follow_up_addressed":  192,
-                     "follow_up_pending":  207,
+                     "follow_up_addressed":  199,
+                     "follow_up_pending":  200,
                      "follow_up":  399,
                      "review_scored":  108,
                      "excluded":  1
@@ -26483,7 +26483,8 @@
                                                  "review_status":  "limited",
                                                  "scope":  "July 2026 AI strategy appointment.",
                                                  "searches":  [
-                                                                  "\"Federal Realty\" artificial intelligence operations"
+                                                                  "\"Federal Realty\" artificial intelligence operations",
+                                                                  "\"Federal Realty\" \"AI\" \"2026\" results leasing"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -26503,13 +26504,13 @@
                                                                     "conditional":  false,
                                                                     "reasoning":  "Hiring and intended strategy do not justify a numerical capability or washing score.",
                                                                     "confidence":  "limited",
-                                                                    "limitations":  "No completed deployment or outcome test established."
+                                                                    "limitations":  "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "Hiring and intended strategy do not justify a numerical capability or washing score.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "No completed deployment or outcome test established.",
+                                                 "limitations":  "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -26517,9 +26518,25 @@
                                                                      "url":  "https://federalrealty.gcs-web.com/news-releases/news-release-details/federal-realty-names-paige-pitcher-senior-vice-president-digital",
                                                                      "source_type":  "company",
                                                                      "published_on":  null,
-                                                                     "accessed_on":  "2026-11-23"
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Re-opened original source and inspected relevant claim; searched for later outcomes."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "No completed deployment or outcome test established.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Re-opened the July 2026 appointment announcement and searched for subsequent leasing/operating AI results. The reviewed materials still present speed and efficiency as objectives rather than a measured deployed-system result."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "S1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -31251,9 +31268,10 @@
                                                  "reviewed_on":  "2026-11-23",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Internal AI assistance and policy.",
+                                                 "scope":  "Internal AI assistance and policy. Follow-up also covers the January 2026 agentic-system announcement.",
                                                  "searches":  [
-                                                                  "\"Healthpeak\" artificial intelligence operations"
+                                                                  "\"Healthpeak\" artificial intelligence operations",
+                                                                  "\"Healthpeak\" \"AI\" \"2026\" agents"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -31273,13 +31291,32 @@
                                                                     "conditional":  false,
                                                                     "reasoning":  "Stated governance and assistive uses are not an independently evaluated benefit comparison.",
                                                                     "confidence":  "limited",
-                                                                    "limitations":  "Policy compliance and later agentic rollouts not fully assessed."
+                                                                    "limitations":  "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
+                                                                },
+                                                                {
+                                                                    "claim":  "Management describes continued rollout of an agentic operating system for back-office and tenant-service improvements.",
+                                                                    "source_ids":  [
+                                                                                       "F1"
+                                                                                   ],
+                                                                    "evidence":  "The January 2026 appointment announcement describes the platform and intended improvements but provides no independently measured task or tenant outcome.",
+                                                                    "evidence_source_ids":  [
+                                                                                                "F1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "evidence_status":  "Issuer rollout statement, not independent validation.",
+                                                                    "conditional":  false,
+                                                                    "reasoning":  "The source expands the stated AI-use scope beyond summarization. It does not establish the size of benefits or a misleading discrepancy.",
+                                                                    "confidence":  "limited",
+                                                                    "limitations":  "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "Stated governance and assistive uses are not an independently evaluated benefit comparison.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Policy compliance and later agentic rollouts not fully assessed.",
+                                                 "limitations":  "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -31288,8 +31325,32 @@
                                                                      "source_type":  "company",
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-11-23"
+                                                                 },
+                                                                 {
+                                                                     "id":  "F1",
+                                                                     "title":  "Healthpeak January 21, 2026 agentic operating platform announcement",
+                                                                     "url":  "https://s202.q4cdn.com/584270836/files/doc_news/Healthpeak-Advances-AI-Enabled-Operating-Platform-Naming-Omkar-Joshi-Head-of-Enterprise-Innovation-2026.pdf",
+                                                                     "source_type":  "company",
+                                                                     "published_on":  "2026-01-21",
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Opened issuer announcement; relevant text reviewed."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "Policy compliance and later agentic rollouts not fully assessed.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Opened the January 21, 2026 announcement. It confirms management\u0027s description of an ongoing agentic-system rollout, extending the earlier assistive-use account, but supplies no independent performance benchmark."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "F1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -32391,7 +32452,8 @@
                                                  "review_status":  "limited",
                                                  "scope":  "Host and third-party hotel manager AI.",
                                                  "searches":  [
-                                                                  "\"Host Hotels\" \"artificial intelligence\" operations"
+                                                                  "\"Host Hotels\" \"artificial intelligence\" operations",
+                                                                  "\"Host Hotels\" \"artificial intelligence\" 2026"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -32411,13 +32473,13 @@
                                                                     "conditional":  false,
                                                                     "reasoning":  "Broad integration claims do not substantiate revenue or cost benefits attributable to AI.",
                                                                     "confidence":  "limited",
-                                                                    "limitations":  "Do not attribute every hotel brand\u0027s AI representation to Host."
+                                                                    "limitations":  "Separate owner-level analytics from third-party managers\u0027 systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "Broad integration claims do not substantiate revenue or cost benefits attributable to AI.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Do not attribute every hotel brand\u0027s AI representation to Host.",
+                                                 "limitations":  "Separate owner-level analytics from third-party managers\u0027 systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -32426,8 +32488,32 @@
                                                                      "source_type":  "company",
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-11-23"
+                                                                 },
+                                                                 {
+                                                                     "id":  "F1",
+                                                                     "title":  "Host 2025 corporate responsibility report, AI-powered analytics",
+                                                                     "url":  "https://www.hosthotels.com/-/media/HostHotels/Files/DownloadLinksAssets/CR-Highlights/Host_Hotels_Resorts_Inc_2025_Corporate_Responsibility_Report.pdf",
+                                                                     "source_type":  "company",
+                                                                     "published_on":  null,
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Search-returned issuer report passage only; full PDF exceeded size limit."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "Do not attribute every hotel brand\u0027s AI representation to Host.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Compared the reviewed 2026 representation with the issuer\u0027s 2025 report search passage describing predictive analytics and benchmarking by its Enterprise Analytics team. The full PDF exceeded the retrieval-size limit; no independent benefit test was obtained."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Separate owner-level analytics from third-party managers\u0027 systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "F1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -35450,7 +35536,8 @@
                                                  "review_status":  "limited",
                                                  "scope":  "EliseAI leasing assistant rollout.",
                                                  "searches":  [
-                                                                  "\"Invitation Homes\" \"AI\" leasing assistant"
+                                                                  "\"Invitation Homes\" \"AI\" leasing assistant",
+                                                                  "\"Invitation Homes\" \"EliseAI\" results 2026"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -35470,13 +35557,13 @@
                                                                     "conditional":  false,
                                                                     "reasoning":  "Concrete deployment account, but no reviewed accuracy, conversion or service outcome benchmark.",
                                                                     "confidence":  "limited",
-                                                                    "limitations":  "Other landlord disputes do not by themselves establish misleading AI claims."
+                                                                    "limitations":  "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "Concrete deployment account, but no reviewed accuracy, conversion or service outcome benchmark.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Other landlord disputes do not by themselves establish misleading AI claims.",
+                                                 "limitations":  "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -35484,9 +35571,25 @@
                                                                      "url":  "https://www.reit.com/news/articles/invitation-homes-using-tech-to-elevate-the-resident-associate-experience-",
                                                                      "source_type":  "reporting",
                                                                      "published_on":  null,
-                                                                     "accessed_on":  "2026-11-23"
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Re-opened original source and inspected relevant claim; searched for later outcomes."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "Other landlord disputes do not by themselves establish misleading AI claims.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Opened the executive interview and checked the distinction between a described successful pilot, organization-wide rollout and planned renewals expansion. A search for later results did not establish a matched independent benchmark."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "S1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -43449,7 +43552,8 @@
                                                  "review_status":  "limited",
                                                  "scope":  "Leasing lead generation",
                                                  "searches":  [
-                                                                  "\"MAA\" \"AI\" \"leasing\" investor"
+                                                                  "\"MAA\" \"AI\" \"leasing\" investor",
+                                                                  "\"MAA\" \"AI\" \"conversion\" 2026 leasing"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -43457,7 +43561,7 @@
                                                                     "source_ids":  [
                                                                                        "S1"
                                                                                    ],
-                                                                    "evidence":  "May 2026 presentation separates chat tools from centralized lease-administration savings.",
+                                                                    "evidence":  "The May presentation reports 50%+ of leads from search at about one-third ILS cost per lead. The separate 30,000+ annual hours figure relates to centralized lease administration, not a controlled chatbot test.",
                                                                     "evidence_source_ids":  [
                                                                                                 "S1"
                                                                                             ],
@@ -43469,13 +43573,13 @@
                                                                     "conditional":  false,
                                                                     "reasoning":  "The cited administrative savings cannot all be attributed to AI.",
                                                                     "confidence":  "limited",
-                                                                    "limitations":  "No reviewed chat accuracy/conversion experiment."
+                                                                    "limitations":  "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "The cited administrative savings cannot all be attributed to AI.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "No reviewed chat accuracy/conversion experiment.",
+                                                 "limitations":  "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -43483,9 +43587,25 @@
                                                                      "url":  "https://s1.q4cdn.com/498755859/files/doc_presentations/2026/May/04/MAA-Capital-Markets-May-2026-Final-5-4-26.pdf",
                                                                      "source_type":  "company",
                                                                      "published_on":  null,
-                                                                     "accessed_on":  "2026-11-23"
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Opened issuer May 2026 PDF and inspected PDF page 31; searched for chat-specific conversion outcomes."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "No reviewed chat accuracy/conversion experiment.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Reopened the source and resolved which figures relate to marketing channels versus centralized administration. No chat-specific causal benefit test was established."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Obtain chat-specific conversion rates, randomized or matched lead cohorts, accuracy and escalation data; separate marketing-channel economics from AI impact."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "S1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -51098,9 +51218,10 @@
                                                  "reviewed_on":  "2026-11-23",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "PLD GPT and building analytics",
+                                                 "scope":  "PLD GPT and building analytics; October 2026 data-centre power pipeline disclosures.",
                                                  "searches":  [
-                                                                  "\"Prologis\" \"AI\" operations claims"
+                                                                  "\"Prologis\" \"AI\" operations claims",
+                                                                  "site.prologis.com 2026 data centers power capacity AI operational"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -51121,12 +51242,31 @@
                                                                     "reasoning":  "Company deployment descriptions do not isolate AI benefits.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Data-center development and power-impact claims outside this review."
+                                                                },
+                                                                {
+                                                                    "claim":  "Prologis reports a 5.8 GW power pipeline as of September 30, 2026.",
+                                                                    "source_ids":  [
+                                                                                       "F1"
+                                                                                   ],
+                                                                    "evidence":  "The deck separates 1.7 GW secured by binding utility agreements from 4.1 GW in advanced discussions; 680 MW is under development. Secured does not mean energized.",
+                                                                    "evidence_source_ids":  [
+                                                                                                "F1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "evidence_status":  "Issuer-reported figures; no independent outcome validation established.",
+                                                                    "conditional":  false,
+                                                                    "reasoning":  "The disclosed distinctions counter an inference that the entire pipeline is operating. No independently verified operational-capacity or environmental discrepancy was established.",
+                                                                    "confidence":  "limited",
+                                                                    "limitations":  "Verify utility energization, permits, tenant commissioning, actual power draw, water use and site-level environmental conditions."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
-                                                 "overall_reasoning":  "Company deployment descriptions do not isolate AI benefits.",
+                                                 "overall_reasoning":  "The reviewed pipeline distinguishes commitments from development potential. Public disclosure alone does not independently verify operational delivery or company-wide AI performance.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Data-center development and power-impact claims outside this review.",
+                                                 "limitations":  "Capacity definitions reviewed; operational and environmental verification remains outstanding, alongside independent employee-assistant and building-analytics tests.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -51135,8 +51275,32 @@
                                                                      "source_type":  "company",
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-11-23"
+                                                                 },
+                                                                 {
+                                                                     "id":  "F1",
+                                                                     "title":  "October 2026 investor presentation",
+                                                                     "url":  "https://d1io3yog0oux5.cloudfront.net/_9c00249764c385b113c83a1f83ada16d/prologis/db/2327/24117/pdf/Prologis_Investor_Presentation_Oct_2026.pdf",
+                                                                     "source_type":  "company",
+                                                                     "published_on":  null,
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Opened issuer presentation; inspected slides 8-9 and capacity definitions. Company data-centre landing page returned HTTP 405."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "Data-center development and power-impact claims outside this review.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Expanded the original scope to data-centre power claims; inspected issuer definitions and separated secured, under-development and advanced-discussion capacity."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Capacity definitions reviewed; operational and environmental verification remains outstanding, alongside independent employee-assistant and building-analytics tests."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "F1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 
@@ -51619,9 +51783,10 @@
                                                  "reviewed_on":  "2026-11-23",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Agent summaries and knowledge search",
+                                                 "scope":  "Agent summaries and knowledge search; Q3 2026 Ellie and acquisition-process statements.",
                                                  "searches":  [
-                                                                  "\"Public Storage\" \"AI\" customer service"
+                                                                  "\"Public Storage\" \"AI\" customer service",
+                                                                  "\"Public Storage\" \"Ellie\" \"2026\" investor"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -51642,12 +51807,50 @@
                                                                     "reasoning":  "Vendor case study does not independently validate service improvements.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Ellie and other customer-facing tools need additional testing."
+                                                                },
+                                                                {
+                                                                    "claim":  "Management reports Ellie handled more than 300,000 customer interactions.",
+                                                                    "source_ids":  [
+                                                                                       "F1"
+                                                                                   ],
+                                                                    "evidence":  "The Q3 call gives cumulative usage, not independently tested correct resolutions or reduced escalation.",
+                                                                    "evidence_source_ids":  [
+                                                                                                "F1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "evidence_status":  "Issuer-reported figures; no independent outcome validation established.",
+                                                                    "conditional":  false,
+                                                                    "reasoning":  "Interaction volume supports deployment scale but does not establish accuracy or customer benefit.",
+                                                                    "confidence":  "limited",
+                                                                    "limitations":  "Obtain conversation samples, successful-resolution denominator, repeat contacts, error rates and escalation outcomes."
+                                                                },
+                                                                {
+                                                                    "claim":  "Management says sourcing, AI-informed underwriting and approvals cut deal timelines in half.",
+                                                                    "source_ids":  [
+                                                                                       "F1"
+                                                                                   ],
+                                                                    "evidence":  "The statement combines several process changes and provides no matched transaction cohort or baseline duration.",
+                                                                    "evidence_source_ids":  [
+                                                                                                "F1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "evidence_status":  "Issuer-reported figures; no independent outcome validation established.",
+                                                                    "conditional":  false,
+                                                                    "reasoning":  "A combined-process improvement cannot isolate AI\u0027s contribution; no contradicted outcome was established.",
+                                                                    "confidence":  "limited",
+                                                                    "limitations":  "Request transaction cohorts, elapsed-time definitions, non-AI process changes and underwriting-quality comparisons."
                                                                 }
                                                             ],
                                                  "overall_score":  null,
                                                  "overall_reasoning":  "Vendor case study does not independently validate service improvements.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Ellie and other customer-facing tools need additional testing.",
+                                                 "limitations":  "Ellie scale and deal-timeline claims now documented; accuracy, causal benefit and comparable baseline evidence remain unverified.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -51656,8 +51859,32 @@
                                                                      "source_type":  "partner",
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-11-23"
+                                                                 },
+                                                                 {
+                                                                     "id":  "F1",
+                                                                     "title":  "Q3 2026 earnings call transcript",
+                                                                     "url":  "https://www.fool.com/earnings/call-transcripts/2026/10/27/public-storage-psa-q3-2026-earnings-call-transcript/",
+                                                                     "source_type":  "management transcript reproduced by third party",
+                                                                     "published_on":  "2026-10-27",
+                                                                     "accessed_on":  "2026-11-29",
+                                                                     "review_basis":  "Opened reproduced management transcript; inspected Ellie usage and AI-informed underwriting passages. Not an independently audited result."
                                                                  }
-                                                             ]
+                                                             ],
+                                                 "follow_up":  {
+                                                                   "reviewed_on":  "2026-11-29",
+                                                                   "original_questions":  "Ellie and other customer-facing tools need additional testing.",
+                                                                   "status":  "addressed",
+                                                                   "disposition":  "external_evidence_needed",
+                                                                   "checks":  [
+                                                                                  "Expanded the vendor-assistance review to the Q3 management account of customer-facing Ellie and AI-informed transaction workflows; separated usage from performance."
+                                                                              ],
+                                                                   "remaining_questions":  [
+                                                                                               "Ellie scale and deal-timeline claims now documented; accuracy, causal benefit and comparable baseline evidence remain unverified."
+                                                                                           ],
+                                                                   "source_ids":  [
+                                                                                      "F1"
+                                                                                  ]
+                                                               }
                                              },
                           "primary_claims":  [
 

@@ -1,0 +1,299 @@
+[
+  {
+    "id": "SP0000034903",
+    "company": "Federal Realty Investment Trust",
+    "symbols": [
+      "FRT"
+    ],
+    "sector": "Real Estate",
+    "cik": "0000034903",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "July 2026 AI strategy appointment.",
+    "searches": [
+      "\"Federal Realty\" artificial intelligence operations",
+      "\"Federal Realty\" \"AI\" \"2026\" results leasing"
+    ],
+    "claims": [
+      {
+        "claim": "Federal Realty appoints a leader to improve leasing, operations and investment through AI.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Announcement frames speed/efficiency as goals, not measured outcomes.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Hiring and intended strategy do not justify a numerical capability or washing score.",
+        "confidence": "limited",
+        "limitations": "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Hiring and intended strategy do not justify a numerical capability or washing score.",
+    "exclusion_note": null,
+    "limitations": "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Digital innovation appointment",
+        "url": "https://federalrealty.gcs-web.com/news-releases/news-release-details/federal-realty-names-paige-pitcher-senior-vice-president-digital",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Re-opened original source and inspected relevant claim; searched for later outcomes."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "No completed deployment or outcome test established.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Re-opened the July 2026 appointment announcement and searched for subsequent leasing/operating AI results. The reviewed materials still present speed and efficiency as objectives rather than a measured deployed-system result."
+      ],
+      "remaining_questions": [
+        "Obtain a dated deployment inventory, before/after leasing measures, sample sizes and an attribution analysis; hiring does not demonstrate delivery."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  {
+    "id": "SP0000765880",
+    "company": "Healthpeak Properties",
+    "symbols": [
+      "DOC"
+    ],
+    "sector": "Real Estate",
+    "cik": "0000765880",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Internal AI assistance and policy. Follow-up also covers the January 2026 agentic-system announcement.",
+    "searches": [
+      "\"Healthpeak\" artificial intelligence operations",
+      "\"Healthpeak\" \"AI\" \"2026\" agents"
+    ],
+    "claims": [
+      {
+        "claim": "Healthpeak uses AI for research, summaries and reporting under human validation.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Impact report describes approved uses, safeguards and pilots.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Stated governance and assistive uses are not an independently evaluated benefit comparison.",
+        "confidence": "limited",
+        "limitations": "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
+      },
+      {
+        "claim": "Management describes continued rollout of an agentic operating system for back-office and tenant-service improvements.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "The January 2026 appointment announcement describes the platform and intended improvements but provides no independently measured task or tenant outcome.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Issuer rollout statement, not independent validation.",
+        "conditional": false,
+        "reasoning": "The source expands the stated AI-use scope beyond summarization. It does not establish the size of benefits or a misleading discrepancy.",
+        "confidence": "limited",
+        "limitations": "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Stated governance and assistive uses are not an independently evaluated benefit comparison.",
+    "exclusion_note": null,
+    "limitations": "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Responsible-AI report",
+        "url": "https://s202.q4cdn.com/584270836/files/doc_financials/2025/q2/Healthpeak-2024-Corporate-Impact-Report-LR.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "Healthpeak January 21, 2026 agentic operating platform announcement",
+        "url": "https://s202.q4cdn.com/584270836/files/doc_news/Healthpeak-Advances-AI-Enabled-Operating-Platform-Naming-Omkar-Joshi-Head-of-Enterprise-Innovation-2026.pdf",
+        "source_type": "company",
+        "published_on": "2026-01-21",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened issuer announcement; relevant text reviewed."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Policy compliance and later agentic rollouts not fully assessed.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the January 21, 2026 announcement. It confirms management's description of an ongoing agentic-system rollout, extending the earlier assistive-use account, but supplies no independent performance benchmark."
+      ],
+      "remaining_questions": [
+        "Request deployed-agent scope, approval gates, incident logs, tenant-service metrics and evidence that human-validation rules are followed."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    }
+  },
+  {
+    "id": "SP0001070750",
+    "company": "Host Hotels & Resorts",
+    "symbols": [
+      "HST"
+    ],
+    "sector": "Real Estate",
+    "cik": "0001070750",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Host and third-party hotel manager AI.",
+    "searches": [
+      "\"Host Hotels\" \"artificial intelligence\" operations",
+      "\"Host Hotels\" \"artificial intelligence\" 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Host describes AI for content, analysis and process efficiency.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "2026 responsibility disclosure separates owner and manager activity and states governance.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Broad integration claims do not substantiate revenue or cost benefits attributable to AI.",
+        "confidence": "limited",
+        "limitations": "Separate owner-level analytics from third-party managers' systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Broad integration claims do not substantiate revenue or cost benefits attributable to AI.",
+    "exclusion_note": null,
+    "limitations": "Separate owner-level analytics from third-party managers' systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "2026 responsibility report mirror",
+        "url": "https://financialfilings.com/filings/host-hotels-resorts-inc/environmental-social-information/2026/74183408/",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "Host 2025 corporate responsibility report, AI-powered analytics",
+        "url": "https://www.hosthotels.com/-/media/HostHotels/Files/DownloadLinksAssets/CR-Highlights/Host_Hotels_Resorts_Inc_2025_Corporate_Responsibility_Report.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Search-returned issuer report passage only; full PDF exceeded size limit."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Do not attribute every hotel brand's AI representation to Host.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Compared the reviewed 2026 representation with the issuer's 2025 report search passage describing predictive analytics and benchmarking by its Enterprise Analytics team. The full PDF exceeded the retrieval-size limit; no independent benefit test was obtained."
+      ],
+      "remaining_questions": [
+        "Separate owner-level analytics from third-party managers' systems. Obtain property-level contracts, deployment coverage and attributable revenue/cost measures."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    }
+  },
+  {
+    "id": "SP0001687229",
+    "company": "Invitation Homes",
+    "symbols": [
+      "INVH"
+    ],
+    "sector": "Real Estate",
+    "cik": "0001687229",
+    "reviewed_on": "2026-11-23",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "EliseAI leasing assistant rollout.",
+    "searches": [
+      "\"Invitation Homes\" \"AI\" leasing assistant",
+      "\"Invitation Homes\" \"EliseAI\" results 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Invitation Homes says a pilot preceded broader leasing-bot deployment.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Executive interview identifies the vendor and rollout stage alongside employee Copilot use.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Concrete deployment account, but no reviewed accuracy, conversion or service outcome benchmark.",
+        "confidence": "limited",
+        "limitations": "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Concrete deployment account, but no reviewed accuracy, conversion or service outcome benchmark.",
+    "exclusion_note": null,
+    "limitations": "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Executive technology interview",
+        "url": "https://www.reit.com/news/articles/invitation-homes-using-tech-to-elevate-the-resident-associate-experience-",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Re-opened original source and inspected relevant claim; searched for later outcomes."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Other landlord disputes do not by themselves establish misleading AI claims.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the executive interview and checked the distinction between a described successful pilot, organization-wide rollout and planned renewals expansion. A search for later results did not establish a matched independent benchmark."
+      ],
+      "remaining_questions": [
+        "Obtain pilot success criteria, response accuracy, conversion and complaint outcomes, human escalation rates and current vendor-integration status."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "TSXCAM0009",
+    "company": "Cameco Corporation",
+    "symbols": [
+      "CCO"
+    ],
+    "sector": "Mining",
+    "business_summary": "Uranium and nuclear-fuel supplier with a Westinghouse investment.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI electricity demand is a possible nuclear-demand driver.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cameco.com \"artificial intelligence\" 2026",
+      "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results"
+    ],
+    "claims": [
+      {
+        "claim": "AI electricity demand is a possible nuclear-demand driver.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Q3 2026 release explicitly says the investment thesis does not depend on a single demand driver.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The issuer qualifies the AI-demand narrative; that is not a promise of AI-system performance.",
+        "confidence": "Limited",
+        "limitations": "Review internal AI pilots and actual supply commitments separately from demand forecasts."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cameco Q3 2026 results",
+        "url": "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The issuer qualifies the AI-demand narrative; that is not a promise of AI-system performance.",
+    "limitations": "Review internal AI pilots and actual supply commitments separately from demand forecasts."
+  },
+  {
+    "id": "TSXCAN0135",
+    "company": "Canaccord Genuity Group Inc.",
+    "symbols": [
+      "CF",
+      "CF.PR.C"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Wealth-management and capital-markets services group.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI model and vendor risk disclosed.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.canaccordgenuitygroup.com \"artificial intelligence\"",
+      "https://www.canaccordgenuity.com/49e8f1/globalassets/investor-relations/documents/financial-reports-en/2025/q4/fiscal-2025-annual-information-form.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "AI model and vendor risk disclosed.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2025 AIF identifies opaque models, poor trading/client-service decisions and third-party dependence as risks.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Risk awareness does not establish model effectiveness, a misleading promise or current controls in operation.",
+        "confidence": "Limited",
+        "limitations": "Obtain current deployment inventory, client-facing representations and outcome validation; this source is historical."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canaccord fiscal 2025 AIF",
+        "url": "https://www.canaccordgenuity.com/49e8f1/globalassets/investor-relations/documents/financial-reports-en/2025/q4/fiscal-2025-annual-information-form.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Risk awareness does not establish model effectiveness, a misleading promise or current controls in operation.",
+    "limitations": "Obtain current deployment inventory, client-facing representations and outcome validation; this source is historical."
+  },
+  {
+    "id": "TSXCAN0192",
+    "company": "Canada Goose Holdings Inc.",
+    "symbols": [
+      "GOOS"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Luxury outerwear and apparel brand.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Generative-AI governance and employee-use framework.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.canadagoose.com \"AI\" 2026",
+      "https://docs.publicnow.com/viewDoc?filename=169645%5CEXT%5C20FAB17E2236FB26ADF52A27BF8E74366142A640_B6D74A83694B4D2077A048E1F9FC3DC643A4594D.PDF"
+    ],
+    "claims": [
+      {
+        "claim": "Generative-AI governance and employee-use framework.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2026 ESG report describes guidelines, approvals, security, bias management and monitoring requirements.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A stated governance framework is not evidence that every AI output is accurate or controls are effective.",
+        "confidence": "Limited",
+        "limitations": "Request deployment-level testing and audit evidence; do not score compliance from policy text alone."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canada Goose ESG Deep Dive 2026, page 38",
+        "url": "https://docs.publicnow.com/viewDoc?filename=169645%5CEXT%5C20FAB17E2236FB26ADF52A27BF8E74366142A640_B6D74A83694B4D2077A048E1F9FC3DC643A4594D.PDF",
+        "source_type": "Issuer report hosted by disclosure mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A stated governance framework is not evidence that every AI output is accurate or controls are effective.",
+    "limitations": "Request deployment-level testing and audit evidence; do not score compliance from policy text alone."
+  },
+  {
+    "id": "TSXX-1267",
+    "company": "Canada Packers Inc.",
+    "symbols": [
+      "CPKR"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Pork-processing business separated from Maple Leaf Foods.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI appears as a board risk-review priority.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "\"Canada Packers\" \"artificial intelligence\"",
+      "https://filecache.investorroom.com/mr5ircnw_canadapackers/212/CP_Information_Circular_2026.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "AI appears as a board risk-review priority.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2026 circular identifies AI among technology risks for further analysis and dates the spin-off to October 2025.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Board attention does not establish an AI product or achieved automation benefit; former-parent claims need attribution checks.",
+        "confidence": "Limited",
+        "limitations": "Inspect post-spin-off processing and forecasting systems and specific claims."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canada Packers 2026 information circular",
+        "url": "https://filecache.investorroom.com/mr5ircnw_canadapackers/212/CP_Information_Circular_2026.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Board attention does not establish an AI product or achieved automation benefit; former-parent claims need attribution checks.",
+    "limitations": "Inspect post-spin-off processing and forecasting systems and specific claims."
+  },
+  {
+    "id": "TSXCAN0080",
+    "company": "Canadian Apartment Properties Real Estate Investment Trust",
+    "symbols": [
+      "CAR.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Residential rental-property owner and operator.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Policy permits AI analytics and automated decisions with stated safeguards.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "\"CAPREIT\" \"AI\" 2026",
+      "https://www.capreit.ca/privacy-policy/"
+    ],
+    "claims": [
+      {
+        "claim": "Policy permits AI analytics and automated decisions with stated safeguards.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Privacy policy describes possible application screening, maintenance prioritization and hiring uses, plus transparency and human-intervention provisions where required.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Permitted uses are not proof of deployment, accuracy, fairness or fulfilled appeal rights.",
+        "confidence": "Limited",
+        "limitations": "Request system inventory, resident notices, override records and outcome testing; evaluate each use separately."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CAPREIT privacy policy",
+        "url": "https://www.capreit.ca/privacy-policy/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Permitted uses are not proof of deployment, accuracy, fairness or fulfilled appeal rights.",
+    "limitations": "Request system inventory, resident notices, override records and outcome testing; evaluate each use separately."
+  },
+  {
+    "id": "TSXCAN0023",
+    "company": "Canadian Imperial Bank Of Commerce",
+    "symbols": [
+      "CM",
+      "CM.PR.S"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian bank providing personal, commercial and capital-markets services.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Investor slide reports AI productivity and accuracy metrics.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cibc.com 2026 AI productivity",
+      "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/apr-strategyinvestorpresentation-en.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Investor slide reports AI productivity and accuracy metrics.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "April 2026 slide 13 reports about 1.2 million Q1 hours saved, 44% savings-account conversion lift, and 98% Knowledge Central accuracy.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "These are different systems and denominators, not a single company-wide accuracy rate. The slide does not provide a matched independent benchmark.",
+        "confidence": "Limited",
+        "limitations": "Obtain hours-estimation method, accuracy test set, error severity and conversion control groups; do not equate hours with realized cash savings."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CIBC April 2026 strategy investor presentation",
+        "url": "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/apr-strategyinvestorpresentation-en.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "These are different systems and denominators, not a single company-wide accuracy rate. The slide does not provide a matched independent benchmark.",
+    "limitations": "Obtain hours-estimation method, accuracy test set, error severity and conversion control groups; do not equate hours with realized cash savings."
+  },
+  {
+    "id": "TSXCAN0003",
+    "company": "Canadian National Railway Company",
+    "symbols": [
+      "CNR"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "North American freight railway.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI-assisted inspection is described as complementing manual inspection.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cn.ca 2026 artificial intelligence inspection",
+      "https://www.cn.ca/Repository/Popups/Investors/Automated%20Inspection%20Portal"
+    ],
+    "claims": [
+      {
+        "claim": "AI-assisted inspection is described as complementing manual inspection.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "CN's portal description pairs imaging and machine vision with expert carmen and claims greater efficiency, safety and reliability.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The claim is augmentation rather than fully autonomous inspection; no numerical accuracy benchmark is given on this page.",
+        "confidence": "Limited",
+        "limitations": "Request defect-category sensitivity, false alarms, weather performance and human escalation records."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CN automated inspection portal",
+        "url": "https://www.cn.ca/Repository/Popups/Investors/Automated%20Inspection%20Portal",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The claim is augmentation rather than fully autonomous inspection; no numerical accuracy benchmark is given on this page.",
+    "limitations": "Request defect-category sensitivity, false alarms, weather performance and human escalation records."
+  },
+  {
+    "id": "TSXCAN0029",
+    "company": "Canadian Natural Resources Limited",
+    "symbols": [
+      "CNQ"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Oil and natural-gas producer.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI development/deployment is identified as forward-looking.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cnrl.com \"artificial intelligence\"",
+      "https://www.cnrl.com/legal/"
+    ],
+    "claims": [
+      {
+        "claim": "AI development/deployment is identified as forward-looking.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Corporate disclosure language explicitly includes AI technological innovation among plans subject to forward-looking qualifications.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A cautionary statement is not an operational claim or proof of measured gains.",
+        "confidence": "Limited",
+        "limitations": "Inspect project-specific field automation and optimization disclosures before judging performance."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canadian Natural forward-looking disclosure",
+        "url": "https://www.cnrl.com/legal/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A cautionary statement is not an operational claim or proof of measured gains.",
+    "limitations": "Inspect project-specific field automation and optimization disclosures before judging performance."
+  },
+  {
+    "id": "TSXCAN0125",
+    "company": "Canadian Pacific Kansas City Limited",
+    "symbols": [
+      "CP"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Freight railway connecting Canada, the US and Mexico.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Existing AI-assisted operations are separated from applications in development.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cpkcr.com \"AI\" \"inspection\"",
+      "https://s21.q4cdn.com/736796105/files/doc_financials/2026/ar/CPKC-Investor-Fact-Book-2026-Data-Supplement_WEB.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Existing AI-assisted operations are separated from applications in development.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2026 fact book lists inspection, broken-rail detection and forecasting among existing uses, and additional security, customs and failure-prediction applications under development.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The deployment/roadmap distinction is material; broad safety and cost objectives lack matched outcomes in the reviewed passage.",
+        "confidence": "Limited",
+        "limitations": "Request portal-level performance and realized synergies; do not present development-stage tools as deployed."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CPKC 2026 investor fact book data supplement",
+        "url": "https://s21.q4cdn.com/736796105/files/doc_financials/2026/ar/CPKC-Investor-Fact-Book-2026-Data-Supplement_WEB.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The deployment/roadmap distinction is material; broad safety and cost objectives lack matched outcomes in the reviewed passage.",
+    "limitations": "Request portal-level performance and realized synergies; do not present development-stage tools as deployed."
+  },
+  {
+    "id": "TSXCAN0041",
+    "company": "Canadian Tire Corporation, Limited",
+    "symbols": [
+      "CTC",
+      "CTC.A"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Retail group including Canadian Tire, Mark's and SportChek.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Microsoft collaboration describes a retail intelligence platform in development.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.corp.canadiantire.ca \"AI\" 2026",
+      "https://investors.canadiantire.ca/English/media/news-releases/press-release-details/2026/Canadian-Tire-Corporation-expands-Microsoft-collaboration-in-building-next-generation-retail-intelligence-platform/default.aspx"
+    ],
+    "claims": [
+      {
+        "claim": "Microsoft collaboration describes a retail intelligence platform in development.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "February 2026 announcement presents personalized experiences and customer/employee usefulness as intended benefits.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A development announcement does not establish rollout coverage, causal sales lift or recommendation quality.",
+        "confidence": "Limited",
+        "limitations": "Obtain deployment dates, participating stores, A/B testing and human review; separate intended benefits from realized results."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canadian Tire Microsoft collaboration, February 2026",
+        "url": "https://investors.canadiantire.ca/English/media/news-releases/press-release-details/2026/Canadian-Tire-Corporation-expands-Microsoft-collaboration-in-building-next-generation-retail-intelligence-platform/default.aspx",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A development announcement does not establish rollout coverage, causal sales lift or recommendation quality.",
+    "limitations": "Obtain deployment dates, participating stores, A/B testing and human review; separate intended benefits from realized results."
+  },
+  {
+    "id": "TSXCAN0042",
+    "company": "Canadian Utilities Limited",
+    "symbols": [
+      "CU",
+      "CU.PR.C",
+      "CU.PR.D",
+      "CU.PR.E",
+      "CU.PR.F",
+      "CU.PR.G",
+      "CU.PR.H",
+      "CU.PR.J",
+      "CU.PR.K"
+    ],
+    "sector": "Utilities & Pipelines",
+    "business_summary": "Utilities and energy-infrastructure company within ATCO.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Approved generative AI is limited to human-supervised use.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.canadianutilities.com \"artificial intelligence\"",
+      "https://www.canadianutilities.com/content/dam/cu-web/en-ca/assets/investors/cu-2025-ye-mda.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Approved generative AI is limited to human-supervised use.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2025 MD&A says agentic AI is prohibited and approved tools cannot independently operate company assets; it describes approvals and testing.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The stated scope does not claim autonomous utility operations; policy implementation and productivity remain unverified.",
+        "confidence": "Limited",
+        "limitations": "Check current policy and control logs; do not attribute parent-company AI projects automatically."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canadian Utilities 2025 MD&A, AI section",
+        "url": "https://www.canadianutilities.com/content/dam/cu-web/en-ca/assets/investors/cu-2025-ye-mda.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The stated scope does not claim autonomous utility operations; policy implementation and productivity remain unverified.",
+    "limitations": "Check current policy and control logs; do not attribute parent-company AI projects automatically."
+  },
+  {
+    "id": "TSXCAN0049",
+    "company": "Canagold Resources Ltd.",
+    "symbols": [
+      "CCM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold and antimony project developer focused on New Polaris.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No AI capability identified in the reviewed permitting material.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.canagoldresources.com 2026 New Polaris feasibility",
+      "https://canagoldresources.com/project/new-polaris/permitting/"
+    ],
+    "claims": [
+      {
+        "claim": "No AI capability identified in the reviewed permitting material.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Issuer page describes an environmental assessment application and Indigenous engagement for New Polaris.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Permitting progress is not evidence of AI-assisted discovery; unrelated conference AI references cannot establish issuer use.",
+        "confidence": "Limited",
+        "limitations": "Review technical feasibility and exploration software disclosures before any no-AI conclusion."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canagold New Polaris permitting",
+        "url": "https://canagoldresources.com/project/new-polaris/permitting/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Permitting progress is not evidence of AI-assisted discovery; unrelated conference AI references cannot establish issuer use.",
+    "limitations": "Review technical feasibility and exploration software disclosures before any no-AI conclusion."
+  },
+  {
+    "id": "TSXCAN0064",
+    "company": "Canfor Corporation",
+    "symbols": [
+      "CFP"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Lumber and pulp producer.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI cameras and Copilot training are described in sustainability reporting.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "\"Canfor\" \"artificial intelligence\"",
+      "https://financialfilings.com/filings/canfor-corporation/environmental-social-information/2026/74518356/"
+    ],
+    "claims": [
+      {
+        "claim": "AI cameras and Copilot training are described in sustainability reporting.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "2025 report mirror describes cameras for unsafe-behaviour/near-miss monitoring and employee AI training.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Deployment and training descriptions do not isolate AI's effect on injury rates or productivity.",
+        "confidence": "Limited",
+        "limitations": "Request camera false-positive rates, near-miss definitions and comparable site exposure; issuer-hosted PDF exceeded browser size limit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canfor 2025 sustainability report, disclosure mirror",
+        "url": "https://financialfilings.com/filings/canfor-corporation/environmental-social-information/2026/74518356/",
+        "source_type": "Issuer report reproduced by secondary filing service",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened report mirror; issuer-hosted PDF retrieval failed because of size limit. Relevant AI passages were returned in search."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Deployment and training descriptions do not isolate AI's effect on injury rates or productivity.",
+    "limitations": "Request camera false-positive rates, near-miss definitions and comparable site exposure; issuer-hosted PDF exceeded browser size limit."
+  },
+  {
+    "id": "TSXCAN0067",
+    "company": "Canlan Ice Sports Corp.",
+    "symbols": [
+      "ICE"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Operator of ice rinks, recreation facilities and sports programs.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No AI-specific benefit established in Q2 release.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.canlansports.com investor 2026 results",
+      "https://www.canlansports.com/news/canlan-sports-increases-quarterly-dividend-and-reports-q2-revenuegrowth-driven-by-strong-demand-across-core-recreation-programs/"
+    ],
+    "claims": [
+      {
+        "claim": "No AI-specific benefit established in Q2 release.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Release describes program demand, renovation work and expanded amusement/sports-simulator facilities.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Simulation and operational-efficiency language alone do not establish machine-learning use.",
+        "confidence": "Limited",
+        "limitations": "Review booking, pricing and facility-control vendors; this release cannot rule out AI elsewhere."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canlan Q2 2026 release",
+        "url": "https://www.canlansports.com/news/canlan-sports-increases-quarterly-dividend-and-reports-q2-revenuegrowth-driven-by-strong-demand-across-core-recreation-programs/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Simulation and operational-efficiency language alone do not establish machine-learning use.",
+    "limitations": "Review booking, pricing and facility-control vendors; this release cannot rule out AI elsewhere."
+  },
+  {
+    "id": "TSXV-04712",
+    "company": "Cannara Biotech Inc.",
+    "symbols": [
+      "LOVE"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Vertically integrated cannabis cultivator and product manufacturer.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Technology licensing is not identified as an AI capability.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.cannara.ca \"2026\" \"technology\"",
+      "https://www.cannara.ca/2026/07/02/cannara-secures-exclusive-canadian-rights-to-blue-rivers-ampersand-live-rosin-infusion-technology/"
+    ],
+    "claims": [
+      {
+        "claim": "Technology licensing is not identified as an AI capability.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "July 2026 release licenses Blue River's live-rosin infusion process for Canadian products.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A proprietary manufacturing process is not automatically AI; search matches for the Italian town Cannara are unrelated.",
+        "confidence": "Limited",
+        "limitations": "Inspect cultivation controls and quality-control systems; avoid an enterprise-wide no-AI classification."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cannara Blue River licensing announcement",
+        "url": "https://www.cannara.ca/2026/07/02/cannara-secures-exclusive-canadian-rights-to-blue-rivers-ampersand-live-rosin-infusion-technology/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A proprietary manufacturing process is not automatically AI; search matches for the Italian town Cannara are unrelated.",
+    "limitations": "Inspect cultivation controls and quality-control systems; avoid an enterprise-wide no-AI classification."
+  },
+  {
+    "id": "TSXCAN0188",
+    "company": "Canopy Growth Corporation",
+    "symbols": [
+      "WEED"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Cannabis and related consumer-product company.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI appears in reputational-risk language in the inspected filing.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "\"Canopy Growth\" \"artificial intelligence\" 2026",
+      "https://canopygrowth.com/wp-content/uploads/2026/07/CGC_10K_FY2026_FINAL.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "AI appears in reputational-risk language in the inspected filing.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "FY2026 Form 10-K page 47 discusses AI-amplified third-party content and inaccurate publicity.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A risk from others' AI-generated content is not a claim that Canopy offers an AI product.",
+        "confidence": "Limited",
+        "limitations": "Review operational and customer-system claims separately; generic job-board AI tags are not reliable deployment evidence."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canopy fiscal 2026 Form 10-K",
+        "url": "https://canopygrowth.com/wp-content/uploads/2026/07/CGC_10K_FY2026_FINAL.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A risk from others' AI-generated content is not a claim that Canopy offers an AI product.",
+    "limitations": "Review operational and customer-system claims separately; generic job-board AI tags are not reliable deployment evidence."
+  },
+  {
+    "id": "TSXCAP0015",
+    "company": "Capital Power Corporation",
+    "symbols": [
+      "CPX",
+      "CPX.PR.A",
+      "CPX.PR.C",
+      "CPX.PR.E"
+    ],
+    "sector": "Utilities & Pipelines",
+    "business_summary": "Independent power producer.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Company markets power supply for AI/data-centre growth.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.capitalpower.com 2026 \"AI\"",
+      "https://www.capitalpower.com/"
+    ],
+    "claims": [
+      {
+        "claim": "Company markets power supply for AI/data-centre growth.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Homepage highlights a 250 MW long-term Meta supply agreement and readiness to support data centres.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Contracted energy supply is not an AI-model capability or proof of delivered power at every future date.",
+        "confidence": "Limited",
+        "limitations": "Obtain commencement dates, metered deliveries and contract conditions; review internal AI initiatives independently."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Capital Power corporate homepage",
+        "url": "https://www.capitalpower.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Contracted energy supply is not an AI-model capability or proof of delivered power at every future date.",
+    "limitations": "Obtain commencement dates, metered deliveries and contract conditions; review internal AI initiatives independently."
+  },
+  {
+    "id": "TSXCAP0012",
+    "company": "Capstone Copper Corp.",
+    "symbols": [
+      "CS"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper mining company.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Investor-relations role includes use of AI in materials and analysis.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.capstonecopper.com \"AI\"",
+      "https://capstonecopper.com/wp-content/uploads/2024/12/Job-Posting-Manager-Investor-Relations-12.11.2024.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Investor-relations role includes use of AI in materials and analysis.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Issuer-hosted job posting assigns AI use alongside preparation, review and distribution of investor communications.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A role specification supports intended internal use, not actual deployment or investment-performance claims.",
+        "confidence": "Limited",
+        "limitations": "Inspect communications review controls and mine-optimization evidence separately."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Capstone Copper investor-relations role description",
+        "url": "https://capstonecopper.com/wp-content/uploads/2024/12/Job-Posting-Manager-Investor-Relations-12.11.2024.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A role specification supports intended internal use, not actual deployment or investment-performance claims.",
+    "limitations": "Inspect communications review controls and mine-optimization evidence separately."
+  },
+  {
+    "id": "TSXMAC0009",
+    "company": "Capstone Infrastructure Corporation",
+    "symbols": [
+      "CSE.PR.A"
+    ],
+    "sector": "Clean Technology & Renewable Energy",
+    "business_summary": "Developer and operator of Canadian power-generation assets.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No AI-specific capability established on the reviewed homepage.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "site.capstoneinfrastructure.com \"AI\"",
+      "https://capstoneinfrastructure.com/"
+    ],
+    "claims": [
+      {
+        "claim": "No AI-specific capability established on the reviewed homepage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Issuer describes approximately 1.1 GW across 36 facilities, with several generation technologies.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Capstone Copper and Capstone Energy Plus are separate issuers; their AI references cannot be assigned here.",
+        "confidence": "Limited",
+        "limitations": "Review asset-level controls and filings; this corporate page is only a limited scope check."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Capstone Infrastructure corporate overview",
+        "url": "https://capstoneinfrastructure.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and reviewed relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Capstone Copper and Capstone Energy Plus are separate issuers; their AI references cannot be assigned here.",
+    "limitations": "Review asset-level controls and filings; this corporate page is only a limited scope check."
+  },
+  {
+    "id": "TSXCAR0030",
+    "company": "Cardinal Energy Ltd.",
+    "symbols": [
+      "CJ",
+      "CJ.DB",
+      "CJ.DB.A",
+      "CJ.WT"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Canadian energy issuer with oilfield operations.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Issuer-specific AI claim remains unestablished.",
+    "scope": "Focused review of the cited public materials; not a company-wide audit or independent technical validation.",
+    "searches": [
+      "\"Cardinal Energy\" \"artificial intelligence\"",
+      "https://cardinalenergy.ca/about/company-overview/"
+    ],
+    "claims": [
+      {
+        "claim": "Issuer-specific AI claim remains unestablished.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Opened TSX CJ issuer site and overview; extracted overview text was insufficient to establish an AI deployment.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Similar-name Cardinal Energy web results must not be used without matching the listed entity.",
+        "confidence": "Limited",
+        "limitations": "Inspect current MD&A and field-technology providers; the sparse extraction is an access limitation, not a no-AI finding."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cardinal Energy Ltd. company overview",
+        "url": "https://cardinalenergy.ca/about/company-overview/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened issuer site and overview; extraction provided limited body text."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Similar-name Cardinal Energy web results must not be used without matching the listed entity.",
+    "limitations": "Inspect current MD&A and field-technology providers; the sparse extraction is an access limitation, not a no-AI finding."
+  }
+]

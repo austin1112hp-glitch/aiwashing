@@ -1,0 +1,35 @@
+# TSX company directory and evidence review
+
+## Scope and dated roster
+
+The official [TMX TSX company-directory endpoint](https://www.tsx.com/json/company-directory/search/tsx/*) reports a November 27, 2026 update and 2,366 directory entries. It was retrieved November 28. The [official October issuer workbook](https://www.tsx.com/en/resource/571) supplies dated issuer IDs and sector classifications. Raw downloads stay in research-cache; the published roster preserves extracted factual identities, source URLs, retrieval dates and the directory SHA-256.
+
+The directory includes **664 issuer entries**, representing **978 listed instruments** grouped as TMX supplies them. It excludes 1,702 ETPs, closed-end fund products, Canadian depositary receipts and explicitly named new fund products. Every excluded entry and its reason is listed in tsx-roster.json. Operating trusts and REITs are retained. TSX Venture is not included. This is not merely the S&P/TSX Composite.
+
+Six new/unmatched issuers are retained with unclassified sectors, rather than silently dropped. Exact issuer names are matched first, then root tickers and documented class/unit suffixes. Classification metadata predates the directory snapshot and can require follow-up. Two Brookfield Infrastructure directory entities share an older workbook ID; their current root symbols disambiguate them instead of assuming they are the same legal issuer.
+
+## What is complete and what is not
+
+Roster integration is complete for this stated snapshot and scope. **Company-by-company evidence review is not complete.** Consult tsx-review-progress.json for the current counts.
+
+The initial news collector was rate-limited after 12 issuer requests. Of these, 11 returned limited leads and one hit HTTP 429. The other 652 were marked blocked without bypassing the provider limit. The initial compound-query construction also failed to implement two separate intended queries; these records are labeled protocol version 1 and incomplete. The corrected collector creates separate queries and preserves the original discovery limitations. No initial pass is counted as complete.
+
+Direct-source reviews are maintained in tsx-reviews-*.json. They identify actual public claims, examine accessible source text, distinguish company evidence from independent validation, and specify evidence still needed. A search-excerpt-only review is labeled explicitly. Neither these focused reviews nor discovery attempts are exhaustive audits.
+
+Missing sources, no search results and provider blocks never establish that a company does not use AI. No company is excluded on that basis. Unreviewed companies remain pending, not clean.
+
+## Scores and historical evidence
+
+The existing company rubric is unchanged: the lowest supported claim score determines the aggregate. Insufficient evidence stays null. Public claims alone do not justify either a concern deduction or a score of 100. Scoring requires evidence matched to the claim and a reasoned extent assessment.
+
+Thomson Reuters retains the existing AW046 historical assessment, including its conditional status and limitations. This is not a refreshed current-company verdict. All historical training cases remain in the case library; they are not added as separate company options.
+
+## Rebuild and resume
+
+1. Download the two official roster sources into research-cache and run read-tsx-workbook.ps1, then build-tsx-roster.ps1. Reconcile classifications before replacing the saved snapshot.
+2. Do not bypass a provider rate limit. The collector honors research-cache/tsx/host-paused. Once provider availability is confirmed, clear that sentinel and run refresh-tsx.ps1 with -Refresh and a small -Limit first. Without -Refresh, existing records are preserved.
+3. Review remaining_companies in tsx-review-progress.json using issuer product documentation, filings, independent tests and relevant regulatory records. Record accessible evidence and company responses; do not turn headlines into findings.
+4. Save reviews in tsx-reviews-*.json, then run build-tsx-data.ps1 and update-home-stats.ps1. The builder rejects duplicate IDs, mismatched symbols, missing source references and unsupported scores.
+5. Run the existing tests plus tsx-directory-tests.html and scripts/validate-site-pages.ps1.
+
+PowerShell commands may require the per-process invocation: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-tsx-data.ps1. No backend or paid API is required for the site.

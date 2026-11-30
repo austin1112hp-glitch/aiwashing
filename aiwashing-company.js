@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const D=globalThis.ScreeningDirectory,S=globalThis.AICompanyScreening,C=globalThis.AICompanyData,P=globalThis.SP500Data,Q=globalThis.CSI300Data,H=globalThis.AIReview,$=id=>document.getElementById(id),e=H.escapeHTML;
+const D=globalThis.ScreeningDirectory,S=globalThis.AICompanyScreening,C=globalThis.AICompanyData,P=globalThis.SP500Data,Q=globalThis.CSI300Data,T=globalThis.TSXData,H=globalThis.AIReview,$=id=>document.getElementById(id),e=H.escapeHTML;
 let current=null,visible=[];
 const V=globalThis.ResearchVisuals,L=globalThis.CompanyLogos;
 function link(title,url){const safe=H.safeURL(url);return safe?'<a href="'+e(safe)+'" target="_blank" rel="noopener noreferrer">'+e(title)+'</a>':e(title);}
@@ -11,9 +11,10 @@ let content="";
 if(claims.length)content+='<h3>Company AI claims</h3>'+claims.map(c=>'<div class="evidence-callout"><p><strong>'+link(c.title,c.url)+'</strong></p><p>'+e(c.claim)+'</p><p class="meta">'+e(c.limits)+'</p><p class="meta">Company statement · '+e(c.published_on||"Publication date not supplied")+' · Reviewed '+e(c.reviewed_on)+'</p></div>').join("");
 if(related.length)content+='<h3>Related regulatory and legal evidence</h3>'+related.map(r=>'<div class="evidence-callout"><p><strong>'+link(r.title,r.url)+'</strong> · '+e(r.date)+'</p><p>'+e(r.summary)+'</p><p class="meta">'+e(r.limits)+'</p></div>').join("");
 if(r){
+if(r.web_discovery){const w=r.web_discovery;content+='<h3>Web search candidates · not verified</h3><p class="meta">Searched '+e(w.searched_on||'Date not recorded')+'. These links have not been reviewed or matched to the issuer. They do not affect the score.</p>';if(w.leads?.length)content+=sources(w.leads);else content+='<p>No usable candidates were saved. This is not a finding of no AI activity.</p>';if(w.error)content+='<p class="meta">Search limitation: '+e(w.error)+'</p>';if(w.query)content+='<p class="meta">Query: '+e(w.query)+'</p>';}
 content+='<h3>Public filings</h3>';
 if(r.annual_filing){const f=r.annual_filing;content+='<p>'+link(f.title+' · '+f.date,f.url)+'</p><p class="meta">Identified through '+link(f.provider||"SEC submissions metadata",f.metadata_source)+'. Full filing text was not reviewed by this collector.</p>';}
-else content+='<p class="meta">No annual filing was identified in the collected submissions window.</p>';
+else content+='<p class="meta">No annual filing has been collected for this record.</p>';
 const f=r.filing_ai_search;
 if(f?.status==="collected")content+='<p>'+e(f.matched_filings??0)+' annual-filing search matches for “artificial intelligence” in the 2025–2026 search window. '+link("View source query",f.source)+'.</p><p class="meta">Matches may be risk disclosures or other references, not marketing claims. The count is not a risk score.</p>';
 else content+='<p class="meta">'+(r.filing_ai_search?.interpretation?e(r.filing_ai_search.interpretation):'Filing keyword search was unavailable. No inference about AI use is made.')+'</p>';
@@ -41,6 +42,7 @@ const r=a.review,h=a.historical;
 const cited=ids=>sources((r.sources||[]).filter(s=>(ids||[]).includes(s.id)));
 let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+' · '+e(a.sector)+'</p></div></div><span class="status-tag">Reviewed '+e(r.reviewed_on)+'</span></div>';
 html+=V.dashboard(a);
+if(r.business_summary)html+='<p><strong>What the company does:</strong> '+e(r.business_summary)+'</p>';
 html+='<p><strong>Review scope:</strong> '+e(r.scope)+'</p>';
 if(r.exclusion_note)html+='<p class="evidence-callout">'+e(r.exclusion_note)+' This does not establish that the company never uses AI.</p>';
 if(r.follow_up){
@@ -53,19 +55,19 @@ for(const [i,c] of (r.claims||[]).entries()){
 html+='<details id="review-claim-'+i+'"'+(i===0?' open':'')+'><summary>Claim '+(i+1)+' · '+(c.score===null?'Unscored':e(c.score)+'/100')+' · '+e(c.confidence)+' confidence</summary><div><div class="compare"><div><h4>Public claim</h4><p>'+e(c.claim)+'</p>'+cited(c.source_ids)+'</div><div><h4>Evidence and outcome</h4><p>'+e(c.evidence)+'</p>'+cited(c.evidence_source_ids)+'</div></div><h4>Score reasoning</h4><p>'+e(c.reasoning)+'</p><p><strong>Concern types:</strong> '+e(c.types?.length?c.types.join(', '):'None established in this claim review')+'</p><p class="meta">'+e(c.evidence_status)+(c.conditional?' · Conditional allegation':'')+'</p><p class="meta">'+e(c.limitations)+'</p></div></details>';
 }
 if(h)html+='<details><summary>Retained historical concern · '+h.score+'/100</summary><div><p>'+e(h.claim)+'</p><p>'+e(h.outcome)+'</p><p>'+e(h.rationale)+'</p><p class="meta">'+e(h.evidenceStatus)+' · '+e(h.sourceDate)+'</p><p>'+e(h.limitations)+'</p>'+sources(h.sources)+'</div></details>';
-html+='<details><summary>Coverage, limitations and search record</summary><div><p>'+e(r.limitations)+'</p><p>'+a.assessedClaims+' of '+r.claims.length+' reviewed claims have scores. Unreviewed products and internal systems remain outside this assessment.</p><ul>'+r.searches.map(q=>'<li>'+e(q)+'</li>').join('')+'</ul>'+sources(r.sources)+'<p><a href="'+(a.collection==='CSI 300'?'csi300-research-methodology.md':'sp500-research-methodology.md')+'">Research and scoring method</a></p></div></details>';
+html+='<details><summary>Coverage, limitations and search record</summary><div><p>'+e(r.limitations)+'</p><p>'+a.assessedClaims+' of '+r.claims.length+' reviewed claims have scores. Unreviewed products and internal systems remain outside this assessment.</p><ul>'+r.searches.map(q=>'<li>'+e(q)+'</li>').join('')+'</ul>'+sources(r.sources)+'<p><a href="'+(a.collection==='CSI 300'?'csi300-research-methodology.md':a.collection==='TSX'?'tsx-research-methodology.md':'sp500-research-methodology.md')+'">Research and scoring method</a></p></div></details>';
 html+='<details><summary>Additional discovery leads · not scored</summary><div>'+discovery(a)+'</div></details></article>';
 return html;
 }
 function clear(){current=null;$("company-result").innerHTML="";$("company-result-section").hidden=true;$("empty-state").hidden=false;}
 function populate(){
-visible=D.entries("all",C,P,Q);
-$("directory-count").textContent=visible.length+" companies · S&P 500: "+P.as_of+" · CSI 300: "+(Q?.as_of||"unavailable");
+visible=D.entries("all",C,P,Q,T);
+$("directory-count").textContent=visible.length+" companies · S&P 500: "+P.as_of+" · CSI 300: "+(Q?.as_of||"unavailable")+(T?" · TSX: "+T.as_of:"");
 clear();$("company-status").textContent="";
 }
 function analyze(entry){
 if(!entry){clear();$("company-status").textContent="";return;}
-current={...D.assess(entry,C,S),membershipAsOf:entry.kind==="sp500"?P.as_of:Q?.as_of,generatedAt:new Date().toISOString()};
+current={...D.assess(entry,C,S),membershipAsOf:entry.kind==="sp500"?P.as_of:entry.kind==="tsx"?T?.as_of:Q?.as_of,generatedAt:new Date().toISOString()};
 $("company-result").innerHTML=render(current);L.mount($("company-result"));$("company-result-section").hidden=false;$("empty-state").hidden=true;
 $("company-status").textContent=current.company+" selected. "+(current.score===null?current.assessment:"Reviewed evidence score "+current.score+" out of 100.");
 }
@@ -87,7 +89,7 @@ const query=normalize(search.value);
 if(!query){matches=[];suggestions.innerHTML='';closeSuggestions();$("company-search-status").textContent='';return;}
 const found=D.search(visible,query);
 matches=found.slice(0,10);active=-1;
-suggestions.innerHTML=matches.length?matches.map((c,i)=>'<li id="company-option-'+i+'" role="option" aria-selected="false" data-index="'+i+'"><span class="suggestion-identity">'+L.html(c.id,c.company)+'<span>'+e(c.company)+(c.name_zh?' · '+e(c.name_zh):'')+'</span></span><small>'+e(c.symbols.join(' / '))+' · '+(c.kind==='csi300'?'CSI 300':'S&P 500')+'</small></li>').join(''):'<li class="no-company-match">No matching companies. Try another name or ticker.</li>';
+suggestions.innerHTML=matches.length?matches.map((c,i)=>'<li id="company-option-'+i+'" role="option" aria-selected="false" data-index="'+i+'"><span class="suggestion-identity">'+L.html(c.id,c.company)+'<span>'+e(c.company)+(c.name_zh?' · '+e(c.name_zh):'')+'</span></span><small>'+e(c.symbols.join(' / '))+' · '+(c.kind==='csi300'?'CSI 300':c.kind==='tsx'?'TSX':'S&P 500')+'</small></li>').join(''):'<li class="no-company-match">No matching companies. Try another name or ticker.</li>';
 L.mount(suggestions);
 suggestions.hidden=false;search.setAttribute('aria-expanded','true');search.removeAttribute('aria-activedescendant');
 $("company-search-status").textContent=found.length?(found.length+' matching companies. Showing '+matches.length+'.'):'No matching companies.';
@@ -118,7 +120,9 @@ if(Q){
 const q=Q.coverage,qc=D.coverage(Q);
 $("coverage-content").innerHTML+='<h3>CSI 300 · China</h3><div class="coverage-grid"><div><strong>'+q.companies+'</strong>official constituents</div><div><strong>'+q.collected+'</strong>collection records</div><div><strong>'+q.reviewed+'</strong>scoped company screens saved</div></div><p class="meta">Official membership date: '+e(Q.as_of)+'</p><p>'+q.filing_metadata+' CNINFO metadata responses; '+q.annual_filings+' annual reports identified; '+q.news_feeds+' Chinese-language news feeds. '+q.with_errors+' records include collection errors. Metadata and headlines are discovery leads, not validated findings.</p><p>'+qc.scored+' scored; '+qc.unscored+' unscored; '+q.review_pending+' await an initial review. '+q.follow_up+' reviewed records retain evidence gaps or conditional concerns. No score is assigned merely because a company mentions AI or supplies AI infrastructure.</p>'+sources(Q.roster_sources)+'<p><a href="csi300-research-methodology.md">CSI research method</a> · <a href="csi300-screening-data.json" download>Download CSI research</a> · <a href="csi300-review-progress.json" download>CSI review queue</a></p>';
 }
+if(T){const t=T.coverage,tc=D.coverage(T);$("coverage-content").innerHTML+='<h3>TSX · Canada</h3><div class="coverage-grid"><div><strong>'+t.companies+'</strong>issuer entries in scope</div><div><strong>'+t.reviewed+'</strong>scoped evidence reviews</div><div><strong>'+t.review_pending+'</strong>await an evidence review</div></div><p class="meta">Official directory snapshot: '+e(T.as_of)+'. TSX is an exchange universe, not the S&amp;P/TSX Composite index.</p><p>'+e(T.scope)+'</p><p>'+t.collected+' complete discovery passes; '+(t.collection_attempted||0)+' issuers with a provider request; '+(t.collection_blocked||0)+' blocked before a request. '+tc.scored+' have a supported claim or retained historical score. '+tc.unscored+' are unscored. Missing evidence does not establish absence of AI use or wrongdoing.</p><p>Source collection was rate-limited. Pending records are not completed reviews. '+t.follow_up+' saved reviews retain evidence gaps.</p>'+sources(T.roster_sources)+'<p><a href="tsx-research-methodology.md">TSX method and limitations</a> · <a href="tsx-screening-data.json" download>Download TSX data</a> · <a href="tsx-review-progress.json" download>TSX review queue</a> · <a href="tsx-roster.json" download>Roster and product exclusions</a></p>';}
 function download(value,type,extension){const url=URL.createObjectURL(new Blob([value],{type})),a=document.createElement("a");a.href=url;a.download="ai-screening-"+current.id+"."+extension;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+if(T?.coverage.web_search_attempted){const t=T.coverage;$("coverage-content").innerHTML+='<p><strong>Additional TSX web discovery:</strong> '+e(t.web_search_attempted)+' issuer queries attempted; '+e(t.web_search_with_leads)+' returned unverified candidates; '+e(t.web_search_errors)+' failed. These searches do not complete company reviews or change scores. <a href="tsx-web-discovery.json" download>Download search checkpoint</a>.</p>';}
 $("company-json").addEventListener("click",()=>{if(current)download(JSON.stringify(current,null,2),"application/json","json");});
 $("company-html").addEventListener("click",()=>{if(!current)return;const style='body{max-width:1000px;margin:30px auto;padding:20px;font:16px/1.6 system-ui;color:#172b3a}h2{font-size:28px}a{color:#155c8b}.score-tile strong{font-size:42px}.score-tile small{font-size:18px}.score-caption{display:block}.type-chip{display:inline-block;padding:5px 9px;background:#edf3f8;margin:5px}.meta{color:#526473;font-size:14px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}details{border-top:1px solid #ddd;padding:15px 0}li{margin-bottom:12px}p,li{overflow-wrap:anywhere}.source-list small{display:block}@media(max-width:650px){.compare{display:block}}';
 download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+V.reportStyle+'</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+render(current).replace(/<details(?![^>]*\bopen\b)([^>]*)>/g,"<details$1 open>").replace(/<img\b[^>]*>/g,"")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});

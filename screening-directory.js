@@ -1,6 +1,7 @@
 (function(root){"use strict";
-function entries(collection,cases,sp500,csi300){
- if(collection==="all")return [...sp500.companies,...(csi300?.companies||[])].sort((a,b)=>a.company.localeCompare(b.company));
+function entries(collection,cases,sp500,csi300,tsx){
+ if(collection==="all")return [...sp500.companies,...(csi300?.companies||[]),...(tsx?.companies||[])].sort((a,b)=>a.company.localeCompare(b.company));
+ if(collection==="tsx")return (tsx?.companies||[]).slice().sort((a,b)=>a.company.localeCompare(b.company));
  if(collection==="csi300")return (csi300?.companies||[]).slice().sort((a,b)=>a.company.localeCompare(b.company));
  if(collection==="sp500")return sp500.companies.slice().sort((a,b)=>a.company.localeCompare(b.company));
  return [];
@@ -16,7 +17,7 @@ function assess(entry,cases,scoring){
  const conditional=score!==null&&candidates.some(c=>c.score===score&&c.conditional);
  const research=entry.research||null;
  const hasCollected=!!(research&&(research.annual_filing||research.filing_ai_search?.status==="collected"||research.news_status==="collected"))||(entry.primary_claims||[]).length>0||(entry.related_evidence||[]).length>0;
- return {schema:"ai-screening-directory/1",id:entry.id,company:entry.company,symbols:entry.symbols,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":"Historical cases",nameZh:entry.name_zh||null,
+ return {schema:"ai-screening-directory/1",id:entry.id,company:entry.company,symbols:entry.symbols,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":entry.kind==="tsx"?"TSX":"Historical cases",nameZh:entry.name_zh||null,
  score,conditional,review,assessedClaims:assessed.length,assessment:review?(review.review_status==="excluded"?"No relevant claim found in reviewed scope":score===null?"Reviewed · evidence insufficient to score":conditional?"Conditional assessment of reviewed claims":"Assessment of reviewed claims"):historical?historical.evidence.label:hasCollected?"Evidence collected · not assessed":"Collection incomplete · not assessed",
  historical,linkedCases:known.map(c=>({id:c.id,company:c.company})),research,primaryClaims:entry.primary_claims||[],relatedEvidence:entry.related_evidence||[],
  explanation:review?(review.overall_reasoning+(historical?" The aggregate also retains the linked historical concern; newer supported claims do not erase it.":"")):historical?"This score concerns a specific historical claim. New discovery results do not change it automatically.":hasCollected?"Sources and discovery leads are available, but a claim-versus-outcome assessment has not established a score.":"No sufficient source collection is available for this company yet. Missing evidence is not a clean result.",
