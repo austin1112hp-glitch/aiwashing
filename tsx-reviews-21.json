@@ -1,0 +1,546 @@
+[
+  {
+    "id": "TSXPAC0027",
+    "company": "Frontera Energy Corporation",
+    "symbols": [
+      "FEC"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Latin American oil and gas exploration, production and infrastructure company.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Frontera describes machine learning and AI combined with human experts for cyberattack monitoring and prevention.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Frontera Energy\" \"artificial intelligence\"",
+      "https://fronteraenergy.ca/wp-content/uploads/FEC-YE2023-AIF-3.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Frontera describes machine learning and AI combined with human experts for cyberattack monitoring and prevention.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The opened 2023 annual information form describes AI-assisted monitoring and expressly states that the mitigation strategy cannot guarantee absolute security. A 2025 filing search excerpt repeats the AI language, but its full URL returned 404.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The stated security objective is qualified, rather than a guarantee of perfect prevention. No comparable detection-rate test was located.",
+        "confidence": "Limited",
+        "limitations": "Obtain the accessible 2025/2026 security disclosure, tool inventory, false-positive rates, threat coverage and incident-response outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2023 annual information form, cybersecurity",
+        "url": "https://fronteraenergy.ca/wp-content/uploads/FEC-YE2023-AIF-3.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2024-03-07",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2025 annual information form search lead",
+        "url": "https://www.fronteraenergy.ca/wp-content/uploads/10.-YE2025-Annual-Information-Form-AIF-1.pdf",
+        "source_type": "Issuer filing; search excerpt only",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "AI passage surfaced in search; full-document URL returned 404."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The stated security objective is qualified, rather than a guarantee of perfect prevention. No comparable detection-rate test was located.",
+    "limitations": "Obtain the accessible 2025/2026 security disclosure, tool inventory, false-positive rates, threat coverage and incident-response outcomes."
+  },
+  {
+    "id": "TSXAUR0018",
+    "company": "Fury Gold Mines Limited",
+    "symbols": [
+      "FURY"
+    ],
+    "sector": "Mining",
+    "business_summary": "Canadian gold explorer with projects including Committee Bay in Nunavut.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Fury's technical report describes historical machine-learning target generation at Committee Bay.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fury Gold\" artificial intelligence Committee Bay",
+      "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20241120/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_281649.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Fury's technical report describes historical machine-learning target generation at Committee Bay.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Section 9.5 of the 2023 report describes a 2019 model trained on Three Bluffs data, applied across 1,600 square kilometres and generating twelve follow-up targets. The current project page describes later drilling, but does not establish a target-by-target validation of this model.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Twelve generated targets are an exploration output, not twelve discoveries or a validated success rate. Subsequent drilling requires explicit linkage before attributing discoveries to AI.",
+        "confidence": "Limited",
+        "limitations": "Match each 2019 target to later drilling, include unsuccessful targets, and compare with geologist-selected targets. Historical model performance cannot be assumed current."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Committee Bay technical report, section 9.5",
+        "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20241120/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_281649.pdf",
+        "source_type": "Issuer technical report on third-party mirror",
+        "published_on": "2023-09-11",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened mirrored technical report and inspected section 9.5."
+      },
+      {
+        "id": "s2",
+        "title": "Committee Bay project update",
+        "url": "https://furygoldmines.com/projects/committee-bay/",
+        "source_type": "Issuer project page",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Search-returned project and drilling passages; not a target-level validation of the historical AI model."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Twelve generated targets are an exploration output, not twelve discoveries or a validated success rate. Subsequent drilling requires explicit linkage before attributing discoveries to AI.",
+    "limitations": "Match each 2019 target to later drilling, include unsuccessful targets, and compare with geologist-selected targets. Historical model performance cannot be assumed current."
+  },
+  {
+    "id": "TSXSUL0004",
+    "company": "Future Mineral Resources Inc.",
+    "symbols": [
+      "FMR"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mining investment and project-development company formerly known as Sulliden Mining Capital.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI performance claim was identified in the inspected company profile and November 2026 announcement.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Future Mineral Resources\" artificial intelligence",
+      "https://www.futuremineralresources.com/investors/news/display/future-mineral-announces-board-addition-and-management-changes"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI performance claim was identified in the inspected company profile and November 2026 announcement.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The current issuer describes advancing mining projects in the Americas and Europe. Search matches for the Future Minerals Forum concern a different organization.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Company-name overlap with an AI-themed industry conference is not evidence of this issuer marketing AI capabilities.",
+        "confidence": "Limited",
+        "limitations": "Inspect current filings, project partners and promotional material. Absence of a claim in these pages is not a company-wide no-AI conclusion."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "November 17, 2026 company announcement",
+        "url": "https://www.futuremineralresources.com/investors/news/display/future-mineral-announces-board-addition-and-management-changes",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-17",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Company-name overlap with an AI-themed industry conference is not evidence of this issuer marketing AI capabilities.",
+    "limitations": "Inspect current filings, project partners and promotional material. Absence of a claim in these pages is not a company-wide no-AI conclusion."
+  },
+  {
+    "id": "TSXV-04606",
+    "company": "G Mining Ventures Corp.",
+    "symbols": [
+      "GMIN"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold mining and development company.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "A G Mining Ventures technology executive is identified as moderator of an AI-in-mining conference session.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"G Mining Ventures\" \"artificial intelligence\"",
+      "https://perumin.com/perumin37/public/en/detalle-conferencia-forotis/mining-40"
+    ],
+    "claims": [
+      {
+        "claim": "A G Mining Ventures technology executive is identified as moderator of an AI-in-mining conference session.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The PERUMIN 37 organizer lists Oscar Cueva, G Mining Ventures' corporate IT and operational excellence director, as moderator of an AI roundtable. The session describes industry technologies, not a measured G Mining deployment.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Conference participation establishes engagement, not a production AI system or verified efficiency result. Industry goals must not be attributed as issuer promises.",
+        "confidence": "Limited",
+        "limitations": "Review mine-specific deployments, operating reports and vendor case studies; obtain model functions and measured outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "PERUMIN 37 Mining 4.0 program",
+        "url": "https://perumin.com/perumin37/public/en/detalle-conferencia-forotis/mining-40",
+        "source_type": "Conference organizer",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened organizer program; session and moderator details also inspected in search-returned text."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Conference participation establishes engagement, not a production AI system or verified efficiency result. Industry goals must not be attributed as issuer promises.",
+    "limitations": "Review mine-specific deployments, operating reports and vendor case studies; obtain model functions and measured outcomes."
+  },
+  {
+    "id": "TSXKEE0001",
+    "company": "Galiano Gold Inc.",
+    "symbols": [
+      "GAU"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold producer operating the Asanko Gold Mine in Ghana.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Galiano discusses AI and machine-learning risks in mining technology.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Galiano Gold\" \"artificial intelligence\"",
+      "https://www.sec.gov/Archives/edgar/data/1377757/000106299326001389/exhibit99-5.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Galiano discusses AI and machine-learning risks in mining technology.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Its 2025 annual information form distinguishes use of sophisticated mining software from increasing industry AI adoption and flags model accuracy, data integrity and third-party risks.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The disclosure does not identify a specific AI deployment or measurable superiority claim. Generic industry-risk language cannot establish either AI washing or verified performance.",
+        "confidence": "Limited",
+        "limitations": "Request named AI systems, deployment stage, geological-model validation and vendor responsibilities."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form, AI and technology risks",
+        "url": "https://www.sec.gov/Archives/edgar/data/1377757/000106299326001389/exhibit99-5.htm",
+        "source_type": "Issuer material",
+        "published_on": "2026-03-11",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The disclosure does not identify a specific AI deployment or measurable superiority claim. Generic industry-risk language cannot establish either AI washing or verified performance.",
+    "limitations": "Request named AI systems, deployment stage, geological-model validation and vendor responsibilities."
+  },
+  {
+    "id": "TSXGEN0033",
+    "company": "Generation Mining Limited",
+    "symbols": [
+      "GENM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Developer of the Marathon copper-palladium project in Ontario.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Generation Mining describes ALS Goldspot AI-assisted exploration targeting.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Generation Mining\" \"artificial intelligence\"",
+      "https://genmining.com/news/2024/generation-mining-provides-update-on-2024-summer-e-9158/"
+    ],
+    "claims": [
+      {
+        "claim": "Generation Mining describes ALS Goldspot AI-assisted exploration targeting.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The July 2024 release reports analysis of more than 60 years of historical data yielding 46 untested targets, including six high-priority and fourteen moderate-priority locations. It describes future mapping and stripping, not confirmed deposits.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Target generation is documented as an issuer-reported output. The release explicitly labels targets untested, so treating the count as discovery success would misrepresent its claim.",
+        "confidence": "Limited",
+        "limitations": "Trace subsequent work on all targets, including misses; request out-of-sample validation and comparison with conventional targeting."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2024 summer exploration update",
+        "url": "https://genmining.com/news/2024/generation-mining-provides-update-on-2024-summer-e-9158/",
+        "source_type": "Issuer material",
+        "published_on": "2024-07-26",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Target generation is documented as an issuer-reported output. The release explicitly labels targets untested, so treating the count as discovery success would misrepresent its claim.",
+    "limitations": "Trace subsequent work on all targets, including misses; request out-of-sample validation and comparison with conventional targeting."
+  },
+  {
+    "id": "TSXGEN0017",
+    "company": "Genesis Land Development Corp.",
+    "symbols": [
+      "GDC"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Calgary-area land developer and homebuilder.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI performance claim was identified in the inspected investor overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Genesis Land Development\" artificial intelligence",
+      "https://www.genesisland.com/investors/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI performance claim was identified in the inspected investor overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The official investor page identifies TSX:GDC and describes land development, homebuilding, a multi-year land base and financial resources. Search matches for Genesis AI robotics concern another company.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Shared naming cannot justify attributing robotic foundation-model claims to this real-estate issuer.",
+        "confidence": "Limited",
+        "limitations": "Review annual filings and operational vendors for any AI deployments or advertising claims; the investor overview is a limited source scope."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Investor business overview",
+        "url": "https://www.genesisland.com/investors/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Shared naming cannot justify attributing robotic foundation-model claims to this real-estate issuer.",
+    "limitations": "Review annual filings and operational vendors for any AI deployments or advertising claims; the investor overview is a limited source scope."
+  },
+  {
+    "id": "TSXGEO0015",
+    "company": "Geodrill Limited",
+    "symbols": [
+      "GEO"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Mineral exploration drilling contractor operating in Africa and South America.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI performance claim was identified in the inspected drilling-services overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Geodrill\" \"artificial intelligence\"",
+      "https://www.geodrill.ltd/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI performance claim was identified in the inspected drilling-services overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer describes its rig fleet and drilling methods. Separately, Geolorn's GeoDrill research project concerns EU-funded geothermal drilling; it is not evidence about the TSX issuer.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The similarly named European project must not be attributed to Geodrill Limited. Modern equipment alone does not establish AI functionality.",
+        "confidence": "Limited",
+        "limitations": "Review rig-level control technology, company filings and customer/vendor evidence before judging AI use or claims."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Company and drilling-services overview",
+        "url": "https://www.geodrill.ltd/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Geolorn research projects; excluded entity match",
+        "url": "https://www.geolorn.com/research-development/",
+        "source_type": "Different organization project page",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Search-returned passages identify EU geothermal research rather than TSX issuer activity."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The similarly named European project must not be attributed to Geodrill Limited. Modern equipment alone does not establish AI functionality.",
+    "limitations": "Review rig-level control technology, company filings and customer/vendor evidence before judging AI use or claims."
+  },
+  {
+    "id": "TSXWES0031",
+    "company": "George Weston Limited",
+    "symbols": [
+      "WN",
+      "WN.PR.A",
+      "WN.PR.C",
+      "WN.PR.D",
+      "WN.PR.E"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Holding company controlling retail and real-estate businesses through Loblaw and Choice Properties.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Controlled subsidiary Loblaw announced conversational shopping through Google and plans to scale Vertex AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"George Weston\" Loblaw Google artificial intelligence",
+      "https://www.loblaw.ca/en/loblaw-accelerates-the-adoption-of-ai-driven-digital-commerce-in-canada-with-google-collaboration/"
+    ],
+    "claims": [
+      {
+        "claim": "Controlled subsidiary Loblaw announced conversational shopping through Google and plans to scale Vertex AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Loblaw's February 2026 release describes forthcoming Google AI Mode/Gemini shopping and existing Google Cloud use across retail functions. George Weston's business page confirms control of Loblaw.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The AI claims belong to the subsidiary and named collaboration. Announced convenience and platform expansion do not independently establish improved customer outcomes or parent-wide AI performance.",
+        "confidence": "Limited",
+        "limitations": "Verify rollout dates, availability, shopping accuracy, user completion rates and comparative time savings; avoid double-counting the subsidiary in group-level conclusions."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Loblaw Google collaboration announcement",
+        "url": "https://www.loblaw.ca/en/loblaw-accelerates-the-adoption-of-ai-driven-digital-commerce-in-canada-with-google-collaboration/",
+        "source_type": "Issuer material",
+        "published_on": "2026-02-19",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "George Weston businesses",
+        "url": "https://www.weston.ca/our-businesses/businesses",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened business page confirming control of Loblaw and Choice Properties."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The AI claims belong to the subsidiary and named collaboration. Announced convenience and platform expansion do not independently establish improved customer outcomes or parent-wide AI performance.",
+    "limitations": "Verify rollout dates, availability, shopping accuracy, user completion rates and comparative time savings; avoid double-counting the subsidiary in group-level conclusions."
+  },
+  {
+    "id": "TSXGFL0001",
+    "company": "GFL Environmental Inc.",
+    "symbols": [
+      "GFL"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Waste collection, disposal and recycling services provider.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "GFL describes employee AI tools and claims that FleetOps Insight AI improves maintenance efficiency.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"GFL Environmental\" \"artificial intelligence\"",
+      "https://financialfilings.com/filings/gfl-environmental-inc/environmental-social-information/2026/74480090/"
+    ],
+    "claims": [
+      {
+        "claim": "GFL describes employee AI tools and claims that FleetOps Insight AI improves maintenance efficiency.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The inspected 2025 sustainability-report mirror describes a 2026 AI challenge with over 50 entries from 35 locations. FleetOps Insight AI converts maintenance work orders into operational metrics; reduced downtime and improved cost efficiency are qualitative claims without measured effect sizes in the inspected passage.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Participation counts are not performance results. A named tool supports deployment specificity, but does not validate the claimed maintenance benefits independently.",
+        "confidence": "Limited",
+        "limitations": "Request before/after downtime, maintenance costs, fleet coverage, measurement periods and controls. Verify the original report; separate contest participation from deployed tools."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 sustainability report, employee innovation and AI policy",
+        "url": "https://financialfilings.com/filings/gfl-environmental-inc/environmental-social-information/2026/74480090/",
+        "source_type": "Issuer report on third-party mirror",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened issuer-report mirror and inspected AI innovation and policy passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Participation counts are not performance results. A named tool supports deployment specificity, but does not validate the claimed maintenance benefits independently.",
+    "limitations": "Request before/after downtime, maintenance costs, fleet coverage, measurement periods and controls. Verify the original report; separate contest participation from deployed tools."
+  }
+]

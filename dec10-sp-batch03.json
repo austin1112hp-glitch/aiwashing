@@ -1,0 +1,1280 @@
+﻿[
+    {
+        "id":  "SP0000006281",
+        "company":  "Analog Devices",
+        "symbols":  [
+                        "ADI"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Physical-intelligence predictions, February2026",
+        "searches":  [
+                         "Analog Devices artificial intelligence edge AI artificial intelligence",
+                         "Analog Devices artificial intelligence edge AI claims misleading independent evaluation limitations",
+                         "\"Analog Devices\" AI accuracy evaluation limitations 2026",
+                         "\"Analog Devices\" artificial intelligence AI implementation customer deployment",
+                         "\"Analog Devices\" AI independent review performance limitations claims",
+                         "\"Analog Devices\" \"AI Studio\" independent review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "ADI predicts progress in edge reasoning, robotics and compact models during2026.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company article labels its propositions predictions and says ADI is investing in them. Follow-up: The article explicitly lists five predictions; speculative micro-intelligence and self-design claims are not product specifications.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Forecasts are identified as such; no measured outcome evidence in this review supports a performance score.",
+                           "confidence":  "limited",
+                           "limitations":  "Need end-of-year measured delivery against predictions and product-specific benchmarks."
+                       },
+                       {
+                           "claim":  "Analog Devices operates AI Studio, a development platform providing teams access to models and machine-learning frameworks for edge applications.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "AWS\u0027s implementation case explains AI Studio\u0027s integration with code management, PyTorch/TensorFlow and foundation models for sensor, audio and time-series uses. Named ADI engineering staff describe transition from proof of concept to production. The model-serving and development implementation is concrete; the estimated 67% ownership-cost reduction is not independently measured here. This does not validate broader 2026 edge-reasoning forecasts.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The named provider\u0027s technical account and named customer engineers substantiate a specific AI development implementation, beyond an AI label. No mismatch is identified in this deployment-only scope; costs, customer outcomes and future edge capabilities remain outside the score.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need end-of-year measured delivery against predictions and product-specific benchmarks.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026: The Year Intelligence Gets Physical | Analog Devices",
+                            "url":  "https://www.analog.com/en/newsroom/press-releases/2026/2-9-2026-the-year-intelligence-gets-physical.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Analog Devices AI Studio implementation",
+                            "url":  "https://aws.amazon.com/solutions/case-studies/analog-devices-inc-case-study/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Predictions are not current deployment claims; broader ADI products not evaluated.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the February forecast and checked present versus future wording.",
+                                         "Searched separately for corroborating or contrary evaluations; The article explicitly lists five predictions; speculative micro-intelligence and self-design claims are not product specifications."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need end-of-year measured delivery against predictions and product-specific benchmarks."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Analog Devices\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Analog Devices\" AI independent review performance limitations claims",
+                                                  "\"Analog Devices\" \"AI Studio\" independent review"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need end-of-year measured delivery against predictions and product-specific benchmarks."
+                                                          ]
+                              },
+        "deep_review_notes":  "AWS\u0027s implementation case explains AI Studio\u0027s integration with code management, PyTorch/TensorFlow and foundation models for sensor, audio and time-series uses. Named ADI engineering staff describe transition from proof of concept to production. The model-serving and development implementation is concrete; the estimated 67% ownership-cost reduction is not independently measured here. This does not validate broader 2026 edge-reasoning forecasts."
+    },
+    {
+        "id":  "SP0001858681",
+        "company":  "Apollo Global Management",
+        "symbols":  [
+                        "APO"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Apollo Intelligence employee tools and training in 2025 report, published June 2026.",
+        "searches":  [
+                         "site.apollo.com artificial intelligence 2026 internal",
+                         "\"Apollo Global Management\" \"AI\" \"2026\" operations",
+                         "\"Apollo Global Management\" AI productivity evidence limitations",
+                         "site.apollo.com \"AI\" \"employees\"",
+                         "\"Apollo Global Management\" AI accuracy evaluation limitations 2026",
+                         "\"Apollo Global Management\" artificial intelligence AI implementation customer deployment",
+                         "\"Apollo Global Management\" AI independent review performance limitations claims",
+                         "\"Apollo Intelligence\" productivity independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Apollo says employees can use internally developed Apollo Intelligence tools to improve productivity.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The report describes training and governance but no measured productivity baseline. Anthropic confirms Apollo backing an AI-services venture, which does not validate Apollo\u0027s own internal efficiency. Follow-up: The accessible 10-K confirms internal document summarization, search and translation, while acknowledging validation and third-party model risks.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company-reported internal program; external investment corroborated separately.",
+                           "conditional":  false,
+                           "reasoning":  "Deployment narrative is identifiable, but the internal productivity benefit remains unassessed.",
+                           "confidence":  "limited",
+                           "limitations":  "Need measured productivity/error results and evidence that policies operate as described."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need measured productivity/error results and evidence that policies operate as described.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Apollo 2025 sustainability report",
+                            "url":  "https://ir.apollo.com/_assets/_1035f4791ccf35f91bc89c10d982cfad/apollo/files/documents/apollo-2025-sustainability-report-june-2026.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Anthropic enterprise services venture",
+                            "url":  "https://www.anthropic.com/news/enterprise-ai-services-company?_bhlid=571de179d8ea050598b36fc046a212abc8acbdca",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Apollo 2025 10-K",
+                            "url":  "https://ir.apollo.com/sec-filings/content/0001858681-26-000013/apo-20251231.htm",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Apollo 2025 sustainability report (access failed)",
+                            "url":  "https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2025-sustainability-report-june-2026.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Search-indexed lead; direct page access failed in this pass. Not body-verified."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Apollo.io and Apollo Research are unrelated entities and excluded. Investment in an AI provider is not evidence of the manager\u0027s own model performance.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the filing as an accessible primary alternative to the oversized sustainability report.",
+                                         "Searched separately for corroborating or contrary evaluations; The accessible 10-K confirms internal document summarization, search and translation, while acknowledging validation and third-party model risks."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need measured productivity/error results and evidence that policies operate as described."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Apollo Global Management\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Apollo Global Management\" AI independent review performance limitations claims",
+                                                  "\"Apollo Intelligence\" productivity independent"
+                                              ],
+                                  "opened_source_ids":  [
+
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need measured productivity/error results and evidence that policies operate as described."
+                                                          ]
+                              },
+        "deep_review_notes":  "The narrower Apollo Intelligence search located the company\u0027s sustainability report and unrelated namesakes, not independent workplace-performance results. Direct access to the report failed in this pass, so indexed statements were not upgraded to body-verified evidence. Existing claimed internal-tool availability and benefits remain unscored."
+    },
+    {
+        "id":  "SP0001521332",
+        "company":  "Aptiv",
+        "symbols":  [
+                        "APTV"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "PRISM end-to-end AI driver-assistance platform",
+        "searches":  [
+                         "Aptiv AI advanced driver assistance AI artificial intelligence",
+                         "Aptiv AI advanced driver assistance AI claims misleading independent evaluation limitations",
+                         "\"Aptiv\" AI accuracy evaluation limitations 2026",
+                         "\"Aptiv\" artificial intelligence AI implementation customer deployment",
+                         "\"Aptiv\" AI independent review performance limitations claims",
+                         "\"Aptiv PRISM\" independent test safety"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Aptiv says its AI architecture connects perception, sensor fusion and driving behavior for more natural driving.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Page describes production ADAS architecture but also advertises a future CES2027 demo; no independent safety-outcome test was identified in this search. Follow-up: The PRISM page describes learned perception/action and OEM integration; assertions of meeting safety requirements are not a published safety-validation dataset.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Deployment and performance extent cannot be established from this marketing page alone.",
+                           "confidence":  "limited",
+                           "limitations":  "Need operational design domain, disengagement and safety evidence for the actual deployed PRISM version."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need operational design domain, disengagement and safety evidence for the actual deployed PRISM version.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "End-to-End AI",
+                            "url":  "https://www.aptiv.com/en/solutions/aptiv-prism-adas-platform/end-to-end-ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Aptiv PRISM ADAS launch",
+                            "url":  "https://ir.aptiv.com/news/news-details/2026/Aptiv-Introduces-Next-Generation-ADAS-Platform-Purpose-Built-for-the-AI-Era/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Hands-free assistance is not equivalent to unrestricted driverless operation; safety benefit unscored.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the end-to-end architecture description and searched for system-level evaluations, distinguishing PULSE sensor coverage.",
+                                         "Searched separately for corroborating or contrary evaluations; The PRISM page describes learned perception/action and OEM integration; assertions of meeting safety requirements are not a published safety-validation dataset."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need operational design domain, disengagement and safety evidence for the actual deployed PRISM version."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Aptiv\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Aptiv\" AI independent review performance limitations claims",
+                                                  "\"Aptiv PRISM\" independent test safety"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need operational design domain, disengagement and safety evidence for the actual deployed PRISM version."
+                                                          ]
+                              },
+        "deep_review_notes":  "PRISM\u0027s launch describes AI perception, reasoning, map-independent functionality and a continuous-learning architecture, while framing increasing autonomy as a transition. A PRISM-specific independent-test query did not identify a representative safety/operational-domain evaluation. A launch and an architectural description do not substantiate driving-quality or safety outcomes."
+    },
+    {
+        "id":  "SP0000007084",
+        "company":  "Archer Daniels Midland",
+        "symbols":  [
+                        "ADM"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000007084",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Internal AI integration",
+        "searches":  [
+                         "\"Archer Daniels Midland\" \"AI\" operations",
+                         "\"Archer Daniels Midland\" AI accuracy evaluation limitations 2026",
+                         "\"Archer Daniels Midland\" artificial intelligence AI implementation customer deployment",
+                         "\"Archer Daniels Midland\" AI independent review performance limitations claims",
+                         "\"ADM\" \"artificial intelligence\" \"operations\" implementation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "ADM acknowledges AI becoming integrated into operations.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2025 filing describes model errors, failure and specialist-resource needs. Follow-up: The filing\u0027s discussion concerns operational AI and associated data/model risks; it supplies no outcome benchmark.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Risk/use disclosure does not establish tested benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Need named operating use cases, deployment dates and task-level results."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need named operating use cases, deployment dates and task-level results.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 annual filing",
+                            "url":  "https://fintel.io/doc/sec-archer-daniels-midland-company-7084-10k-2026-february-17-20501-6394",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "ADM 2026 proxy statement (access failed)",
+                            "url":  "https://cdn.yahoofinance.com/prod/sec-filings/0000007084/000119312526126218/d911479ddef14a.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Search-indexed lead; direct page access failed in this pass. Not body-verified."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the filing and located its AI-risk discussion, then searched for specific evaluations.",
+                                         "Searched separately for corroborating or contrary evaluations; The filing\u0027s discussion concerns operational AI and associated data/model risks; it supplies no outcome benchmark."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need named operating use cases, deployment dates and task-level results."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Archer Daniels Midland\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Archer Daniels Midland\" AI independent review performance limitations claims",
+                                                  "\"ADM\" \"artificial intelligence\" \"operations\" implementation"
+                                              ],
+                                  "opened_source_ids":  [
+
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need named operating use cases, deployment dates and task-level results."
+                                                          ]
+                              },
+        "deep_review_notes":  "The operational-use query located proxy language about increased AI and analytics use and board oversight. The filing mirror could not be opened, and the broad ADM abbreviation generated unrelated automated-decision-making results. No named deployed model or measurable task outcome was verified in this pass; retain the original unresolved assessment."
+    },
+    {
+        "id":  "SP0001176948",
+        "company":  "Ares Management",
+        "symbols":  [
+                        "ARES"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Production AI for analytics and back-office productivity in 2025 annual letter.",
+        "searches":  [
+                         "site.aresmgmt.com artificial intelligence internal 2026",
+                         "\"Ares\" \"AI\" \"2026\" \"productivity\"",
+                         "\"Ares Management\" artificial intelligence claims limitations",
+                         "\"Ares Management\" AI accuracy evaluation limitations 2026",
+                         "\"Ares Management\" artificial intelligence AI implementation customer deployment",
+                         "\"Ares Management\" AI independent review performance limitations claims",
+                         "\"Ares\" \"production\" \"AI\" projects 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ares reports production AI projects intended to improve data analytics, investment decisions and back-office productivity.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 10-K discloses AI investment benefits may not materialize. The annual letter provides no controlled productivity or investment-performance comparison. Follow-up: The annual letter states projects are in production and separates operational analytics from AI infrastructure investment demand.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Management deployment account with qualified benefit expectation.",
+                           "conditional":  false,
+                           "reasoning":  "No specific counterproof was found, but a numerical score cannot be supported for the asserted benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Need production-project inventory, error measurements and attributable efficiency; no guarantee of investment returns."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need production-project inventory, error measurements and attributable efficiency; no guarantee of investment returns.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ares 2025 annual letter",
+                            "url":  "https://ir.ares.com/media/document/59d5295d-9a05-45fd-830d-98b47723baaf/assets/ARES_AnnualLetter2025_vF.pdf?disposition=inline",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Ares 2025 Form 10-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1176948/000162828026011413/ares-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "2025 Ares annual letter: 2026 priorities",
+                            "url":  "https://ir.ares.com/media/document/59d5295d-9a05-45fd-830d-98b47723baaf/assets/ARES_AnnualLetter2025_vF.pdf?disposition=inline",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Model risks are prospective, not evidence of failure. No claim that investment returns are guaranteed or autonomously generated.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the production-project statement and searched for independent results.",
+                                         "Searched separately for corroborating or contrary evaluations; The annual letter states projects are in production and separates operational analytics from AI infrastructure investment demand."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need production-project inventory, error measurements and attributable efficiency; no guarantee of investment returns."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Ares Management\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ares Management\" AI independent review performance limitations claims",
+                                                  "\"Ares\" \"production\" \"AI\" projects 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need production-project inventory, error measurements and attributable efficiency; no guarantee of investment returns."
+                                                          ]
+                              },
+        "deep_review_notes":  "The annual letter confirms production AI projects targeting data consolidation, analytics, decision cycles, portfolio monitoring, sales and back-office productivity. It does not identify a project-level baseline or audited outcome. Searches also returned unrelated Ares Networks/defence systems, which were excluded. The production assertion alone does not substantiate the claimed material productivity improvement."
+    },
+    {
+        "id":  "SP0000354190",
+        "company":  "Arthur J. Gallagher \u0026 Co.",
+        "symbols":  [
+                        "AJG"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Gallagher Blueprint and GMAPS AI positioning.",
+        "searches":  [
+                         "\"Arthur J. Gallagher\" \"AI\" \"2026\"",
+                         "\"Arthur J. Gallagher\" AI evaluation limitations",
+                         "Gallagher AI productivity claim evidence",
+                         "site.ajg.com \"Gallagher Drive\" \"AI\"",
+                         "\"Arthur J. Gallagher \u0026 Co.\" AI accuracy evaluation limitations 2026",
+                         "\"Arthur J. Gallagher \u0026 Co.\" artificial intelligence AI implementation customer deployment",
+                         "\"Arthur J. Gallagher \u0026 Co.\" AI independent review performance limitations claims",
+                         "\"Gallagher Blueprint\" AI risk roadmap independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Gallagher describes Blueprint as AI-powered risk-roadmap support and GMAPS as a mix of human advisory, analytics and selected AI capabilities.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The product explanation explicitly avoids saying every investment-lifecycle stage is AI-driven and retains advisor judgment. Executive reporting describes broader deployment, without independent performance validation. Follow-up: The page expressly says AI is not embedded at every stage and retains advisor judgment, limiting any inference that ordinary analytics is autonomous AI.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Qualified product description; benefit evidence remains management-reported.",
+                           "conditional":  false,
+                           "reasoning":  "No unsupported all-AI attribution was identified in this page, but claimed measurable client benefits were not independently evaluated.",
+                           "confidence":  "limited",
+                           "limitations":  "Need system-specific risk-roadmap evaluations and documented contribution to client outcomes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need system-specific risk-roadmap evaluations and documented contribution to client outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Gallagher explains AI and advisory capabilities",
+                            "url":  "https://www.ajg.com/news-and-insights/ai-in-insurance-how-gallagher-uses-technology-to-elevate-the-client-experience/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Gallagher deployment reporting",
+                            "url":  "https://www.theinsurer.com/ti/news/gallagher-says-ai-already-embedded-across-operations-as-deployment-scales-2026-03-18/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-03-18",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Gallagher Blueprint launch",
+                            "url":  "https://investor.ajg.com/news/news-details/2026/Gallagher-Launches-Gallagher-Blueprint-Pairing-AI-and-Expert-Insight-to-Produce-Risk-Profile-Scores-and-Market-Ready-Action-Plans/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-05-04",
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Do not equate Gallagher Drive\u0027s analytics with AI merely because it appears on the same page.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Blueprint and GMAPS qualifications in full.",
+                                         "Searched separately for corroborating or contrary evaluations; The page expressly says AI is not embedded at every stage and retains advisor judgment, limiting any inference that ordinary analytics is autonomous AI."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need system-specific risk-roadmap evaluations and documented contribution to client outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Arthur J. Gallagher \u0026 Co.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Arthur J. Gallagher \u0026 Co.\" AI independent review performance limitations claims",
+                                                  "\"Gallagher Blueprint\" AI risk roadmap independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need system-specific risk-roadmap evaluations and documented contribution to client outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Blueprint\u0027s May 4 launch combines AI analysis, proprietary benchmarking and expert interpretation, and asserts faster recommendations and the best market program. Trade coverage located in the targeted search reports the launch rather than a client-specific comparison. The exact AI contribution and superiority of recommended insurance programs remain unverified; lack of that evaluation is not itself misconduct."
+    },
+    {
+        "id":  "SP0001267238",
+        "company":  "Assurant",
+        "symbols":  [
+                        "AIZ"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Assurant ERIN employee assistant, 2025 metrics in 2026 sustainability report. Additional source-specific follow-up December 2, 2026; remaining questions retained.",
+        "searches":  [
+                         "site.assurant.com 2026 AI",
+                         "Assurant AI claims diagnostics validation limitations",
+                         "Assurant 2026 sustainability report: ERIN and governance",
+                         "\"Assurant\" artificial intelligence AI implementation customer deployment",
+                         "\"Assurant\" AI independent review performance limitations claims",
+                         "\"Assurant\" \"ERIN\" AI Microsoft case study"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Assurant reports ERIN handled about 372,000 interactions with a 96% self-service rate and 86% active-user base.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its investor presentation also describes AI across operations, but supplies no independent verification of resolution quality or the reported denominators.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Self-reported adoption and containment statistics.",
+                           "conditional":  false,
+                           "reasoning":  "Usage and self-service metrics are not accuracy measurements. Evidence is insufficient to score the implied efficiency benefit.",
+                           "confidence":  "limited",
+                           "limitations":  "A high self-service rate does not establish correct answers or customer satisfaction; no contrary finding was located."
+                       },
+                       {
+                           "claim":  "Assurant reports employee self-service and adoption metrics for ERIN.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The report identifies ERIN as an employee resource, with approximately 372,000 interactions, 96% self-service and 86% active-user base in 2025; governance disclosures retain human involvement.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; numerical company score remains unsupported.",
+                           "conditional":  false,
+                           "reasoning":  "These are internal usage/containment measures, not customer-claim accuracy or independently verified resolution quality. Repetition in reports does not supply the missing outcome denominator.",
+                           "confidence":  "limited",
+                           "limitations":  "Request definitions of self-service and active user, repeat-contact rates, sampled answer quality and net handling-time savings."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Request definitions of self-service and active user, repeat-contact rates, sampled answer quality and net handling-time savings.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Assurant 2026 sustainability report",
+                            "url":  "https://azure-na-assets.contentstack.com/v3/assets/blt87461b8270f4f92b/blt37fbfde59abfcc85/6a1ef7dab84394382d3b77ec/2026_Sustainability_Report.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Assurant Q3 2026 investor presentation",
+                            "url":  "https://s21.q4cdn.com/997934001/files/content_files/Assurant-Investor-Presentation-Q3_26_FINAL.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Assurant 2026 sustainability report: ERIN and governance",
+                            "url":  "https://azure-na-assets.contentstack.com/v3/assets/blt87461b8270f4f92b/blt37fbfde59abfcc85/6a3318acad201dae2eb55da7/COR-89116-0526-2026_Sustainability_Report-Final.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-02",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Assurant 2025 sustainability report, ERIN",
+                            "url":  "https://s21.q4cdn.com/997934001/files/doc_downloads/2/COR-20287-1024-2025-Sustainability-Report_100625.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-02",
+                          "original_questions":  "A high self-service rate does not establish correct answers or customer satisfaction; no contrary finding was located.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the report\u0027s ERIN and governance passages and searched for independent resolution-quality evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request definitions of self-service and active user, repeat-contact rates, sampled answer quality and net handling-time savings."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Assurant\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Assurant\" AI independent review performance limitations claims",
+                                                  "\"Assurant\" \"ERIN\" AI Microsoft case study"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Request definitions of self-service and active user, repeat-contact rates, sampled answer quality and net handling-time savings."
+                                                          ]
+                              },
+        "deep_review_notes":  "The accessible 2025 report describes ERIN across 21 countries and reports 363,000 interactions with 97% self-service for 2024. These are different-period figures from the retained later 372,000/96% claim, not evidence of a contradiction. Planned onboarding/action abilities are distinguished from current support. A 2026-report URL failed; no independent denominator, answer-quality or repeat-contact analysis was found."
+    },
+    {
+        "id":  "SP0000731802",
+        "company":  "Atmos Energy",
+        "symbols":  [
+                        "ATO"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0000731802",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 line-location litigation reporting.",
+        "searches":  [
+                         "\"Atmos Energy\" \"artificial intelligence\"",
+                         "\"Atmos\" \"KorTerra\" lawsuit response",
+                         "Atmos KorTerra AI gas explosion lawsuit 2026 NTSB",
+                         "\"Atmos Energy\" artificial intelligence AI implementation customer deployment",
+                         "\"Atmos Energy\" AI independent review performance limitations claims",
+                         "\"Atmos Energy\" \"KorTerra\" AI lawsuit"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "A lawsuit reportedly links Atmos to AI-related KorTerra locating services; a company AI-performance promise was not established.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Reporting describes mapping allegations and notes the preliminary accident report did not discuss AI. Follow-up: The NTSB says the relevant line was not identified and marked and lists the investigation as ongoing. Its preliminary account does not identify AI as a cause.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The primary accident record supports an unmarked-line issue but not the reported lawsuit\u0027s AI attribution. No misleading Atmos AI promise has yet been established; keep the record unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the complaint, actual Atmos/KorTerra representations, locating workflow logs and final technical findings."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the complaint, actual Atmos/KorTerra representations, locating workflow logs and final technical findings.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Line-location lawsuit reporting",
+                            "url":  "https://dallasexpress.com/city/oak-cliff-atmos-energy-hit-with-wrongful-death-suit-over-ai-gas-line-mapping-failures/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "NTSB Dallas apartment explosion investigation",
+                            "url":  "https://www.ntsb.gov/investigations/Pages/PLD26FR007.aspx",
+                            "source_type":  "regulator",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Atmos gas-line lawsuit reporting",
+                            "url":  "https://dallasexpress.com/city/oak-cliff-atmos-energy-hit-with-wrongful-death-suit-over-ai-gas-line-mapping-failures/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Underlying complaint not independently reviewed; allegations unresolved; initial NBC access failed.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Read NTSB investigation PLD26FR007 and checked whether its preliminary findings attribute the accident to AI."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the complaint, actual Atmos/KorTerra representations, locating workflow logs and final technical findings."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Atmos Energy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Atmos Energy\" AI independent review performance limitations claims",
+                                                  "\"Atmos Energy\" \"KorTerra\" AI lawsuit"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain the complaint, actual Atmos/KorTerra representations, locating workflow logs and final technical findings."
+                                                          ]
+                              },
+        "deep_review_notes":  "Dallas Express attributes AI-based KorTerra locating assertions to a wrongful-death lawsuit and says Atmos had not answered that specific allegation at publication. It notes the NTSB preliminary account did not mention AI. The reporting is derivative of NBC, whose page was inaccessible in this pass. A locating failure allegation does not establish a misleading Atmos AI capability promise; preserve uncertainty rather than infer AI washing."
+    },
+    {
+        "id":  "SP0000769397",
+        "company":  "Autodesk",
+        "symbols":  [
+                        "ADSK"
+                    ],
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Neural CAD roadmap",
+        "searches":  [
+                         "Autodesk generative design AI artificial intelligence",
+                         "Autodesk generative design AI claims misleading independent evaluation limitations",
+                         "site.autodesk.com \"2026\" \"neural\" \"available\"",
+                         "site.autodesk.com \"AutoConstrain\" \"2026\" limitations",
+                         "\"Autodesk\" AI AutoConstrain review tested",
+                         "\"AutoConstrain\" review hands on Fusion AI",
+                         "\"Autodesk\" artificial intelligence AI implementation customer deployment",
+                         "\"Autodesk\" AI independent review performance limitations claims",
+                         "\"Autodesk\" \"AutoConstrain\" review tested"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Autodesk describes foundation models that generate CAD geometry and translate building concepts into layouts.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The page calls these new and upcoming models and says features are intended for later release, distinguishing the roadmap from universal availability.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "No delivered-product evaluation was reviewed for the broad workflow transformation benefit.",
+                           "confidence":  "limited",
+                           "limitations":  "Future intentions are not proof of present capability or evidence of deception."
+                       },
+                       {
+                           "claim":  "Autodesk\u0027s March support entry limits Fusion AutoConstrain availability to commercial subscriptions.",
+                           "evidence":  "The entry identifies an existing feature and troubleshooting steps; it does not establish availability of all neural CAD foundation-model proposals.",
+                           "reasoning":  "A bounded delivered feature is stronger evidence than a roadmap, but cannot validate general geometry generation or whole-design productivity. Older AutoCAD commands with the same name are not this Fusion AI feature.",
+                           "limitations":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Neural technology | Intelligent Design and Make",
+                            "url":  "https://www.autodesk.com/solutions/autodesk-ai/neural-technology",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Autodesk support: Fusion AutoConstrain entitlement",
+                            "url":  "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/AI-auto-constrain-is-not-showing-on-Fusion.html",
+                            "published_on":  "2026-03-02",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Read indexed official support text; direct page returned no readable lines."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "AI Alignment in CAD Design: Teaching Machines to Understand Design Intent in AutoConstrain",
+                            "url":  "https://www.research.autodesk.com/blog/ai-alignment-in-cad-design-teaching-machines-to-understand-design-intent-in-autoconstrain/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Autodesk\u0027s research account explains alignment methods and internal sketch constraints evaluation. Detailed developer measurements improve traceability but are not an independent production-workflow test. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Autodesk Fusion AutoConstrain help",
+                            "url":  "https://help.autodesk.com/view/fusion360/ENU/?contextId=SKT-AUTO-CONSTRAIN-CONCEPT",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Autodesk\u0027s research account explains alignment methods and internal sketch constraints evaluation. Detailed developer measurements improve traceability but are not an independent production-workflow test.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-12-06",
+                                     "original_questions":  "Future intentions are not proof of present capability or evidence of deception.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Searched current Fusion documentation and separated feature availability, roadmap claims and older similarly named commands."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Autodesk\" AI AutoConstrain review tested",
+                                                    "\"AutoConstrain\" review hands on Fusion AI"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Autodesk\u0027s research account explains alignment methods and internal sketch constraints evaluation. Detailed developer measurements improve traceability but are not an independent production-workflow test.",
+                                    "remaining_questions":  [
+                                                                "Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Autodesk\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Autodesk\" AI independent review performance limitations claims",
+                                                  "\"Autodesk\" \"AutoConstrain\" review tested"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
+                                                          ]
+                              },
+        "deep_review_notes":  "Fusion\u0027s accessible AutoConstrain help now confirms an AI tool generating alternative sketch dimensions and constraints, including splines, and requires users to review/select results. This resolves access to a functional description, not representative correctness, correction-time or entitlement testing. An award announcement and issuer acceptance-rate claims are not an independent sketch benchmark; retained broader foundation-model claims remain unscored."
+    },
+    {
+        "id":  "SP0000008670",
+        "company":  "Automatic Data Processing",
+        "symbols":  [
+                        "ADP"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000008670",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "ADP Assist agents announced January 2026 and recruiting governance.",
+        "searches":  [
+                         "\"ADP\" \"Assist\" \"AI\" official",
+                         "\"ADP\" AI claims accuracy bias evaluation",
+                         "https://www.adp.com/what-we-offer/ai-solutions/ai-agents",
+                         "\"Automatic Data Processing\" artificial intelligence AI implementation customer deployment",
+                         "\"Automatic Data Processing\" AI independent review performance limitations claims",
+                         "\"ADP Assist\" \"19,000\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "ADP markets AI agents that plan and take action with human oversight to reduce HR and payroll effort.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The launch explicitly retains oversight. Responsible-AI documentation describes Candidate Relevancy and a 2024 bias audit, but that audit concerns a different recruiting tool and cannot validate Assist productivity.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No independent task-specific Assist productivity measurement located. Bias audit is not universal proof of fairness."
+                       },
+                       {
+                           "claim":  "ADP reports policy-answer assistance saved nearly 19,000 minutes across more than 600 organizations in one month.",
+                           "evidence":  "The product page attributes the estimate to internal April-May 2025 data and retains human involvement for judgment. It does not give an independent error-rate study.",
+                           "reasoning":  "This is a pooled historical estimate, not 19,000 minutes per customer or a measured effect of every January 2026 agent. The claim has a source but insufficient methodology for a company-wide score.",
+                           "limitations":  "Obtain the participating organizations, task counts, counterfactual timing, correction costs and answer-quality results; distinguish the 2025 tool from the 2026 agents.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the participating organizations, task counts, counterfactual timing, correction costs and answer-quality results; distinguish the 2025 tool from the 2026 agents.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "ADP agent launch",
+                            "url":  "https://mediacenter.adp.com/2026-01-28-ADP-R-Accelerates-AI-Leadership-with-Launch-of-New-AI-Agents-Designed-to-Solve-Workforce-Challenges",
+                            "source_type":  "company",
+                            "published_on":  "2026-01-28",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Responsible AI",
+                            "url":  "https://www.adp.com/what-we-offer/ai-solutions/responsible-ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "ADP Assist agents: workflow outcomes",
+                            "url":  "https://www.adp.com/what-we-offer/ai-solutions/ai-agents",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "ADP AI in HR and payroll",
+                            "url":  "https://uk.adp.com/resources/adp-articles-and-insights/articles/i/impact-of-new-technologies-on-payroll-software.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "No independent task-specific Assist productivity measurement located. Bias audit is not universal proof of fairness.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the live product page and checked the time-saving denominator and measurement-period footnote."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the participating organizations, task counts, counterfactual timing, correction costs and answer-quality results; distinguish the 2025 tool from the 2026 agents."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "\"Automatic Data Processing\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Automatic Data Processing\" AI independent review performance limitations claims",
+                                                  "\"ADP Assist\" \"19,000\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain the participating organizations, task counts, counterfactual timing, correction costs and answer-quality results; distinguish the 2025 tool from the 2026 agents."
+                                                          ]
+                              },
+        "deep_review_notes":  "ADP\u0027s UK article explicitly labels ADP Assist as available in the US and repeats 19,000 minutes saved in April–May 2025. It explains policy-question and payroll support, but gives no counterfactual timing or error-adjusted savings test. The narrower query found secondary repetitions and a page-based review rather than an independent workflow experiment. Do not extrapolate this historical estimate to all 2026 agents or countries."
+    }
+]

@@ -26,12 +26,14 @@ content+='<p class="meta">Collected '+e(r.collected_on)+'. No fresh web request 
 }
 return content||'<p>No additional source collection is attached to this record.</p>';
 }
+function eligibilityNote(a){const x=a.eligibility;if(!x)return '';return '<p><strong>Eligibility:</strong> '+e(a.screeningStatus.replace(/_/g,' '))+'. '+e(x.reason)+'</p><p class="meta">Research protocol: '+e(a.protocolStatus.replace(/_/g,' '))+'. '+e(x.review_basis||'')+'</p>'+sources(x.source_refs||[]);}
+function coverageMetrics(data,label){const x=D.coverage(data),pct=n=>n===null?'Not established':n.toFixed(1)+'%';return '<section><h3>'+e(label)+' eligibility and assessment coverage</h3><p><strong>'+pct(x.overallCoverage)+'</strong> overall scored ('+x.scored+'/'+x.companies+'); <strong>'+pct(x.eligibleCoverage)+'</strong> of identified eligible companies scored ('+x.scored+'/'+x.eligible+').</p><p>Eligibility determined: '+x.eligibilityDetermined+'/'+x.companies+' ('+pct(x.eligibilityCoverage)+'). Defined research protocol completed: '+x.protocolComplete+'/'+x.companies+' ('+pct(x.researchCompletionCoverage)+').</p><p>'+x.insufficient+' eligible but insufficient evidence; '+x.notApplicable+' not applicable within reviewed scope; '+x.pending+' pending eligibility review.</p></section>';}
 function render(a){
 if(a.review)return renderReview(a);
 const h=a.historical;
 const title=h?h.evidence.label:a.assessment;
 let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+(a.symbols.length?" · ":"")+e(a.sector||a.industry)+'</p></div></div><span class="status-tag">'+(h?"Historical assessment":"Research pending")+'</span></div>';
-html+=V.dashboard(a);
+html+=V.dashboard(a)+eligibilityNote(a);
 if(h)html+='<details><summary>Claim, evidence and company response</summary><div><div class="compare"><div><h4>Claim</h4><p>'+e(h.claim)+'</p></div><div><h4>Documented evidence</h4><p>'+e(h.outcome)+'</p></div></div><h3>Qualifications and response</h3><p>'+e(h.limitations)+'</p><p class="meta">'+e(h.evidenceStatus)+' · Source event '+e(h.sourceDate)+'<br>'+e(h.dateBasis)+'</p>'+sources(h.sources)+'<p><a href="aiwashingcases.html#'+e(h.caseId)+'">Full historical case</a></p></div></details>';
 if(a.research||a.primaryClaims.length||a.relatedEvidence.length)html+='<details><summary>Collected sources and research leads</summary><div>'+discovery(a)+'</div></details>';
 if(h)html+='<details><summary>Why this score?</summary><div><p>'+e(h.calculation)+'</p><p>'+e(h.extentDefinition)+'</p><p class="meta">'+e(h.interpretation)+'</p><p><a href="aiwashinginfo.html#scores">Score guide</a> · <a href="aiwashing-company-methodology.md">Full methodology</a></p></div></details>';
@@ -41,7 +43,7 @@ function renderReview(a){
 const r=a.review,h=a.historical;
 const cited=ids=>sources((r.sources||[]).filter(s=>(ids||[]).includes(s.id)));
 let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+(a.nameZh?' · '+e(a.nameZh):'')+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+' · '+e(a.sector)+'</p></div></div><span class="status-tag">Reviewed '+e(r.reviewed_on)+'</span></div>';
-html+=V.dashboard(a);
+html+=V.dashboard(a)+eligibilityNote(a);
 if(r.business_summary)html+='<p><strong>What the company does:</strong> '+e(r.business_summary)+'</p>';
 html+='<p><strong>Review scope:</strong> '+e(r.scope)+'</p>';
 if(r.exclusion_note)html+='<p class="evidence-callout">'+e(r.exclusion_note)+' This does not establish that the company never uses AI.</p>';
@@ -87,7 +89,7 @@ else search.removeAttribute('aria-activedescendant');
 function showSuggestions(){
 const query=normalize(search.value);
 if(!query){matches=[];suggestions.innerHTML='';closeSuggestions();$("company-search-status").textContent='';return;}
-const found=D.search(visible,query);
+const found=D.filter(D.search(visible,query),$("company-status-filter")?.value||"all",$("company-sort")?.value||"relevance");
 matches=found.slice(0,10);active=-1;
 suggestions.innerHTML=matches.length?matches.map((c,i)=>'<li id="company-option-'+i+'" role="option" aria-selected="false" data-index="'+i+'"><span class="suggestion-identity">'+L.html(c.id,c.company)+'<span>'+e(c.company)+(c.name_zh?' · '+e(c.name_zh):'')+'</span></span><small>'+e(c.symbols.join(' / '))+' · '+(c.kind==='csi300'?'CSI 300':c.kind==='tsx'?'TSX':'S&P 500')+'</small></li>').join(''):'<li class="no-company-match">No matching companies. Try another name or ticker.</li>';
 L.mount(suggestions);
@@ -127,6 +129,9 @@ $("company-json").addEventListener("click",()=>{if(current)download(JSON.stringi
 $("company-html").addEventListener("click",()=>{if(!current)return;const style='body{max-width:1000px;margin:30px auto;padding:20px;font:16px/1.6 system-ui;color:#172b3a}h2{font-size:28px}a{color:#155c8b}.score-tile strong{font-size:42px}.score-tile small{font-size:18px}.score-caption{display:block}.type-chip{display:inline-block;padding:5px 9px;background:#edf3f8;margin:5px}.meta{color:#526473;font-size:14px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}details{border-top:1px solid #ddd;padding:15px 0}li{margin-bottom:12px}p,li{overflow-wrap:anywhere}.source-list small{display:block}@media(max-width:650px){.compare{display:block}}';
 download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+V.reportStyle+'</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+render(current).replace(/<details(?![^>]*\bopen\b)([^>]*)>/g,"<details$1 open>").replace(/<img\b[^>]*>/g,"")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});
 $("company-print").addEventListener("click",()=>{if(!current)return;const details=[...$("company-result").querySelectorAll("details")],before=details.map(d=>d.open);details.forEach(d=>d.open=true);try{window.print();}finally{details.forEach((d,i)=>d.open=before[i]);}});
+$("coverage-content").innerHTML+='<p><a href="scoring-expansion-report.html">December scoring expansion report</a> · <a href="deep-review-progress.json" download>Current research queue</a></p>';
+$("coverage-content").innerHTML+=coverageMetrics(P,'S&P 500')+(Q?coverageMetrics(Q,'CSI 300')+coverageMetrics({companies:[...P.companies,...Q.companies]},'Combined indices'):'')+'<p class="meta"><a href="deep-review-report.html">Extended research report and queue</a>. Eligibility records an attributable AI claim, not proof it is true. N/A is scoped to the sources searched. Research completion counts the documented December protocol, not every older saved screen. Unknown or missing evidence never becomes 100.</p>';
+for(const id of ['company-status-filter','company-sort'])$(id)?.addEventListener('change',()=>{clear();$("company-status").textContent='';showSuggestions();});
 populate();
 const initialQuery=new URLSearchParams(location.search).get('company');
 if(initialQuery){const found=D.search(visible,initialQuery);if(found.length===1){search.value=found[0].company;analyze(found[0]);}else{search.value=initialQuery;showSuggestions();}}

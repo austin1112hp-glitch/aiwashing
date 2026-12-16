@@ -1,0 +1,212 @@
+[
+  {
+    "id": "TSXIVA0004",
+    "company": "Ivanhoe Electric Inc.",
+    "symbols": [
+      "IE"
+    ],
+    "sector": "Mining",
+    "business_summary": "Critical-mineral explorer and developer with geophysical technology subsidiary CGI.",
+    "reviewed_on": "2026-12-03",
+    "review_status": "limited",
+    "ai_relevance": "CGI describes machine-learning prospectivity maps and more accurate exploration targeting.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Ivanhoe Electric CGI artificial intelligence prospectivity validation",
+      "https://www.sec.gov/Archives/edgar/data/1879016/000187901626000005/ie-20251231.htm"
+    ],
+    "claims": [
+      {
+        "claim": "CGI describes machine-learning prospectivity maps and more accurate exploration targeting.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 10-K distinguishes geophysical inversion software from deep-learning mapping services; it describes commercial services, not a controlled discovery-yield comparison.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A documented AI workflow supports relevance but does not establish comparative accuracy or attributable discovery value.",
+        "confidence": "Limited",
+        "limitations": "Need held-out target performance, false-positive rates and drill validation versus non-AI baselines; do not label all inversion software AI."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Ivanhoe Electric 2025 Form 10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1879016/000187901626000005/ie-20251231.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-03",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A documented AI workflow supports relevance but does not establish comparative accuracy or attributable discovery value.",
+    "limitations": "Need held-out target performance, false-positive rates and drill validation versus non-AI baselines; do not label all inversion software AI."
+  },
+  {
+    "id": "TSXIVA0003",
+    "company": "Ivanhoe Mines Ltd.",
+    "symbols": [
+      "IVN"
+    ],
+    "sector": "Mining",
+    "business_summary": "Southern African metals producer and explorer.",
+    "reviewed_on": "2026-12-03",
+    "review_status": "limited",
+    "ai_relevance": "Ivanhoe Mines and GeoIntelX describe AI-assisted digitization and faster geological target evaluation in Angola.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Ivanhoe Mines GeoIntelX Angola AI validation",
+      "https://www.geointelx.com/resources/ivanhoe-igeo-and-geointelx-announce-new-collaboration"
+    ],
+    "claims": [
+      {
+        "claim": "Ivanhoe Mines and GeoIntelX describe AI-assisted digitization and faster geological target evaluation in Angola.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The November 26 partner announcement names IGEO archives and Ivanhoe funding, describing document structuring, georeferencing and search. It supplies no measured time savings or discovery yield.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A named project supports an implementation plan, not demonstrated new mineral resources or quantified acceleration.",
+        "confidence": "Limited",
+        "limitations": "Need deployment acceptance, extraction accuracy, time baselines and drill outcomes. Partner promotion is not independent validation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GeoIntelX IGEO Ivanhoe collaboration",
+        "url": "https://www.geointelx.com/resources/ivanhoe-igeo-and-geointelx-announce-new-collaboration",
+        "source_type": "Technology partner announcement",
+        "published_on": "2026-11-26",
+        "accessed_on": "2026-12-03",
+        "review_basis": "Opened partner announcement and inspected project scope."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A named project supports an implementation plan, not demonstrated new mineral resources or quantified acceleration.",
+    "limitations": "Need deployment acceptance, extraction accuracy, time baselines and drill outcomes. Partner promotion is not independent validation."
+  },
+  {
+    "id": "TSXJAG0003",
+    "company": "Jaguar Mining Inc.",
+    "symbols": [
+      "JAG"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold miner operating in Brazil.",
+    "reviewed_on": "2026-12-03",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI benefit claim was established in the reviewed production disclosure.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Jaguar Mining artificial intelligence operations",
+      "https://www.jaguarmining.com/files/2026/10/application/6acfde4656e4f.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI benefit claim was established in the reviewed production disclosure.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The October 15 production release reports 12,981 ounces versus 10,002 a year earlier, with resumed Turmalina production. It does not attribute the increase to AI.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Production recovery is not an AI outcome comparison; this focused review cannot establish absence of AI company-wide.",
+        "confidence": "Limited",
+        "limitations": "Need wider technical and supplier disclosure coverage. PDF was accessible during the initial pass but subsequent requests failed; no numerical AI score is justified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Jaguar Q3 2026 production release",
+        "url": "https://www.jaguarmining.com/files/2026/10/application/6acfde4656e4f.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-10-15",
+        "accessed_on": "2026-12-03",
+        "review_basis": "Inspected extracted release during initial pass; subsequent reopening failed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Production recovery is not an AI outcome comparison; this focused review cannot establish absence of AI company-wide.",
+    "limitations": "Need wider technical and supplier disclosure coverage. PDF was accessible during the initial pass but subsequent requests failed; no numerical AI score is justified."
+  },
+  {
+    "id": "TSXJAM0001",
+    "company": "Jamieson Wellness Inc.",
+    "symbols": [
+      "JWEL"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Manufacturer and distributor of vitamins, minerals and supplements.",
+    "reviewed_on": "2026-12-03",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI capability or measurable AI benefit was established in the reviewed quarterly disclosure.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Jamieson Wellness artificial intelligence operations Kirin",
+      "https://jamiesonwellness.com/wp-content/uploads/2026/11/4b.-Q3-2026-MDA-Jamieson-Wellness-FILING-1.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI capability or measurable AI benefit was established in the reviewed quarterly disclosure.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The Q3 MD&A describes the business and pending acquisition; searching its extracted text for artificial intelligence did not establish an AI claim.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A limited negative search is not proof of no AI use or a basis for a perfect score.",
+        "confidence": "Limited",
+        "limitations": "Need broader operating and supplier evidence. Dated directory entry is not confirmation of current TSX listing: Kirin reports acquisition completed November 27, 2026 and planned delisting."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Jamieson Q3 2026 MD&A",
+        "url": "https://jamiesonwellness.com/wp-content/uploads/2026/11/4b.-Q3-2026-MDA-Jamieson-Wellness-FILING-1.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-03",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Kirin completion of Jamieson acquisition",
+        "url": "https://www.kirinholdings.com/en/newsroom/release/2026/1130_01.pdf",
+        "source_type": "Acquirer disclosure",
+        "published_on": "2026-11-30",
+        "accessed_on": "2026-12-03",
+        "review_basis": "Opened two-page completion notice."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A limited negative search is not proof of no AI use or a basis for a perfect score.",
+    "limitations": "Need broader operating and supplier evidence. Dated directory entry is not confirmation of current TSX listing: Kirin reports acquisition completed November 27, 2026 and planned delisting."
+  }
+]

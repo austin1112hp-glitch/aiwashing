@@ -1,0 +1,1489 @@
+﻿[
+    {
+        "id":  "SP0000866787",
+        "company":  "AutoZone",
+        "symbols":  [
+                        "AZO"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 annual report and inventory-AI search",
+        "searches":  [
+                         "AutoZone earnings AI AI artificial intelligence",
+                         "AutoZone earnings AI AI claims misleading independent evaluation limitations",
+                         "\"AutoZone\" \"AI\" \"inventory\"",
+                         "site.investors.autozone.com \"2026\" \"artificial intelligence\"",
+                         "\"AutoZone\" artificial intelligence AI implementation customer deployment",
+                         "\"AutoZone\" AI independent review performance limitations claims",
+                         "\"AutoZone\" \"Google\" \"AI\" repair diagnostic accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AutoZone discusses AI-related operational risks in its annual report.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The reviewed earnings and annual-report materials did not establish a concrete, quantified AI-product benefit. Third-party inventory-AI descriptions were not validated against deployment records.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "The available material is insufficient to assess a specific promotional capability claim.",
+                           "confidence":  "limited",
+                           "limitations":  "Risk disclosure does not show absence of AI use; no company-wide exclusion."
+                       },
+                       {
+                           "claim":  "AutoZone\u0027s CIO describes early Gemini Enterprise use for high-volume tasks after a cloud migration.",
+                           "evidence":  "The joint announcement distinguishes completed migration in under three years from early AI adoption and desired monitoring/development benefits.",
+                           "reasoning":  "This expands the earlier risk-disclosure-only evidence. Cloud migration completion is not proof of AI productivity or a fully autonomous architecture, despite stronger partner phrasing.",
+                           "limitations":  "Need the task inventory, production adoption dates, manual review/error rates and matched productivity after costs. No company-wide clean or adverse score follows from early use.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need the task inventory, production adoption dates, manual review/error rates and matched productivity after costs. No company-wide clean or adverse score follows from early use.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AutoZone 2026 Form 10-K",
+                            "url":  "https://investors.autozone.com/static-files/28defdc7-35b3-4cf4-9911-373356e42d93",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-26",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "AutoZone and Google Cloud: migration and early Gemini use",
+                            "url":  "https://www.googlecloudpresscorner.com/2026-04-22-AutoZone-Completes-Three-Year-Cloud-Migration-with-Google-Cloud",
+                            "published_on":  "2026-04-22",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "partner",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "AutoZone Google Cloud announcement",
+                            "url":  "https://www.prnewswire.com/news-releases/autozone-completes-three-year-cloud-migration-with-google-cloud-302749756.html",
+                            "source_type":  "partner",
+                            "published_on":  "2026-04-22",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Risk disclosure does not show absence of AI use; no company-wide exclusion.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the joint release and compared AutoZone\u0027s qualified adoption statement with Google\u0027s broader architecture characterization."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need the task inventory, production adoption dates, manual review/error rates and matched productivity after costs. No company-wide clean or adverse score follows from early use."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"AutoZone\" artificial intelligence AI implementation customer deployment",
+                                                  "\"AutoZone\" AI independent review performance limitations claims",
+                                                  "\"AutoZone\" \"Google\" \"AI\" repair diagnostic accuracy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need the task inventory, production adoption dates, manual review/error rates and matched productivity after costs. No company-wide clean or adverse score follows from early use."
+                                                          ]
+                              },
+        "deep_review_notes":  "Google\u0027s April release distinguishes completed cloud migration from early Gemini Enterprise use and planned monitoring/development benefits. It supplies no evaluated repair-diagnostic accuracy or productivity baseline. Cloud migration itself is not an AI capability test, and the targeted repair search did not establish a representative independent outcome comparison."
+    },
+    {
+        "id":  "SP0000008818",
+        "company":  "Avery Dennison",
+        "symbols":  [
+                        "AVY"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0000008818",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Avery Dennison\u0027s April 2026 Wiliot investment and Physical AI positioning.",
+        "searches":  [
+                         "\"Avery Dennison\" artificial intelligence official",
+                         "\"Avery Dennison\" AI claims criticism evaluation",
+                         "https://www.sec.gov/Archives/edgar/data/8818/000000881826000166/avy-20260930.htm",
+                         "\"Avery Dennison\" artificial intelligence AI implementation customer deployment",
+                         "\"Avery Dennison\" AI independent review performance limitations claims",
+                         "\"Avery Dennison\" \"AI\" \"CIO\" research assistant"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Avery Dennison describes investing $75 million in Wiliot to expand sensor-fed supply-chain intelligence.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement distinguishes passive Bluetooth sensing from cloud AI/ML and quotes both partners. It gives no independently tested ROI or comparative accuracy for these deployments.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Investment and product description support relevance, not a scored conclusion about benefit claims. No relevant contrary evaluation located."
+                       },
+                       {
+                           "claim":  "Avery Dennison completed an approximately $75 million minority investment in Wiliot on April 27, 2026.",
+                           "evidence":  "The September 30 Form 10-Q confirms the transaction and cash/commercial-paper funding; portfolio enhancement is expressed as an expectation.",
+                           "reasoning":  "The filing corroborates investment spending, not achieved AI accuracy, customer savings or AI-attributable revenue. Funding cannot serve as a performance score.",
+                           "limitations":  "Obtain deployed customer cohorts, sensor-to-model architecture, error rates, comparative inventory outcomes and realized benefits net of implementation costs.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "Avery Dennison deployed Gemini workplace assistance and generative content tools within a human-reviewed enterprise program.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "CIO\u0027s interview describes deployed Gemini, Jasper and Synthesia applications and 21 regional pilots with human oversight. It reports company-measured forecasting, downtime and time-saving benefits, not independent experiments. Named products and work practices affirmatively substantiate use of generative AI, while the benefit magnitudes and expansion remain separate questions.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The trade interview describes specific generative models, applications, employee training and implemented workflows. These are substantive AI functions, not ordinary automation relabeled. The score only covers deployed assistance and excludes unverified savings/forecasting percentages.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain deployed customer cohorts, sensor-to-model architecture, error rates, comparative inventory outcomes and realized benefits net of implementation costs.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Avery Dennison Wiliot investment",
+                            "url":  "https://investors.averydennison.com/news/news-details/2026/Avery-Dennison-Announces-Strategic-75-Million-Investment-in-Wiliot-to-Scale-Physical-AI/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-04-27",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Avery Dennison September 2026 Form 10-Q",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/8818/000000881826000166/avy-20260930.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Avery Dennison culture-first AI deployment",
+                            "url":  "https://www.cio.com/article/3998156/avery-dennison-takes-culture-first-approach-to-ai-transformation.html?trk=article-ssr-frontend-pulse_little-text-block",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-05-30",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Investment and product description support relevance, not a scored conclusion about benefit claims. No relevant contrary evaluation located.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked the subsequent quarterly filing against the investment announcement and separated completed spending from expected benefits."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain deployed customer cohorts, sensor-to-model architecture, error rates, comparative inventory outcomes and realized benefits net of implementation costs."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Avery Dennison\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Avery Dennison\" AI independent review performance limitations claims",
+                                                  "\"Avery Dennison\" \"AI\" \"CIO\" research assistant"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain deployed customer cohorts, sensor-to-model architecture, error rates, comparative inventory outcomes and realized benefits net of implementation costs."
+                                                          ]
+                              },
+        "deep_review_notes":  "CIO\u0027s interview describes deployed Gemini, Jasper and Synthesia applications and 21 regional pilots with human oversight. It reports company-measured forecasting, downtime and time-saving benefits, not independent experiments. Named products and work practices affirmatively substantiate use of generative AI, while the benefit magnitudes and expansion remain separate questions."
+    },
+    {
+        "id":  "SP0000009389",
+        "company":  "Ball Corporation",
+        "symbols":  [
+                        "BALL"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0000009389",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Ball investor-day discussion of AI/ML demand and supply planning, June 2024.",
+        "searches":  [
+                         "\"Ball Corporation\" \"artificial intelligence\"",
+                         "\"Ball Corporation\" AI claims criticism evaluation",
+                         "https://d1io3yog0oux5.cloudfront.net/_fdcca9089a94f4fa25f04cdb0548f786/ball/db/926/9594/file/FINAL_Edited-Ball-Corporation-2024-Investor-Day-Transcript.pdf",
+                         "\"Ball Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"Ball Corporation\" AI independent review performance limitations claims",
+                         "\"Ball Corporation\" AI manufacturing predictive maintenance investor day"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ball management describes AI/ML planning as an early opportunity, not an established frontier deployment.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The transcript says work is very early and emphasizes data cleaning and inconsistent machines. No claim-specific independent test was found; generic adoption trackers do not establish non-use.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Development intention is clear; realized effects and current deployment status remain unassessed."
+                       },
+                       {
+                           "claim":  "Ball described AI planning opportunities as early-stage and dependent on data standardization in June 2024.",
+                           "evidence":  "The investor-day Q\u0026A explicitly separates existing inventory/cost reductions from prospective AI demand planning; it describes inconsistent machine histories and data cleaning.",
+                           "reasoning":  "The inspected passage qualifies maturity instead of claiming proven AI savings. It cannot establish the 2026 deployment state or justify either a deceptive-claims finding or a clean company-wide score.",
+                           "limitations":  "Obtain a current deployment inventory and plant-level forecast, downtime and savings comparisons with controls; the 2024 remarks do not resolve 2026 coverage.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain a current deployment inventory and plant-level forecast, downtime and savings comparisons with controls; the 2024 remarks do not resolve 2026 coverage.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ball 2024 investor-day transcript",
+                            "url":  "https://d1io3yog0oux5.cloudfront.net/_fdcca9089a94f4fa25f04cdb0548f786/ball/db/926/9594/file/FINAL_Edited-Ball-Corporation-2024-Investor-Day-Transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2024-06-18",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Ball investor-day Q\u0026A, pages 32-33",
+                            "url":  "https://d1io3yog0oux5.cloudfront.net/_fdcca9089a94f4fa25f04cdb0548f786/ball/db/926/9594/file/FINAL_Edited-Ball-Corporation-2024-Investor-Day-Transcript.pdf",
+                            "published_on":  "2024-06-18",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Ball investor day transcript",
+                            "url":  "https://d1io3yog0oux5.cloudfront.net/_a596f8f2a82f2406d798fe4d634a00d3/ball/db/926/9594/file/FINAL_Edited-Ball-Corporation-2024-Investor-Day-Transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2024-06-18",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Development intention is clear; realized effects and current deployment status remain unassessed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Re-read the AI Q\u0026A and searched for newer Ball manufacturing/planning evidence; no suitable current benchmark was established by this pass."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain a current deployment inventory and plant-level forecast, downtime and savings comparisons with controls; the 2024 remarks do not resolve 2026 coverage."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Ball Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ball Corporation\" AI independent review performance limitations claims",
+                                                  "\"Ball Corporation\" AI manufacturing predictive maintenance investor day"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain a current deployment inventory and plant-level forecast, downtime and savings comparisons with controls; the 2024 remarks do not resolve 2026 coverage."
+                                                          ]
+                              },
+        "deep_review_notes":  "Ball\u0027s investor-day transcript describes demand forecasting and machine-learning maintenance as early opportunities requiring substantial data cleaning and equipment standardization. It does not claim completed autonomous operation. The 2026 policy was indexed but inaccessible; policy existence is not proof of implemented AI or outcomes. No numerical assessment is justified from these plans."
+    },
+    {
+        "id":  "SP0000010795",
+        "company":  "Becton Dickinson",
+        "symbols":  [
+                        "BDX"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "HemoSphere Alta predictive hemodynamic monitoring, including HPI. Additional source-specific follow-up December 2, 2026; remaining questions retained.",
+        "searches":  [
+                         "\"Becton Dickinson\" \"artificial intelligence\" product 2026",
+                         "BD AI technology errors performance validation",
+                         "BD HemoSphere Alta hypotension prediction index validation criticism trial",
+                         "HPI versus MAP alarm randomized trial, DOI 10.1097/ALN.0000000000006338",
+                         "\"Becton Dickinson\" artificial intelligence AI implementation customer deployment",
+                         "\"Becton Dickinson\" AI independent review performance limitations claims",
+                         "\"Becton Dickinson\" \"Wellstar\" AI medication outcomes"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "BD says AI-based monitoring can help clinicians predict instability and proactively address blood-pressure changes.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "FDA submission documents validation and intended-use changes. Clinical literature includes comparator trials; clearance alone does not establish superior patient outcomes over simpler monitoring.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Regulated functionality documented; clinical benefit comparison incomplete.",
+                           "conditional":  false,
+                           "reasoning":  "Real predictive functionality is supported, but evidence reviewed is insufficient to score broader prevention/clinical-outcome benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Some trial full text was inaccessible. Up-to-15-minute language concerns GHI oxygen desaturation, not every HPI prediction."
+                       },
+                       {
+                           "claim":  "HPI monitoring is promoted as supporting proactive blood-pressure management; its incremental benefit requires comparison with simpler proactive alarms.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "A blinded single-centre trial analysed 143 patients. A MAP alarm below 72 mmHg was non-inferior to HPI above 85 for intraoperative hypotension exposure. Median areas below threshold were 3.75 versus 4.00 mmHg·min.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; numerical company score remains unsupported.",
+                           "conditional":  false,
+                           "reasoning":  "This challenges assumed added benefit over that comparator, not the existence of predictive functionality or all clinical settings. Non-inferiority is not proof of universal equivalence; this trial cannot assess GHI oxygen-desaturation claims.",
+                           "confidence":  "limited",
+                           "limitations":  "Match exact promotional wording, software version, patient population and comparator; examine wider trials and patient outcomes separately. Preserve the HPI/GHI distinction."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Match exact promotional wording, software version, patient population and comparator; examine wider trials and patient outcomes separately. Preserve the HPI/GHI distinction.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "BD HemoSphere Alta launch",
+                            "url":  "https://d1io3yog0oux5.cloudfront.net/_3e7dc58479f051223ae83e97cd5a6e33/bd/news/2025-04-21_BD_Launches_Next_Generation_Hemodynamic_881.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-04-21",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "FDA HemoSphere Alta submission",
+                            "url":  "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242451.pdf",
+                            "source_type":  "regulator",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "BD HemoSphere Alta product",
+                            "url":  "https://www.bd.com/en-us/products-and-solutions/products/product-families/hemosphere-alta-monitor",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "HPI versus MAP alarm randomized trial, DOI 10.1097/ALN.0000000000006338",
+                            "url":  "https://ris.utwente.nl/ws/files/566524860/hypotension-prediction-index-versus-mean-arterial-pressure.pdf",
+                            "source_type":  "peer-reviewed study",
+                            "published_on":  "2026-10-13",
+                            "accessed_on":  "2026-12-02",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Wellstar BD medication-management partnership",
+                            "url":  "https://www.fiercehealthcare.com/ai-and-machine-learning/wellstar-partners-bd-implement-ai-driven-medication-management-system",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-05-05",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-02",
+                          "original_questions":  "Some trial full text was inaccessible. Up-to-15-minute language concerns GHI oxygen desaturation, not every HPI prediction.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Retrieved the university-hosted trial, including methods, results and limitations, after prior full-text access gaps; searched for other 2026 trials, with some publisher/PubMed retrievals blocked."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Match exact promotional wording, software version, patient population and comparator; examine wider trials and patient outcomes separately. Preserve the HPI/GHI distinction."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Becton Dickinson\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Becton Dickinson\" AI independent review performance limitations claims",
+                                                  "\"Becton Dickinson\" \"Wellstar\" AI medication outcomes"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Match exact promotional wording, software version, patient population and comparator; examine wider trials and patient outcomes separately. Preserve the HPI/GHI distinction."
+                                                          ]
+                              },
+        "deep_review_notes":  "Fierce Healthcare reports a BD spokesperson saying some tools are live at Wellstar, with system-wide rollout phased over years. The release describes natural-language inventory queries separately from ordinary barcode/EMR interoperability. It does not identify which AI components were live or provide evaluated medication-error reductions. The partnership supports relevance but not a measured safety or AI-specific deployment score."
+    },
+    {
+        "id":  "SP0001067983",
+        "company":  "Berkshire Hathaway",
+        "symbols":  [
+                        "BRK.B"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "GEICO subsidiary\u0027s 2026 AI marketing interaction; related automated cancellation controversy.",
+        "searches":  [
+                         "Berkshire Hathaway artificial intelligence GEICO 2026 deployment",
+                         "Berkshire GEICO AI claims performance criticism",
+                         "site.geico.com \"AI\" \"2026\"",
+                         "\"Berkshire Hathaway\" artificial intelligence AI implementation customer deployment",
+                         "\"Berkshire Hathaway\" AI independent review performance limitations claims",
+                         "\"Berkshire Hathaway\" \"GEICO\" AI claims computer vision deployment"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "GEICO describes a live AI-powered Gecko conversation while expressly retaining human creative direction and output review.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release names production partners and human oversight. Separate reporting concerns allegedly confusing AI-initiated cancellations; it does not test or contradict the marketing-character claim.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company demonstration account; unrelated operational concern kept separate.",
+                           "conditional":  false,
+                           "reasoning":  "The limited record cannot support a company-wide score or establish deceptive autonomy from disclosed human oversight.",
+                           "confidence":  "limited",
+                           "limitations":  "Internal CDP accuracy blog could not be opened. Cancellation reporting is not itself a finding of fabricated AI or false performance marketing."
+                       },
+                       {
+                           "claim":  "GEICO describes real-time AI participation with human output review.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The announcement retains human oversight, creative direction and named production partners.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; insufficient evidence for company-wide score",
+                           "conditional":  false,
+                           "reasoning":  "Disclosed oversight is not concealed human substitution; no measured engagement uplift was established.",
+                           "confidence":  "limited",
+                           "limitations":  "Need outcome testing and accessible CDP documentation. The technical page remained inaccessible and third-party accuracy summaries were inconsistent."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need outcome testing and accessible CDP documentation. The technical page remained inaccessible and third-party accuracy summaries were inconsistent.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "GEICO AI Gecko announcement",
+                            "url":  "https://www.geico.com/about/pressreleases/2026/20260611/",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-11",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "GEICO cancellation agreement reporting",
+                            "url":  "https://www.insurancejournal.com/news/east/2026/05/26/871246.htm",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-05-26",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "GEICO AI Gecko production controls",
+                            "url":  "https://www.geico.com/about/pressreleases/2026/20260611/",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-11",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "MIT Berkshire AI disclosures",
+                            "url":  "https://airisk.mit.edu/company-disclosures-explorer/companies/berkshire-hathaway",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "GEICO Tractable partnership",
+                            "url":  "https://www.prnewswire.com/news-releases/geico-partners-with-tractable-to-accelerate-accident-recovery-with-ai-301299295.html",
+                            "source_type":  "partner",
+                            "published_on":  "2021-05-26",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Internal CDP accuracy blog could not be opened. Cancellation reporting is not itself a finding of fabricated AI or false performance marketing.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Re-read the issuer announcement; retried the CDP page and checked third-party leads."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need outcome testing and accessible CDP documentation. The technical page remained inaccessible and third-party accuracy summaries were inconsistent."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Berkshire Hathaway\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Berkshire Hathaway\" AI independent review performance limitations claims",
+                                                  "\"Berkshire Hathaway\" \"GEICO\" AI claims computer vision deployment"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need outcome testing and accessible CDP documentation. The technical page remained inaccessible and third-party accuracy summaries were inconsistent."
+                                                          ]
+                              },
+        "deep_review_notes":  "MIT\u0027s disclosure explorer identifies AI deployments in Berkshire subsidiaries. Tractable\u0027s historical GEICO announcement describes computer-vision estimate review, but future-tense rollout and vendor/customer quotes do not supply current intervention rates or accuracy. The holding company\u0027s varied businesses cannot be cleared by one planned insurance integration; retained subsidiary claims remain unscored."
+    },
+    {
+        "id":  "SP0000764478",
+        "company":  "Best Buy",
+        "symbols":  [
+                        "BBY"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Generative customer-support launch",
+        "searches":  [
+                         "Best Buy generative AI AI artificial intelligence",
+                         "Best Buy generative AI AI claims misleading independent evaluation limitations",
+                         "site.corporate.bestbuy.com \"2026\" \"AI\" \"support\"",
+                         "\"Best Buy\" artificial intelligence AI implementation customer deployment",
+                         "\"Best Buy\" AI independent review performance limitations claims",
+                         "\"Best Buy\" Gemini customer service independent results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Best Buy announced Gemini/Vertex-based self-service support, agent assistance and an employee assistant.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement specified an expected launch and continuing human support. Searches surfaced complaints but no controlled evaluation tying errors to a quantified advertising promise.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A launch plan and anecdotal complaints do not establish actual service effectiveness or a material misrepresentation.",
+                           "confidence":  "limited",
+                           "limitations":  "Announcement is April 2024; no claim of current universal availability or improved resolution rate is verified."
+                       },
+                       {
+                           "claim":  "Best Buy reports a phased Ask Blue shopping/support assistant rollout with access to live specialists.",
+                           "evidence":  "The fiscal Q2 2027 transcript describes product comparison, compatibility and support functions. It gives no controlled answer-accuracy or resolution-time results.",
+                           "reasoning":  "This updates the older 2024 launch-plan record with a more recent deployment statement. Fiscal 2027 here is a 2026 call, not future evidence; access does not establish effectiveness.",
+                           "limitations":  "Need release coverage, compatibility-error tests, escalation/completion rates and matched customer outcomes, separated from the ChatGPT commerce integration.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "Best Buy deployed Gemini-powered customer-support agents and knowledge assistance for human service representatives.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Google Cloud\u0027s case study describes deployed Gemini Flash voice troubleshooting, conversational agents, BigQuery analysis and document suggestions to human staff. This is concrete model-backed functionality, beyond the original 2024 launch plan. The provider\u0027s containment and development-time figures are not independently benchmarked and are outside this score.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The implementation provider names the voice model, architecture and specific live assistance functions; Best Buy\u0027s earlier announcement provides the intended scope. These support actual AI assistance with retained human escalation. Quantitative service-quality and productivity claims remain unresolved.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need release coverage, compatibility-error tests, escalation/completion rates and matched customer outcomes, separated from the ChatGPT commerce integration.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "How Best Buy is using generative AI to create better customer support experiences – Best Buy Corporate News and Information",
+                            "url":  "https://corporate.bestbuy.com/2024/generative-ai-customer-support/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Best Buy August 2026 earnings call: Ask Blue rollout",
+                            "url":  "https://s204.q4cdn.com/864376893/files/doc_earnings/2027/q2/transcript/BBY-Q2-Transcript.pdf",
+                            "published_on":  "2026-08-27",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Best Buy Gemini customer experience implementation",
+                            "url":  "https://cloud.google.com/customers/bestbuy-ai",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Best Buy generative-AI customer support plan",
+                            "url":  "https://corporate.bestbuy.com/2024/generative-ai-customer-support/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Announcement is April 2024; no claim of current universal availability or improved resolution rate is verified.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened page 5 of the issuer-hosted transcript and verified rollout stage, human handoff and calendar date."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need release coverage, compatibility-error tests, escalation/completion rates and matched customer outcomes, separated from the ChatGPT commerce integration."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Best Buy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Best Buy\" AI independent review performance limitations claims",
+                                                  "\"Best Buy\" Gemini customer service independent results"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need release coverage, compatibility-error tests, escalation/completion rates and matched customer outcomes, separated from the ChatGPT commerce integration."
+                                                          ]
+                              },
+        "deep_review_notes":  "Google Cloud\u0027s case study describes deployed Gemini Flash voice troubleshooting, conversational agents, BigQuery analysis and document suggestions to human staff. This is concrete model-backed functionality, beyond the original 2024 launch plan. The provider\u0027s containment and development-time figures are not independently benchmarked and are outside this score."
+    },
+    {
+        "id":  "SP0000842023",
+        "company":  "Bio-Techne",
+        "symbols":  [
+                        "TECH"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2025–2026 R\u0026D Systems designer proteins.",
+        "searches":  [
+                         "site.bio-techne.com artificial intelligence 2026",
+                         "Bio Techne AI engineered designer proteins validation",
+                         "Bio Techne AI designer proteins cytokines ProBioGen validation",
+                         "\"Bio-Techne\" artificial intelligence AI implementation customer deployment",
+                         "\"Bio-Techne\" AI independent review performance limitations claims",
+                         "\"Bio-Techne\" \"AI\" \"cell\" product analysis"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Bio-Techne describes AI-engineered cytokines/growth factors with enhanced activity, receptor affinity or stability.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its releases describe generative design combined with protein-library evolution and rational design. The searched record did not provide independent comparative validation of the expanded portfolio.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company product and design-process claims.",
+                           "conditional":  false,
+                           "reasoning":  "There is insufficient external evidence to score performance or attribute improvements specifically to AI; hybrid development is disclosed.",
+                           "confidence":  "limited",
+                           "limitations":  "Product-specific vendor assays are now included in the follow-up; independent portfolio-wide validation and AI-specific attribution remain unresolved."
+                       },
+                       {
+                           "claim":  "Bio-Techne reports comparative stability for an AI-modified IL-2 agonist.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The vendor note reports retained activity after protein heating at 95 C for 10 minutes followed by cooling and cell proliferation testing, plus 14-day T-cell comparisons. Cells were not cultured at 95 C.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; insufficient evidence for company-wide score",
+                           "conditional":  false,
+                           "reasoning":  "Product-specific assays support a narrow stability claim, but do not isolate AI\u0027s contribution or demonstrate clinical efficacy.",
+                           "confidence":  "limited",
+                           "limitations":  "Need independent replication, assay variability and expanded-portfolio validation before a company-wide score."
+                       },
+                       {
+                           "claim":  "Bio-Techne\u0027s AI-modified IL-2 heat-stable agonist showed higher melting temperature than its specified standard IL-2 comparator in the disclosed supplier assay.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "The IL-2 application note provides an actual laboratory comparison: thermal-shift testing reports 72°C versus 56°C melting temperature for the engineered and standard proteins, alongside binding and T-cell culture methods. This supports a bounded material-performance claim more strongly than a launch announcement, but AI\u0027s causal contribution is supplier-attributed and independent replication was not located.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Disclosed supplier experiment with defined comparator; independent replication not established",
+                           "conditional":  false,
+                           "reasoning":  "A concrete comparator, assay and observed result support the narrowly framed tested-property claim. The scope is the disclosed supplier experiment, not every manufacturing workflow, clinical benefit, or independent verification of the design algorithm.",
+                           "confidence":  "limited",
+                           "limitations":  "Supplier laboratory assay only; no independent replication or causal ablation of the AI design contribution. No clinical-outcome or company-wide assurance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need independent replication, assay variability and expanded-portfolio validation before a company-wide score.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 designer-protein expansion",
+                            "url":  "https://investors.bio-techne.com/press-releases/detail/536/bio-techne-launches-expanded-rd-systems-ai-engineered",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-08",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "2025 design approach",
+                            "url":  "https://investors.bio-techne.com/press-releases/detail/466/bio-techne-expands-rd-systems-ai-engineered-designer",
+                            "source_type":  "company",
+                            "published_on":  "2025-01-10",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "IL-2 heat-stable agonist application note",
+                            "url":  "https://resources.bio-techne.com/bio-techne-assets/images/literature/bio-techne-il-2-stable-agonist-app-note.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Development of IL-2 heat-stable agonist: methods and results",
+                            "url":  "https://resources.bio-techne.com/bio-techne-assets/images/literature/bio-techne-il-2-stable-agonist-app-note.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "No inference that the proteins are fictitious or that AI must be the sole design method. Product-specific assays would be needed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the product landing page and linked four-page assay PDF; distinguished thermal pretreatment from cell culture."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need independent replication, assay variability and expanded-portfolio validation before a company-wide score."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Bio-Techne\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Bio-Techne\" AI independent review performance limitations claims",
+                                                  "\"Bio-Techne\" \"AI\" \"cell\" product analysis"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need independent replication, assay variability and expanded-portfolio validation before a company-wide score."
+                                                          ]
+                              },
+        "deep_review_notes":  "The IL-2 application note provides an actual laboratory comparison: thermal-shift testing reports 72°C versus 56°C melting temperature for the engineered and standard proteins, alongside binding and T-cell culture methods. This supports a bounded material-performance claim more strongly than a launch announcement, but AI\u0027s causal contribution is supplier-attributed and independent replication was not located."
+    },
+    {
+        "id":  "SP0000875045",
+        "company":  "Biogen",
+        "symbols":  [
+                        "BIIB"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Biogen enterprise AI governance and prospective research benefit.",
+        "searches":  [
+                         "site.biogen.com artificial intelligence 2026",
+                         "Biogen AI discovery clinical trial validation partnership",
+                         "Biogen AI AWS SageMaker clinical trial design",
+                         "\"Biogen\" \"generative AI\" deployment 2026",
+                         "\"Biogen\" artificial intelligence AI implementation customer deployment",
+                         "\"Biogen\" AI independent review performance limitations claims",
+                         "\"Biogen\" \"Cognitive\" \"search\" machine learning"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Biogen says responsible AI can advance its work and describes enterprise governance as it scales adoption.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The responsibility report is an aspiration/governance account; the October 2026 filing discusses AI risks. Neither establishes a measured AI research benefit or a claim-output contradiction.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant AI statement identified; product/outcome detail insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "A broad possible-benefit statement does not support a scored assessment.",
+                           "confidence":  "limited",
+                           "limitations":  "No identified product claim suitable for validation in this scope. SC-AI in drug materials can mean subcutaneous autoinjector and was not counted as artificial intelligence."
+                       },
+                       {
+                           "claim":  "Biogen reports increasing AI use in research, manufacturing, marketing and commercialization.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The filing describes internal use and risks of inaccurate outputs, oversight and validation needs; the passage provides no matched task-level outcome.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; insufficient evidence for company-wide score",
+                           "conditional":  false,
+                           "reasoning":  "Reported use expands the record beyond governance aspirations but does not establish measured benefit or deceptive marketing.",
+                           "confidence":  "limited",
+                           "limitations":  "Need named applications, claimed benefit baselines and validation results. SC-AI autoinjector references remain excluded."
+                       },
+                       {
+                           "claim":  "Biogen implemented a natural-language search assistant for human medical-information representatives in the historical 2019 deployment.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Fierce Pharma\u0027s 2019 report describes a Lexalytics natural-language search engine used by Biogen representatives to answer drug-information questions. Humans remain the interface; broader metadata capabilities were future work. The article identifies a specific implemented NLP function and named executive, while response-time benefits and current-version deployment were not independently established.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The trade report identifies the implementation partner, language-processing function and human-mediated workflow. This substantiates historical AI-assisted retrieval, not autonomous clinical advice or current company-wide model performance.",
+                           "confidence":  "limited",
+                           "limitations":  "Historical 2019 implementation only; does not establish current deployment, medical advice accuracy, or resolution of other retained claims.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need named applications, claimed benefit baselines and validation results. SC-AI autoinjector references remain excluded.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Biogen corporate responsibility report",
+                            "url":  "https://www.biogen.com/content/dam/corporate/international/global/en-US/docs/esg-report/2025-Corporate-Responsibility-Report.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Biogen October 2026 Form 10-Q",
+                            "url":  "https://investors.biogen.com/static-files/fdd9f18b-3e21-4148-9243-cdcc908a281b",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-28",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Biogen Q3 2026 Form 10-Q",
+                            "url":  "https://investors.biogen.com/static-files/fdd9f18b-3e21-4148-9243-cdcc908a281b",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-28",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Biogen NLP search for medical-information staff",
+                            "url":  "https://www.fiercepharma.com/marketing/biogen-taps-machine-learning-to-boost-human-customer-service-reps-expertise",
+                            "source_type":  "reporting",
+                            "published_on":  "2019-09-16",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "No identified product claim suitable for validation in this scope. SC-AI in drug materials can mean subcutaneous autoinjector and was not counted as artificial intelligence.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the filing\u0027s own-use discussion; distinguished attacker risks and autoinjectors; retried the inaccessible responsibility report."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need named applications, claimed benefit baselines and validation results. SC-AI autoinjector references remain excluded."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Biogen\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Biogen\" AI independent review performance limitations claims",
+                                                  "\"Biogen\" \"Cognitive\" \"search\" machine learning"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need named applications, claimed benefit baselines and validation results. SC-AI autoinjector references remain excluded."
+                                                          ]
+                              },
+        "deep_review_notes":  "Fierce Pharma\u0027s 2019 report describes a Lexalytics natural-language search engine used by Biogen representatives to answer drug-information questions. Humans remain the interface; broader metadata capabilities were future work. The article identifies a specific implemented NLP function and named executive, while response-time benefits and current-version deployment were not independently established."
+    },
+    {
+        "id":  "SP0001393818",
+        "company":  "Blackstone Inc.",
+        "symbols":  [
+                        "BX"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 internal AI usage and productivity narrative.",
+        "searches":  [
+                         "site.blackstone.com AI internal 2026",
+                         "Blackstone internal AI productivity benefits evidence token consumption",
+                         "\"Blackstone Inc.\" artificial intelligence AI implementation customer deployment",
+                         "\"Blackstone Inc.\" AI independent review performance limitations claims",
+                         "\"Blackstone\" internal AI assistant BXAI document analysis"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Blackstone reports nearly ninefold token-consumption growth from January to July 2026 and expanded AI use in corporate functions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company\u0027s post labels the figure as proprietary usage data; investor commentary expresses expected productivity benefits. Token growth does not measure value, accuracy or saved labor.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Self-reported adoption statistic; outcome unverified.",
+                           "conditional":  false,
+                           "reasoning":  "No contradiction established, but usage cannot substantiate a productivity score.",
+                           "confidence":  "limited",
+                           "limitations":  "Portfolio-company surveys and data-center investments are distinct from Blackstone\u0027s internal operating benefits."
+                       },
+                       {
+                           "claim":  "Blackstone reports nearly ninefold internal token growth January to July 2026.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The August 5 chart measures estimated internal platform, developer and productivity-tool token consumption. Adjacent portfolio CEO surveys concern a different population.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; insufficient evidence for company-wide score",
+                           "conditional":  false,
+                           "reasoning":  "Token consumption measures adoption, not productivity, investment returns or accuracy; no contradiction was established.",
+                           "confidence":  "limited",
+                           "limitations":  "Need reproducible consumption definitions and matched productivity/cost outcomes; portfolio surveys cannot validate internal operating benefits."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need reproducible consumption definitions and matched productivity/cost outcomes; portfolio surveys cannot validate internal operating benefits.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Blackstone Pattern Recognition, August 5 entry",
+                            "url":  "https://www.blackstone.com/pattern-recognition/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Blackstone Q3 2026 investor call",
+                            "url":  "https://s23.q4cdn.com/714267708/files/content_files/Blackstone-Third-Quarter-2026-Investor-Call.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Blackstone adoption chart methodology",
+                            "url":  "https://www.blackstone.com/pattern-recognition/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Blackstone CTO on practical AI and document analysis",
+                            "url":  "https://a16z.com/podcast/in-the-vault-john-stecher-blackstone/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Portfolio-company surveys and data-center investments are distinct from Blackstone\u0027s internal operating benefits.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the August 5 entry and methodological notes; separated consumption, portfolio survey results and infrastructure forecasts."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need reproducible consumption definitions and matched productivity/cost outcomes; portfolio surveys cannot validate internal operating benefits."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Blackstone Inc.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Blackstone Inc.\" AI independent review performance limitations claims",
+                                                  "\"Blackstone\" internal AI assistant BXAI document analysis"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need reproducible consumption definitions and matched productivity/cost outcomes; portfolio surveys cannot validate internal operating benefits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Blackstone CTO John Stecher\u0027s interview describes document search, extraction and summaries with deep links for analysts, and discusses concerns about junior-analyst learning. This establishes a concrete executive account beyond general investment exposure, but not an independent output-error or productivity assessment. Generic AI-market growth charts do not validate Blackstone\u0027s own document outcomes."
+    },
+    {
+        "id":  "SP0001512673",
+        "company":  "Block, Inc.",
+        "symbols":  [
+                        "XYZ"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Block 2026 AI-related workforce and engineering-productivity claims.",
+        "searches":  [
+                         "site.block.xyz 2026 AI Moneybot",
+                         "Block AI layoffs Moneybot accuracy criticism 2026",
+                         "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069513/q32026shareholderletter.htm",
+                         "\"Block, Inc.\" artificial intelligence AI implementation customer deployment",
+                         "\"Block, Inc.\" AI independent review performance limitations claims",
+                         "\"Block\" \"Moneybot\" AI review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Block reports more production changes per engineer and fewer post-change incidents alongside AI investment and other reliability work.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "ABC interviews question whether AI explains layoffs. The later shareholder letter provides operating metrics but does not isolate AI causality or establish replacement of every eliminated role.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Contested attribution; management metrics are not controlled evidence.",
+                           "conditional":  false,
+                           "reasoning":  "Evidence supports scrutiny but does not establish a quantified claim-output mismatch sufficient for a deduction.",
+                           "confidence":  "limited",
+                           "limitations":  "Layoffs alone are not washing. Current metrics include other operational changes; staff accounts and company reporting concern different periods and scopes."
+                       },
+                       {
+                           "claim":  "Block describes expanded customer-facing machine intelligence.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The Q3 letter describes Squaremates availability to US sellers and plans for Moneybot; financial growth and product rollout do not independently validate earlier engineering productivity figures.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "The newer filing supports continued deployment claims, not AI-only attribution of growth or proof that layoffs were technologically necessary.",
+                           "confidence":  "limited",
+                           "limitations":  "Need comparable engineering workloads, incident definitions and causal attribution; deployment and quarterly profit growth cannot resolve the earlier staff-account discrepancy."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need comparable engineering workloads, incident definitions and causal attribution; deployment and quarterly profit growth cannot resolve the earlier staff-account discrepancy.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Block Q1 2026 shareholder letter",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1512673/000119312526212032/d132441dex991.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "ABC investigation into Block AI layoffs",
+                            "url":  "https://www.abc.net.au/news/2026-03-25/did-ai-really-take-block-jobs/106478254",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-03-25",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Block Q3 2026 shareholder letter",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069513/q32026shareholderletter.htm",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Block explores AI pricing and deployed assistants",
+                            "url":  "https://www.paymentsdive.com/news/block-explores-how-to-price-ai/827204/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Layoffs alone are not washing. Current metrics include other operational changes; staff accounts and company reporting concern different periods and scopes.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched newer filings and inspected the Q3 letter; searched its extracted text for engineering metrics."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need comparable engineering workloads, incident definitions and causal attribution; deployment and quarterly profit growth cannot resolve the earlier staff-account discrepancy."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Block, Inc.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Block, Inc.\" AI independent review performance limitations claims",
+                                                  "\"Block\" \"Moneybot\" AI review"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need comparable engineering workloads, incident definitions and causal attribution; deployment and quarterly profit growth cannot resolve the earlier staff-account discrepancy."
+                                                          ]
+                              },
+        "deep_review_notes":  "Payments Dive describes Moneybot and Managerbot account insights, suggestions and seller analysis, but attributes million-user, code-change and efficiency statements to management. Product rollout is not a test of recommendation correctness or causal benefits from layoffs. The shareholder-performance interpretation remains unscored without error, retention-cohort and baseline evidence."
+    }
+]

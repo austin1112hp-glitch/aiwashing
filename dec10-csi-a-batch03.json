@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "CSI000776",
+    "company": "GF Securities Co., Ltd.",
+    "symbols": [
+      "000776.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "GF Securities says large-model applications are a central part of its digital transformation. Additional review: GF Securities provides AI-assisted customer and market-information responses.",
+    "searches": [
+      "广发证券 000776 人工智能 AI 2026 应用 成效",
+      "广发证券 000776 AI 人工智能 产品 应用",
+      "广发证券 AI 人工智能 记者 实测 评测 效果",
+      "广发证券 贝塔牛 AI 投顾 评测 实测"
+    ],
+    "claims": [
+      {
+        "claim": "GF Securities says large-model applications are a central part of its digital transformation.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The June investor record frames product/service quality, user experience and cost reduction as goals, organized around compute, algorithms, data and scenarios.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Strategic investment and AI-sector fund holdings do not demonstrate AI advice performance or realized operating returns.",
+        "confidence": "limited",
+        "limitations": "Obtain deployed application inventory, controlled outcomes, suitability testing and human supervision."
+      },
+      {
+        "claim": "GF Securities provides AI-assisted customer and market-information responses.",
+        "source_ids": [
+          "D10A_CSI000776_1",
+          "D10A_CSI000776_2"
+        ],
+        "evidence": "Southern Weekly tested ten brokers during February 3–9, 2026. GF answered 94.4% of tested questions and six of seven market-information categories; the report also records slow nighttime human handoff and no weekend human service.",
+        "evidence_source_ids": [
+          "D10A_CSI000776_1",
+          "D10A_CSI000776_2"
+        ],
+        "score": 100,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Positive substantiation within explicitly bounded scope.",
+        "reasoning": "The tested customer-information capability is positively substantiated. The publication's 85-point service rating is not our score; the missed category and human-service limits are retained, not evidence of a contradicted universal promise.",
+        "confidence": "moderate",
+        "limitations": "This does not validate investment returns, every advisory product, or 24-hour human coverage.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "GF Securities June 2026 investor record",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12410036&stockid=000776",
+        "source_type": "company disclosure mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000776_1",
+        "title": "GF September investor meeting",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12618040&stockid=000776",
+        "source_type": "company filing",
+        "published_on": "2026-09-23",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000776_2",
+        "title": "Southern Weekly broker customer-service tests",
+        "url": "https://www.infzm.com/contents/316849",
+        "source_type": "independent product testing",
+        "published_on": "2026-03-13",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score; other unscored claims remain unresolved. The tested customer-information capability is positively substantiated. The publication's 85-point service rating is not our score; the missed category and human-service limits are retained, not evidence of a contradicted universal promise.",
+    "limitations": "Obtain deployed application inventory, controlled outcomes, suitability testing and human supervision. Additional review: This does not validate investment returns, every advisory product, or 24-hour human coverage.",
+    "sector": "Securities brokerage",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "The tested customer-information capability is positively substantiated. The publication's 85-point service rating is not our score; the missed category and human-service limits are retained, not evidence of a contradicted universal promise.",
+      "source_ids": [
+        "D10A_CSI000776_1",
+        "D10A_CSI000776_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "广发证券 000776 AI 人工智能 产品 应用",
+        "广发证券 AI 人工智能 记者 实测 评测 效果",
+        "广发证券 贝塔牛 AI 投顾 评测 实测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000776_1",
+        "D10A_CSI000776_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. Southern Weekly tested ten brokers during February 3–9, 2026. GF answered 94.4% of tested questions and six of seven market-information categories; the report also records slow nighttime human handoff and no weekend human service.",
+      "remaining_questions": [
+        "This does not validate investment returns, every advisory product, or 24-hour human coverage."
+      ]
+    }
+  },
+  {
+    "id": "CSI000792",
+    "company": "Qinghai Salt Lake Industry Co Ltd",
+    "symbols": [
+      "000792.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Salt Lake Industry describes exploring intelligent quality inspection, maintenance and process optimization. Additional review: Salt Lake Industry describes exploration of intelligent inspection, maintenance and process optimization; its separate digital-reporting platform has been delivered.",
+    "searches": [
+      "盐湖股份 000792 人工智能 AI 2026 应用 成效",
+      "盐湖股份 000792 AI 人工智能 产品 应用",
+      "盐湖股份 AI 人工智能 记者 实测 评测 效果",
+      "盐湖股份 数字化 大模型 AI 智能 机器人 独立"
+    ],
+    "claims": [
+      {
+        "claim": "Salt Lake Industry describes exploring intelligent quality inspection, maintenance and process optimization.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The October investor-answer report uses exploratory language rather than announcing measured gains.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Exploration does not mean deployment failure or washing; the evidence is insufficient to establish current model outputs.",
+        "confidence": "limited",
+        "limitations": "Obtain the original investor response, pilot inventory, go-live dates, validation and measured savings."
+      },
+      {
+        "claim": "Salt Lake Industry describes exploration of intelligent inspection, maintenance and process optimization; its separate digital-reporting platform has been delivered.",
+        "source_ids": [
+          "D10A_CSI000792_1"
+        ],
+        "evidence": "An opened company-origin delivery report describes standardized reporting and human review, not a verified learned AI control system. The October AI-related investor response was located through several hosts but its full text remained inaccessible.",
+        "evidence_source_ids": [
+          "D10A_CSI000792_1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "The pre-existing exploratory claim is retained as eligible, without converting ordinary reporting digitization into verified AI performance.",
+        "confidence": "limited",
+        "limitations": "Recover the October response and technical pilot evidence, including algorithms, human intervention and outcome baselines.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Salt Lake Industry October 2026 investor response",
+        "url": "https://stock.stockstar.com/RB2026102900032578.shtml",
+        "source_type": "reported company response",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000792_1",
+        "title": "Salt Lake digital-reporting delivery meeting",
+        "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703rlaq.html",
+        "source_type": "syndicated company news",
+        "published_on": "2026-09-09",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The pre-existing exploratory claim is retained as eligible, without converting ordinary reporting digitization into verified AI performance.",
+    "limitations": "Obtain the original investor response, pilot inventory, go-live dates, validation and measured savings. Additional review: Recover the October response and technical pilot evidence, including algorithms, human intervention and outcome baselines.",
+    "sector": "Chemicals and mining",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "The pre-existing exploratory claim is retained as eligible, without converting ordinary reporting digitization into verified AI performance.",
+      "source_ids": [
+        "D10A_CSI000792_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "盐湖股份 000792 AI 人工智能 产品 应用",
+        "盐湖股份 AI 人工智能 记者 实测 评测 效果",
+        "盐湖股份 数字化 大模型 AI 智能 机器人 独立"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000792_1"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. An opened company-origin delivery report describes standardized reporting and human review, not a verified learned AI control system. The October AI-related investor response was located through several hosts but its full text remained inaccessible.",
+      "remaining_questions": [
+        "Recover the October response and technical pilot evidence, including algorithms, human intervention and outcome baselines."
+      ]
+    }
+  },
+  {
+    "id": "CSI000807",
+    "company": "Yunnan Aluminium Co Ltd",
+    "symbols": [
+      "000807.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Yunnan Aluminium reports AI-assisted electrolysis decision support and control. Additional review: Yunnan Aluminium's Lvlu Yunhuijian system supports operating electrolysis-cell control at Wenshan.",
+    "searches": [
+      "云铝股份 000807 人工智能 AI 2026 应用 成效",
+      "云铝股份 000807 AI 人工智能 产品 应用",
+      "云铝股份 AI 人工智能 记者 实测 评测 效果",
+      "云铝 绿铝云慧鉴 记者 现场 电解 槽"
+    ],
+    "claims": [
+      {
+        "claim": "Yunnan Aluminium reports AI-assisted electrolysis decision support and control.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 account identifies furnace-shape visualization, abnormal-curve analysis and parameter coordination.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Three concrete applications support relevance; inclusion in an official case list does not quantify energy savings or defect-detection reliability.",
+        "confidence": "limited",
+        "limitations": "Obtain deployment coverage, false alarms, kWh-per-ton baselines and operator intervention records."
+      },
+      {
+        "claim": "Yunnan Aluminium's Lvlu Yunhuijian system supports operating electrolysis-cell control at Wenshan.",
+        "source_ids": [
+          "D10A_CSI000807_1",
+          "D10A_CSI000807_2"
+        ],
+        "evidence": "Science and Technology Daily's original report describes the control-room deployment, real-time process inputs and model-guided settings. The issuer separately describes three applied models within a broader model programme.",
+        "evidence_source_ids": [
+          "D10A_CSI000807_1",
+          "D10A_CSI000807_2"
+        ],
+        "score": 100,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Positive substantiation within explicitly bounded scope.",
+        "reasoning": "Reported operating deployment supports the scoped use claim. Attributed voltage, chemical-use and efficiency figures are not treated as independently replicated results.",
+        "confidence": "moderate",
+        "limitations": "No independent process-safety audit, model accuracy benchmark or causal efficiency experiment was obtained.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Yunnan Aluminium electrolysis AI account",
+        "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-07-17/doc-iniicqks7312752.shtml",
+        "source_type": "company account mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000807_1",
+        "title": "Yunnan Aluminium model announcement",
+        "url": "https://ylgf.chinalco.com.cn/xwzx/gsyw/202501/t20250113_141915.html",
+        "source_type": "company news",
+        "published_on": "2025-01-09",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000807_2",
+        "title": "Science and Technology Daily Wenshan report",
+        "url": "https://www.stdaily.com/web/gdxw/2026-06/10/content_530178.html",
+        "source_type": "on-site reporting",
+        "published_on": "2026-06-10",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score; other unscored claims remain unresolved. Reported operating deployment supports the scoped use claim. Attributed voltage, chemical-use and efficiency figures are not treated as independently replicated results.",
+    "limitations": "Obtain deployment coverage, false alarms, kWh-per-ton baselines and operator intervention records. Additional review: No independent process-safety audit, model accuracy benchmark or causal efficiency experiment was obtained.",
+    "sector": "Aluminum",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Reported operating deployment supports the scoped use claim. Attributed voltage, chemical-use and efficiency figures are not treated as independently replicated results.",
+      "source_ids": [
+        "D10A_CSI000807_1",
+        "D10A_CSI000807_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "云铝股份 000807 AI 人工智能 产品 应用",
+        "云铝股份 AI 人工智能 记者 实测 评测 效果",
+        "云铝 绿铝云慧鉴 记者 现场 电解 槽"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000807_1",
+        "D10A_CSI000807_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. Science and Technology Daily's original report describes the control-room deployment, real-time process inputs and model-guided settings. The issuer separately describes three applied models within a broader model programme.",
+      "remaining_questions": [
+        "No independent process-safety audit, model accuracy benchmark or causal efficiency experiment was obtained."
+      ]
+    }
+  },
+  {
+    "id": "CSI000858",
+    "company": "Wuliangye Yibin Co Ltd",
+    "symbols": [
+      "000858.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Wuliangye describes multimodal sensors and models for faster raw-grain quality inspection. Additional review: Wuliangye reports using Nong Xiaowu AI and digital-person tools in operating decisions and retail management.",
+    "searches": [
+      "五 粮 液 000858 人工智能 AI 2026 应用 成效",
+      "五 粮 液 000858 AI 人工智能 产品 应用",
+      "五 粮 液 AI 人工智能 记者 实测 评测 效果",
+      "五粮液 浓小五 AI 产品 用户 评测"
+    ],
+    "claims": [
+      {
+        "claim": "Wuliangye describes multimodal sensors and models for faster raw-grain quality inspection.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The annual report lists completed cadmium testing setup and field validation of grain-quality methods alongside intended efficiency benefits.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "The described chemical and optical test equipment must be separated from AI model contributions; method deployment is not universal safety assurance.",
+        "confidence": "limited",
+        "limitations": "Obtain validated detection limits, model roles, lab comparator tests, false-negative rates and actual labor savings."
+      },
+      {
+        "claim": "Wuliangye reports using Nong Xiaowu AI and digital-person tools in operating decisions and retail management.",
+        "source_ids": [
+          "D10A_CSI000858_1"
+        ],
+        "evidence": "The interim report places these tools alongside its digital marketing platforms and describes improved efficiency without a comparison design. A product-specific alternative search returned the same issuer disclosures rather than independent user tests.",
+        "evidence_source_ids": [
+          "D10A_CSI000858_1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "The identifiable implementation representation is eligible but remains unscored; absence of public validation is not evidence of washing.",
+        "confidence": "limited",
+        "limitations": "Obtain demonstration/user evidence, task accuracy, baseline operating costs and independent testing of the earlier grain-inspection claim.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Wuliangye 2025 annual report mirror",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12294780&stockid=000858",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000858_1",
+        "title": "Wuliangye 2026 interim report",
+        "url": "https://4g.stockstar.com/detail/SN2026082800048905",
+        "source_type": "company filing",
+        "published_on": "2026-08-29",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The identifiable implementation representation is eligible but remains unscored; absence of public validation is not evidence of washing.",
+    "limitations": "Obtain validated detection limits, model roles, lab comparator tests, false-negative rates and actual labor savings. Additional review: Obtain demonstration/user evidence, task accuracy, baseline operating costs and independent testing of the earlier grain-inspection claim.",
+    "sector": "Beverages",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "The identifiable implementation representation is eligible but remains unscored; absence of public validation is not evidence of washing.",
+      "source_ids": [
+        "D10A_CSI000858_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "五 粮 液 000858 AI 人工智能 产品 应用",
+        "五 粮 液 AI 人工智能 记者 实测 评测 效果",
+        "五粮液 浓小五 AI 产品 用户 评测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000858_1"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. The interim report places these tools alongside its digital marketing platforms and describes improved efficiency without a comparison design. A product-specific alternative search returned the same issuer disclosures rather than independent user tests.",
+      "remaining_questions": [
+        "Obtain demonstration/user evidence, task accuracy, baseline operating costs and independent testing of the earlier grain-inspection claim."
+      ]
+    }
+  },
+  {
+    "id": "CSI000895",
+    "company": "Henan Shuanghui Investment & Development Co Ltd",
+    "symbols": [
+      "000895.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shuanghui reports AI-based multi-factory order allocation and video monitoring. Additional review: Shuanghui says it is deepening AI applications across production, farming, management and research.",
+    "searches": [
+      "双汇发展 000895 人工智能 AI 2026 应用 成效",
+      "双汇发展 000895 AI 人工智能 产品 应用",
+      "双汇发展 AI 人工智能 记者 实测 评测 效果",
+      "双汇 AI 视觉 检测 人工智能 工厂 记者"
+    ],
+    "claims": [
+      {
+        "claim": "Shuanghui reports AI-based multi-factory order allocation and video monitoring.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The progress disclosure describes distance, cost and capacity inputs, alongside ERP upgrades and quality-control models.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Claimed optimization is not proven global optimality; investor questions about microbial-risk AI are not company confirmation of such deployment.",
+        "confidence": "limited",
+        "limitations": "Obtain scheduling baseline, quality outcomes, video alert precision and exact boundaries of food-safety automation."
+      },
+      {
+        "claim": "Shuanghui says it is deepening AI applications across production, farming, management and research.",
+        "source_ids": [
+          "D10A_CSI000895_1",
+          "D10A_CSI000895_2"
+        ],
+        "evidence": "The October investor record states the strategic direction. People's Daily's factory visit confirms automated handling, monitoring and traceability, but does not identify machine-learning functionality or independently test the earlier AI order-allocation claim.",
+        "evidence_source_ids": [
+          "D10A_CSI000895_1",
+          "D10A_CSI000895_2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "Automation is not automatically AI substantiation. No documented contradiction was found, and the claim remains eligible but unscored.",
+        "confidence": "limited",
+        "limitations": "Obtain model-specific allocation tests, video-detection error rates, human override logs and AI-versus-conventional-automation boundaries.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shuanghui 2026 quality-return progress disclosure",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12565887&stockid=000895",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000895_1",
+        "title": "Shuanghui October investor record",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12668860&stockid=000895",
+        "source_type": "company filing",
+        "published_on": "2026-10-27",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000895_2",
+        "title": "People's Daily visit to Shuanghui factory",
+        "url": "https://m.sohu.com/a/1001750284_120578424",
+        "source_type": "on-site reporting reproduced on Sohu",
+        "published_on": "2026-03-27",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Automation is not automatically AI substantiation. No documented contradiction was found, and the claim remains eligible but unscored.",
+    "limitations": "Obtain scheduling baseline, quality outcomes, video alert precision and exact boundaries of food-safety automation. Additional review: Obtain model-specific allocation tests, video-detection error rates, human override logs and AI-versus-conventional-automation boundaries.",
+    "sector": "Food processing",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Automation is not automatically AI substantiation. No documented contradiction was found, and the claim remains eligible but unscored.",
+      "source_ids": [
+        "D10A_CSI000895_1",
+        "D10A_CSI000895_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "双汇发展 000895 AI 人工智能 产品 应用",
+        "双汇发展 AI 人工智能 记者 实测 评测 效果",
+        "双汇 AI 视觉 检测 人工智能 工厂 记者"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000895_1",
+        "D10A_CSI000895_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. The October investor record states the strategic direction. People's Daily's factory visit confirms automated handling, monitoring and traceability, but does not identify machine-learning functionality or independently test the earlier AI order-allocation claim.",
+      "remaining_questions": [
+        "Obtain model-specific allocation tests, video-detection error rates, human override logs and AI-versus-conventional-automation boundaries."
+      ]
+    }
+  },
+  {
+    "id": "CSI000963",
+    "company": "Huadong Medicine Co Ltd",
+    "symbols": [
+      "000963.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Huadong describes AIDD supporting target assessment, molecule design, screening and developability. Additional review: Huadong reports AIDD support for nearly 30 projects and HDM1013 at IND-development stage.",
+    "searches": [
+      "华东医药 000963 人工智能 AI 2026 应用 成效",
+      "华东医药 000963 AI 人工智能 产品 应用",
+      "华东医药 AI 人工智能 记者 实测 评测 效果",
+      "华东医药 AIDD HDM1013 人工智能 合作 论文"
+    ],
+    "claims": [
+      {
+        "claim": "Huadong describes AIDD supporting target assessment, molecule design, screening and developability.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim report confirms platform development and integration into R&D, without a reviewed matched clinical outcome.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Drug-discovery support does not prove a shorter full clinical-development cycle or treatment efficacy.",
+        "confidence": "limited",
+        "limitations": "Obtain prospective hit rates, synthesis validation, comparator timelines and AI-attributed candidates."
+      },
+      {
+        "claim": "Huadong reports AIDD support for nearly 30 projects and HDM1013 at IND-development stage.",
+        "source_ids": [
+          "D10A_CSI000963_1",
+          "D10A_CSI000963_2"
+        ],
+        "evidence": "The response and detailed filing specify discovery assistance, pre-PCC projects and planned IND work; they do not establish approved treatment or clinical success. The targeted compound/publication search principally recovered issuer filings.",
+        "evidence_source_ids": [
+          "D10A_CSI000963_1",
+          "D10A_CSI000963_2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "Stage-qualified AI use is meaningful, but the reviewed material does not independently quantify AI contribution or demonstrate a claim-output conflict.",
+        "confidence": "limited",
+        "limitations": "Obtain model methods, prospective design results and external collaboration evidence; distinguish IND development from IND authorization.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Huadong Medicine interim summary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511868.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000963_1",
+        "title": "Huadong AIDD investor response",
+        "url": "https://finance.sina.com.cn/stock/bxjj/2026-09-02/doc-iniqmmyy7715071.shtml",
+        "source_type": "company response reproduced by media",
+        "published_on": "2026-09-02",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000963_2",
+        "title": "Huadong 2026 interim report AIDD section",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-27/a889d50b-2045-4b63-93a0-6bde006b07a5.PDF#page=29",
+        "source_type": "company filing",
+        "published_on": "2026-08-27",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Stage-qualified AI use is meaningful, but the reviewed material does not independently quantify AI contribution or demonstrate a claim-output conflict.",
+    "limitations": "Obtain prospective hit rates, synthesis validation, comparator timelines and AI-attributed candidates. Additional review: Obtain model methods, prospective design results and external collaboration evidence; distinguish IND development from IND authorization.",
+    "sector": "Pharmaceuticals",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Stage-qualified AI use is meaningful, but the reviewed material does not independently quantify AI contribution or demonstrate a claim-output conflict.",
+      "source_ids": [
+        "D10A_CSI000963_1",
+        "D10A_CSI000963_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "华东医药 000963 AI 人工智能 产品 应用",
+        "华东医药 AI 人工智能 记者 实测 评测 效果",
+        "华东医药 AIDD HDM1013 人工智能 合作 论文"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000963_1",
+        "D10A_CSI000963_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. The response and detailed filing specify discovery assistance, pre-PCC projects and planned IND work; they do not establish approved treatment or clinical success. The targeted compound/publication search principally recovered issuer filings.",
+      "remaining_questions": [
+        "Obtain model methods, prospective design results and external collaboration evidence; distinguish IND development from IND authorization."
+      ]
+    }
+  },
+  {
+    "id": "CSI000975",
+    "company": "Shanjin International Gold Co.,Ltd.",
+    "symbols": [
+      "000975.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "not_found_in_scope",
+    "review_status": "excluded",
+    "scope": "Shanjin describes intelligent mine development, but a specific AI performance promise was not established. Additional review: A preliminary review found general mining digitization and industry-AI discussion, but no sufficiently specific issuer AI product or outcome claim.",
+    "searches": [
+      "山金国际 000975 人工智能 AI 2026 应用 成效",
+      "山金国际 000975 AI 人工智能 产品 应用",
+      "山金国际 AI 人工智能 记者 实测 评测 效果",
+      "山金国际 人工智能 大模型 智能矿山 AI"
+    ],
+    "claims": [
+      {
+        "claim": "Shanjin describes intelligent mine development, but a specific AI performance promise was not established.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 disclosure lists mining, backfill and slope-control research awards, which do not themselves identify AI models.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Intelligent-mine terminology and patents alone cannot justify either an AI-washing score or no-AI exclusion.",
+        "confidence": "limited",
+        "limitations": "Identify deployed learning systems, supplier contracts and specific public benefit claims."
+      },
+      {
+        "claim": "A preliminary review found general mining digitization and industry-AI discussion, but no sufficiently specific issuer AI product or outcome claim.",
+        "source_ids": [
+          "D10A_CSI000975_1",
+          "D10A_CSI000975_2"
+        ],
+        "evidence": "The 2024 annual report discusses AI in the industry-outlook section. In its May2026 response to an AI question, Shanjin describes mining automation, beneficiation upgrades and digital management, without naming an AI model, deployed AI function or AI-linked result.",
+        "evidence_source_ids": [
+          "D10A_CSI000975_1",
+          "D10A_CSI000975_2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "N/A applies to this preliminary claim scope, not a finding that the company cannot use AI. Generic industry discussion and smart-mining wording alone do not create a scoreable AI representation.",
+        "confidence": "limited",
+        "limitations": "Reopen if a specific AI deployment or benefit is disclosed; older material and selected investor responses do not constitute an exhaustive audit.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shanjin 2026 operational disclosure",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-20/e43153f5-7d1e-4bb8-98e2-422a0a93db57.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000975_1",
+        "title": "Shanjin 2024 annual report industry outlook",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2025-03-17/d94b8758-c217-423f-86d1-6f0bc7557634.PDF#page=26",
+        "source_type": "company filing",
+        "published_on": "2025-03-17",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000975_2",
+        "title": "Shanjin investor responses",
+        "url": "https://www.xiaojingji.com/stock/one/notice?code=000975&type=5",
+        "source_type": "company responses reproduced by financial platform",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "N/A applies to this preliminary claim scope, not a finding that the company cannot use AI. Generic industry discussion and smart-mining wording alone do not create a scoreable AI representation.",
+    "limitations": "Identify deployed learning systems, supplier contracts and specific public benefit claims. Additional review: Reopen if a specific AI deployment or benefit is disclosed; older material and selected investor responses do not constitute an exhaustive audit.",
+    "sector": "Gold mining",
+    "exclusion_note": "N/A applies to this preliminary claim scope, not a finding that the company cannot use AI. Generic industry discussion and smart-mining wording alone do not create a scoreable AI representation. Reopen if a specific AI deployment or benefit is disclosed; older material and selected investor responses do not constitute an exhaustive audit.",
+    "eligibility": {
+      "status": "not_applicable",
+      "reviewed_on": "2026-12-12",
+      "reason": "N/A applies to this preliminary claim scope, not a finding that the company cannot use AI. Generic industry discussion and smart-mining wording alone do not create a scoreable AI representation.",
+      "source_ids": [
+        "D10A_CSI000975_1",
+        "D10A_CSI000975_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "山金国际 000975 AI 人工智能 产品 应用",
+        "山金国际 AI 人工智能 记者 实测 评测 效果",
+        "山金国际 人工智能 大模型 智能矿山 AI"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000975_1",
+        "D10A_CSI000975_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. The 2024 annual report discusses AI in the industry-outlook section. In its May2026 response to an AI question, Shanjin describes mining automation, beneficiation upgrades and digital management, without naming an AI model, deployed AI function or AI-linked result.",
+      "remaining_questions": [
+        "Reopen if a specific AI deployment or benefit is disclosed; older material and selected investor responses do not constitute an exhaustive audit."
+      ]
+    }
+  },
+  {
+    "id": "CSI000977",
+    "company": "Inspur Electronic Information Industry Co.,Ltd",
+    "symbols": [
+      "000977.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Inspur reports token-generation time as low as 4.77ms on its SD200 supernode. Additional review: Inspur supplied an operational NF5488A5 server built around an eight-GPU NVIDIA A100 platform for AI workloads.",
+    "searches": [
+      "浪潮信息 000977 人工智能 AI 2026 应用 成效",
+      "\"浪潮信息\" 000977 人工智能 独立 测评 AI 夸大 宣传 实测",
+      "\"Inspur\" \"MLPerf\" results 2025",
+      "\"Inspur\" site:mlcommons.org \"1.1\"",
+      "浪潮信息 000977 AI 人工智能 产品 应用",
+      "浪潮信息 AI 人工智能 记者 实测 评测 效果",
+      "Inspur MLPerf results inference training benchmark independently"
+    ],
+    "claims": [
+      {
+        "claim": "Inspur reports token-generation time as low as 4.77ms on its SD200 supernode.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim report ties the figure to a trillion-parameter model and separately describes workstations supporting multiple agents.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "A best-case token interval is not end-to-end response time, model quality or throughput across workloads.",
+        "confidence": "limited",
+        "limitations": "Obtain hardware topology, model and precision, context/batch size, latency distribution, power use and benchmark reproduction."
+      },
+      {
+        "claim": "Inspur supplied an operational NF5488A5 server built around an eight-GPU NVIDIA A100 platform for AI workloads.",
+        "source_ids": [
+          "D10A_CSI000977_1",
+          "D10A_CSI000977_2"
+        ],
+        "evidence": "ServeTheHome's hands-on review inspects the actual dual-EPYC system, GPU assembly and management functions. MLCommons hosts an Inspur submission directory, but detailed result logs could not be retrieved and are not treated as independently reproduced benchmarks.",
+        "evidence_source_ids": [
+          "D10A_CSI000977_1",
+          "D10A_CSI000977_2"
+        ],
+        "score": 100,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Positive substantiation within explicitly bounded scope.",
+        "reasoning": "The physical AI-compute platform is positively substantiated within the older tested configuration. This does not validate the current SD200 4.77ms token-generation representation.",
+        "confidence": "moderate",
+        "limitations": "Review dates to2021; no extrapolation to2026 models, throughput leadership or current availability. Existing latency claims remain unscored.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Inspur Information 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/d059fd42-397b-49ac-81a2-7a171787f946.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "DX1",
+        "title": "GitHub - mlcommons/training_results_v1.1: This repository contains the results and code for the MLPerf™ Training v1.1 benchmark. · GitHub",
+        "url": "https://github.com/mlcommons/training_results_v1.1",
+        "published_on": null,
+        "accessed_on": "2026-12-09",
+        "source_type": "research follow-up source; authority and limits described in follow-up",
+        "review_basis": "Opened source and reviewed relevant accessible passages. The MLCommons training archive includes an Inspur submission directory and result artifacts. This is a useful technical lead but no submitted run was reproduced in this pass. Publication date not normalized in this follow-up record; consult the linked source."
+      },
+      {
+        "id": "D10A_CSI000977_1",
+        "title": "ServeTheHome NF5488A5 hands-on review",
+        "url": "https://www.servethehome.com/inspur-nf5488a5-8x-nvidia-a100-hgx-platform-review-amd-epyc/",
+        "source_type": "independent hardware review",
+        "published_on": "2021-07-09",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000977_2",
+        "title": "MLCommons training v1.1 Inspur submission directory",
+        "url": "https://github.com/mlcommons/training_results_v1.1/tree/main/Inspur",
+        "source_type": "benchmark-organizer repository",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score; other unscored claims remain unresolved. The physical AI-compute platform is positively substantiated within the older tested configuration. This does not validate the current SD200 4.77ms token-generation representation.",
+    "limitations": "Obtain hardware topology, model and precision, context/batch size, latency distribution, power use and benchmark reproduction. Additional evidence request: Inspect hardware-specific logs and benchmark compliance; historical training submissions do not verify the newer SD200 inference-latency claim. Additional review: Review dates to2021; no extrapolation to2026 models, throughput leadership or current availability. Existing latency claims remain unscored.",
+    "sector": "Computing infrastructure",
+    "follow_up": {
+      "reviewed_on": "2026-12-09",
+      "original_questions": "Obtain hardware topology, model and precision, context/batch size, latency distribution, power use and benchmark reproduction.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "The MLCommons training archive includes an Inspur submission directory and result artifacts. This is a useful technical lead but no submitted run was reproduced in this pass.",
+        "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+      ],
+      "remaining_questions": [
+        "Inspect hardware-specific logs and benchmark compliance; historical training submissions do not verify the newer SD200 inference-latency claim."
+      ],
+      "source_ids": [
+        "DX1"
+      ]
+    },
+    "research_passes": [
+      {
+        "id": "expansion-2026-12-09",
+        "reviewed_on": "2026-12-09",
+        "status": "researched_unscored",
+        "queries": [
+          "\"浪潮信息\" 000977 人工智能 独立 测评 AI 夸大 宣传 实测",
+          "\"Inspur\" \"MLPerf\" results 2025",
+          "\"Inspur\" site:mlcommons.org \"1.1\""
+        ],
+        "source_ids": [
+          "DX1"
+        ],
+        "inaccessible_sources": [],
+        "decision": "The MLCommons training archive includes an Inspur submission directory and result artifacts. This is a useful technical lead but no submitted run was reproduced in this pass.",
+        "remaining_questions": [
+          "Inspect hardware-specific logs and benchmark compliance; historical training submissions do not verify the newer SD200 inference-latency claim."
+        ]
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "The physical AI-compute platform is positively substantiated within the older tested configuration. This does not validate the current SD200 4.77ms token-generation representation.",
+      "source_ids": [
+        "D10A_CSI000977_1",
+        "D10A_CSI000977_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "浪潮信息 000977 AI 人工智能 产品 应用",
+        "浪潮信息 AI 人工智能 记者 实测 评测 效果",
+        "Inspur MLPerf results inference training benchmark independently"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000977_1",
+        "D10A_CSI000977_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. ServeTheHome's hands-on review inspects the actual dual-EPYC system, GPU assembly and management functions. MLCommons hosts an Inspur submission directory, but detailed result logs could not be retrieved and are not treated as independently reproduced benchmarks.",
+      "remaining_questions": [
+        "Review dates to2021; no extrapolation to2026 models, throughput leadership or current availability. Existing latency claims remain unscored."
+      ]
+    }
+  },
+  {
+    "id": "CSI000988",
+    "company": "Huagong Tech Co Ltd",
+    "symbols": [
+      "000988.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "HGTECH describes AI algorithms for machining paths, defect detection and production scheduling. Additional review: HGTECH supplies AI-assisted manufacturing equipment that partners report deploying on customer production lines.",
+    "searches": [
+      "华工科技 000988 人工智能 AI 2026 应用 成效",
+      "华工科技 000988 AI 人工智能 产品 应用",
+      "华工科技 AI 人工智能 记者 实测 评测 效果",
+      "华工科技 AI 视觉 检测 合作 客户 记者"
+    ],
+    "claims": [
+      {
+        "claim": "HGTECH describes AI algorithms for machining paths, defect detection and production scheduling.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim filing separates these software applications from optical-module shipments for AI infrastructure.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "AI infrastructure revenue and process AI outcomes require separate validation; neither awards nor optical bandwidth prove detection accuracy.",
+        "confidence": "limited",
+        "limitations": "Obtain defect datasets, production baseline, scheduling constraints and software deployment scope."
+      },
+      {
+        "claim": "HGTECH supplies AI-assisted manufacturing equipment that partners report deploying on customer production lines.",
+        "source_ids": [
+          "D10A_CSI000988_1",
+          "D10A_CSI000988_2"
+        ],
+        "evidence": "Hubei Daily interviewed named European and Thai partners about actual equipment purchases and manufacturing deployments, and describes adaptive welding offerings. The issuer's October record separately discusses products, deliveries and ongoing tests.",
+        "evidence_source_ids": [
+          "D10A_CSI000988_1",
+          "D10A_CSI000988_2"
+        ],
+        "score": 100,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Positive substantiation within explicitly bounded scope.",
+        "reasoning": "Customer/distributor testimony in named reporting substantiates scoped delivered equipment, with commercial interests disclosed. It does not establish every AI performance claim or forecast revenue share.",
+        "confidence": "moderate",
+        "limitations": "Partner testimony is commercially interested; no independent welding-accuracy benchmark, customer acceptance logs or future revenue validation was obtained.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "HGTECH 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-27/d12053bf-3e50-4290-a753-d82761d844c6.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000988_1",
+        "title": "HGTECH October investor meeting",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12683587&stockid=000988",
+        "source_type": "company filing",
+        "published_on": "2026-10-30",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000988_2",
+        "title": "Hubei Daily partner/customer interviews",
+        "url": "https://news.hubeidaily.net/mobile/c_5499058.html",
+        "source_type": "reporting with commercial-partner testimony",
+        "published_on": "2026-05-12",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score; other unscored claims remain unresolved. Customer/distributor testimony in named reporting substantiates scoped delivered equipment, with commercial interests disclosed. It does not establish every AI performance claim or forecast revenue share.",
+    "limitations": "Obtain defect datasets, production baseline, scheduling constraints and software deployment scope. Additional review: Partner testimony is commercially interested; no independent welding-accuracy benchmark, customer acceptance logs or future revenue validation was obtained.",
+    "sector": "Optoelectronics and industrial equipment",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Customer/distributor testimony in named reporting substantiates scoped delivered equipment, with commercial interests disclosed. It does not establish every AI performance claim or forecast revenue share.",
+      "source_ids": [
+        "D10A_CSI000988_1",
+        "D10A_CSI000988_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "华工科技 000988 AI 人工智能 产品 应用",
+        "华工科技 AI 人工智能 记者 实测 评测 效果",
+        "华工科技 AI 视觉 检测 合作 客户 记者"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000988_1",
+        "D10A_CSI000988_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. Hubei Daily interviewed named European and Thai partners about actual equipment purchases and manufacturing deployments, and describes adaptive welding offerings. The issuer's October record separately discusses products, deliveries and ongoing tests.",
+      "remaining_questions": [
+        "Partner testimony is commercially interested; no independent welding-accuracy benchmark, customer acceptance logs or future revenue validation was obtained."
+      ]
+    }
+  },
+  {
+    "id": "CSI000999",
+    "company": "China Resources Sanjiu Medical & Pharmaceutical Co Ltd",
+    "symbols": [
+      "000999.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "CR Sanjiu describes AI manufacturing pilots in process R&D, quality, maintenance and EHS. Additional review: CR Sanjiu and Tencent launched a Sanjiu Health Butler assistant accessible through Tencent Yuanbao and the999 membership mini-program.",
+    "searches": [
+      "华润三九 000999 人工智能 AI 2026 应用 成效",
+      "华润三九 000999 AI 人工智能 产品 应用",
+      "华润三九 AI 人工智能 记者 实测 评测 效果",
+      "华润三九 AI 知序 千问 腾讯 合作 大模型"
+    ],
+    "claims": [
+      {
+        "claim": "CR Sanjiu describes AI manufacturing pilots in process R&D, quality, maintenance and EHS.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its interim report explicitly describes exploration and validation, rather than completed validation of every application.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Pilot-stage language is qualified; clinical efficacy cannot be inferred from manufacturing AI or awards.",
+        "confidence": "limited",
+        "limitations": "Obtain pilot validation, regulated production change controls and actual efficiency data."
+      },
+      {
+        "claim": "CR Sanjiu and Tencent launched a Sanjiu Health Butler assistant accessible through Tencent Yuanbao and the999 membership mini-program.",
+        "source_ids": [
+          "D10A_CSI000999_1",
+          "D10A_CSI000999_2"
+        ],
+        "evidence": "Tencent's page names access paths and describes the released health-Q&A module while distinguishing planned extensions. The issuer's2026 filing separately describes manufacturing AI as exploration and validation.",
+        "evidence_source_ids": [
+          "D10A_CSI000999_1",
+          "D10A_CSI000999_2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "No numerical inference from incomplete outcome evidence.",
+        "reasoning": "Provider-confirmed release supports an identifiable offering, but the retrieved sources do not independently test response safety/accuracy or verify manufacturing benefits. Score remains unresolved.",
+        "confidence": "limited",
+        "limitations": "Obtain independent use/evaluation, medical-content safeguards and pilot outcome records; a product launch is not proof of clinical reliability.",
+        "company_response": "Issuer qualifications and available responses are reflected in the evidence; no allegation-specific response was identified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "CR Sanjiu 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-22/df3b29d4-3292-4bc2-8352-e73f6ab03e1b.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000999_1",
+        "title": "Tencent Sanjiu Health Butler launch",
+        "url": "https://healthcare.tencent.com/news/1615",
+        "source_type": "technology-partner announcement",
+        "published_on": null,
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      },
+      {
+        "id": "D10A_CSI000999_2",
+        "title": "CR Sanjiu 2026 interim report",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12519114&stockid=000999",
+        "source_type": "company filing",
+        "published_on": "2026-08-22",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened source passages read; provenance, scope and access limitations distinguished in the added claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Provider-confirmed release supports an identifiable offering, but the retrieved sources do not independently test response safety/accuracy or verify manufacturing benefits. Score remains unresolved.",
+    "limitations": "Obtain pilot validation, regulated production change controls and actual efficiency data. Additional review: Obtain independent use/evaluation, medical-content safeguards and pilot outcome records; a product launch is not proof of clinical reliability.",
+    "sector": "Pharmaceuticals",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Provider-confirmed release supports an identifiable offering, but the retrieved sources do not independently test response safety/accuracy or verify manufacturing benefits. Score remains unresolved.",
+      "source_ids": [
+        "D10A_CSI000999_1",
+        "D10A_CSI000999_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "华润三九 000999 AI 人工智能 产品 应用",
+        "华润三九 AI 人工智能 记者 实测 评测 效果",
+        "华润三九 AI 知序 千问 腾讯 合作 大模型"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000999_1",
+        "D10A_CSI000999_2"
+      ],
+      "alternative_strategy": "Searched the named product, process, provider or independent evaluation after initial issuer and outcome queries. Tencent's page names access paths and describes the released health-Q&A module while distinguishing planned extensions. The issuer's2026 filing separately describes manufacturing AI as exploration and validation.",
+      "remaining_questions": [
+        "Obtain independent use/evaluation, medical-content safeguards and pilot outcome records; a product launch is not proof of clinical reliability."
+      ]
+    }
+  }
+]

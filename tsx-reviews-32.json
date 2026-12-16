@@ -1,0 +1,222 @@
+[
+  {
+    "id": "TSXLAR0005",
+    "company": "Largo Inc.",
+    "symbols": [
+      "LGO"
+    ],
+    "sector": "Mining",
+    "business_summary": "Vanadium producer with Brazilian mining operations.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "Largo reports using Neoway data analytics and AI for supplier due diligence.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Largo\" vanadium \"artificial intelligence\"",
+      "https://s29.q4cdn.com/562286712/files/doc_downloads/sustainability/2024/06/23344_Largo_SR_19June2024_v2.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Largo reports using Neoway data analytics and AI for supplier due diligence.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The sustainability report describes tax-ID-based financial and legal checks, including licenses, proceedings, politically exposed persons and environmental notices.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A named compliance-data service supports a concrete use case. The supplier questionnaire's 70% qualification threshold is not AI accuracy, and the report does not quantify model performance.",
+        "confidence": "Limited",
+        "limitations": "Need current deployment confirmation, false-match/missed-risk rates and independent supplier-screening validation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Largo sustainability report: supplier due diligence",
+        "url": "https://s29.q4cdn.com/562286712/files/doc_downloads/sustainability/2024/06/23344_Largo_SR_19June2024_v2.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A named compliance-data service supports a concrete use case. The supplier questionnaire's 70% qualification threshold is not AI accuracy, and the report does not quantify model performance.",
+    "limitations": "Need current deployment confirmation, false-match/missed-risk rates and independent supplier-screening validation."
+  },
+  {
+    "id": "TSXLAS0006",
+    "company": "Lassonde Industries Inc.",
+    "symbols": [
+      "LAS.A"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "North American food and beverage manufacturer.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "A data-and-analytics job posting describes preparing data foundations for future AI integration.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lassonde\" \"artificial intelligence\"",
+      "https://www.lassonde.com/en/emplois/3104-senior-advisor-data-analytics/"
+    ],
+    "claims": [
+      {
+        "claim": "A data-and-analytics job posting describes preparing data foundations for future AI integration.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The role covers enterprise BI architecture, data governance and outcome KPIs. The ethics code references a workplace AI-tool policy.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Hiring intentions and policy references do not establish deployed benefits. University laboratories bearing the Lassonde name are separate entities.",
+        "confidence": "Limited",
+        "limitations": "Need deployed use cases, outcome measurements and the underlying AI policy; do not infer no AI use or misconduct."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lassonde senior data and analytics role",
+        "url": "https://www.lassonde.com/en/emplois/3104-senior-advisor-data-analytics/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Lassonde code of ethics",
+        "url": "https://www.lassonde.com/content/uploads/2026/02/2025-11-06-Lassonde-Code-of-Ethics.pdf",
+        "source_type": "Issuer policy",
+        "published_on": "2025-11-06",
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened code and inspected indexed AI-policy reference."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Hiring intentions and policy references do not establish deployed benefits. University laboratories bearing the Lassonde name are separate entities.",
+    "limitations": "Need deployed use cases, outcome measurements and the underlying AI policy; do not infer no AI use or misconduct."
+  },
+  {
+    "id": "TSXLAU0002",
+    "company": "Laurentian Bank of Canada",
+    "symbols": [
+      "LB.PR.H"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Specialty commercial bank acquired by Fairstone; Series 13 preferred shares remain TSX-listed after the common-share acquisition.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "The 2025 proxy describes AI acceptable-use controls and says the bank did not develop generative AI internally or use robot advisers for assets.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Laurentian Bank\" \"artificial intelligence\"",
+      "https://downloads.ctfassets.net/b5xlbty9p8dy/5KoH8feKt8U4OuCVNjYuJU/6a85df453d8ccdb6829a5363dfa06508/2025-management-proxy-circular.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "The 2025 proxy describes AI acceptable-use controls and says the bank did not develop generative AI internally or use robot advisers for assets.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The proxy gives a scoped non-use statement and policy framework. It does not say the bank uses no AI. The November 2026 transaction changes ownership and operating boundaries.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Governance commitments are not audit results; old statements cannot establish post-acquisition AI practice. The retained listing concerns preferred shares.",
+        "confidence": "Limited",
+        "limitations": "Need post-acquisition AI inventory, current policy implementation and measured outcomes. Distinguish transferred retail/SME operations from the remaining bank."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Laurentian 2025 management proxy",
+        "url": "https://downloads.ctfassets.net/b5xlbty9p8dy/5KoH8feKt8U4OuCVNjYuJU/6a85df453d8ccdb6829a5363dfa06508/2025-management-proxy-circular.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Laurentian completed transactions",
+        "url": "https://news.laurentianbank.ca/2026-11-02-Laurentian-Bank-Completes-Transactions-with-NBC-and-Fairstone-Bank",
+        "source_type": "Issuer release",
+        "published_on": "2026-11-02",
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened transaction and retained preferred-share listing passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Governance commitments are not audit results; old statements cannot establish post-acquisition AI practice. The retained listing concerns preferred shares.",
+    "limitations": "Need post-acquisition AI inventory, current policy implementation and measured outcomes. Distinguish transferred retail/SME operations from the remaining bank."
+  },
+  {
+    "id": "TSXLEO0001",
+    "company": "Leon's Furniture Limited",
+    "symbols": [
+      "LNF"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Canadian furniture, mattress, appliance and electronics retailer.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "An indexed annual-report passage says marketing began integrating AI into content creation and media deployment.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Leon's Furniture\" \"artificial intelligence\"",
+      "https://s1.q4cdn.com/875319112/files/doc_financials/2025/ar/LFL_AR25_SEDAR.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "An indexed annual-report passage says marketing began integrating AI into content creation and media deployment.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The search-returned passage identifies a specific internal function; full PDF retrieval failed. No quantified performance benchmark was available in the inspected passage.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This limited evidence supports further review of marketing use, not a claim of proven sales lift or fully automated retail. Third-party AI visibility metrics are not issuer AI capability.",
+        "confidence": "Limited",
+        "limitations": "Need the full report, current campaigns, human editing controls and comparative marketing outcomes. Search-excerpt evidence remains limited."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "LFL 2025 annual report: indexed marketing passage",
+        "url": "https://s1.q4cdn.com/875319112/files/doc_financials/2025/ar/LFL_AR25_SEDAR.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Inspected search-returned annual-report passage; PDF open failed. Not a full-document review."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This limited evidence supports further review of marketing use, not a claim of proven sales lift or fully automated retail. Third-party AI visibility metrics are not issuer AI capability.",
+    "limitations": "Need the full report, current campaigns, human editing controls and comparative marketing outcomes. Search-excerpt evidence remains limited."
+  }
+]

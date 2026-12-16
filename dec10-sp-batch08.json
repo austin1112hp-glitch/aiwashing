@@ -1,0 +1,1503 @@
+﻿[
+    {
+        "id":  "SP0000723254",
+        "company":  "Cintas",
+        "symbols":  [
+                        "CTAS"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000723254",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Cintas Google Cloud knowledge-center development announced April 2024.",
+        "searches":  [
+                         "\"Cintas\" artificial intelligence official",
+                         "\"Cintas\" AI claims criticism evaluation",
+                         "Cintas Google Cloud knowledge center 2026 results",
+                         "site.cloud.google.com Cintas knowledge center results",
+                         "\"Cintas\" artificial intelligence AI implementation customer deployment",
+                         "\"Cintas\" AI independent review performance limitations claims",
+                         "\"Cintas\" \"AI\" \"83%\" security",
+                         "\"Cintas\" \"Vertex AI\" knowledge center deployed 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cintas announced a forthcoming Vertex AI Search knowledge center for employee access to contracts, documents and product information.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The joint announcement consistently uses development/forthcoming wording. Its 14% productivity statistic is attributed to external NBER research, not a Cintas deployment result. No Cintas-specific outcome evaluation found.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Do not transfer an external study\u0027s effect size to Cintas or treat a 2024 plan as verified 2026 adoption."
+                       },
+                       {
+                           "claim":  "Cintas and Google announced development of a Vertex AI knowledge centre, citing a separate NBER productivity study.",
+                           "evidence":  "The partner release says the tool is being developed and explicitly attributes the 14% statistic to external research.",
+                           "reasoning":  "The partner release is the same joint announcement, not an independent replication. The external effect size does not measure Cintas outcomes; current searches did not establish a Cintas-specific evaluation.",
+                           "limitations":  "Need actual rollout dates, active users, retrieval accuracy, access-control tests and task-time studies including corrections. Verify ongoing deployment rather than inferring it from republications.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need actual rollout dates, active users, retrieval accuracy, access-control tests and task-time studies including corrections. Verify ongoing deployment rather than inferring it from republications.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cintas and Google Cloud announcement",
+                            "url":  "https://www.cintas.com/about/newsroom/details/news/2024/04/11/cintas-builds-generative-ai-powered-internal-knowledge-center-with-google-cloud/",
+                            "source_type":  "company",
+                            "published_on":  "2024-04-11",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Google Cloud Cintas development announcement",
+                            "url":  "https://www.googlecloudpresscorner.com/2024-04-09-Cintas-Builds-Generative-AI-Powered-Internal-Knowledge-Center-with-Google-Cloud",
+                            "published_on":  "2024-04-09",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "partner",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cintas Makes the Business Work Around Automated Patching - Techstrong TV | Techstrong.tv",
+                            "url":  "https://www.techstrong.tv/videos/qualys-rocon-2026/cintas-makes-the-business-work-around-automated-patching",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Do not transfer an external study\u0027s effect size to Cintas or treat a 2024 plan as verified 2026 adoption.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the partner\u0027s original release and checked external-study attribution and development wording against later search leads."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need actual rollout dates, active users, retrieval accuracy, access-control tests and task-time studies including corrections. Verify ongoing deployment rather than inferring it from republications."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Cintas\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cintas\" AI independent review performance limitations claims",
+                                                  "\"Cintas\" \"AI\" \"83%\" security",
+                                                  "\"Cintas\" \"Vertex AI\" knowledge center deployed 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need actual rollout dates, active users, retrieval accuracy, access-control tests and task-time studies including corrections. Verify ongoing deployment rather than inferring it from republications."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cintas\u0027s security manager describes AI-assisted SOC remediation and a restricted Copilot environment, separately from automated patching. The reported 83% alert-remediation figure lacks an alert denominator, false-negative review and independent benchmark. The knowledge-center follow-up still returned the original forthcoming Vertex AI announcement and derivative summaries, not verified rollout or retrieval tests. These substantive benefits remain unscored."
+    },
+    {
+        "id":  "SP0000831001",
+        "company":  "Citigroup",
+        "symbols":  [
+                        "C"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "April 2026 Arc agent platform and reported operational improvements.",
+        "searches":  [
+                         "site.citigroup.com 2026 AI Citi Assist",
+                         "Citigroup AI productivity evaluation errors 2026",
+                         "https://www.citigroup.com/rcs/citigpa/storage/public/investor-day/citi-ID26-financial-overview-presentation.pdf",
+                         "\"Citigroup\" artificial intelligence AI implementation customer deployment",
+                         "\"Citigroup\" AI independent review performance limitations claims",
+                         "\"Citigroup\" \"100,000\" AI hours methodology"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Citi introduced Arc as a platform for developers to build and scale agents across the firm, alongside claims that AI speeds operational workflows.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Citi\u0027s April announcement identifies Arc and frames being the most AI-empowered bank as a goal. Reuters reports management\u0027s account-opening and systems-upgrade assertions; it is not a controlled performance evaluation.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company announcement and attributed reporting",
+                           "conditional":  false,
+                           "reasoning":  "The existence announcement and management productivity assertions have different evidentiary strength; the reviewed material does not justify an outcome score.",
+                           "confidence":  "limited",
+                           "limitations":  "The investor presentation was accessed during the follow-up; numerical claims remain self-reported and unscored."
+                       },
+                       {
+                           "claim":  "Citi reports about 100,000 hours of weekly developer capacity created.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The now-accessible deck lists about 1.5 million automated code reviews and over 10,000 advanced-AI users; its footnote ties the capacity measure to automated code review.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Capacity created is not realized cash savings or total development-quality improvement. The earlier PDF-access gap is resolved, but independent validation remains absent.",
+                           "confidence":  "limited",
+                           "limitations":  "Need calculation assumptions, rework/defect measures, actual time redeployment and independent verification."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need calculation assumptions, rework/defect measures, actual time redeployment and independent verification.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Introducing AI Agents",
+                            "url":  "https://www.citigroup.com/global/news/perspectives/2026/introducing-ai-agents-next-phase-citi-artificial-intelligence-journey",
+                            "source_type":  "company",
+                            "published_on":  "2026-04-30",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Citi says AI speeds account openings and upgrades",
+                            "url":  "https://www.investing.com/news/stock-market-news/citigroup-says-ai-helps-speed-account-openings-and-systems-upgrades-4603618",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-04-08",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Citi Investor Day financial overview and footnotes",
+                            "url":  "https://www.citigroup.com/rcs/citigpa/storage/public/investor-day/citi-ID26-financial-overview-presentation.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Citigroup says AI helps speed account openings and systems upgrades By Reuters",
+                            "url":  "https://www.investing.com/news/stock-market-news/citigroup-says-ai-helps-speed-account-openings-and-systems-upgrades-4603618",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-04-08",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Investor-day PDF retrieval timed out; numerical claims from search snippets were not scored. Bank-wide AI effectiveness remains unassessed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the previously unavailable financial presentation and inspected slide 13 and its footnotes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need calculation assumptions, rework/defect measures, actual time redeployment and independent verification."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Citigroup\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Citigroup\" AI independent review performance limitations claims",
+                                                  "\"Citigroup\" \"100,000\" AI hours methodology"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need calculation assumptions, rework/defect measures, actual time redeployment and independent verification."
+                                                          ]
+                              },
+        "deep_review_notes":  "Reuters reports Citi\u0027s executive saying document review fell to 15 minutes and AI assists legacy-system migration. This is independent reporting of management claims, not independent measurement. The targeted 100,000-hours search returned annual-report and earnings disclosures without calculation assumptions, rework measures or an auditable weekly baseline. Reported capacity cannot be equated with realized cash savings; numerical benefit claims remain unresolved."
+    },
+    {
+        "id":  "SP0000759944",
+        "company":  "Citizens Financial Group",
+        "symbols":  [
+                        "CFG"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Reimagine the Bank: 2Q26 engineering productivity expectation and transformation savings.",
+        "searches":  [
+                         "site.citizensbank.com 2026 artificial intelligence",
+                         "Citizens Financial AI deployment validation limitations",
+                         "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-presentation.pdf",
+                         "\"Citizens Financial Group\" artificial intelligence AI implementation customer deployment",
+                         "\"Citizens Financial Group\" AI independent review performance limitations claims",
+                         "\"Citizens\" \"30%\" \"delivery\" AI",
+                         "\"Citizens Financial\" \"30%\" \"software\" AI 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Citizens expects 10-fold engineering productivity improvement based on an early pilot and targets roughly $450 million annualized pre-tax transformation benefit by end-2028.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The earnings presentation explicitly distinguishes pilots, deployments and expectations. The savings program also includes vendors and property, so its entire benefit cannot be attributed to AI. American Banker reports management\u0027s broader initiative and cost.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Forward-looking company targets; pilot methodology unavailable",
+                           "conditional":  false,
+                           "reasoning":  "Prospective wording is material. No evidence establishes the expectation as fabricated, but the pilot and future benefits cannot yet be validated from reviewed sources.",
+                           "confidence":  "limited",
+                           "limitations":  "The 10x figure is an expectation, not a demonstrated bank-wide result. Transformation savings include non-AI measures."
+                       },
+                       {
+                           "claim":  "Citizens reports 30% shorter software delivery cycles as its transformation progresses.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The Q3 deck reports about 95% of engineers using AI coding tools, about 50% commercial-bank researcher adoption, and a 30% cycle-time reduction. The $450+ million 2028 run-rate benefit remains a broader program target.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "These measures add actual reported progress but are not equivalent to the earlier tenfold engineering expectation or AI-only savings.",
+                           "confidence":  "limited",
+                           "limitations":  "Need comparable delivery cohorts, quality/rework and attribution; separate adoption rates, cycle time and future financial targets."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need comparable delivery cohorts, quality/rework and attribution; separate adoption rates, cycle time and future financial targets.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2Q26 earnings presentation",
+                            "url":  "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/2q26-earnings-presentation.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Citizens details how AI is speeding everything up",
+                            "url":  "https://www.americanbanker.com/news/citizens-details-how-ai-is-speeding-everything-up",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-03-27",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Citizens Q3 2026 earnings presentation",
+                            "url":  "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-presentation.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-10-16",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Citizens details how AI is speeding everything up | American Banker",
+                            "url":  "https://www.americanbanker.com/news/citizens-details-how-ai-is-speeding-everything-up",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-03-27",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "The 10x figure is an expectation, not a demonstrated bank-wide result. Transformation savings include non-AI measures.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Q3 progress slide and distinguished current reported metrics from year-end and 2028 targets."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need comparable delivery cohorts, quality/rework and attribution; separate adoption rates, cycle time and future financial targets."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Citizens Financial Group\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Citizens Financial Group\" AI independent review performance limitations claims",
+                                                  "\"Citizens\" \"30%\" \"delivery\" AI",
+                                                  "\"Citizens Financial\" \"30%\" \"software\" AI 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need comparable delivery cohorts, quality/rework and attribution; separate adoption rates, cycle time and future financial targets."
+                                                          ]
+                              },
+        "deep_review_notes":  "American Banker\u0027s accessible article summary describes the three-year Reimagine program and management\u0027s assertion that AI is already in use; the detailed article was not accessible. A refined software-productivity search located reports of Copilot/Claude gains but not the underlying comparable cohorts or defect rates. Those leads do not resolve the gap between an early tenfold aspiration and later cycle-time measures. Further source access is required."
+    },
+    {
+        "id":  "SP0000021076",
+        "company":  "Clorox",
+        "symbols":  [
+                        "CLX"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000021076",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Procurement workflow savings and pre-launch advertising production",
+        "searches":  [
+                         "\"Clorox\" \"AI\" operations claims",
+                         "site.thecloroxcompany.com 2026 AI",
+                         "\"Clorox\" artificial intelligence AI implementation customer deployment",
+                         "\"Clorox\" AI independent review performance limitations claims",
+                         "\"Clorox\" \"Fresh Step\" AI production cost"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Clorox says predictive analytics improves accuracy and speed.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "June 2026 company article identifies forecasting/procurement activity.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "No reviewed baseline, error distribution or attributable saving for the benefit claim.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "Fresh Step reports lower production cost and a four-week development timeline.",
+                           "source_ids":  [
+                                              "F2"
+                                          ],
+                           "evidence":  "November 11 article reports roughly one-tenth traditional production cost for three short ads, with campaign launch planned for December. June procurement article separately reports 30–40% time savings in some workflows.",
+                           "evidence_source_ids":  [
+                                                       "F2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "Production economics do not establish campaign effectiveness before launch; procurement workflow savings are not company-wide cost reduction.",
+                           "confidence":  "limited",
+                           "limitations":  "Request comparable production scope, all-in AI/human costs and post-launch brand metrics; request procurement workflow cohorts and forecast errors."
+                       },
+                       {
+                           "claim":  "Fresh Step used generative AI with human creative staff to produce talking-cat advertising.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2",
+                                              "D10S3"
+                                          ],
+                           "evidence":  "Clorox and Marketing Dive describe Fresh Step\u0027s three short spots featuring generated talking cats, rapid concept prototypes and a disclosed human creative team. This supports actual generative creative work, not a human-free production claim. The one-tenth production cost and four-week development figures are brand/agency accounts without matched scope or all-in costing. Procurement\u0027s separate 30–40% time savings likewise lacks workflow denominators.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2",
+                                                       "D10S3"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "Named technology or described produced content and workflow substantiate actual AI use in this narrow scope. No reviewed evidence conflicts with that use claim. The score excludes unverified performance, financial results, whole-company safeguards and future rollout targets.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Request comparable production scope, all-in AI/human costs and post-launch brand metrics; request procurement workflow cohorts and forecast errors.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Procurement AI",
+                            "url":  "https://www.thecloroxcompany.com/blog/how-clorox-is-sharpening-procurement-operations-with-ai/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Reopened procurement article; located 30–40% savings limited to some workflows."
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Clorox Fresh Step AI production account",
+                            "url":  "https://www.thecloroxcompany.com/blog/fresh-step-used-ai-to-turn-consumer-insights-into-advertising-faster/",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-11",
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Clorox is sharpening procurement with AI | The Clorox Company",
+                            "url":  "https://www.thecloroxcompany.com/blog/how-clorox-is-sharpening-procurement-operations-with-ai/",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-13",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "How Fresh Step Used AI to Turn Consumer Insights Into Ads | The Clorox Company",
+                            "url":  "https://www.thecloroxcompany.com/blog/fresh-step-used-ai-to-turn-consumer-insights-into-advertising-faster/",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-11",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S3",
+                            "title":  "How Fresh Step used AI to go from brief to ads at one-tenth the cost | Marketing Dive",
+                            "url":  "https://www.marketingdive.com/news/how-fresh-step-used-ai-to-go-from-brief-to-ads-at-one-tenth-the-cost/873688/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened procurement source and inspected a new November campaign case; separated specific workflow/production claims from unmeasured sales effects."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request comparable production scope, all-in AI/human costs and post-launch brand metrics; request procurement workflow cohorts and forecast errors."
+                                                  ],
+                          "source_ids":  [
+                                             "F2",
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2",
+                                               "D10S3"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Clorox\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Clorox\" AI independent review performance limitations claims",
+                                                  "\"Clorox\" \"Fresh Step\" AI production cost"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2",
+                                                            "D10S3"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Request comparable production scope, all-in AI/human costs and post-launch brand metrics; request procurement workflow cohorts and forecast errors."
+                                                          ]
+                              },
+        "deep_review_notes":  "Clorox and Marketing Dive describe Fresh Step\u0027s three short spots featuring generated talking cats, rapid concept prototypes and a disclosed human creative team. This supports actual generative creative work, not a human-free production claim. The one-tenth production cost and four-week development figures are brand/agency accounts without matched scope or all-in costing. Procurement\u0027s separate 30–40% time savings likewise lacks workflow denominators."
+    },
+    {
+        "id":  "SP0001156375",
+        "company":  "CME Group",
+        "symbols":  [
+                        "CME"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Google Cloud trading-platform AI initiative and CME website AI terms.",
+        "searches":  [
+                         "site.cmegroup.com artificial intelligence 2026 Google",
+                         "CME Group artificial intelligence AI verification limitations 2026",
+                         "site.cmegroup.com \"generative AI\" Google Cloud",
+                         "https://www.cmegroup.com/media-room/press-releases/2026/10/12/cme-group-announcescloudmigrationmilestones",
+                         "\"CME Group\" artificial intelligence AI implementation customer deployment",
+                         "\"CME Group\" AI independent review performance limitations claims",
+                         "\"CME Group\" AI Gemini deployed tools"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Google describes CME as building a cloud trading platform with AI tools intended to improve insights and strategy experimentation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The partner explicitly uses development-stage wording. CME\u0027s AI terms disclaim accuracy and error-free output; neither establishes measured trading gains or completed rollout of every announced capability.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Partner-described development initiative; company limitations",
+                           "conditional":  false,
+                           "reasoning":  "A planned platform should not be presented as proven superior trading performance. No reviewed evidence establishes a claim-output discrepancy, and realized benefit remains unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Terms apply to website AI tools and are not direct evaluation of the full planned trading platform."
+                       },
+                       {
+                           "claim":  "CME reports initial cloud performance testing and a future client-testing schedule.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "Aurora client testing is targeted for mid-2027 and livestock migration for late 2027; Dallas disaster-recovery testing began June 2026.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Cloud latency progress is not validation of separate AI insight or strategy tools. The schedule clarifies that the full planned platform is not already migrated.",
+                           "confidence":  "limited",
+                           "limitations":  "Need AI-specific product benchmarks, customer availability and measured trading/research quality; cloud infrastructure tests cannot substitute for those outcomes."
+                       },
+                       {
+                           "claim":  "CME uses Gemini Code Assist for software development and migration tasks.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Google\u0027s CME case study identifies Gemini Code Assist generating code/tests, documenting legacy software and supporting a Java/Oracle-to-BigQuery migration. A named CME engineering executive confirms use; rollout reportedly reached 1,000 active users after a 2024 trial. A reported 45% pull-request improvement and migration-time reduction are supplier-published customer results, not independently replicated quality-adjusted tests. Actual coding assistance is substantiated; trading alpha and cloud-trading reliability are not assessed.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "Named technology or described produced content and workflow substantiate actual AI use in this narrow scope. No reviewed evidence conflicts with that use claim. The score excludes unverified performance, financial results, whole-company safeguards and future rollout targets.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need AI-specific product benchmarks, customer availability and measured trading/research quality; cloud infrastructure tests cannot substitute for those outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Google Cloud industry use cases",
+                            "url":  "https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders?version=published",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "CME terms of use",
+                            "url":  "https://www.cmegroup.com/files/terms-of-use.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "CME October cloud migration milestones",
+                            "url":  "https://www.cmegroup.com/media-room/press-releases/2026/10/12/cme-group-announcescloudmigrationmilestones",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-10-12",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CME Group case study | Google Cloud",
+                            "url":  "https://cloud.google.com/customers/cmegroup",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Terms apply to website AI tools and are not direct evaluation of the full planned trading platform.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read October issuer milestones and searched for AI/platform launch evidence; separated infrastructure testing from AI capability."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need AI-specific product benchmarks, customer availability and measured trading/research quality; cloud infrastructure tests cannot substitute for those outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CME Group\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CME Group\" AI independent review performance limitations claims",
+                                                  "\"CME Group\" AI Gemini deployed tools"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need AI-specific product benchmarks, customer availability and measured trading/research quality; cloud infrastructure tests cannot substitute for those outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Google\u0027s CME case study identifies Gemini Code Assist generating code/tests, documenting legacy software and supporting a Java/Oracle-to-BigQuery migration. A named CME engineering executive confirms use; rollout reportedly reached 1,000 active users after a 2024 trial. A reported 45% pull-request improvement and migration-time reduction are supplier-published customer results, not independently replicated quality-adjusted tests. Actual coding assistance is substantiated; trading alpha and cloud-trading reliability are not assessed."
+    },
+    {
+        "id":  "SP0000811156",
+        "company":  "CMS Energy",
+        "symbols":  [
+                        "CMS"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0000811156",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Consumers Energy grid-edge AI modules.",
+        "searches":  [
+                         "\"CMS Energy\" artificial intelligence Consumers Energy",
+                         "\"Consumers Energy\" \"Utilidata\" results",
+                         "Consumers Energy Utilidata 18000 meters 2026 deployment",
+                         "\"CMS Energy\" artificial intelligence AI implementation customer deployment",
+                         "\"CMS Energy\" AI independent review performance limitations claims",
+                         "\"Consumers Energy\" \"18000\" \"AI\" meters",
+                         "\"Consumers Energy\" Utilidata Karman installed meters 2026 results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Consumers proposes AI modules on 18,000 meters to study EV grid impacts.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2024 announcement describes DOE-selected funding and Utilidata/NVIDIA technology, with future-tense deployment. Follow-up: The 2026 INL report still describes 18,000 AI modules as a target with deployment planned for 2026. It does not certify completed installation or realized benefit.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A newer independent institutional account confirms the project context, but repeats planning information. Neither funding nor planned device count is proof of operating accuracy.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain installed and operational meter counts, project milestones, load-disaggregation validation and measured avoided-upgrade costs."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain installed and operational meter counts, project milestones, load-disaggregation validation and measured avoided-upgrade costs.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "DOE award announcement",
+                            "url":  "https://www.cmsenergy.com/investor-relations/news-releases/news-release-details/2024/Consumers-Energy-Selected-by-U.S.-Department-of-Energy-for-Nearly-20-Million-to-Add-Real-Time-Visibility-to-Grid/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "INL grid digitization and federal investments report",
+                            "url":  "https://csdet.inl.gov/content/uploads/45/2026/03/Securing-the-Modern-Grid-Federal-Investments-Digitization-and-Supply-Chain-Strategy.pdf",
+                            "source_type":  "research",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CMS Energy Corporation - Consumers Energy Selected by U.S. Department of Energy for Nearly $20 Million to Add Real-Time Visibility to Grid",
+                            "url":  "https://www.cmsenergy.com/investor-relations/news-releases/news-release-details/2024/Consumers-Energy-Selected-by-U.S.-Department-of-Energy-for-Nearly-20-Million-to-Add-Real-Time-Visibility-to-Grid/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2024-10-18",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Award announcement predates snapshot; completed rollout not established.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the 2026 INL grid-investment report and compared its deployment description with the original award."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain installed and operational meter counts, project milestones, load-disaggregation validation and measured avoided-upgrade costs."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CMS Energy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CMS Energy\" AI independent review performance limitations claims",
+                                                  "\"Consumers Energy\" \"18000\" \"AI\" meters",
+                                                  "\"Consumers Energy\" Utilidata Karman installed meters 2026 results"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain installed and operational meter counts, project milestones, load-disaggregation validation and measured avoided-upgrade costs."
+                                                          ]
+                              },
+        "deep_review_notes":  "Consumers\u0027 2024 release proposes adding NVIDIA/Utilidata modules to 18,000 meters using matched funding; it does not report 18,000 operational AI installations. A search of current meter activity found a December distribution-plan lead, but the regulatory document could not be retrieved. Conventional meter counts are not AI-module counts. Installation milestones, load-disaggregation accuracy and avoided network-upgrade costs remain unresolved."
+    },
+    {
+        "id":  "SP0000021344",
+        "company":  "Coca-Cola Company (The)",
+        "symbols":  [
+                        "KO"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000021344",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI creative use and enterprise governance",
+        "searches":  [
+                         "\"Coca-Cola\" \"AI\" advertising claims 2026",
+                         "site.coca-colacompany.com 2026 AI",
+                         "\"Coca-Cola Company (The)\" artificial intelligence AI implementation customer deployment",
+                         "\"Coca-Cola Company (The)\" AI independent review performance limitations claims",
+                         "\"Coca-Cola\" AI holiday advertisement 2026 critics"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Coca-Cola uses generative AI in holiday creative.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Marketing Dive describes the 2025 AI ad and separate traditional campaign.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Dislike of an AI ad is not evidence of false AI claims; effectiveness assertions need separate testing.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "2026 code requires approvals, assessment and human oversight for AI.",
+                           "source_ids":  [
+                                              "F2"
+                                          ],
+                           "evidence":  "Code states AI-use transparency, monitoring and partner expectations; it does not provide campaign-effectiveness measurements.",
+                           "evidence_source_ids":  [
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "A policy is evidence of stated controls, not proof that every campaign meets them or that negative reception is AI washing.",
+                           "confidence":  "limited",
+                           "limitations":  "Request campaign approval/disclosure records and matched effectiveness tests; evaluate representation accuracy separately from aesthetic criticism."
+                       },
+                       {
+                           "claim":  "Coca-Cola used generative AI in its 2024–2025 holiday advertising; this is a historical use assessment.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Marketing Dive\u0027s November 2026 reporting describes Coca-Cola\u0027s return to conventionally produced holiday spots after two years of generative-AI campaigns. It identifies current production partners and distinguishes consumer criticism from company-reported internal benchmark success. The historical creative-use claim is supported by the reported published work; dislike of the aesthetic is not evidence of fictitious AI. No advertising-effectiveness or governance-assurance score follows.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "Named technology or described produced content and workflow substantiate actual AI use in this narrow scope. No reviewed evidence conflicts with that use claim. The score excludes unverified performance, financial results, whole-company safeguards and future rollout targets.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Request campaign approval/disclosure records and matched effectiveness tests; evaluate representation accuracy separately from aesthetic criticism.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Holiday campaign reporting",
+                            "url":  "https://www.marketingdive.com/news/why-coca-cola-keeps-pushing-limits-generative-ai-despite-backlash/804739/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Coca-Cola 2026 integrity code",
+                            "url":  "https://investors.coca-colacompany.com/_assets/_331558fdc9decfe7f26e4e7dd67a9663/cocacolacompany/files/theme/docs/English_TCCC_Our_Formula_for_Integrity_2026_EN.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Coca-Cola pivots from divisive AI-generated ads for holiday campaign",
+                            "url":  "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-11-19",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Expanded beyond the advertising article to the issuer\u0027s 2026 AI governance commitments and identified auditable records."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request campaign approval/disclosure records and matched effectiveness tests; evaluate representation accuracy separately from aesthetic criticism."
+                                                  ],
+                          "source_ids":  [
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Coca-Cola Company (The)\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Coca-Cola Company (The)\" AI independent review performance limitations claims",
+                                                  "\"Coca-Cola\" AI holiday advertisement 2026 critics"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Request campaign approval/disclosure records and matched effectiveness tests; evaluate representation accuracy separately from aesthetic criticism."
+                                                          ]
+                              },
+        "deep_review_notes":  "Marketing Dive\u0027s November 2026 reporting describes Coca-Cola\u0027s return to conventionally produced holiday spots after two years of generative-AI campaigns. It identifies current production partners and distinguishes consumer criticism from company-reported internal benchmark success. The historical creative-use claim is supported by the reported published work; dislike of the aesthetic is not evidence of fictitious AI. No advertising-effectiveness or governance-assurance score follows."
+    },
+    {
+        "id":  "SP0001058290",
+        "company":  "Cognizant",
+        "symbols":  [
+                        "CTSH"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Neuro Decision AI",
+        "searches":  [
+                         "Cognizant Neuro AI AI artificial intelligence",
+                         "\"Cognizant\" Neuro AI AI limitations review failure",
+                         "\"Cognizant\" \"Decision AI\" benchmark 2026",
+                         "\"Cognizant\" artificial intelligence AI implementation customer deployment",
+                         "\"Cognizant\" AI independent review performance limitations claims",
+                         "\"Cognizant\" Claude actual deployment independent results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cognizant says its platform combines prediction, synthetic data and evolutionary approaches to prescribe better actions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The explanatory page describes technological components but offers no independently evaluated business outcome in the material reviewed.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Architecture descriptions alone cannot establish broad superior decision-making across enterprises.",
+                           "confidence":  "limited",
+                           "limitations":  "No penalty inferred from absent public benchmark; customer-specific deployment and results remain unresolved."
+                       },
+                       {
+                           "claim":  "An affiliated research paper presents a learned predictor followed by evolutionary optimization of interpretable decision rules.",
+                           "evidence":  "The three-page paper reports retrospective benchmark results, including an 8.2% relative false-negative reduction for a sepsis time-series task. Its authors are affiliated with Cognizant and UT Austin.",
+                           "reasoning":  "This adds concrete research beyond marketing architecture, but offline surrogate-based results are not prospective clinical outcomes or independently replicated customer business gains.",
+                           "limitations":  "Need code, splits, uncertainty and baseline definitions; verify surrogate calibration, policy fairness and prospective deployment separately. Do not treat modeled treatment outcomes as achieved patient outcomes.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "Cognizant integrates Claude models and Claude Code into engineering and client delivery workflows.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Anthropic describes Cognizant\u0027s Claude/Claude Code integration into engineering platforms, while Cognizant\u0027s November 2026 update reports Claude-powered production work and a dedicated delivery organization. This supports a narrow actual model-integration use claim, not full rollout to 350,000 active users. Customer examples are unnamed and performance figures remain supplier assertions. The earlier prescriptive-model research and clinical-outcome validation gaps are unaffected.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "Named technology or described produced content and workflow substantiate actual AI use in this narrow scope. No reviewed evidence conflicts with that use claim. The score excludes unverified performance, financial results, whole-company safeguards and future rollout targets.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need code, splits, uncertainty and baseline definitions; verify surrogate calibration, policy fairness and prospective deployment separately. Do not treat modeled treatment outcomes as achieved patient outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Decision AI | Cognizant",
+                            "url":  "https://www.cognizant.com/us/en/services/ai/decision-ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cognizant/UT Austin ESP neuro-symbolic framework paper",
+                            "url":  "https://nn.cs.utexas.edu/downloads/papers/shahrzad.nesy25.pdf",
+                            "published_on":  "2025",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "research",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cognizant brings Claude to 350,000 employees \\ Anthropic",
+                            "url":  "https://www.anthropic.com/news/cognizant-partnership?_sm_au_=iVVMTtM0jqND477F\u0026content=Oct2024Sonnet\u0026medium=email\u0026messageTypeId=140367\u0026source=i_email",
+                            "source_type":  "partner",
+                            "published_on":  "2025-11-04",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Cognizant dedicates more than 25,000 professionals to Claude delivery, introduces managed services model to run Claude at the core of enterprise operations | Cognizant",
+                            "url":  "https://investors.cognizant.com/news-and-events/news/news-details/2026/Cognizant-dedicates-more-than-25000-professionals-to-Claude-delivery-introduces-managed-services-model-to-run-Claude-at-the-core-of-enterprise-operations/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-10",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "No penalty inferred from absent public benchmark; customer-specific deployment and results remain unresolved.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Followed the AI Lab\u0027s research link and read the paper\u0027s method, evaluation and affiliation details."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need code, splits, uncertainty and baseline definitions; verify surrogate calibration, policy fairness and prospective deployment separately. Do not treat modeled treatment outcomes as achieved patient outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Cognizant\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cognizant\" AI independent review performance limitations claims",
+                                                  "\"Cognizant\" Claude actual deployment independent results"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need code, splits, uncertainty and baseline definitions; verify surrogate calibration, policy fairness and prospective deployment separately. Do not treat modeled treatment outcomes as achieved patient outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Anthropic describes Cognizant\u0027s Claude/Claude Code integration into engineering platforms, while Cognizant\u0027s November 2026 update reports Claude-powered production work and a dedicated delivery organization. This supports a narrow actual model-integration use claim, not full rollout to 350,000 active users. Customer examples are unnamed and performance figures remain supplier assertions. The earlier prescriptive-model research and clinical-outcome validation gaps are unaffected."
+    },
+    {
+        "id":  "SP0000820318",
+        "company":  "Coherent Corp.",
+        "symbols":  [
+                        "COHR"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI datacenter optical infrastructure",
+        "searches":  [
+                         "Coherent Corp. AI datacenter AI artificial intelligence",
+                         "\"Coherent Corp.\" AI datacenter AI limitations review failure",
+                         "site.ir.coherent.com \"2026\" \"AI\" \"revenue\"",
+                         "\"Coherent Corp.\" artificial intelligence AI implementation customer deployment",
+                         "\"Coherent Corp.\" AI independent review performance limitations claims",
+                         "\"Coherent\" PhotonLink AI revenue 2026 customer"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Coherent links its photonics portfolio and manufacturing expansion to AI datacenter connectivity demand.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The reviewed annual report identifies its Datacenter \u0026 Communications segment; the earnings-search summary states a growth expectation, not an audited AI-only revenue category.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "The connection to datacenter demand is plausible, but the reviewed evidence does not isolate AI-attributable benefit.",
+                           "confidence":  "limited",
+                           "limitations":  "Press-release open failed; annual-report evidence does not validate projected growth or every optical-performance claim."
+                       },
+                       {
+                           "claim":  "Coherent reports datacenter/communications growth while projecting future PhotonLink revenue.",
+                           "evidence":  "The presentation separates current revenue, annualized run rates and future ramps; pro forma figures exclude two divested businesses. It describes a distinct five-year PhotonLink agreement ramping in early 2028.",
+                           "reasoning":  "This resolves part of the earlier source-access gap. Segment revenue and agreements are not an audited AI-only revenue category, and different product/customer ramps cannot be merged.",
+                           "limitations":  "Need AI-specific revenue definitions, customer acceptance and shipped-versus-forecast reconciliation. Optical component performance needs matched tests separate from demand projections.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need AI-specific revenue definitions, customer acceptance and shipped-versus-forecast reconciliation. Optical component performance needs matched tests separate from demand projections.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Coherent fiscal 2026 Form 10-K",
+                            "url":  "https://ir.coherent.com/static-files/268405dc-6938-44c0-9e35-ad8a7f93ef5e",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Coherent November 2026 investor presentation",
+                            "url":  "https://ir.coherent.com/static-files/4c75f2dd-b6ef-4abb-9cf1-df95638a9058",
+                            "published_on":  "2026-11-04",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Form 8-K for Coherent Corp filed 11/04/2026",
+                            "url":  "https://ir.coherent.com/static-files/f7639a72-1e2d-4f7c-94af-a40d817f3be4#page=26",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-04",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Press-release open failed; annual-report evidence does not validate projected growth or every optical-performance claim.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened current investor slides after news-release access failed and checked accounting boundaries and forward-looking product ramps."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need AI-specific revenue definitions, customer acceptance and shipped-versus-forecast reconciliation. Optical component performance needs matched tests separate from demand projections."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Coherent Corp.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Coherent Corp.\" AI independent review performance limitations claims",
+                                                  "\"Coherent\" PhotonLink AI revenue 2026 customer"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need AI-specific revenue definitions, customer acceptance and shipped-versus-forecast reconciliation. Optical component performance needs matched tests separate from demand projections."
+                                                          ]
+                              },
+        "deep_review_notes":  "Coherent\u0027s November filing separates shipped optical infrastructure from prospective PhotonLink revenues. An early-2028 ramp relates to a particular multiyear agreement; it does not automatically contradict the earlier platform ramp or March-2027 expectation. Photonics carrying AI traffic is infrastructure, not proof of embedded AI inference. No customer-accepted shipment reconciliation or matched optical benchmark was located, so the relevant commercial claims remain unscored."
+    },
+    {
+        "id":  "SP0001679788",
+        "company":  "Coinbase",
+        "symbols":  [
+                        "COIN"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "June 2026 Coinbase for Agents availability and permission controls.",
+        "searches":  [
+                         "site.coinbase.com 2026 AI agents",
+                         "Coinbase AI agents performance limitations 2026",
+                         "https://www.coinbase.com/en-gb/blog/agent-controls",
+                         "\"Coinbase\" artificial intelligence AI implementation customer deployment",
+                         "\"Coinbase\" AI independent review performance limitations claims",
+                         "\"Coinbase\" AI agents loss limit security independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Coinbase says agents can trade and pay through MCP/CLI within user permissions; the launch separates existing portfolio isolation from finer controls described as coming soon.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Coinbase\u0027s public agent repository supplies client integration instructions. A Yale-hosted article flags general agent safeguard-bypass research, but the reviewed excerpt does not establish a Coinbase-specific exploit or failure of its authorization layer.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Published integration material; security outcome not independently verified",
+                           "conditional":  false,
+                           "reasoning":  "Functional documentation supports availability but cannot establish absolute control reliability. Generic agent experiments must not be converted into a Coinbase breach finding.",
+                           "confidence":  "limited",
+                           "limitations":  "June launch limitations are historical. November rollout adds trade/volume/auto-stop controls; product permissions remain prospective. No live security testing performed."
+                       },
+                       {
+                           "claim":  "Coinbase says new server-side controls limit agent trades and portfolio losses.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The rollout lists maximum trade size, 24-hour volume caps and auto-stop, while product-category permissions remain coming soon. Coinbase says agents cannot alter the server-side settings.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "The new announcement resolves the stale assumption that all June-promised controls remain future, but it is not an independent bypass/security test.",
+                           "confidence":  "limited",
+                           "limitations":  "Need adversarial tests, account eligibility and rollout coverage; auto-stop is not a guaranteed maximum loss and product permissions remain prospective."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need adversarial tests, account eligibility and rollout coverage; auto-stop is not a guaranteed maximum loss and product permissions remain prospective.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Coinbase for Agents",
+                            "url":  "https://www.coinbase.com/en-gb/blog/coinbase-for-agents",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-11",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Coinbase agent integrations",
+                            "url":  "https://github.com/coinbase/agents",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "What to check before letting an AI agent trade",
+                            "url":  "https://communications.yale.edu/sites/default/files/2026-11/A-new-Yale-study-finds-some-AI-agents-bypass-safeguards-meant-to-control-them.pdf",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-11-04",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Coinbase November Agent Controls rollout",
+                            "url":  "https://www.coinbase.com/en-gb/blog/agent-controls",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-11-11",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Connect Coinbase to an AI Agent | Coinbase Help",
+                            "url":  "https://help.coinbase.com/en-gb/coinbase/trading-and-funding/connect-ai-agent",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "What To Check Before Letting An AI Agent Trade Your Crypto",
+                            "url":  "https://communications.yale.edu/sites/default/files/2026-11/A-new-Yale-study-finds-some-AI-agents-bypass-safeguards-meant-to-control-them.pdf#page=1",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-11-04",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S3",
+                            "title":  "GitHub - coinbase/agents · GitHub",
+                            "url":  "https://github.com/coinbase/agents",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "No live account/security testing; future controls in the June launch are not treated as already shipped. Investment returns are not assessed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Compared November controls with June launch scope and inspected disclosed server-side enforcement and remaining future features."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need adversarial tests, account eligibility and rollout coverage; auto-stop is not a guaranteed maximum loss and product permissions remain prospective."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2",
+                                               "D10S3"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Coinbase\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Coinbase\" AI independent review performance limitations claims",
+                                                  "\"Coinbase\" AI agents loss limit security independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2",
+                                                            "D10S3"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need adversarial tests, account eligibility and rollout coverage; auto-stop is not a guaranteed maximum loss and product permissions remain prospective."
+                                                          ]
+                              },
+        "deep_review_notes":  "Coinbase\u0027s current guide defines platform-specific confirmation, jurisdiction eligibility, fees outside order limits and revocation behavior. Its public agent repository documents MCP/CLI integration but explicitly says a submission package is not proof of directory publication or approval. The Forbes article hosted by Yale describes a Circle-wallet/inbox experiment, not an exploit of Coinbase controls. Those findings warrant endpoint/version verification; they do not establish Coinbase fraud or validate maximum-loss protection."
+    }
+]

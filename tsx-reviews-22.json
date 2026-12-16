@@ -1,0 +1,503 @@
+[
+  {
+    "id": "TSXGIB0002",
+    "company": "Gibson Energy Inc.",
+    "symbols": [
+      "GEI"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Energy infrastructure operator with terminals, pipelines and related services.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Gibson discusses possible AI deployment and oversight risks.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Gibson Energy\" \"artificial intelligence\"",
+      "https://www.gibsonenergy.com/wp-content/uploads/2026/02/GEI-2025-AIF-SEDAR.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Gibson discusses possible AI deployment and oversight risks.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 AIF says it may evaluate or deploy AI, automation and analytics; it flags data quality, accuracy, bias and limited control over third-party tools. A separate passage concerns attackers' AI use.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Conditional adoption and threat descriptions are not claims of proven AI superiority.",
+        "confidence": "Limited",
+        "limitations": "Obtain named deployments, operational testing, vendor scope and public outcome claims."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form",
+        "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/02/GEI-2025-AIF-SEDAR.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-02-17",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Conditional adoption and threat descriptions are not claims of proven AI superiority.",
+    "limitations": "Obtain named deployments, operational testing, vendor scope and public outcome claims."
+  },
+  {
+    "id": "TSXGIL0001",
+    "company": "Gildan Activewear Inc.",
+    "symbols": [
+      "GIL"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Apparel manufacturer and distributor.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Gildan's ALIGN project aims to improve inventory allocation and truck-load building using AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Gildan\" \"artificial intelligence\"",
+      "https://www.scaleai.ca/funded-projects/advanced-logistics-and-inventory-for-gildans-network-align/"
+    ],
+    "claims": [
+      {
+        "claim": "Gildan's ALIGN project aims to improve inventory allocation and truck-load building using AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "SCALE AI's project page names Gildan, IVADO Labs and Ingeno and lists 0.9 million of SCALE AI investment and 2.4 million total investment. It describes solutions to be developed, not measured fulfillment improvements.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Named partners and funding support a concrete project, but investment is an input, not evidence of realized logistics savings or accuracy.",
+        "confidence": "Limited",
+        "limitations": "Request go-live status, fill rates, delivery time, inventory and cost baselines, and a controlled comparison."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "ALIGN project description",
+        "url": "https://www.scaleai.ca/funded-projects/advanced-logistics-and-inventory-for-gildans-network-align/",
+        "source_type": "Project funder",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened funding organization's project page and inspected project scope and investment figures."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Named partners and funding support a concrete project, but investment is an input, not evidence of realized logistics savings or accuracy.",
+    "limitations": "Request go-live status, fill rates, delivery time, inventory and cost baselines, and a controlled comparison."
+  },
+  {
+    "id": "TSXSEV0003",
+    "company": "Glacier Media Inc.",
+    "symbols": [
+      "GVC"
+    ],
+    "sector": "Comm. & Media",
+    "business_summary": "Business-information, digital-media and publishing group.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "A vendor case study describes Glacier Media saving transcription time using Otter.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Glacier Media\" AI Otter",
+      "https://otter.ai/case-study/glacier-media"
+    ],
+    "claims": [
+      {
+        "claim": "A vendor case study describes Glacier Media saving transcription time using Otter.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Otter quotes Glacier's content executive reporting 30–60 minutes saved per interview and describes an hour-long interview transcribed in ten minutes. This is a customer testimonial published by the supplier, not an independent timing or accuracy audit.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "There is specific adoption evidence, but transcript turnaround and total staff effort are different measures. Verification and correction work may affect net savings.",
+        "confidence": "Limited",
+        "limitations": "Request study date, current legal-entity scope, sample size, correction time, transcription error rates and consent practices. Do not convert the testimonial into company-wide efficiency."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Glacier Media customer case study",
+        "url": "https://otter.ai/case-study/glacier-media",
+        "source_type": "Vendor-published customer testimonial",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened and inspected customer quotations and implementation narrative."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "There is specific adoption evidence, but transcript turnaround and total staff effort are different measures. Verification and correction work may affect net savings.",
+    "limitations": "Request study date, current legal-entity scope, sample size, correction time, transcription error rates and consent practices. Do not convert the testimonial into company-wide efficiency."
+  },
+  {
+    "id": "TSXV-00155",
+    "company": "Global Atomic Corporation",
+    "symbols": [
+      "GLO"
+    ],
+    "sector": "Mining",
+    "business_summary": "Uranium mine developer with an interest in a Turkish zinc recycling joint venture.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI operating claim was identified in the inspected company profile.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Global Atomic\" \"artificial intelligence\"",
+      "https://globalatomiccorp.com/About/Company-Profile/default.aspx"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI operating claim was identified in the inspected company profile.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The official profile describes Dasa uranium development and the Befesa Silvermet zinc venture. The November 2026 presentation link was found, but its full PDF exceeded retrieval limits.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Uranium exposure or an AI-related electricity-demand theme does not establish that Global Atomic operates an AI system.",
+        "confidence": "Limited",
+        "limitations": "Retrieve the full current presentation and operational disclosures. Do not infer absence of AI from the limited profile review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Company profile",
+        "url": "https://globalatomiccorp.com/About/Company-Profile/default.aspx",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Uranium exposure or an AI-related electricity-demand theme does not establish that Global Atomic operates an AI system.",
+    "limitations": "Retrieve the full current presentation and operational disclosures. Do not infer absence of AI from the limited profile review."
+  },
+  {
+    "id": "TSXCIB0001",
+    "company": "Global Education Communities Corp.",
+    "symbols": [
+      "GEC"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Student housing developer and operator with continuing education-related activities.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI product or performance claim was identified in the inspected corporate overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Global Education Communities\" \"artificial intelligence\"",
+      "https://gechq.com/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI product or performance claim was identified in the inspected corporate overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer states that domestic college divestitures in 2025–2026 shifted its focus toward student housing, while CIBT remains an academic division. Generic educational-AI search matches do not identify this issuer.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Attributing former subsidiaries' programs or generic education-industry AI claims would misstate current company scope.",
+        "confidence": "Limited",
+        "limitations": "Review retained subsidiaries, housing platforms and recent filings; independently verify any AI claims with their applicable ownership dates."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Corporate overview",
+        "url": "https://gechq.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Attributing former subsidiaries' programs or generic education-industry AI claims would misstate current company scope.",
+    "limitations": "Review retained subsidiaries, housing platforms and recent filings; independently verify any AI claims with their applicable ownership dates."
+  },
+  {
+    "id": "TSXX-1574",
+    "company": "Global Real Assets Trust",
+    "symbols": [
+      "GLRA.PR.A"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Investment trust providing exposure to public and private real estate, infrastructure and other assets.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI investment-selection claim was identified in the inspected MD&A.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Global Real Assets Trust\" AI",
+      "https://starlightcapital.com/en/?Itemid=1000000000000&catid=251&format=&id=48915&option=com_dropfiles&preview=1&task=frontfile.download"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI investment-selection claim was identified in the inspected MD&A.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 MD&A describes Starlight Capital's fundamental investment approach and human management responsibilities. A text search for artificial found no match in that document.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Investment in infrastructure does not establish AI-based portfolio management. This source does not provide a claim/output comparison.",
+        "confidence": "Limited",
+        "limitations": "Review the manager's current materials, portfolio technology exposure and any algorithmic-investment promises; avoid treating this filing search as a complete no-AI audit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 management discussion and analysis",
+        "url": "https://starlightcapital.com/en/?Itemid=1000000000000&catid=251&format=&id=48915&option=com_dropfiles&preview=1&task=frontfile.download",
+        "source_type": "Issuer material",
+        "published_on": "2026-04-30",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Investment in infrastructure does not establish AI-based portfolio management. This source does not provide a claim/output comparison.",
+    "limitations": "Review the manager's current materials, portfolio technology exposure and any algorithmic-investment promises; avoid treating this filing search as a complete no-AI audit."
+  },
+  {
+    "id": "TSXGLO0015",
+    "company": "Globex Mining Enterprises Inc.",
+    "symbols": [
+      "GMX"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mineral-property investor, explorer and royalty/option-interest holder.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Globex reports Emperor's AI-assisted modeling on the Duquesne West project.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Globex Mining\" \"artificial intelligence\"",
+      "https://globexmining.com/wp-content/uploads/2026/04/Globex_MDA_Q4_2025_final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Globex reports Emperor's AI-assisted modeling on the Duquesne West project.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 MD&A says the resource work combined historic and new drilling, previously unsampled core and AI-assisted modeling. It reports a subsequent inferred resource of 1.46 million ounces, not an AI-only discovery total.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The resource estimate combines evidence and methods and belongs to a partner-operated project. Growth cannot be attributed solely to AI or presented as Globex's proprietary model performance.",
+        "confidence": "Limited",
+        "limitations": "Inspect the underlying technical report, ownership and option arrangements, validation methods and comparable estimation assumptions."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 MD&A, Duquesne West",
+        "url": "https://globexmining.com/wp-content/uploads/2026/04/Globex_MDA_Q4_2025_final.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-03-30",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The resource estimate combines evidence and methods and belongs to a partner-operated project. Growth cannot be attributed solely to AI or presented as Globex's proprietary model performance.",
+    "limitations": "Inspect the underlying technical report, ownership and option arrangements, validation methods and comparable estimation assumptions."
+  },
+  {
+    "id": "TSXX-1186",
+    "company": "GO Residential Real Estate Investment Trust",
+    "symbols": [
+      "GO.U"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Residential real-estate investment trust.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "GO Residential describes possible future AI incorporation for efficiency.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"GO Residential\" \"artificial intelligence\"",
+      "https://s206.q4cdn.com/416337205/files/doc_financials/2025/ar/GO-Residential-Real-Estate-Investment-Trust-Annual-report-English-2026-03-23.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "GO Residential describes possible future AI incorporation for efficiency.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 annual report uses future/conditional wording and discusses incorrect outputs, biased or inadequate training data, privacy and intellectual property risks.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is a prospective risk disclosure, not evidence of deployed AI or a realized benefit.",
+        "confidence": "Limited",
+        "limitations": "Request a current deployment inventory, tenant-facing representations and any measured efficiency or service outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual report, AI risk section",
+        "url": "https://s206.q4cdn.com/416337205/files/doc_financials/2025/ar/GO-Residential-Real-Estate-Investment-Trust-Annual-report-English-2026-03-23.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-03-23",
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a prospective risk disclosure, not evidence of deployed AI or a realized benefit.",
+    "limitations": "Request a current deployment inventory, tenant-facing representations and any measured efficiency or service outcomes."
+  },
+  {
+    "id": "TSXRTO0001",
+    "company": "goeasy Ltd.",
+    "symbols": [
+      "GSY"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian non-prime consumer lender and lease-to-own provider.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "goeasy says a Google AI session supports expanding its AI capabilities.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"goeasy\" \"artificial intelligence\"",
+      "https://www.linkedin.com/posts/goeasyltd_wearegoeasy-limitless-ai-activity-7355697135150874626-Y4nS"
+    ],
+    "claims": [
+      {
+        "claim": "goeasy says a Google AI session supports expanding its AI capabilities.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "An issuer LinkedIn post describes a CIO townhall and general ambitions for smarter and faster solutions. It supplies no named production model, accuracy, fairness or borrower-outcome benchmark.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Training and engagement are not evidence of successful automated underwriting. Separate goeasy from unrelated GoEasyCare and Goeasy Solutions search matches.",
+        "confidence": "Limited",
+        "limitations": "Examine current credit-model documentation, human review, adverse-decision explanations, fairness and loss-rate validation. Do not attribute overall credit losses to AI without causal evidence."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Issuer CIO townhall post",
+        "url": "https://www.linkedin.com/posts/goeasyltd_wearegoeasy-limitless-ai-activity-7355697135150874626-Y4nS",
+        "source_type": "Issuer social-media post",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened issuer post; only a relative publication age is displayed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Training and engagement are not evidence of successful automated underwriting. Separate goeasy from unrelated GoEasyCare and Goeasy Solutions search matches.",
+    "limitations": "Examine current credit-model documentation, human review, adverse-decision explanations, fairness and loss-rate validation. Do not attribute overall credit losses to AI without causal evidence."
+  },
+  {
+    "id": "TSXGOG0001",
+    "company": "GoGold Resources Inc.",
+    "symbols": [
+      "GGD",
+      "GGD.WT"
+    ],
+    "sector": "Mining",
+    "business_summary": "Silver and gold producer and mine developer in Mexico.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "GoGold includes a VRIFY AI program in its December 2025 investor presentation.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"GoGold\" VRIFY AI",
+      "https://gogoldresources.com/images/uploads/files/GGD_Corp_20251212.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "GoGold includes a VRIFY AI program in its December 2025 investor presentation.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The PDF's page 17 is labelled VRIFY AI PROGRAM and shows geological model visualizations in search extraction. The full PDF opened, but a screenshot retrieval failed. No validated prediction or discovery-success metric was located for this program.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "An AI-labelled exploration presentation supports AI relevance, but visualizations are not evidence of model accuracy or incremental discoveries. The issuer must not be confused with GoGold Apps.",
+        "confidence": "Limited",
+        "limitations": "Obtain model scope, input data, target validation and current results. A VRIFY presentation platform alone would not prove use of its predictive AI product."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "December 2025 corporate presentation, page 17",
+        "url": "https://gogoldresources.com/images/uploads/files/GGD_Corp_20251212.pdf",
+        "source_type": "Issuer presentation",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened PDF; AI slide label and visual descriptions inspected in search-returned extraction. Screenshot retrieval failed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An AI-labelled exploration presentation supports AI relevance, but visualizations are not evidence of model accuracy or incremental discoveries. The issuer must not be confused with GoGold Apps.",
+    "limitations": "Obtain model scope, input data, target validation and current results. A VRIFY presentation platform alone would not prove use of its predictive AI product."
+  }
+]

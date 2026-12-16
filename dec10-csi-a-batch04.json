@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "CSI001280",
+    "company": "China National Uranium Co., Ltd.",
+    "symbols": [
+      "001280.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "The scoped claim is deployment of vendor-provided visual safety alerts at China Uranium facilities, not autonomous mining or proven accident prevention.",
+    "searches": [
+      "中国铀业 001280 人工智能 AI 2026 应用 成效",
+      "中国铀业 001280 人工智能 应用 产品",
+      "中国铀业 AI 实测 记者 独立 效果 评测",
+      "中国铀业 凡口矿 AI 视觉 安全 人工智能 南岭"
+    ],
+    "claims": [
+      {
+        "claim": "China National Uranium describes centralized remote production and safety management.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The prospectus describes digitization and intelligent mining, but the reviewed passage does not identify a learning model or AI-specific gain.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Remote control is not necessarily AI; no AI-washing conclusion or no-AI exclusion follows.",
+        "confidence": "limited",
+        "limitations": "Identify deployed AI systems, vendor specifications and exact benefit representations."
+      },
+      {
+        "claim": "The scoped claim is deployment of vendor-provided visual safety alerts at China Uranium facilities, not autonomous mining or proven accident prevention.",
+        "source_ids": [
+          "D10A_CSI001280_1",
+          "D10A_CSI001280_2"
+        ],
+        "evidence": "Extreme Vision names China Uranium and describes one central platform, 16 refining/tailings sites and drilling sites equipped with smoke, flame, PPE, intrusion and liquid-level algorithms. The June 2026 mine report separately describes human-operated remote machinery; that is not evidence of autonomous AI.",
+        "evidence_source_ids": [
+          "D10A_CSI001280_1",
+          "D10A_CSI001280_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "The named supplier documents identifiable installed functions and alert workflow, supporting bounded AI use. No mismatch is identified for that narrow scope; no numerical safety benefit is endorsed.",
+        "confidence": "moderate",
+        "limitations": "Vendor is commercially interested. No independent accuracy or accident-reduction evaluation found. Mapping every installation to the listed subsidiary perimeter remains unresolved.",
+        "company_response": "The scoped claim is deployment of vendor-provided visual safety alerts at China Uranium facilities, not autonomous mining or proven accident prevention."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "China National Uranium prospectus",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-11-27/1224828531.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "「AI+智慧工业」提升铀业集团安全生产管控水平 - 极视角",
+        "url": "https://www.extremevision.com.cn/cases/11.html",
+        "source_type": "partner",
+        "published_on": null,
+        "id": "D10A_CSI001280_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "从地下到云端 一座南岭铀矿的数智变革之路--中国能源新闻网",
+        "url": "https://www.cpnn.com.cn/news/hy/202606/t20260622_1896621.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI001280_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified deployment and leaves other unverified claims unresolved.",
+    "limitations": "Vendor is commercially interested. No independent accuracy or accident-reduction evaluation found. Mapping every installation to the listed subsidiary perimeter remains unresolved.",
+    "sector": "Uranium mining",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "The scoped claim is deployment of vendor-provided visual safety alerts at China Uranium facilities, not autonomous mining or proven accident prevention.",
+      "source_ids": [
+        "D10A_CSI001280_1",
+        "D10A_CSI001280_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中国铀业 001280 人工智能 应用 产品",
+        "中国铀业 AI 实测 记者 独立 效果 评测",
+        "中国铀业 凡口矿 AI 视觉 安全 人工智能 南岭"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI001280_1",
+        "D10A_CSI001280_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Vendor is commercially interested. No independent accuracy or accident-reduction evaluation found. Mapping every installation to the listed subsidiary perimeter remains unresolved."
+      ]
+    }
+  },
+  {
+    "id": "CSI001391",
+    "company": "Air China Cargo Co., Ltd.",
+    "symbols": [
+      "001391.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Air China Cargo reports AI image recognition deployed at security stations in Beijing, Tianjin, Hangzhou and Chengdu.",
+    "searches": [
+      "国货航 001391 人工智能 AI 2026 应用 成效",
+      "国货航 001391 人工智能 应用 产品",
+      "国货航 AI 实测 记者 独立 效果 评测",
+      "国货航 人工智能 大模型 智能排班 应用"
+    ],
+    "claims": [
+      {
+        "claim": "Air China Cargo describes AI-enabled operational digitization alongside growing shipments of AI hardware.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The company profile lists cargo-station, loading-monitoring and scheduling systems; demand for shipped chips is a separate business driver.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Carrying AI equipment is not developing AI. System deployment lists do not validate safety or efficiency gains.",
+        "confidence": "limited",
+        "limitations": "Obtain model-level functionality, loading-error and delay benchmarks and revenue attribution to AI cargo."
+      },
+      {
+        "claim": "Air China Cargo reports AI image recognition deployed at security stations in Beijing, Tianjin, Hangzhou and Chengdu.",
+        "source_ids": [
+          "D10A_CSI001391_1"
+        ],
+        "evidence": "The August 27 IR summary specifies the four stations and distinguishes current recognition deployment from additional AI projects still being initiated. AI-hardware cargo demand is a separate business exposure. CAAC sector guidance does not test this issuer.",
+        "evidence_source_ids": [
+          "D10A_CSI001391_1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "A specific deployment claim is identifiable, but the retrieved material repeats issuer accounts; no station-level acceptance or detection-error evidence was found.",
+        "confidence": "limited",
+        "limitations": "Do not substitute passenger Air China applications for the cargo issuer. Detection accuracy and human escalation remain unverified.",
+        "company_response": "Air China Cargo reports AI image recognition deployed at security stations in Beijing, Tianjin, Hangzhou and Chengdu."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Air China Cargo company profile",
+        "url": "https://static.cninfo.com.cn/finalpage/enpage/001391_1.pdf",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "Company-specific AI activity disclosure",
+        "url": "https://www.fxbaogao.com/detail/5644311",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI001391_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A specific deployment claim is identifiable, but the retrieved material repeats issuer accounts; no station-level acceptance or detection-error evidence was found.",
+    "limitations": "Do not substitute passenger Air China applications for the cargo issuer. Detection accuracy and human escalation remain unverified.",
+    "sector": "Air cargo",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Air China Cargo reports AI image recognition deployed at security stations in Beijing, Tianjin, Hangzhou and Chengdu.",
+      "source_ids": [
+        "D10A_CSI001391_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "国货航 001391 人工智能 应用 产品",
+        "国货航 AI 实测 记者 独立 效果 评测",
+        "国货航 人工智能 大模型 智能排班 应用"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI001391_1"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Do not substitute passenger Air China applications for the cargo issuer. Detection accuracy and human escalation remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "CSI001965",
+    "company": "China Merchants Expressway Network Technology Holdings Co., Ltd.",
+    "symbols": [
+      "001965.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "China Merchants Expressway's Kaiyun video model was piloted for recognition of 12 road-event types in May 2025.",
+    "searches": [
+      "招商公路 001965 人工智能 AI 2026 应用 成效",
+      "招商公路 001965 人工智能 应用 产品",
+      "招商公路 AI 实测 记者 独立 效果 评测",
+      "招商公路 AI 巡检 记者 实测"
+    ],
+    "claims": [
+      {
+        "claim": "China Merchants Expressway describes AI-based recognition of road incidents and abnormal conditions.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The annual report specifies congestion, debris, accidents, weather and stopped vehicles; an AI fund is a separate investment.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Incident-recognition capabilities require accuracy and response validation; investing in AI does not establish deployed performance.",
+        "confidence": "limited",
+        "limitations": "Obtain condition-specific precision/recall, night/weather tests, operator confirmation and response times."
+      },
+      {
+        "claim": "China Merchants Expressway's Kaiyun video model was piloted for recognition of 12 road-event types in May 2025.",
+        "source_ids": [
+          "D10A_CSI001965_1"
+        ],
+        "evidence": "The Ministry of Transport casebook explicitly names the listed company, describes combined large/small models and identifies the pilot deployment. It reports 95.67% detection accuracy and sub-15-second response, but does not provide raw evaluation data.",
+        "evidence_source_ids": [
+          "D10A_CSI001965_1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Government casebook corroborates an identifiable operational pilot and scope. 100 applies to implementation, not independent replication of the performance percentages or all roads.",
+        "confidence": "moderate",
+        "limitations": "Casebook can incorporate project submissions; selection is not a regulatory accuracy certification. False-negative rates and representative traffic benchmarks remain unknown.",
+        "company_response": "China Merchants Expressway's Kaiyun video model was piloted for recognition of 12 road-event types in May 2025."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "China Merchants Expressway annual report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-03/a30d911e-bf69-41b0-9c12-084823541e07.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "## 25. 招商开云视频大模型",
+        "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/P020260128736640059082.pdf#page=20",
+        "source_type": "government",
+        "published_on": null,
+        "id": "D10A_CSI001965_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified deployment and leaves other unverified claims unresolved.",
+    "limitations": "Casebook can incorporate project submissions; selection is not a regulatory accuracy certification. False-negative rates and representative traffic benchmarks remain unknown.",
+    "sector": "Toll roads",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "China Merchants Expressway's Kaiyun video model was piloted for recognition of 12 road-event types in May 2025.",
+      "source_ids": [
+        "D10A_CSI001965_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "招商公路 001965 人工智能 应用 产品",
+        "招商公路 AI 实测 记者 独立 效果 评测",
+        "招商公路 AI 巡检 记者 实测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI001965_1"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Casebook can incorporate project submissions; selection is not a regulatory accuracy certification. False-negative rates and representative traffic benchmarks remain unknown."
+      ]
+    }
+  },
+  {
+    "id": "CSI001979",
+    "company": "CHINA MERCHANTS SHEKOU INDUSTRIAL ZONE HOLDINGS CO.,LTD",
+    "symbols": [
+      "001979.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shekou describes AI work-order assistance and video inspection; its 2025 annual-report coverage cites 90% faster work-order entry, 97% special-vehicle recognition and 31% less parking audit work.",
+    "searches": [
+      "招商蛇口 001979 人工智能 AI 应用 2026 监管 夸大",
+      "招商蛇口 001979 人工智能 应用 产品",
+      "招商蛇口 AI 实测 记者 独立 效果 评测",
+      "招商蛇口 AI 大模型 智能 工地 腾讯"
+    ],
+    "claims": [
+      {
+        "claim": "China Merchants Shekou reports 90% AI property-inspection accuracy.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim filing lists video inspection, work orders and more than twenty resident-service functions.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "An undefined accuracy denominator cannot establish safety-critical recall or performance across all properties.",
+        "confidence": "limited",
+        "limitations": "Obtain labeled test set, class-specific false negatives, deployment sites and independent comparison."
+      },
+      {
+        "claim": "Shekou describes AI work-order assistance and video inspection; its 2025 annual-report coverage cites 90% faster work-order entry, 97% special-vehicle recognition and 31% less parking audit work.",
+        "source_ids": [
+          "D10A_CSI001979_1"
+        ],
+        "evidence": "Securities Market Weekly repeats annual-report figures on March 16, 2026. These are distinct metrics: work-order efficiency must not be confused with recognition accuracy. The technical building-report and issuer PDF failed full-text access.",
+        "evidence_source_ids": [
+          "D10A_CSI001979_1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "The newer figures establish claimed benefits but not measured outcomes independently. Neither a clean numerical score nor a mismatch follows from unavailable evaluation methodology.",
+        "confidence": "limited",
+        "limitations": "Original historical 90% inspection figure is preserved separately; it is not directly comparable across years/tasks. Access restrictions prevent completing technical corroboration.",
+        "company_response": "Shekou describes AI work-order assistance and video inspection; its 2025 annual-report coverage cites 90% faster work-order entry, 97% special-vehicle recognition and 31% less parking audit work."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shekou 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530784.pdf",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "url": "https://static.weeklyonstock.com/26/0316/zbf213350.html",
+        "title": "招商蛇口转型动能强劲 产品力筑牢基本盘",
+        "source_type": "reporting",
+        "published_on": "2026-03-16",
+        "id": "D10A_CSI001979_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The newer figures establish claimed benefits but not measured outcomes independently. Neither a clean numerical score nor a mismatch follows from unavailable evaluation methodology.",
+    "limitations": "Original historical 90% inspection figure is preserved separately; it is not directly comparable across years/tasks. Access restrictions prevent completing technical corroboration.",
+    "sector": "Real estate",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Shekou describes AI work-order assistance and video inspection; its 2025 annual-report coverage cites 90% faster work-order entry, 97% special-vehicle recognition and 31% less parking audit work.",
+      "source_ids": [
+        "D10A_CSI001979_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "招商蛇口 001979 人工智能 应用 产品",
+        "招商蛇口 AI 实测 记者 独立 效果 评测",
+        "招商蛇口 AI 大模型 智能 工地 腾讯"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI001979_1"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Original historical 90% inspection figure is preserved separately; it is not directly comparable across years/tasks. Access restrictions prevent completing technical corroboration."
+      ]
+    }
+  },
+  {
+    "id": "CSI002001",
+    "company": "Zhejiang NHU Co Ltd",
+    "symbols": [
+      "002001.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "NHU's quality-control AI claim is separate from its commercialized Bota Bio strain-development collaboration.",
+    "searches": [
+      "新和成 002001 人工智能 AI 应用 2026 监管 夸大",
+      "新和成 002001 人工智能 应用 产品",
+      "新和成 AI 实测 记者 独立 效果 评测",
+      "新和成 AI 大模型 合成 生物 研发 合作"
+    ],
+    "claims": [
+      {
+        "claim": "NHU describes expanding AI applications in core operations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its annual report frames AI as an opportunity for intelligent upgrading; investor disclosures discuss protecting trade secrets.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Strategy and data-security policy establish intent, not realized efficiency or output reliability.",
+        "confidence": "limited",
+        "limitations": "Obtain deployed systems, model access controls, process benchmarks and actual savings."
+      },
+      {
+        "claim": "NHU's quality-control AI claim is separate from its commercialized Bota Bio strain-development collaboration.",
+        "source_ids": [
+          "D10A_CSI002001_1",
+          "D10A_CSI002001_2"
+        ],
+        "evidence": "NHU and Bota describe commercial-scale strain/process work and economic benefits. The June 24, 2024 issuer account describes computational design and screening but does not isolate machine-learning contribution. The 2025 ESG PDF carrying AI quality-inspection wording could not be opened.",
+        "evidence_source_ids": [
+          "D10A_CSI002001_1",
+          "D10A_CSI002001_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "A real biotechnology partnership does not validate a different AI inspection claim. Partner AI branding cannot retroactively establish AI contribution to the disclosed project.",
+        "confidence": "limited",
+        "limitations": "Need accessible quality-control technical report or named deployment evaluation. ESG access failure leaves protocol incomplete.",
+        "company_response": "NHU's quality-control AI claim is separate from its commercialized Bota Bio strain-development collaboration."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "NHU 2025 annual report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-16/496f3ed8-d4eb-425b-80c3-c2096a1f3806.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "Bota恩和科技与新和成技术合作成果完成商业化落地 - Bota | 恩和科技",
+        "url": "https://bota.bio/cn/bota-bio%E6%81%A9%E5%92%8C%E7%94%9F%E7%89%A9%E4%B8%8E%E6%96%B0%E5%92%8C%E6%88%90%E6%8A%80%E6%9C%AF%E5%90%88%E4%BD%9C%E6%88%90%E6%9E%9C%E5%AE%8C%E6%88%90%E5%95%86%E4%B8%9A%E5%8C%96%E8%90%BD%E5%9C%B0/",
+        "source_type": "partner",
+        "published_on": null,
+        "id": "D10A_CSI002001_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "url": "https://cnhu.com/newsDetails/335/zh-cn",
+        "title": "新和成与Bota Bio技术合作成果完成商业化落地",
+        "source_type": "company",
+        "published_on": "2024-06-24",
+        "id": "D10A_CSI002001_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A real biotechnology partnership does not validate a different AI inspection claim. Partner AI branding cannot retroactively establish AI contribution to the disclosed project.",
+    "limitations": "Need accessible quality-control technical report or named deployment evaluation. ESG access failure leaves protocol incomplete.",
+    "sector": "Specialty chemicals",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "NHU's quality-control AI claim is separate from its commercialized Bota Bio strain-development collaboration.",
+      "source_ids": [
+        "D10A_CSI002001_1",
+        "D10A_CSI002001_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "新和成 002001 人工智能 应用 产品",
+        "新和成 AI 实测 记者 独立 效果 评测",
+        "新和成 AI 大模型 合成 生物 研发 合作"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002001_1",
+        "D10A_CSI002001_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Need accessible quality-control technical report or named deployment evaluation. ESG access failure leaves protocol incomplete."
+      ]
+    }
+  },
+  {
+    "id": "CSI002027",
+    "company": "Focus Media Information Technology Co., Ltd.",
+    "symbols": [
+      "002027.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Focus Media says Zhongxiaozhi is used across staff and Focus Smart Investment supports AI-assisted advertising creation, targeting and review.",
+    "searches": [
+      "分众传媒 002027 人工智能 AI 应用 2026 监管 夸大",
+      "分众传媒 002027 人工智能 应用 产品",
+      "分众传媒 AI 实测 记者 独立 效果 评测",
+      "分众智投 众小智 AI 投放 客户 效果 体验"
+    ],
+    "claims": [
+      {
+        "claim": "Focus Media describes AI-assisted creative, targeting, optimization and attribution.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The August investor record separates future AI solutions, existing platform data cooperation and advertising purchased by AI businesses.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "AI advertisers' spending is not evidence of Focus's own AI effectiveness; attribution requires controls beyond NFC interactions.",
+        "confidence": "limited",
+        "limitations": "Obtain campaign lift experiments, attribution windows, targeting accuracy and data-consent controls."
+      },
+      {
+        "claim": "Focus Media says Zhongxiaozhi is used across staff and Focus Smart Investment supports AI-assisted advertising creation, targeting and review.",
+        "source_ids": [
+          "D10A_CSI002027_1",
+          "D10A_CSI002027_2"
+        ],
+        "evidence": "August and September IR records describe product launch and internal adoption. Asked about anonymous gaze/attention measurement, the company answers in exploratory terms; it does not confirm that proposed functionality is operating.",
+        "evidence_source_ids": [
+          "D10A_CSI002027_1",
+          "D10A_CSI002027_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Consistent issuer disclosures specify the offered workflow but do not independently establish attribution accuracy or campaign uplift. Search found no controlled customer comparison.",
+        "confidence": "limited",
+        "limitations": "NFC interactions and AI-advertiser revenue are not measurements of AI campaign optimization. Proposed features must remain prospective.",
+        "company_response": "Focus Media says Zhongxiaozhi is used across staff and Focus Smart Investment supports AI-assisted advertising creation, targeting and review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Focus Media August 2026 investor record",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12506139&stockid=002027",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "分众传媒(002027)_公司公告_分众传媒：投资者关系管理信息20260819新浪财经_新浪网",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12506139&stockid=002027",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002027_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "公司一直积极探索 AI 技术在广告营销领域的应用，持续优化智投系统的数据分析及投放能力，进一步丰富效果评估维度，提升广告投放的精准度和效率。对于您提出的匿名化注意力分析等技术方向，公司也将结合实际业务场景持续关注和探索。感谢您的建议与关注。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225568079.PDF#page=7",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002027_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Consistent issuer disclosures specify the offered workflow but do not independently establish attribution accuracy or campaign uplift. Search found no controlled customer comparison.",
+    "limitations": "NFC interactions and AI-advertiser revenue are not measurements of AI campaign optimization. Proposed features must remain prospective.",
+    "sector": "Advertising",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Focus Media says Zhongxiaozhi is used across staff and Focus Smart Investment supports AI-assisted advertising creation, targeting and review.",
+      "source_ids": [
+        "D10A_CSI002027_1",
+        "D10A_CSI002027_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "分众传媒 002027 人工智能 应用 产品",
+        "分众传媒 AI 实测 记者 独立 效果 评测",
+        "分众智投 众小智 AI 投放 客户 效果 体验"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002027_1",
+        "D10A_CSI002027_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "NFC interactions and AI-advertiser revenue are not measurements of AI campaign optimization. Proposed features must remain prospective."
+      ]
+    }
+  },
+  {
+    "id": "CSI002028",
+    "company": "Siyuan Electric Co., Ltd.",
+    "symbols": [
+      "002028.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Sieyuan's power-system study engineer describes AI-assisted reconstruction and simulation of a large PSS/E network with human engineering checks.",
+    "searches": [
+      "思源电气 002028 人工智能 AI 应用 2026 监管 夸大",
+      "思源电气 002028 人工智能 应用 产品",
+      "思源电气 AI 实测 记者 独立 效果 评测",
+      "Sieyuan Lei Huang AI PSSE 13000 model independent"
+    ],
+    "claims": [
+      {
+        "claim": "Sieyuan discusses data-center opportunities for supercapacitors, with commercial uncertainty.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The June investor record treats data centers as an end market; the search did not establish a specific AI-model claim.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Data-center equipment exposure is not autonomous AI functionality; no AI-washing conclusion is supported.",
+        "confidence": "limited",
+        "limitations": "Obtain AI-related customer/end-use revenue and any actual internal or product AI claims."
+      },
+      {
+        "claim": "Sieyuan's power-system study engineer describes AI-assisted reconstruction and simulation of a large PSS/E network with human engineering checks.",
+        "source_ids": [
+          "D10A_CSI002028_1",
+          "D10A_CSI002028_2"
+        ],
+        "evidence": "The technical post explicitly retains engineering judgments and checks. A company LinkedIn repost gives a separate 1,500-MW data-center simulation, assumptions and remaining damping problem. Both originate with the issuer/its engineer.",
+        "evidence_source_ids": [
+          "D10A_CSI002028_1",
+          "D10A_CSI002028_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Detailed qualified engineering disclosure reduces ambiguity, but no independently reproduced model or measured productivity comparison was located. Simulated grid effects are not field validation of AI output.",
+        "confidence": "limited",
+        "limitations": "No allegation of concealed autonomy is supported. Simulation assumptions, model access and claimed time saving need external review.",
+        "company_response": "Sieyuan's power-system study engineer describes AI-assisted reconstruction and simulation of a large PSS/E network with human engineering checks."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Sieyuan June 2026 investor record",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-06-29/1225395529.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "AI辅助PSS®E建模：13,000节点电力系统 | 思源电气",
+        "url": "https://www.sieyuan.com/news/ai-psse-power-system-model",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002028_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "#sieyuan #ai | Sieyuan Electric Co.,Ltd",
+        "url": "https://www.linkedin.com/posts/sieyuan_sieyuan-ai-activity-7497969408028389376-y-tc",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002028_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Detailed qualified engineering disclosure reduces ambiguity, but no independently reproduced model or measured productivity comparison was located. Simulated grid effects are not field validation of AI output.",
+    "limitations": "No allegation of concealed autonomy is supported. Simulation assumptions, model access and claimed time saving need external review.",
+    "sector": "Electrical equipment",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Sieyuan's power-system study engineer describes AI-assisted reconstruction and simulation of a large PSS/E network with human engineering checks.",
+      "source_ids": [
+        "D10A_CSI002028_1",
+        "D10A_CSI002028_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "思源电气 002028 人工智能 应用 产品",
+        "思源电气 AI 实测 记者 独立 效果 评测",
+        "Sieyuan Lei Huang AI PSSE 13000 model independent"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002028_1",
+        "D10A_CSI002028_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "No allegation of concealed autonomy is supported. Simulation assumptions, model access and claimed time saving need external review."
+      ]
+    }
+  },
+  {
+    "id": "CSI002049",
+    "company": "Unigroup Guoxin Microelectronics Co., Ltd.",
+    "symbols": [
+      "002049.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Unigroup Guoxin reports AI visual-perception chips passed market validation and are moving toward batch application, alongside new AI eSIM products.",
+    "searches": [
+      "紫光国微 002049 人工智能 AI 2026 应用 成效",
+      "紫光国微 002049 人工智能 应用 产品",
+      "紫光国微 AI 实测 记者 独立 效果 评测",
+      "紫光国微 AI视觉 感知 芯片 客户 产品 测试"
+    ],
+    "claims": [
+      {
+        "claim": "Unigroup Guoxin describes AI visual-perception applications and new AI eSIM products.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Investor disclosure anticipates volume growth; the interim filing lists security certifications and AI-related component demand.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Security certification is not AI-answer or vision accuracy, and projected volumes are not delivered sales.",
+        "confidence": "limited",
+        "limitations": "Obtain model function, product specifications, customer acceptance and revenue split."
+      },
+      {
+        "claim": "Unigroup Guoxin reports AI visual-perception chips passed market validation and are moving toward batch application, alongside new AI eSIM products.",
+        "source_ids": [
+          "D10A_CSI002049_1",
+          "D10A_CSI002049_2"
+        ],
+        "evidence": "The 2026 interim report distinguishes AI visual-perception products approaching batch application from other products already shipped. IR repeats this roadmap; no named AI-chip benchmark or customer acceptance data was located.",
+        "evidence_source_ids": [
+          "D10A_CSI002049_1",
+          "D10A_CSI002049_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Specific hardware and phase claims are identifiable, but broad commercial validation language is not an independent AI performance test. No supported discrepancy warrants a concern score.",
+        "confidence": "limited",
+        "limitations": "Do not transfer shipment quantities for E450R payment chips to AI perception products. Planned autonomous-driving architecture remains prospective.",
+        "company_response": "Unigroup Guoxin reports AI visual-perception chips passed market validation and are moving toward batch application, alongside new AI eSIM products."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Unigroup Guoxin September 2026 investor record",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225568122.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "紫光国芯微电子股份有限公司 2026 年半年度报告全文",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-15/44866b16-3896-4774-a063-e2c08aa9f642.PDF#page=10",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002049_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "紫光国微(002049)_公司公告_紫光国微：2026年9月16日投资者关系活动记录表新浪财经_新浪网",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12607672&stockid=002049",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002049_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Specific hardware and phase claims are identifiable, but broad commercial validation language is not an independent AI performance test. No supported discrepancy warrants a concern score.",
+    "limitations": "Do not transfer shipment quantities for E450R payment chips to AI perception products. Planned autonomous-driving architecture remains prospective.",
+    "sector": "Semiconductors",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Unigroup Guoxin reports AI visual-perception chips passed market validation and are moving toward batch application, alongside new AI eSIM products.",
+      "source_ids": [
+        "D10A_CSI002049_1",
+        "D10A_CSI002049_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "紫光国微 002049 人工智能 应用 产品",
+        "紫光国微 AI 实测 记者 独立 效果 评测",
+        "紫光国微 AI视觉 感知 芯片 客户 产品 测试"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002049_1",
+        "D10A_CSI002049_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Do not transfer shipment quantities for E450R payment chips to AI perception products. Planned autonomous-driving architecture remains prospective."
+      ]
+    }
+  },
+  {
+    "id": "CSI002050",
+    "company": "ZHEJIANG SANHUA INTELLIGENT CONTROLS CO.,LTD.",
+    "symbols": [
+      "002050.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Sanhua plans to extend AI and digital-employee tools across operations; its liquid-cooling and actuator products are separate physical components.",
+    "searches": [
+      "三花智控 002050 人工智能 AI 2026 应用 成效",
+      "三花智控 002050 人工智能 应用 产品",
+      "三花智控 AI 实测 记者 独立 效果 评测",
+      "三花智控 人工智能 视觉检测 AI 工厂"
+    ],
+    "claims": [
+      {
+        "claim": "Sanhua describes digital and AI applications across manufacturing and global operations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim report separately discusses liquid-cooling demand and an industry moving from robot validation toward pilots.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Component exposure to robotics or data centers does not substantiate general robot autonomy or AI-derived company savings.",
+        "confidence": "limited",
+        "limitations": "Obtain own deployed AI inventory, measured outcomes and product/customer scope."
+      },
+      {
+        "claim": "Sanhua plans to extend AI and digital-employee tools across operations; its liquid-cooling and actuator products are separate physical components.",
+        "source_ids": [
+          "D10A_CSI002050_1",
+          "D10A_CSI002050_2"
+        ],
+        "evidence": "July 6, 2026 IR describes future AI implementation and digital tools. August IR discusses thermal-management supply and actuator ramp-up, not an autonomous robot AI system supplied by Sanhua. ESG PDF full text was inaccessible.",
+        "evidence_source_ids": [
+          "D10A_CSI002050_1",
+          "D10A_CSI002050_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "The issuer uses qualified future-oriented language; neither hardware exposure nor this roadmap establishes realized AI benefits or deception. No deployment measurement was found.",
+        "confidence": "limited",
+        "limitations": "An accessible ESG implementation account and operational benchmark remain needed; protocol incomplete because substantive ESG source could not be read.",
+        "company_response": "Sanhua plans to extend AI and digital-employee tools across operations; its liquid-cooling and actuator products are separate physical components."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Sanhua interim report mirror",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12550185&stockid=002050",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "Company-specific AI activity disclosure",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12433636&stockid=002050",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002050_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "三花智控(002050)_公司公告_三花智控：2026年8月27日投资者关系活动记录表新浪财经_新浪网",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12563691&stockid=002050",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002050_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The issuer uses qualified future-oriented language; neither hardware exposure nor this roadmap establishes realized AI benefits or deception. No deployment measurement was found.",
+    "limitations": "An accessible ESG implementation account and operational benchmark remain needed; protocol incomplete because substantive ESG source could not be read.",
+    "sector": "Thermal-management components",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Sanhua plans to extend AI and digital-employee tools across operations; its liquid-cooling and actuator products are separate physical components.",
+      "source_ids": [
+        "D10A_CSI002050_1",
+        "D10A_CSI002050_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "三花智控 002050 人工智能 应用 产品",
+        "三花智控 AI 实测 记者 独立 效果 评测",
+        "三花智控 人工智能 视觉检测 AI 工厂"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002050_1",
+        "D10A_CSI002050_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "An accessible ESG implementation account and operational benchmark remain needed; protocol incomplete because substantive ESG source could not be read."
+      ]
+    }
+  },
+  {
+    "id": "CSI002074",
+    "company": "GUOXUAN HIGH-TECH CO.,LTD.",
+    "symbols": [
+      "002074.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Gotion describes industrial AI yield optimization and an AI-enabled energy-storage inspection system with improved maintenance and conversion efficiency.",
+    "searches": [
+      "国轩高科 002074 人工智能 AI 2026 应用 成效",
+      "国轩高科 002074 人工智能 应用 产品",
+      "国轩高科 AI 实测 记者 独立 效果 评测",
+      "国轩高科 AI 巡检 18.8 40% 独立 测试"
+    ],
+    "claims": [
+      {
+        "claim": "Gotion says its industrial AI platform optimizes yield, productivity and cost and supports battery monitoring.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim report identifies manufacturing optimization and warning systems but supplies no reviewed comparative validation.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Monitoring coverage is not proof of fault prediction or battery safety; optimization language remains unquantified.",
+        "confidence": "limited",
+        "limitations": "Obtain fault sensitivity, false alerts, time-to-warning, production baselines and independent tests."
+      },
+      {
+        "claim": "Gotion describes industrial AI yield optimization and an AI-enabled energy-storage inspection system with improved maintenance and conversion efficiency.",
+        "source_ids": [
+          "D10A_CSI002074_1",
+          "D10A_CSI002074_2"
+        ],
+        "evidence": "Its interim report names an industrial AI platform and Qianyuan Zhichu 2.0 embedded lightweight model. The NEX 2026 association article relays the executive's 40% maintenance-efficiency and 4–6-point conversion claims, not an independent test.",
+        "evidence_source_ids": [
+          "D10A_CSI002074_1",
+          "D10A_CSI002074_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Specific AI claim identified; insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Identifiable systems and quantified benefits remain company-origin assertions. No public test protocol or independent comparative outcome was located; lack of access alone cannot justify a negative score.",
+        "confidence": "limited",
+        "limitations": "Battery safety tests and cell shipment rankings are not tests of the AI inspection effect. AI-attributable contribution, baselines and operating conditions remain unresolved.",
+        "company_response": "Gotion describes industrial AI yield optimization and an AI-enabled energy-storage inspection system with improved maintenance and conversion efficiency."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Gotion interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495934.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "〖NEX2026〗国轩高科王启岁：以材料与数字科学为基石，全面推动AI赋能新能源提质增效",
+        "url": "https://www.cnecc.org.cn/news/124278",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002074_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "国轩高科股份有限公司2026年半年度报告全文",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495934.PDF#page=15",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002074_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Identifiable systems and quantified benefits remain company-origin assertions. No public test protocol or independent comparative outcome was located; lack of access alone cannot justify a negative score.",
+    "limitations": "Battery safety tests and cell shipment rankings are not tests of the AI inspection effect. AI-attributable contribution, baselines and operating conditions remain unresolved.",
+    "sector": "Batteries",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Gotion describes industrial AI yield optimization and an AI-enabled energy-storage inspection system with improved maintenance and conversion efficiency.",
+      "source_ids": [
+        "D10A_CSI002074_1",
+        "D10A_CSI002074_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "国轩高科 002074 人工智能 应用 产品",
+        "国轩高科 AI 实测 记者 独立 效果 评测",
+        "国轩高科 AI 巡检 18.8 40% 独立 测试"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002074_1",
+        "D10A_CSI002074_2"
+      ],
+      "alternative_strategy": "Searched named product/operational workflow and alternative issuer, partner or sector sources; distinguished issuer-origin repetition from independent corroboration.",
+      "remaining_questions": [
+        "Battery safety tests and cell shipment rankings are not tests of the AI inspection effect. AI-attributable contribution, baselines and operating conditions remain unresolved."
+      ]
+    }
+  }
+]

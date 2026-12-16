@@ -1,0 +1,162 @@
+[
+  {
+    "id": "TSXMCC0003",
+    "company": "McCoy Global Inc.",
+    "symbols": [
+      "MCB"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Supplies drilling and tubular-running equipment, sensors and automation systems.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "McCoy describes a machine-learning-enabled smarTR roadmap and ongoing commercialization of automated casing-running systems.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "McCoy Global Inc. artificial intelligence 2026",
+      "https://financialfilings.com/filings/mccoy-global-inc/interim-quarterly-report/2026/75806675/"
+    ],
+    "claims": [
+      {
+        "claim": "McCoy describes a machine-learning-enabled smarTR roadmap and ongoing commercialization of automated casing-running systems.",
+        "evidence": "The Q3 2026 issuer MD&A reproduced by FinancialFilings says adoption is slower than anticipated, reports a first controlled-rig sequence-automation trial, and says further validation is required before wider deployment.",
+        "reasoning": "Explicit maturity qualifications prevent treating the roadmap as already proven fully autonomous operations. Smart-tool sales are not a measured machine-learning benefit.",
+        "limitations": "Need original filing confirmation, active-well test protocols, intervention and connection-failure rates, measured labor savings and distinction between machine learning and conventional automation.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "McCoy Q3 2026 MD&A, reproduced issuer filing",
+        "url": "https://financialfilings.com/filings/mccoy-global-inc/interim-quarterly-report/2026/75806675/",
+        "published_on": "2026-11-06",
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer filing reproduced by third party",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Explicit maturity qualifications prevent treating the roadmap as already proven fully autonomous operations. Smart-tool sales are not a measured machine-learning benefit.",
+    "limitations": "Need original filing confirmation, active-well test protocols, intervention and connection-failure rates, measured labor savings and distinction between machine learning and conventional automation."
+  },
+  {
+    "id": "TSXUSG0001",
+    "company": "McEwen Inc.",
+    "symbols": [
+      "MUX"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold and silver producer with a copper-development investment.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Rob McEwen predicts AI will improve mining process design and flow over the next five to ten years.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "McEwen Inc. artificial intelligence 2026",
+      "https://www.metaltechnews.com/story/2026/07/08/critical-conversations/critical-conversations-with-rob-mcewen/2818.html"
+    ],
+    "claims": [
+      {
+        "claim": "Rob McEwen predicts AI will improve mining process design and flow over the next five to ten years.",
+        "evidence": "The July 2026 interview frames AI as a future industry development, and separately discusses copper demand from data centres. It does not report measured AI results at McEwen operations.",
+        "reasoning": "An executive forecast and demand exposure cannot be treated as a deployed proprietary AI product or a current productivity claim.",
+        "limitations": "Need named operational applications, deployment dates, project ownership, measured recoveries and baselines. This scoped interview does not establish an absence of AI elsewhere in the company.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Rob McEwen interview, Critical Conversations",
+        "url": "https://www.metaltechnews.com/story/2026/07/08/critical-conversations/critical-conversations-with-rob-mcewen/2818.html",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "source_type": "Executive interview",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An executive forecast and demand exposure cannot be treated as a deployed proprietary AI product or a current productivity claim.",
+    "limitations": "Need named operational applications, deployment dates, project ownership, measured recoveries and baselines. This scoped interview does not establish an absence of AI elsewhere in the company."
+  },
+  {
+    "id": "TSXMDA0001",
+    "company": "MDA Space Ltd.",
+    "symbols": [
+      "MDA"
+    ],
+    "sector": "Technology",
+    "business_summary": "Builds space robotics, satellites and geointelligence systems.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "MDA describes CHORUS near-real-time data exploitation aided by machine learning and AI.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "MDA Space Ltd. artificial intelligence 2026",
+      "https://filecache.investorroom.com/mr5ircnw_mda/754/MDA_Space_Ltd-Q3_2026-Investor_Presentation.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "MDA describes CHORUS near-real-time data exploitation aided by machine learning and AI.",
+        "evidence": "November investor slides describe the planned system. ICEYE's December 4 partner announcement confirms launch, communications and commissioning of its CHORUS X-band satellite; commissioning is not completed operational validation.",
+        "reasoning": "The launch updates the earlier planned-launch status but does not verify AI detection accuracy or delivered latency. Imaging resolution and swath width are different measures from model performance.",
+        "limitations": "Need commissioning acceptance, detection precision/recall, latency under matched conditions, independent customer validation and human-review workload. Do not attribute prospective CLS acquisition capabilities to a completed acquisition without closing evidence.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "MDA November 2026 investor presentation",
+        "url": "https://filecache.investorroom.com/mr5ircnw_mda/754/MDA_Space_Ltd-Q3_2026-Investor_Presentation.pdf",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "ICEYE confirms CHORUS launch and commissioning",
+        "url": "https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched",
+        "published_on": "2026-12-04",
+        "accessed_on": "2026-12-06",
+        "source_type": "Commercial partner",
+        "review_basis": "Opened and inspected launch, communications and commissioning statements."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The launch updates the earlier planned-launch status but does not verify AI detection accuracy or delivered latency. Imaging resolution and swath width are different measures from model performance.",
+    "limitations": "Need commissioning acceptance, detection precision/recall, latency under matched conditions, independent customer validation and human-review workload. Do not attribute prospective CLS acquisition capabilities to a completed acquisition without closing evidence."
+  }
+]

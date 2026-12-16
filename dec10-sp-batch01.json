@@ -1,0 +1,1355 @@
+﻿[
+    {
+        "id":  "SP0000066740",
+        "company":  "3M",
+        "symbols":  [
+                        "MMM"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000066740",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Ask 3M industrial adhesives and tapes assistant, June 2026 launch.",
+        "searches":  [
+                         "3M artificial intelligence product 2026 official",
+                         "3M artificial intelligence claims accuracy criticism evaluation",
+                         "3M Ask 3M industrial adhesives and tapes assistant  June 2026 launch  independent evaluation accuracy limitations 2026",
+                         "\"3M\" artificial intelligence AI implementation customer deployment",
+                         "\"3M\" AI independent review performance limitations claims",
+                         "\"Ask 3M\" review CES assistant tested materials"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "3M describes a launched assistant grounded in its documentation that helps customers choose materials.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The launch explains the initially limited adhesives/tapes scope and later expansion. Search surfaced unrelated litigation over an expert\u0027s AI drafting, not an evaluation of Ask 3M. Follow-up: The launch describes one engineer\u0027s development-stage use and links source documents; this is not a representative correctness study.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need a diverse application benchmark with incorrect recommendations and human escalation rates."
+                       },
+                       {
+                           "claim":  "3M has deployed enterprise generative-AI assistance, including a sales workflow assistant.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2",
+                                              "D10S3"
+                                          ],
+                           "evidence":  "AWS describes a deployed sales assistant with retrieval connectors and staged predictive/coaching/action workflows. A Frost \u0026 Sullivan workshop report separately describes 3M\u0027s enterprise assistant rollout. The December announcement\u0027s 30,000-employee expansion remains a plan, not a measured deployment count.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2",
+                                                       "D10S3"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "A specific operational implementation is described by its provider and in a workshop account. No mismatch was identified for this narrow deployment claim; productivity, materials accuracy and planned rollout benefits remain unverified.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need a diverse application benchmark with incorrect recommendations and human escalation rates.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ask 3M launch",
+                            "url":  "https://news.3m.com/2026-06-22-3M-launches-Ask-3M,-an-AI-powered-tool-for-faster-access-to-technical-expertise",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-22",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "3M\u0027s journey with AWS Quick",
+                            "url":  "https://aws.amazon.com/solutions/case-studies/3m-aws-quick/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "3M: reviewed follow-up source",
+                            "url":  "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S3",
+                            "title":  "3M innovation workshop: enterprise GenAI deployment",
+                            "url":  "https://www.frost.com/events/innovation/innovating-with-genai-key-takeaways-from-the-innovation-workshop-tour-a-quarterly-series-at-3m/",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-09-04",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No independent product accuracy evaluation located; verified source material does not guarantee every generated answer.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the launch\u0027s testing example and retrieval description; attempted the product About page, which required JavaScript.",
+                                         "Searched separately for corroborating or contrary evaluations; The launch describes one engineer\u0027s development-stage use and links source documents; this is not a representative correctness study."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need a diverse application benchmark with incorrect recommendations and human escalation rates."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2",
+                                               "D10S3"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"3M\" artificial intelligence AI implementation customer deployment",
+                                                  "\"3M\" AI independent review performance limitations claims",
+                                                  "\"Ask 3M\" review CES assistant tested materials"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2",
+                                                            "D10S3"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need a diverse application benchmark with incorrect recommendations and human escalation rates."
+                                                          ]
+                              },
+        "deep_review_notes":  "AWS describes a deployed sales assistant with retrieval connectors and staged predictive/coaching/action workflows. A Frost \u0026 Sullivan workshop report separately describes 3M\u0027s enterprise assistant rollout. The December announcement\u0027s 30,000-employee expansion remains a plan, not a measured deployment count."
+    },
+    {
+        "id":  "SP0000091142",
+        "company":  "A. O. Smith",
+        "symbols":  [
+                        "AOS"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000091142",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2025 annual report\u0027s operational AI disclosures, issued March 2026.",
+        "searches":  [
+                         "A O Smith artificial intelligence water heater official",
+                         "A O Smith AI water heater performance evaluation criticism",
+                         "\"A. O. Smith\" \"artificial intelligence\"",
+                         "A. O. Smith 2025 annual report s operational AI disclosures  issued March 2026  independent evaluation accuracy limitations 2026",
+                         "\"A. O. Smith\" artificial intelligence AI implementation customer deployment",
+                         "\"A. O. Smith\" AI independent review performance limitations claims",
+                         "\"A O Smith\" \"AI\" \"warranty\" customer implementation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "A. O. Smith reports expanded enterprise AI tools, training and an AI Hub, with better workflows, warranty management and customer support.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The opened annual report details activities but supplies no controlled measure for claimed accuracy or productivity gains. Water-heater testing results found in search address hardware efficiency, not these AI claims. Follow-up: The AI Hub and Power User Council are documented, but the efficiency statement has no numerical effect sizes.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need workflow baselines, sample sizes and warranty-error comparisons."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need workflow baselines, sample sizes and warranty-error comparisons.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 annual report",
+                            "url":  "https://investor.aosmith.com/static-files/324bff9e-73fc-49d9-b8d0-367c78e135de",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "A O Smith (AOS) Q1 2026 Earnings Transcript | The Motley Fool",
+                            "url":  "https://www.fool.com/earnings/call-transcripts/2026/04/30/a-o-smith-aos-q1-2026-earnings-transcript/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Internal use reported by management; effect size and comparative accuracy remain unverified.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the AI workforce and governance passage in the actual annual-report PDF.",
+                                         "Searched separately for corroborating or contrary evaluations; The AI Hub and Power User Council are documented, but the efficiency statement has no numerical effect sizes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need workflow baselines, sample sizes and warranty-error comparisons."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"A. O. Smith\" artificial intelligence AI implementation customer deployment",
+                                                  "\"A. O. Smith\" AI independent review performance limitations claims",
+                                                  "\"A O Smith\" \"AI\" \"warranty\" customer implementation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need workflow baselines, sample sizes and warranty-error comparisons."
+                                                          ]
+                              },
+        "deep_review_notes":  "The April 2026 earnings transcript describes AI agents for order, warranty and technical-support processes as early-stage initiatives. It provides no controlled timing or warranty-error comparison. The alternative warranty-specific search did not establish independent operational outcomes."
+    },
+    {
+        "id":  "SP0001467373",
+        "company":  "Accenture",
+        "symbols":  [
+                        "ACN"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI Refinery marketing case study; forecast versus realized benefit",
+        "searches":  [
+                         "Accenture AI Refinery independent evaluation claims results limitations",
+                         "Accenture AI Refinery marketing expected benefits independent test",
+                         "Accenture AI Refinery marketing case study  forecast versus realized benefit independent evaluation accuracy limitations 2026",
+                         "\"Accenture\" AI campaign 55% 6% independent evaluation",
+                         "\"Accenture\" \"embedded evaluation\" Anthropic blind",
+                         "\"Accenture\" artificial intelligence AI implementation customer deployment",
+                         "\"Accenture\" AI independent review performance limitations claims",
+                         "\"Accenture\" \"GPTZero\" response hallucinated November 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Agents support initial campaign drafts; expected speed-to-market improvement is 25â€“55%, with 6% cost savings.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Case study distinguishes drafts from completed briefs and explicitly labels expected benefits. Search located additional company material, not an independent outcome test. Follow-up: The case study still labels speed and cost effects as expected; the minutes figure concerns an initial draft.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Forecast wording is appropriately qualified, but realized benefit validation is not established.",
+                           "confidence":  "limited",
+                           "limitations":  "Need realized campaign measurements and a comparable non-agent workflow."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need realized campaign measurements and a comparable non-agent workflow. Additional evidence request: Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI Refinery: smarter, faster marketing",
+                            "url":  "https://www.accenture.com/en/case-studies/technology/ai-refinery-smarter-faster-marketing",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Partnering with Accenture on embedded evaluation \\ Anthropic",
+                            "url":  "https://www.anthropic.com/news/accenture-embedded-evaluation",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. The Anthropic announcement describes an embedded-evaluation partnership still being designed and funded by Anthropic. It does not independently measure Accenture\u0027s AI Refinery campaign outcomes. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Accenture \"Upskills\" Its Hallucinations Game",
+                            "url":  "https://gptzero.me/news/investigations-accenture",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Need realized campaign measurements and a comparable non-agent workflow.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "The Anthropic announcement describes an embedded-evaluation partnership still being designed and funded by Anthropic. It does not independently measure Accenture\u0027s AI Refinery campaign outcomes.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "Scoring omitted for forecast benefit; separate hallucinated-research reporting does not by itself test AI Refinery.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Checked forecasting language against the full marketing case study, separating SynOps results from AI Refinery projections.",
+                                                    "Searched separately for corroborating or contrary evaluations; The case study still labels speed and cost effects as expected; the minutes figure concerns an initial draft."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Need realized campaign measurements and a comparable non-agent workflow."
+                                                             ],
+                                     "source_ids":  [
+                                                        "S1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Accenture\" AI campaign 55% 6% independent evaluation",
+                                                    "\"Accenture\" \"embedded evaluation\" Anthropic blind"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "The Anthropic announcement describes an embedded-evaluation partnership still being designed and funded by Anthropic. It does not independently measure Accenture\u0027s AI Refinery campaign outcomes.",
+                                    "remaining_questions":  [
+                                                                "Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Accenture\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Accenture\" AI independent review performance limitations claims",
+                                                  "\"Accenture\" \"GPTZero\" response hallucinated November 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need realized campaign measurements and a comparable non-agent workflow. Additional evidence request: Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation."
+                                                          ]
+                              },
+        "deep_review_notes":  "GPTZero reports suspected hallucinated citations in three Accenture research papers, but explicitly cannot prove use of an LLM. This is a vendor investigation, not independent verification of AI Refinery campaign results. The response search found no adjudicated finding or company response resolving this specific issue. Neither the existing forecast nor suspected citation errors establishes the required campaign claim-output comparison."
+    },
+    {
+        "id":  "SP0000796343",
+        "company":  "Adobe Inc.",
+        "symbols":  [
+                        "ADBE"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Adobe Firefly model safety assurances and separation from partner models",
+        "searches":  [
+                         "Adobe Firefly commercially safe criticism training generated images independent",
+                         "Adobe Inc. Adobe Firefly model safety assurances and separation from partner models independent evaluation accuracy limitations 2026",
+                         "\"Adobe Firefly\" commercially safe training Midjourney Bloomberg response",
+                         "\"Adobe Firefly\" Midjourney training Bloomberg April 2024",
+                         "\"Adobe Inc.\" artificial intelligence AI implementation customer deployment",
+                         "\"Adobe Inc.\" AI independent review performance limitations claims",
+                         "\"Adobe Firefly\" review tested generative fill Photoshop"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Adobe describes its own Firefly models as commercially safe and trained on licensed Stock/public-domain material.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Current page distinguishes Adobe models from third-party models. The opened Tanzer complaint concerns book datasets for SlimLM/Nemotron, and expressly distinguishes Firefly\u0027s licensed images; it does not establish Firefly\u0027s safety claim is false. Follow-up: Partner documentation assigns model suitability to the creator and varies availability by region; it does not extend Firefly training assurances to every integrated model.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Training provenance and legal-safety assurances cannot be fully validated from the reviewed material.",
+                           "confidence":  "limited",
+                           "limitations":  "Need model-specific training-rights substantiation and adjudication of disputed allegations."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need model-specific training-rights substantiation and adjudication of disputed allegations. Additional evidence request: Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Adobe Firefly",
+                            "url":  "https://www.adobe.com/products/firefly.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Tanzer v Adobe complaint",
+                            "url":  "https://copyrightalliance.org/wp-content/uploads/2026/05/Tanzer-v.-Adobe.pdf",
+                            "source_type":  "court",
+                            "published_on":  "2026-05-18",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Adobe partner-model documentation",
+                            "url":  "https://helpx.adobe.com/mena_en/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "adbe-20260828",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Adobe Inc.: reviewed follow-up source",
+                            "url":  "https://www.macworld.com/article/2882655/i-used-all-of-photoshops-new-ai-features-on-my-mac-here-are-the-wild-results.html",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Need model-specific training-rights substantiation and adjudication of disputed allegations.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Revisited Firefly training-rights and commercial-safety searches. The attempted external DPIA PDF was inaccessible. Licensing or generated Stock-image debates alone do not demonstrate that the stated training policy is false.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "Commercial safety is not a guarantee covering every output or every partner model; complaint allegations are unproven.",
+                                     "status":  "addressed",
+                                     "disposition":  "monitoring_contested_record",
+                                     "checks":  [
+                                                    "Opened current partner-model documentation and searched for independent commercial-safety critiques.",
+                                                    "Searched separately for corroborating or contrary evaluations; Partner documentation assigns model suitability to the creator and varies availability by region; it does not extend Firefly training assurances to every integrated model."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Need model-specific training-rights substantiation and adjudication of disputed allegations."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Adobe Firefly\" commercially safe training Midjourney Bloomberg response",
+                                                    "\"Adobe Firefly\" Midjourney training Bloomberg April 2024"
+                                                ],
+                                    "source_ids":  [
+
+                                                   ],
+                                    "inaccessible_sources":  [
+                                                                 {
+                                                                     "url":  "https://vendorcompliance.surf.nl/wp-content/uploads/2026/02/SURF-DPIA-Adobe-v1.01.pdf#page=141",
+                                                                     "limitation":  "Open returned an error, no readable article text, or insufficient text for assessment. Not used as numerical evidence."
+                                                                 }
+                                                             ],
+                                    "decision":  "Revisited Firefly training-rights and commercial-safety searches. The attempted external DPIA PDF was inaccessible. Licensing or generated Stock-image debates alone do not demonstrate that the stated training policy is false.",
+                                    "remaining_questions":  [
+                                                                "Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Adobe Inc.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Adobe Inc.\" AI independent review performance limitations claims",
+                                                  "\"Adobe Firefly\" review tested generative fill Photoshop"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need model-specific training-rights substantiation and adjudication of disputed allegations. Additional evidence request: Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models."
+                                                          ]
+                              },
+        "deep_review_notes":  "Macworld\u0027s hands-on Photoshop test found small-object removal convincing while complex-background removal and generated boats failed. This supports limited real functionality but does not resolve Firefly training-rights/commercial-safety claims. The prior commercial-safety claim remains unscored; neither a working edit nor a failed edit adjudicates training rights."
+    },
+    {
+        "id":  "SP0000874761",
+        "company":  "AES Corporation",
+        "symbols":  [
+                        "AES"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0000874761",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Maximo solar-installation robotics.",
+        "searches":  [
+                         "AES Maximo AI robot solar installation official",
+                         "AES Maximo half cost time independent performance limitations",
+                         "AES Corporation Maximo solar-installation robotics  independent evaluation accuracy limitations 2026",
+                         "\"AES Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"AES Corporation\" AI independent review performance limitations claims",
+                         "\"AES\" \"Maximo\" robot solar installation independent review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AES markets panel installation in half the time at half the cost.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company reports 100 MW installed by March 2026 using four robots and describes computer vision with operator monitoring. Follow-up: The Maximo FAQ explicitly retains a human operator and towing driver, despite automating panel placement.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Deployment does not establish the comparative cost/time baseline. Insufficient evidence to score the advertised benefit.",
+                           "confidence":  "limited",
+                           "limitations":  "Need independently measured labor, operating conditions and cost denominators; no claim of fully workerless installation."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need independently measured labor, operating conditions and cost denominators; no claim of fully workerless installation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Maximo product",
+                            "url":  "https://www.aes.com/about-us/innovation/maximo",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "100 MW release",
+                            "url":  "https://www.prnewswire.com/news-releases/maximo-completes-100-mw-of-robotic-solar-installation-302723835.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "How to create an AI-energy startup in under six months",
+                            "url":  "https://www.latitudemedia.com/news/how-to-create-an-ai-energy-startup-in-under-six-months/",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Company reports, not independent matched-workload testing; installation cost is not total project cost.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the operational FAQ and searched for matched installation comparisons.",
+                                         "Searched separately for corroborating or contrary evaluations; The Maximo FAQ explicitly retains a human operator and towing driver, despite automating panel placement."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need independently measured labor, operating conditions and cost denominators; no claim of fully workerless installation."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"AES Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"AES Corporation\" AI independent review performance limitations claims",
+                                                  "\"AES\" \"Maximo\" robot solar installation independent review"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need independently measured labor, operating conditions and cost denominators; no claim of fully workerless installation."
+                                                          ]
+                              },
+        "deep_review_notes":  "Latitude Media reports an AES/AI Fund startup-building partnership with future internal deployment plans. A Maximo-specific alternative search found company claims and repetitions, not an independent cost/time denominator. This does not resolve the existing half-time/half-cost installation claim."
+    },
+    {
+        "id":  "SP0000004977",
+        "company":  "Aflac",
+        "symbols":  [
+                        "AFL"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Routine claims-processing AI described in Aflac\u0027s WorkForces report and executive explanation.",
+        "searches":  [
+                         "site.aflac.com AI artificial intelligence claims 2026",
+                         "Aflac artificial intelligence claims evaluation limitations",
+                         "site.aflac.com \"artificial intelligence\" \"claims\"",
+                         "Aflac Routine claims-processing AI described in Aflac s WorkForces report and executive explanation  independent evaluation accuracy limitations 2026",
+                         "\"Aflac\" artificial intelligence AI implementation customer deployment",
+                         "\"Aflac\" AI independent review performance limitations claims",
+                         "\"Aflac\" \"AI\" call center \"Farley\" pilot"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Aflac introduced AI/ML to automate routine claims processing and speed payments.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "An executive interview describes approval of simple claims, human review of recommended denials and the possibility of over-approval. It supports a constrained implementation, but supplies no independent measurement of net speed or accuracy. Follow-up: The report locates the routine-claims platform launch in 2022 and discusses faster payment as its intended benefit.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company disclosure with executive explanation; outcome evidence limited.",
+                           "conditional":  false,
+                           "reasoning":  "Actual use is described, but the benefit claim lacks an independently examined baseline in the reviewed material; missing validation alone is not washing.",
+                           "confidence":  "limited",
+                           "limitations":  "Need current deployment coverage, processing-time distribution and error/appeal outcomes."
+                       },
+                       {
+                           "claim":  "Aflac pilots AI knowledge assistance for customer-service agents while retaining human customer contact.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Chief Marketer\u0027s interview describes a human-agent support pilot with knowledge assistance and explicitly early customer-satisfaction results. This corroborates a bounded pilot claim, but the account is executive testimony rather than independent accuracy measurement; prior payment-speed/claims-automation benefits remain unverified.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The described use is a bounded pilot with human agents and preliminary results, rather than guaranteed automated service. The interview establishes the operational scope sufficiently for a limited-confidence deployment-only assessment; no payment-speed or customer-satisfaction magnitude is cleared.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need current deployment coverage, processing-time distribution and error/appeal outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Aflac WorkForces Report, AI section",
+                            "url":  "https://new.aflac.com/-/media/aflaccom/files/aflac-workforces-report/2023-aflac-awr-executive-summary.ashx?hash=780945F77C5F725B17049590BA7CCBEA\u0026rev=48ad4a2ff8d64022a03f95af6357e3dc",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Aflac executive explains AI guardrails",
+                            "url":  "https://www.inc.com/ben-sherry/which-tasks-can-you-delegate-to-ai-aflac-s-guardrails-might-hold-the-answer.html",
+                            "source_type":  "reporting",
+                            "published_on":  "2023-12-04",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "When Aflac Integrates AI into Customer Service — And When It Doesn’t - Chief Marketer",
+                            "url":  "https://www.chiefmarketer.com/when-aflac-integrates-ai-into-customer-service-and-when-it-doesnt/",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Historical deployment account, not an audit of 2026 claims decisions. A current privacy-policy open was blocked; the accessible company report was reviewed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Located the AI passage within the 42-page company report instead of treating employee survey percentages as system performance.",
+                                         "Searched separately for corroborating or contrary evaluations; The report locates the routine-claims platform launch in 2022 and discusses faster payment as its intended benefit."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need current deployment coverage, processing-time distribution and error/appeal outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Aflac\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Aflac\" AI independent review performance limitations claims",
+                                                  "\"Aflac\" \"AI\" call center \"Farley\" pilot"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need current deployment coverage, processing-time distribution and error/appeal outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Chief Marketer\u0027s interview describes a human-agent support pilot with knowledge assistance and explicitly early customer-satisfaction results. This corroborates a bounded pilot claim, but the account is executive testimony rather than independent accuracy measurement; prior payment-speed/claims-automation benefits remain unverified."
+    },
+    {
+        "id":  "SP0000002969",
+        "company":  "Air Products",
+        "symbols":  [
+                        "APD"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0000002969",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "unclear",
+        "review_status":  "limited",
+        "scope":  "Public innovation-page statements on evaluating AI and machine learning.",
+        "searches":  [
+                         "Air Products artificial intelligence operations official",
+                         "Air Products artificial intelligence claims evaluation criticism",
+                         "site:airproducts.com \"artificial intelligence\" \"innovation\"",
+                         "Air Products Public innovation-page statements on evaluating AI and machine learning  independent evaluation accuracy limitations 2026",
+                         "\"Air Products\" artificial intelligence AI implementation customer deployment",
+                         "\"Air Products\" AI independent review performance limitations claims",
+                         "\"Air Products\" \"ProcessMD\" \"Siemens\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Search indexed an Air Products innovation statement about evaluating AI and machine-learning tools for the digital workplace.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Both US and China innovation pages failed to open (403/502); no relevant claim-specific independent evaluation was located. Shareholder criticism found concerned unrelated financial performance. Follow-up: The November 2026 10-K explicitly treats AI development as part of technology strategy and warns it may fail; it supplies no efficacy measure.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need specific deployed workplace tools and productivity results; the innovation-page text remains only indexed."
+                       },
+                       {
+                           "claim":  "Air Products uses predictive analytics and machine learning in ProcessMD to support human monitoring of industrial plants.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Automation World\u0027s technical reporting describes ProcessMD connected through Siemens MindSphere, with human engineers interpreting plant signals and a specific compressor/cooling-water diagnosis. MIT\u0027s disclosure explorer separately identifies ProcessMD as predictive machine-learning monitoring. These sources support an actual analytics implementation, not autonomous plant operation or independently verified savings.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The implementation is described through a named architecture, operating example and independent trade reporting, consistent with human-supported monitoring. No mismatch is identified in that scope. Historical expected annual savings and current performance remain outside the score.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need specific deployed workplace tools and productivity results; the innovation-page text remains only indexed.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Innovation (access restricted)",
+                            "url":  "https://www.airproducts.com/company/innovation",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Air Products 2026 10-K",
+                            "url":  "https://investors.airproducts.com/static-files/c48c9ac4-9c24-417c-b694-f1dab764cd0f",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Air Products and Chemicals AI risk disclosures | MIT AI Risk Initiative",
+                            "url":  "https://airisk.mit.edu/company-disclosures-explorer/companies/air-products-and-chemicals",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Air Products: reviewed follow-up source",
+                            "url":  "https://www.automationworld.com/home/article/13320033/air-products-extends-business-with-mindsphere-enabled-services",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Source access prevented full verification; AI relevance remains provisional.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the new company-hosted 10-K after innovation-page and regional-mirror access failures; read the AI development risk passage.",
+                                         "Searched separately for corroborating or contrary evaluations; The November 2026 10-K explicitly treats AI development as part of technology strategy and warns it may fail; it supplies no efficacy measure."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need specific deployed workplace tools and productivity results; the innovation-page text remains only indexed."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Air Products\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Air Products\" AI independent review performance limitations claims",
+                                                  "\"Air Products\" \"ProcessMD\" \"Siemens\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need specific deployed workplace tools and productivity results; the innovation-page text remains only indexed."
+                                                          ]
+                              },
+        "deep_review_notes":  "Automation World\u0027s technical reporting describes ProcessMD connected through Siemens MindSphere, with human engineers interpreting plant signals and a specific compressor/cooling-water diagnosis. MIT\u0027s disclosure explorer separately identifies ProcessMD as predictive machine-learning monitoring. These sources support an actual analytics implementation, not autonomous plant operation or independently verified savings."
+    },
+    {
+        "id":  "SP0001035443",
+        "company":  "Alexandria Real Estate Equities",
+        "symbols":  [
+                        "ARE"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0001035443",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2025 annual-report employee AI disclosure.",
+        "searches":  [
+                         "Alexandria Real Estate Equities artificial intelligence operations",
+                         "Alexandria Real Estate artificial intelligence misleading claims",
+                         "Alexandria Real Estate Equities 2025 annual-report employee AI disclosure  independent evaluation accuracy limitations 2026",
+                         "\"Alexandria Real Estate Equities\" artificial intelligence AI implementation customer deployment",
+                         "\"Alexandria Real Estate Equities\" AI independent review performance limitations claims",
+                         "\"Alexandria\" \"AI\" \"Labspace\" 2026 tenant"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Alexandria discloses employee generative-AI and automated-decision technology use.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "January 2026 filing acknowledges use and operational risks; tenant AI is separate from landlord capability. Follow-up: The filing confirms employee use and discusses personal-information obligations; it does not validate tenant AI products.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Use/risk disclosure supplies no testable claim-output comparison.",
+                           "confidence":  "limited",
+                           "limitations":  "Need internal use-case boundaries and any measured results; tenant activity remains separate."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need internal use-case boundaries and any measured results; tenant activity remains separate.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Annual filing mirror",
+                            "url":  "https://fintel.io/doc/sec-alexandria-real-estate-equities-inc-1035443-10k-2026-january-26-20479-2456",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "2025 ANNUAL REPORT",
+                            "url":  "https://www.are.com/ar/ARE2025.pdf#page=136",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No complete internal-system or tenant audit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the precise employee-use risk disclosure and searched for independent operational evaluation.",
+                                         "Searched separately for corroborating or contrary evaluations; The filing confirms employee use and discusses personal-information obligations; it does not validate tenant AI products."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need internal use-case boundaries and any measured results; tenant activity remains separate."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Alexandria Real Estate Equities\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Alexandria Real Estate Equities\" AI independent review performance limitations claims",
+                                                  "\"Alexandria\" \"AI\" \"Labspace\" 2026 tenant"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need internal use-case boundaries and any measured results; tenant activity remains separate."
+                                                          ]
+                              },
+        "deep_review_notes":  "The 2025 annual report explicitly says employees use generative AI/automated decision-making and describes privacy obligations. Searches also surface tenants\u0027 AI activity, which is not Alexandria\u0027s own validated capability. This establishes relevance but no measurable internal outcome to score."
+    },
+    {
+        "id":  "SP0001579241",
+        "company":  "Allegion",
+        "symbols":  [
+                        "ALLE"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001579241",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Allegion/CISA customer-service chatbot disclosures.",
+        "searches":  [
+                         "Allegion artificial intelligence product official",
+                         "Allegion artificial intelligence claims criticism evaluation",
+                         "\"Allegion\" \"AI\" chatbot accuracy",
+                         "Allegion Allegion CISA customer-service chatbot disclosures  independent evaluation accuracy limitations 2026",
+                         "\"Allegion\" artificial intelligence AI implementation customer deployment",
+                         "\"Allegion\" AI independent review performance limitations claims",
+                         "\"Allegion\" \"chatbot\" customer support AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Allegion describes a customer-service chatbot combining scripts, machine learning and generative AI.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its terms expressly warn that probabilistic answers can be inaccurate or misleading and limit the tool to general information. No claim-specific independent accuracy evaluation located. Follow-up: An Allegion AI director\u0027s published explanation distinguishes scripted systems, retrieval chatbots and action-taking assistants, and stresses testing and user awareness. The CISA terms body still did not render.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need the operative chatbot terms and deployed-system evaluation; general architectural guidance does not prove this chatbot\u0027s capabilities."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need the operative chatbot terms and deployed-system evaluation; general architectural guidance does not prove this chatbot\u0027s capabilities.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CISA terms of use",
+                            "url":  "https://cisa.com/it/termini-di-utilizzo/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Allegion chatbot terms (indexed text; opened page incomplete)",
+                            "url":  "https://mea.allegion.com/en/terms-of-use.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Allegion AI director on chatbot architectures",
+                            "url":  "https://www.securityindustry.org/2024/07/16/understanding-the-evolution-from-classic-chatbots-to-rag-chatbots-to-ai-powered-assistants/",
+                            "source_type":  "company author",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Terms of Use",
+                            "url":  "https://mea.allegion.com/en/terms-of-use.html",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Allegion: reviewed follow-up source",
+                            "url":  "https://axasecurity.com/en/terms-of-use/",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Terms describe possible use rather than a quantified benefit; MEA page rendering was incomplete. No inference of deceptive automation.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the director-authored technical explanation after retrying both language versions of CISA terms.",
+                                         "Searched separately for corroborating or contrary evaluations; An Allegion AI director\u0027s published explanation distinguishes scripted systems, retrieval chatbots and action-taking assistants, and stresses testing and user awareness. The CISA terms body still did not render."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need the operative chatbot terms and deployed-system evaluation; general architectural guidance does not prove this chatbot\u0027s capabilities."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Allegion\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Allegion\" AI independent review performance limitations claims",
+                                                  "\"Allegion\" \"chatbot\" customer support AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need the operative chatbot terms and deployed-system evaluation; general architectural guidance does not prove this chatbot\u0027s capabilities."
+                                                          ]
+                              },
+        "deep_review_notes":  "Targeted searches located indexed chatbot terms and an AXA-brand terms page, but opened pages did not expose the operative chatbot passages. Job advertisements are not implementation tests. The inaccessible terms prevent completion of the claim-specific evidence check."
+    },
+    {
+        "id":  "SP0000352541",
+        "company":  "Alliant Energy",
+        "symbols":  [
+                        "LNT"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0000352541",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Workplace AI governance.",
+        "searches":  [
+                         "Alliant Energy artificial intelligence machine learning",
+                         "Alliant Energy AI pilot results artificial intelligence",
+                         "Alliant Energy Workplace AI governance  independent evaluation accuracy limitations 2026",
+                         "\"Alliant Energy\" artificial intelligence AI implementation customer deployment",
+                         "\"Alliant Energy\" AI independent review performance limitations claims",
+                         "\"Alliant Energy\" \"artificial intelligence\" \"maintenance\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Alliant\u0027s conduct code discusses governed employee AI use.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The code identifies security risks and employee responsibility, not measured AI performance. Follow-up: The code requires approved tools, checking accuracy and human oversight, and forbids assuming AI output is inherently accurate.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Governance establishes relevance but does not support a performance score.",
+                           "confidence":  "limited",
+                           "limitations":  "Need implementation audit and concrete operational metrics; a conduct rule does not establish compliance."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need implementation audit and concrete operational metrics; a conduct rule does not establish compliance.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Code of conduct",
+                            "url":  "https://www.alliantenergy.com/-/media/alliant/documents/aboutus/alliant-energy-code-of-conduct.pdf?hash=50A6551826CEF256D69540B762C7A7D5\u0026sc_lang=en",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "# How we conduct business",
+                            "url":  "https://www.alliantenergy.com/-/media/alliant/documents/aboutus/alliant-energy-code-of-conduct.pdf?hash=50A6551826CEF256D69540B762C7A7D5\u0026sc_lang=en#page=15",
+                            "source_type":  "research follow-up source",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No independently evaluated product or quantified benefit established.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the code\u0027s AI workplace section, including explicit user responsibilities.",
+                                         "Searched separately for corroborating or contrary evaluations; The code requires approved tools, checking accuracy and human oversight, and forbids assuming AI output is inherently accurate."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need implementation audit and concrete operational metrics; a conduct rule does not establish compliance."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Alliant Energy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Alliant Energy\" AI independent review performance limitations claims",
+                                                  "\"Alliant Energy\" \"artificial intelligence\" \"maintenance\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need implementation audit and concrete operational metrics; a conduct rule does not establish compliance."
+                                                          ]
+                              },
+        "deep_review_notes":  "The conduct code requires approved tools, output review and human judgment, and warns against assuming AI output is inherently accurate. These are governance rules, not audited implementation or operational-result evidence. The maintenance-focused alternative search did not establish a company-specific measured AI deployment."
+    }
+]

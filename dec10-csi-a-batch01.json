@@ -1,0 +1,1188 @@
+[
+  {
+    "id": "CSI000001",
+    "company": "Ping An Bank Co., Ltd.",
+    "symbols": [
+      "000001.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Ping An Bank reports more than 500 deployed large-model scenarios by September 2026. Additional December review: Ping An Bank's digital-finance case study describes AI-assisted risk models and digital customer service, but does not independently reproduce the bank's 2026 efficiency calculation.",
+    "searches": [
+      "平安银行 000001 人工智能 AI 2026 应用 成效",
+      "平安银行 000001 人工智能 AI 落地 客户 应用 实测",
+      "平安银行 人工智能 独立 评测 效果 质疑 宣传",
+      "平安银行 AI 智能客服 记者 实测"
+    ],
+    "claims": [
+      {
+        "claim": "Ping An Bank reports more than 500 deployed large-model scenarios by September 2026.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The Q3 filing reports 21.7 billion average daily tokens, alongside model evaluation and memory upgrades.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Token consumption and scenario counts establish activity, not advice accuracy or improved customer outcomes.",
+        "confidence": "limited",
+        "limitations": "Request scenario definitions, human approvals, error rates and customer-impact testing."
+      },
+      {
+        "claim": "Ping An Bank reports approximately 57% average operational efficiency improvement across 67 scenarios supported by 164 operational-review agents in January–September 2026.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Printed page 13 supplies the reported percentage and deployment counts. The reviewed passage does not define the efficiency denominator, counterfactual, sample selection or independent validation.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company-reported outcome; underlying test records not obtained.",
+        "conditional": false,
+        "reasoning": "This is a measurable benefit representation to investigate, not independent proof of its accuracy or an established contradiction.",
+        "confidence": "limited",
+        "limitations": "Request task definitions, baseline periods, case-level timings, human rework, error rates and independent validation."
+      },
+      {
+        "claim": "Ping An Bank's digital-finance case study describes AI-assisted risk models and digital customer service, but does not independently reproduce the bank's 2026 efficiency calculation.",
+        "source_ids": [
+          "D10A_CSI000001_1"
+        ],
+        "evidence": "The opened case study recounts lending and digital-service adoption. A separate reporter demonstration concerned Ping An Group's insurance/medical service platform, so it was rejected as validation of listed Ping An Bank.",
+        "evidence_source_ids": [
+          "D10A_CSI000001_1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "The bank has meaningful AI claims; narrative adoption evidence does not resolve the existing 57% operational-efficiency representation.",
+        "confidence": "limited",
+        "limitations": "Obtain bank-specific scenario baselines, error/rework rates and the calculation behind the 57% benefit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Ping An Bank Q3 2026 report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225621667.PDF",
+        "source_type": "company filing",
+        "published_on": "2026-10-24",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened CNINFO filing; inspected printed pages 13–14 and verified Chinese numerical units. Issuer assertions, not independent performance validation."
+      },
+      {
+        "id": "D10A_CSI000001_1",
+        "title": "Financial Consulting/Planning Institute case study",
+        "url": "https://www.fcpi.org/articleDetail/6373?periodicalId=15",
+        "source_type": "research commentary",
+        "published_on": null,
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The bank has meaningful AI claims; narrative adoption evidence does not resolve the existing 57% operational-efficiency representation.",
+    "limitations": "Request scenario definitions, calculation and baseline for the reported 57% efficiency improvement, human approvals, error rates and customer-impact testing. December review: Obtain bank-specific scenario baselines, error/rework rates and the calculation behind the 57% benefit.",
+    "sector": "Banking",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Request scenario definitions, human approvals, error rates and customer-impact testing.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the primary filing and confirmed that 217 hundred-million tokens equals 21.7 billion daily tokens.",
+        "Identified a separate approximately 57% efficiency claim with 164 agents across 67 scenarios; separated it from adoption counts."
+      ],
+      "remaining_questions": [
+        "Obtain the efficiency calculation, matched baseline and human-rework/error data; independent customer-impact validation is still missing."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Ping An Bank's digital-finance case study describes AI-assisted risk models and digital customer service, but does not independently reproduce the bank's 2026 efficiency calculation.",
+      "source_ids": [
+        "D10A_CSI000001_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "平安银行 000001 人工智能 AI 落地 客户 应用 实测",
+        "平安银行 人工智能 独立 评测 效果 质疑 宣传",
+        "平安银行 AI 智能客服 记者 实测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000001_1"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The opened case study recounts lending and digital-service adoption. A separate reporter demonstration concerned Ping An Group's insurance/medical service platform, so it was rejected as validation of listed Ping An Bank.",
+      "remaining_questions": [
+        "Obtain bank-specific scenario baselines, error/rework rates and the calculation behind the 57% benefit."
+      ]
+    }
+  },
+  {
+    "id": "CSI000002",
+    "company": "China Vanke Co Ltd",
+    "symbols": [
+      "000002.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Vanke reports wider use of its AI engineering and drawing-review products. Additional December review: Vanke says it uses AI drawing review, construction-site inspection and property-service assistants; the response directs investors to periodic reports.",
+    "searches": [
+      "万科A 000002 人工智能 AI 2026 应用 成效",
+      "万科A 000002 人工智能 AI 落地 客户 应用 实测",
+      "万科A 人工智能 独立 评测 效果 质疑 宣传",
+      "万科 AI 审图 工程 记者 实地"
+    ],
+    "claims": [
+      {
+        "claim": "Vanke reports wider use of its AI engineering and drawing-review products.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim summary describes AI, robotics, big data and IoT together, and continued deployment of established products.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Bundled digital transformation does not isolate AI performance or establish inaccurate representations.",
+        "confidence": "limited",
+        "limitations": "Obtain model-specific drawing-review validation, false negatives and measured project efficiencies; separate subsidiaries and deployment scope."
+      },
+      {
+        "claim": "Vanke says it uses AI drawing review, construction-site inspection and property-service assistants; the response directs investors to periodic reports.",
+        "source_ids": [
+          "D10A_CSI000002_1",
+          "D10A_CSI000002_2"
+        ],
+        "evidence": "The opened response lists applications but supplies no comparative error rates or measured cost reduction. The interim filing identifies AIoT property-service operations; this is issuer disclosure rather than a third-party drawing-review test.",
+        "evidence_source_ids": [
+          "D10A_CSI000002_1",
+          "D10A_CSI000002_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "Named use cases establish eligibility, while the evidence reviewed does not establish output accuracy or a material contradiction.",
+        "confidence": "limited",
+        "limitations": "Obtain drawing-review false-negative tests and independent customer/deployment confirmation; the report's engineering passages were not fully recovered."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Vanke 2026 interim summary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225523101.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened. Direct retrieval attempted on 2026-11-29 but timed out; full-text verification remains incomplete."
+      },
+      {
+        "id": "D10A_CSI000002_1",
+        "title": "Vanke investor-platform AI response",
+        "url": "https://www.nbd.com.cn/articles/2025-12-18/4186714.html",
+        "source_type": "issuer response reproduced by media",
+        "published_on": "2025-12-18",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      },
+      {
+        "id": "D10A_CSI000002_2",
+        "title": "Vanke 2025 interim report",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0822/2025082201692_c.pdf",
+        "source_type": "company filing",
+        "published_on": "2025-08-22",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Named use cases establish eligibility, while the evidence reviewed does not establish output accuracy or a material contradiction.",
+    "limitations": "Obtain model-specific drawing-review validation, false negatives and measured project efficiencies; separate subsidiaries and deployment scope. December review: Obtain drawing-review false-negative tests and independent customer/deployment confirmation; the report's engineering passages were not fully recovered.",
+    "sector": "Real estate",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Vanke says it uses AI drawing review, construction-site inspection and property-service assistants; the response directs investors to periodic reports.",
+      "source_ids": [
+        "D10A_CSI000002_1",
+        "D10A_CSI000002_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "万科A 000002 人工智能 AI 落地 客户 应用 实测",
+        "万科A 人工智能 独立 评测 效果 质疑 宣传",
+        "万科 AI 审图 工程 记者 实地"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000002_1",
+        "D10A_CSI000002_2"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The opened response lists applications but supplies no comparative error rates or measured cost reduction. The interim filing identifies AIoT property-service operations; this is issuer disclosure rather than a third-party drawing-review test.",
+      "remaining_questions": [
+        "Obtain drawing-review false-negative tests and independent customer/deployment confirmation; the report's engineering passages were not fully recovered."
+      ]
+    }
+  },
+  {
+    "id": "CSI000063",
+    "company": "ZTE Corporation",
+    "symbols": [
+      "000063.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS. Additional December review: ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
+    "searches": [
+      "中兴通讯 000063 人工智能 AI 2026 应用 成效",
+      "\"中兴通讯\" 000063 人工智能 独立 测评 AI 夸大 宣传 实测",
+      "\"ZTE\" \"MLPerf\" inference results",
+      "中兴通讯 000063 人工智能 AI 落地 客户 应用 实测",
+      "中兴通讯 人工智能 独立 评测 效果 质疑 宣传",
+      "中兴 ZIS 推理 测试 独立 MLPerf"
+    ],
+    "claims": [
+      {
+        "claim": "ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "The issuer article describes laboratory testing with a domestic operator in the second half of 2025, using domestic GPUs and DeepSeek-R1 671B with Int8 quantization. It reports the peak per-card throughput improvement but does not provide an independently reproduced benchmark in the examined passage.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Peak throughput is workload-dependent and does not mean equivalent output accuracy or lower total cost across deployments.",
+        "confidence": "limited",
+        "limitations": "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction."
+      },
+      {
+        "claim": "ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
+        "source_ids": [
+          "D10A_CSI000063_1",
+          "D10A_CSI000063_2"
+        ],
+        "evidence": "The product page describes model tooling. The test announcement names a laboratory and product categories, but the underlying report and comparative ZIS 7.6-fold throughput measurements were not obtained.",
+        "evidence_source_ids": [
+          "D10A_CSI000063_1",
+          "D10A_CSI000063_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "A test announcement about different product categories cannot independently validate the existing precisely quantified ZIS claim. No negative score is inferred from unavailable reports.",
+        "confidence": "limited",
+        "limitations": "Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "ZTE April 2026 technical magazine",
+        "url": "https://www.zte.com.cn/content/dam/zte-site/res-www-zte-com-cn/mediares/magazine/publication/tech_cn/pdf/202604-new.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "F1",
+        "title": "ZTE: Efficient inference accelerates AI deployment (April 2026 article)",
+        "url": "https://www.zte.com.cn/china/about/magazine/zte-technologies/2026/4/3/6.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Search-returned issuer article passage reviewed. Direct article request timed out; opened magazine PDF text did not return the numeric phrase through find."
+      },
+      {
+        "id": "D10A_CSI000063_1",
+        "title": "ZTE AI Studio product specification",
+        "url": "https://www.zte.com.cn/china/solutions_latest/computing_infrastructure/AIS.html",
+        "source_type": "company product material",
+        "published_on": null,
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      },
+      {
+        "id": "D10A_CSI000063_2",
+        "title": "ZTE announcement of CAICT/Taier tests",
+        "url": "https://openlab.zte.com.cn/zh-CN/news/2026/3/ZTE-s-Three-Smart-Computing-Products-Pass-Authoritative-Laboratory-Tests",
+        "source_type": "company announcement",
+        "published_on": "2026-03-19",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A test announcement about different product categories cannot independently validate the existing precisely quantified ZIS claim. No negative score is inferred from unavailable reports.",
+    "limitations": "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions.",
+    "sector": "Telecommunications equipment",
+    "follow_up": {
+      "reviewed_on": "2026-12-09",
+      "original_questions": "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Chinese ZIS performance searches and an older presentation lead did not yield an accessible matched independent throughput test.",
+        "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+      ],
+      "remaining_questions": [
+        "Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "prior_follow_ups": [
+      {
+        "reviewed_on": "2026-11-29",
+        "original_questions": "Obtain model, precision, hardware, baseline, context length and latency constraints plus independently reproduced tests.",
+        "status": "addressed",
+        "disposition": "external_evidence_needed",
+        "checks": [
+          "Opened the magazine PDF and checked for the numeric claim; the extracted text did not locate it.",
+          "Located a matching primary issuer article through search and identified model, quantization and laboratory-test period.",
+          "Removed the uncited network fault-location comparison from this claim's evidence."
+        ],
+        "remaining_questions": [
+          "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction."
+        ],
+        "source_ids": [
+          "F1"
+        ]
+      }
+    ],
+    "research_passes": [
+      {
+        "id": "expansion-2026-12-09",
+        "reviewed_on": "2026-12-09",
+        "status": "researched_unscored",
+        "queries": [
+          "\"中兴通讯\" 000063 人工智能 独立 测评 AI 夸大 宣传 实测",
+          "\"ZTE\" \"MLPerf\" inference results"
+        ],
+        "source_ids": [],
+        "inaccessible_sources": [
+          {
+            "url": "https://s41721.pcdn.co/wp-content/uploads/2020/12/Wang-Xinhui-Living-on-AI-present-and-future.pdf#page=13",
+            "limitation": "Open returned an error, no readable article text, or insufficient text for assessment. Not used as numerical evidence."
+          }
+        ],
+        "decision": "Chinese ZIS performance searches and an older presentation lead did not yield an accessible matched independent throughput test.",
+        "remaining_questions": [
+          "Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence."
+        ]
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
+      "source_ids": [
+        "D10A_CSI000063_1",
+        "D10A_CSI000063_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "中兴通讯 000063 人工智能 AI 落地 客户 应用 实测",
+        "中兴通讯 人工智能 独立 评测 效果 质疑 宣传",
+        "中兴 ZIS 推理 测试 独立 MLPerf"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000063_1",
+        "D10A_CSI000063_2"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The product page describes model tooling. The test announcement names a laboratory and product categories, but the underlying report and comparative ZIS 7.6-fold throughput measurements were not obtained.",
+      "remaining_questions": [
+        "Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
+      ]
+    }
+  },
+  {
+    "id": "CSI000100",
+    "company": "TCL Technology Group Corporation",
+    "symbols": [
+      "000100.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "TCL Technology says its display-domain X-Intelligence model outperforms general models in relevant evaluations. Additional December review: TCL CSOT introduced X-Intelligence 2.0 for semiconductor-display workflows with Tsinghua University and Zhipu cooperation.",
+    "searches": [
+      "TCL科技 000100 人工智能 AI 2026 应用 成效",
+      "TCL科技 000100 人工智能 AI 落地 客户 应用 实测",
+      "TCL科技 人工智能 独立 评测 效果 质疑 宣传",
+      "TCL 华星 人工智能 记者 现场 灯塔"
+    ],
+    "claims": [
+      {
+        "claim": "TCL Technology says its display-domain X-Intelligence model outperforms general models in relevant evaluations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim filing names automated and expert assessments while describing AI-native factories as a development path.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Domain-specific claimed superiority cannot establish general superiority or achieved autonomous manufacturing.",
+        "confidence": "limited",
+        "limitations": "Obtain evaluation tasks, held-out data, judge design, comparator versions and deployed production outcome measurements."
+      },
+      {
+        "claim": "TCL CSOT introduced X-Intelligence 2.0 for semiconductor-display workflows with Tsinghua University and Zhipu cooperation.",
+        "source_ids": [
+          "D10A_CSI000100_1"
+        ],
+        "evidence": "The opened CLS article identifies the model and collaborators, but describes claimed productivity benefits rather than a reproduced comparison with general-purpose models. Broader TCL-group AI benefits and television products were not attributed automatically to TCL Technology.",
+        "evidence_source_ids": [
+          "D10A_CSI000100_1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "The relevant listed-company display-model claim is identifiable, but launch reporting does not settle comparative superiority or isolate financial benefits.",
+        "confidence": "limited",
+        "limitations": "Obtain CSOT-specific benchmark tasks, baseline models, evaluation methodology and an independent replication."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "TCL Technology 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/2dd5f346-b739-433e-a822-0e047b371e73.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000100_1",
+        "title": "TCL technology conference reporting",
+        "url": "https://www.cls.cn/detail/1887295",
+        "source_type": "reporting",
+        "published_on": "2024-12-12",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The relevant listed-company display-model claim is identifiable, but launch reporting does not settle comparative superiority or isolate financial benefits.",
+    "limitations": "Obtain evaluation tasks, held-out data, judge design, comparator versions and deployed production outcome measurements. December review: Obtain CSOT-specific benchmark tasks, baseline models, evaluation methodology and an independent replication.",
+    "sector": "Display manufacturing",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "TCL CSOT introduced X-Intelligence 2.0 for semiconductor-display workflows with Tsinghua University and Zhipu cooperation.",
+      "source_ids": [
+        "D10A_CSI000100_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "TCL科技 000100 人工智能 AI 落地 客户 应用 实测",
+        "TCL科技 人工智能 独立 评测 效果 质疑 宣传",
+        "TCL 华星 人工智能 记者 现场 灯塔"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000100_1"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The opened CLS article identifies the model and collaborators, but describes claimed productivity benefits rather than a reproduced comparison with general-purpose models. Broader TCL-group AI benefits and television products were not attributed automatically to TCL Technology.",
+      "remaining_questions": [
+        "Obtain CSOT-specific benchmark tasks, baseline models, evaluation methodology and an independent replication."
+      ]
+    }
+  },
+  {
+    "id": "CSI000157",
+    "company": "Zoomlion Heavy Industry Science & Technology Co Ltd",
+    "symbols": [
+      "000157.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Zoomlion describes industrial AI and embodied-intelligence tools improving development iteration efficiency. Additional December review: Zoomlion deploys AI-assisted process planning and robotics in its earthmoving-machinery factory.",
+    "searches": [
+      "中联重科 000157 人工智能 AI 2026 应用 成效",
+      "中联重科 000157 人工智能 AI 落地 客户 应用 实测",
+      "中联重科 人工智能 独立 评测 效果 质疑 宣传",
+      "中联重科 AI 工厂 记者 实地"
+    ],
+    "claims": [
+      {
+        "claim": "Zoomlion describes industrial AI and embodied-intelligence tools improving development iteration efficiency.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "A Hunan government-hosted account reports a 2026 launch and over 50% iteration-efficiency improvement across a proposed multi-scenario toolchain.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Government hosting is not independent technical validation; iteration speed differs from robot task success and commercial deployment.",
+        "confidence": "limited",
+        "limitations": "Obtain baseline cycle definition, task success, human intervention and customer validation; distinguish prototypes from sales."
+      },
+      {
+        "claim": "Zoomlion deploys AI-assisted process planning and robotics in its earthmoving-machinery factory.",
+        "source_ids": [
+          "D10A_CSI000157_1"
+        ],
+        "evidence": "The article separates an employee account from a journalist's factory observations and describes integrated robotics, flexible production and an AI-backed manufacturing platform. Production-benefit percentages remain attributed rather than experimentally verified.",
+        "evidence_source_ids": [
+          "D10A_CSI000157_1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Corroborated scoped implementation/demonstration; broader benefits not independently validated.",
+        "conditional": false,
+        "reasoning": "The bounded implementation claim is supported by a named on-site reporter's observations plus process descriptions; no mismatch was identified for that scope. This does not clear the older 50% development-iteration benefit.",
+        "confidence": "moderate",
+        "limitations": "Site observation is not an AI algorithm audit, safety certification or independent validation of attributed productivity percentages; the earlier iteration claim remains unscored."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Zoomlion AI manufacturing account",
+        "url": "https://www.hunan.gov.cn/topic/rgzncy/rgznqydt/202609/t20260922_34070394.html",
+        "source_type": "government-hosted reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000157_1",
+        "title": "People's Daily factory visit and employee account",
+        "url": "https://finance.people.com.cn/n1/2026/0414/c1004-40700607.html",
+        "source_type": "reporting with attributed company testimony",
+        "published_on": "2026-04-14",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score. The bounded implementation claim is supported by a named on-site reporter's observations plus process descriptions; no mismatch was identified for that scope. This does not clear the older 50% development-iteration benefit. Other unscored claims remain unresolved.",
+    "limitations": "Obtain baseline cycle definition, task success, human intervention and customer validation; distinguish prototypes from sales. December review: Site observation is not an AI algorithm audit, safety certification or independent validation of attributed productivity percentages; the earlier iteration claim remains unscored.",
+    "sector": "Construction machinery",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Zoomlion deploys AI-assisted process planning and robotics in its earthmoving-machinery factory.",
+      "source_ids": [
+        "D10A_CSI000157_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "中联重科 000157 人工智能 AI 落地 客户 应用 实测",
+        "中联重科 人工智能 独立 评测 效果 质疑 宣传",
+        "中联重科 AI 工厂 记者 实地"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000157_1"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The article separates an employee account from a journalist's factory observations and describes integrated robotics, flexible production and an AI-backed manufacturing platform. Production-benefit percentages remain attributed rather than experimentally verified.",
+      "remaining_questions": [
+        "Site observation is not an AI algorithm audit, safety certification or independent validation of attributed productivity percentages; the earlier iteration claim remains unscored."
+      ]
+    }
+  },
+  {
+    "id": "CSI000166",
+    "company": "Shenwan Hongyuan Group CO., LTD",
+    "symbols": [
+      "000166.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shenwan Hongyuan describes a company-wide agent platform and assistants for service, institutional sales and derivatives operations. Additional December review: Shenwan Hongyuan reports building company-wide agent and intelligent-review platforms and staff assistants, while describing wider advisory/research deployment as future work.",
+    "searches": [
+      "申万宏源 000166 人工智能 AI 2026 应用 成效",
+      "申万宏源 000166 人工智能 AI 落地 客户 应用 实测",
+      "申万宏源 人工智能 独立 评测 效果 质疑 宣传",
+      "申万宏源 大模型 智能体 评测 技术 论文"
+    ],
+    "claims": [
+      {
+        "claim": "Shenwan Hongyuan describes a company-wide agent platform and assistants for service, institutional sales and derivatives operations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The June investor-relations record separates platform upgrades and employee assistants from future expansion into investment advice and research.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "A platform roadmap and assistant deployment do not substantiate investment returns or error-free regulated output.",
+        "confidence": "limited",
+        "limitations": "Obtain production inventory, document error reviews, advice controls and matched productivity measures."
+      },
+      {
+        "claim": "Shenwan Hongyuan reports building company-wide agent and intelligent-review platforms and staff assistants, while describing wider advisory/research deployment as future work.",
+        "source_ids": [
+          "D10A_CSI000166_1"
+        ],
+        "evidence": "Question 6 expressly separates current platform/assistant construction from future applications. It does not promise a measured investment return or disclose a tested error-rate improvement. The exchange-hosted casebook could not be opened.",
+        "evidence_source_ids": [
+          "D10A_CSI000166_1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "This is a meaningful but qualified AI strategy/implementation representation. Search results and an issuer response do not independently establish delivered benefits or a contradiction.",
+        "confidence": "limited",
+        "limitations": "Obtain platform acceptance tests, deployed-user confirmation, review accuracy, human approvals and customer safeguards."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shenwan Hongyuan June 2026 investor-relations record",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12415896&stockid=000166",
+        "source_type": "company disclosure mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000166_1",
+        "title": "Shenwan Hongyuan June 2026 investor-relations record",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12415896&stockid=000166",
+        "source_type": "company investor-relations disclosure",
+        "published_on": "2026-06-26",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a meaningful but qualified AI strategy/implementation representation. Search results and an issuer response do not independently establish delivered benefits or a contradiction.",
+    "limitations": "Obtain production inventory, document error reviews, advice controls and matched productivity measures. December review: Obtain platform acceptance tests, deployed-user confirmation, review accuracy, human approvals and customer safeguards.",
+    "sector": "Securities brokerage",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Shenwan Hongyuan reports building company-wide agent and intelligent-review platforms and staff assistants, while describing wider advisory/research deployment as future work.",
+      "source_ids": [
+        "D10A_CSI000166_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "申万宏源 000166 人工智能 AI 落地 客户 应用 实测",
+        "申万宏源 人工智能 独立 评测 效果 质疑 宣传",
+        "申万宏源 大模型 智能体 评测 技术 论文"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000166_1"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. Question 6 expressly separates current platform/assistant construction from future applications. It does not promise a measured investment return or disclose a tested error-rate improvement. The exchange-hosted casebook could not be opened.",
+      "remaining_questions": [
+        "Obtain platform acceptance tests, deployed-user confirmation, review accuracy, human approvals and customer safeguards."
+      ]
+    }
+  },
+  {
+    "id": "CSI000301",
+    "company": "Jiangsu Eastern Shenghong Co.,Ltd.",
+    "symbols": [
+      "000301.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Eastern Shenghong reports a refining optimization model and an operating lights-out laboratory. Additional December review: Shenghong says its operating laboratory uses AI scheduling for sample routing and can trigger analysis, retesting and feedback.",
+    "searches": [
+      "东方盛虹 000301 人工智能 AI 2026 应用 成效",
+      "东方盛虹 000301 人工智能 AI 落地 客户 应用 实测",
+      "东方盛虹 人工智能 独立 评测 效果 质疑 宣传",
+      "东方盛虹 AI 黑灯实验室 记者 现场"
+    ],
+    "claims": [
+      {
+        "claim": "Eastern Shenghong reports a refining optimization model and an operating lights-out laboratory.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim filing says the model tracks installation economics to support scheduling; broader agent deployment remains planned.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Lab automation and model support do not establish autonomous safe operation or isolate AI's contribution to efficiency.",
+        "confidence": "limited",
+        "limitations": "Obtain plant baselines, override logs, quality failures and benefit attribution."
+      },
+      {
+        "claim": "Shenghong says its operating laboratory uses AI scheduling for sample routing and can trigger analysis, retesting and feedback.",
+        "source_ids": [
+          "D10A_CSI000301_1",
+          "D10A_CSI000301_2"
+        ],
+        "evidence": "The company account gives an operational sequence and distinguishes scheduling decisions from physical automation. CCTV's opened page confirms the corresponding broadcast listing, but provides no transcript establishing the company's detailed timing or autonomy assertions.",
+        "evidence_source_ids": [
+          "D10A_CSI000301_1",
+          "D10A_CSI000301_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "The broadcaster listing is not a viewed demonstration or independent performance test. The detailed autonomy and benefit representations therefore remain unscored.",
+        "confidence": "limited",
+        "limitations": "Obtain the broadcast transcript or footage, laboratory/operator confirmation, scheduling logic, override logs and matched quality/turnaround results."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Eastern Shenghong 2026 interim report",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-29/9354f5e6-8bcb-47da-9f41-794b6a8983d1.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000301_1",
+        "title": "Shenghong account of its AI lights-out laboratory",
+        "url": "https://www.shenghongholding.com/news/media/366",
+        "source_type": "company account citing a broadcaster",
+        "published_on": "2026-06-07",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      },
+      {
+        "id": "D10A_CSI000301_2",
+        "title": "CCTV programme listing for AI lights-out laboratory",
+        "url": "https://tv.cctv.com/2026/06/07/VIDEKdNpGlQRr7vjEzfZrIjg260607.shtml",
+        "source_type": "broadcaster programme listing",
+        "published_on": "2026-06-07",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The broadcaster listing is not a viewed demonstration or independent performance test. The detailed autonomy and benefit representations therefore remain unscored.",
+    "limitations": "Obtain plant baselines, override logs, quality failures and benefit attribution. December review: Obtain the broadcast transcript or footage, laboratory/operator confirmation, scheduling logic, override logs and matched quality/turnaround results.",
+    "sector": "Petrochemicals",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Shenghong says its operating laboratory uses AI scheduling for sample routing and can trigger analysis, retesting and feedback.",
+      "source_ids": [
+        "D10A_CSI000301_1",
+        "D10A_CSI000301_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "东方盛虹 000301 人工智能 AI 落地 客户 应用 实测",
+        "东方盛虹 人工智能 独立 评测 效果 质疑 宣传",
+        "东方盛虹 AI 黑灯实验室 记者 现场"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000301_1",
+        "D10A_CSI000301_2"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The company account gives an operational sequence and distinguishes scheduling decisions from physical automation. CCTV's opened page confirms the corresponding broadcast listing, but provides no transcript establishing the company's detailed timing or autonomy assertions.",
+      "remaining_questions": [
+        "Obtain the broadcast transcript or footage, laboratory/operator confirmation, scheduling logic, override logs and matched quality/turnaround results."
+      ]
+    }
+  },
+  {
+    "id": "CSI000338",
+    "company": "Wei Chai Power Co Ltd",
+    "symbols": [
+      "000338.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Weichai reports AI engineering assistants, automated inspection and an AI model for harvest timing. Additional December review: Weichai's operating engine factory uses visual recognition and online inspection alongside industrial robotics.",
+    "searches": [
+      "潍柴动力 000338 人工智能 AI 2026 应用 成效",
+      "潍柴动力 000338 人工智能 AI 落地 客户 应用 实测",
+      "潍柴动力 人工智能 独立 评测 效果 质疑 宣传",
+      "潍柴 AI 工厂 世界经济论坛 灯塔"
+    ],
+    "claims": [
+      {
+        "claim": "Weichai reports AI engineering assistants, automated inspection and an AI model for harvest timing.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim filing combines factory digitization, logistics and agricultural applications with data-center generator sales.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Generator demand is AI exposure, not AI model quality; 100% inspection coverage is not 100% defect detection.",
+        "confidence": "limited",
+        "limitations": "Obtain task-specific validation, harvest prediction error, factory defect misses and human responsibility boundaries."
+      },
+      {
+        "claim": "Weichai's operating engine factory uses visual recognition and online inspection alongside industrial robotics.",
+        "source_ids": [
+          "D10A_CSI000338_1"
+        ],
+        "evidence": "A named reporter visited the factory and described operating manufacturing and inspection workflows; executive automation percentages are attributed separately. The article also distinguishes conventional sensor/standard-curve cold testing from AI.",
+        "evidence_source_ids": [
+          "D10A_CSI000338_1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Corroborated scoped implementation/demonstration; broader benefits not independently validated.",
+        "conditional": false,
+        "reasoning": "The scoped presence of visual-recognition-assisted production is corroborated by site reporting, supporting 100 for this use claim. It does not validate every 2026 model, autonomous decision or claimed efficiency improvement.",
+        "confidence": "moderate",
+        "limitations": "The visit predates 2026; no model-accuracy benchmark, independent benefit attribution or universal autonomous-production assurance was obtained."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Weichai 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/58858f6f-d5da-4f6a-bbfb-032b2e308d7f.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000338_1",
+        "title": "Science and Technology Daily visit to Weichai factory",
+        "url": "https://finance.people.com.cn/n1/2024/0617/c1004-40257904.html",
+        "source_type": "on-site reporting reproduced by People's Daily",
+        "published_on": "2024-06-17",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score. The scoped presence of visual-recognition-assisted production is corroborated by site reporting, supporting 100 for this use claim. It does not validate every 2026 model, autonomous decision or claimed efficiency improvement. Other unscored claims remain unresolved.",
+    "limitations": "Obtain task-specific validation, harvest prediction error, factory defect misses and human responsibility boundaries. December review: The visit predates 2026; no model-accuracy benchmark, independent benefit attribution or universal autonomous-production assurance was obtained.",
+    "sector": "Power systems and machinery",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Weichai's operating engine factory uses visual recognition and online inspection alongside industrial robotics.",
+      "source_ids": [
+        "D10A_CSI000338_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "潍柴动力 000338 人工智能 AI 落地 客户 应用 实测",
+        "潍柴动力 人工智能 独立 评测 效果 质疑 宣传",
+        "潍柴 AI 工厂 世界经济论坛 灯塔"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000338_1"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. A named reporter visited the factory and described operating manufacturing and inspection workflows; executive automation percentages are attributed separately. The article also distinguishes conventional sensor/standard-curve cold testing from AI.",
+      "remaining_questions": [
+        "The visit predates 2026; no model-accuracy benchmark, independent benefit attribution or universal autonomous-production assurance was obtained."
+      ]
+    }
+  },
+  {
+    "id": "CSI000408",
+    "company": "ZANGGE MINING COMPANY LIMITED",
+    "symbols": [
+      "000408.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "The scoped search did not establish a Zangge-specific AI performance promise. Additional December review: Zangge's sustainability lead says the company is trying to introduce AI agents for environmental monitoring and assessment.",
+    "searches": [
+      "藏格矿业 000408 人工智能 AI 2026 应用 成效",
+      "藏格矿业 000408 人工智能 AI 落地 客户 应用 实测",
+      "藏格矿业 人工智能 独立 评测 效果 质疑 宣传",
+      "藏格矿业 AI 大模型 智能矿山 部署"
+    ],
+    "claims": [
+      {
+        "claim": "The scoped search did not establish a Zangge-specific AI performance promise.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Returned interim disclosure concerns mineral resources, extraction technology and environmental management; these are not inherently AI claims.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Insufficient AI-oriented evidence is not a clean result or proof that no subsidiary uses AI.",
+        "confidence": "limited",
+        "limitations": "Search operational procurement and subsidiary disclosures; establish a concrete AI representation before scoring."
+      },
+      {
+        "claim": "Zangge's sustainability lead says the company is trying to introduce AI agents for environmental monitoring and assessment.",
+        "source_ids": [
+          "D10A_CSI000408_1",
+          "D10A_CSI000408_2"
+        ],
+        "evidence": "The interview characterizes introduction as exploratory. The company's separate staff-training account discusses AI boundaries and office-tool instruction, which is not proof of a deployed mine-safety system.",
+        "evidence_source_ids": [
+          "D10A_CSI000408_1",
+          "D10A_CSI000408_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant representations found; independent outcome validation not obtained.",
+        "conditional": false,
+        "reasoning": "An explicit environmental-monitoring AI initiative makes the issuer eligible. Neither a definitive deployment success nor an established misleading claim is supported by these passages.",
+        "confidence": "limited",
+        "limitations": "Obtain pilot status, environmental-alert accuracy, human escalation rules and evidence for any asserted prevention of incidents."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Zangge 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225466935.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000408_1",
+        "title": "Zangge AI knowledge training",
+        "url": "https://www.zanggekuangye.com/sustainability/esgnews/esgsoc/2068972576901722114.html",
+        "source_type": "company news",
+        "published_on": null,
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      },
+      {
+        "id": "D10A_CSI000408_2",
+        "title": "China Business Journal interview with Zangge sustainability lead",
+        "url": "https://finance.sina.com.cn/jjxw/2026-09-16/doc-iniryzkw6669338.shtml",
+        "source_type": "reporting of company statements",
+        "published_on": "2026-09-16",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An explicit environmental-monitoring AI initiative makes the issuer eligible. Neither a definitive deployment success nor an established misleading claim is supported by these passages.",
+    "limitations": "Search operational procurement and subsidiary disclosures; establish a concrete AI representation before scoring. December review: Obtain pilot status, environmental-alert accuracy, human escalation rules and evidence for any asserted prevention of incidents.",
+    "sector": "Mining",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "Zangge's sustainability lead says the company is trying to introduce AI agents for environmental monitoring and assessment.",
+      "source_ids": [
+        "D10A_CSI000408_1",
+        "D10A_CSI000408_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "藏格矿业 000408 人工智能 AI 落地 客户 应用 实测",
+        "藏格矿业 人工智能 独立 评测 效果 质疑 宣传",
+        "藏格矿业 AI 大模型 智能矿山 部署"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000408_1",
+        "D10A_CSI000408_2"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The interview characterizes introduction as exploratory. The company's separate staff-training account discusses AI boundaries and office-tool instruction, which is not proof of a deployed mine-safety system.",
+      "remaining_questions": [
+        "Obtain pilot status, environmental-alert accuracy, human escalation rules and evidence for any asserted prevention of incidents."
+      ]
+    }
+  },
+  {
+    "id": "CSI000425",
+    "company": "XCMG Construction Machinery Co Ltd",
+    "symbols": [
+      "000425.SZ"
+    ],
+    "reviewed_on": "2026-12-10",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "XCMG reports AI models for unmanned equipment and a company-level AI platform. Additional December review: XCMG demonstrated its Xiao Xu assistant providing fault-code guidance and submitting a service request at bauma China.",
+    "searches": [
+      "徐工机械 000425 人工智能 AI 2026 应用 成效",
+      "徐工机械 000425 人工智能 AI 落地 客户 应用 实测",
+      "徐工机械 人工智能 独立 评测 效果 质疑 宣传",
+      "徐工 小徐 AI 工程机械 记者 实测"
+    ],
+    "claims": [
+      {
+        "claim": "XCMG reports AI models for unmanned equipment and a company-level AI platform.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim report distinguishes 14 trial scenarios, five models and ten units of a new unmanned mining-truck system.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Trial counts and deployed units do not establish autonomy in all operating conditions or reliable performance.",
+        "confidence": "limited",
+        "limitations": "Obtain operating-domain restrictions, intervention rates, safety incidents and comparable productivity tests."
+      },
+      {
+        "claim": "XCMG demonstrated its Xiao Xu assistant providing fault-code guidance and submitting a service request at bauma China.",
+        "source_ids": [
+          "D10A_CSI000425_1",
+          "D10A_CSI000425_2"
+        ],
+        "evidence": "The newspaper describes an attendee using the demonstration to retrieve troubleshooting steps and file a repair request. The issuer separately describes the assistant and embodied-machine demonstration. Wider autonomy and financial benefits are not treated as demonstrated by this interaction.",
+        "evidence_source_ids": [
+          "D10A_CSI000425_1",
+          "D10A_CSI000425_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Corroborated scoped implementation/demonstration; broader benefits not independently validated.",
+        "conditional": false,
+        "reasoning": "The narrowly scoped interactive-assistant demonstration is corroborated by reported observation and matches the claimed function; 100 applies to that demonstration, not general field autonomy or company-wide assurance.",
+        "confidence": "moderate",
+        "limitations": "Show-floor demonstrations do not establish unsupervised mine operation, long-run reliability, coverage of all advertised models or quantified customer savings."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "XCMG 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529887.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "D10A_CSI000425_1",
+        "title": "Xuzhou Daily report on XCMG AI assistant launch",
+        "url": "https://szb.cnxz.com.cn/xzrb/pc/con/202611/26/content_60043.html",
+        "source_type": "on-site reporting",
+        "published_on": "2026-11-26",
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      },
+      {
+        "id": "D10A_CSI000425_2",
+        "title": "XCMG bauma embodied-intelligence demonstration",
+        "url": "https://www.xcmg.com/aboutus/news-detail-1129031.htm",
+        "source_type": "company announcement",
+        "published_on": null,
+        "accessed_on": "2026-12-10",
+        "review_basis": "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum assessed claim score. The narrowly scoped interactive-assistant demonstration is corroborated by reported observation and matches the claimed function; 100 applies to that demonstration, not general field autonomy or company-wide assurance. Other unscored claims remain unresolved.",
+    "limitations": "Obtain operating-domain restrictions, intervention rates, safety incidents and comparable productivity tests. December review: Show-floor demonstrations do not establish unsupervised mine operation, long-run reliability, coverage of all advertised models or quantified customer savings.",
+    "sector": "Construction machinery",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-10",
+      "reason": "XCMG demonstrated its Xiao Xu assistant providing fault-code guidance and submitting a service request at bauma China.",
+      "source_ids": [
+        "D10A_CSI000425_1",
+        "D10A_CSI000425_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-10",
+      "queries": [
+        "徐工机械 000425 人工智能 AI 落地 客户 应用 实测",
+        "徐工机械 人工智能 独立 评测 效果 质疑 宣传",
+        "徐工 小徐 AI 工程机械 记者 实测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI000425_1",
+        "D10A_CSI000425_2"
+      ],
+      "alternative_strategy": "Searched named-product/implementation and journalist/technical material in Chinese after broad issuer-code queries; assessed scope and source independence. The newspaper describes an attendee using the demonstration to retrieve troubleshooting steps and file a repair request. The issuer separately describes the assistant and embodied-machine demonstration. Wider autonomy and financial benefits are not treated as demonstrated by this interaction.",
+      "remaining_questions": [
+        "Show-floor demonstrations do not establish unsupervised mine operation, long-run reliability, coverage of all advertised models or quantified customer savings."
+      ]
+    }
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "TSXV-00280",
+    "company": "Dominion Lending Centres Inc.",
+    "symbols": [
+      "DLCG"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian mortgage broker network and mortgage technology provider.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "DLC joined the AI-enabled Pinch mortgage qualification platform under a licensing agreement.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Dominion Lending\" \"Pinch\" accuracy AI",
+      "https://www.globenewswire.com/de/news-release/2025/02/03/3019494/0/en/dominion-lending-centres-inc-enters-into-platform-licensing-agreement-with-pinch-financial.html"
+    ],
+    "claims": [
+      {
+        "claim": "DLC joined the AI-enabled Pinch mortgage qualification platform under a licensing agreement.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The February 2025 announcement identifies Pinch as platform owner and says DLC is available through REALTOR.ca. Borrowers can choose a lender or licensed broker.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This documents third-party integration, not proprietary DLC model development or underwriting accuracy. Entirely online qualification does not establish autonomous credit approval.",
+        "confidence": "Limited",
+        "limitations": "Request current deployment coverage, validation and error rates, fairness tests and broker/lender decision responsibilities."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "DLC licensing announcement",
+        "url": "https://www.globenewswire.com/de/news-release/2025/02/03/3019494/0/en/dominion-lending-centres-inc-enters-into-platform-licensing-agreement-with-pinch-financial.html",
+        "source_type": "Issuer material",
+        "published_on": "2025-02-03",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This documents third-party integration, not proprietary DLC model development or underwriting accuracy. Entirely online qualification does not establish autonomous credit approval.",
+    "limitations": "Request current deployment coverage, validation and error rates, fairness tests and broker/lender decision responsibilities."
+  },
+  {
+    "id": "TSXDOR0003",
+    "company": "Dorel Industries Inc.",
+    "symbols": [
+      "DII.A",
+      "DII.B"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Consumer products group including Dorel Juvenile and Maxi-Cosi connected nursery products.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "CryAssist uses AI to categorize infant cries; its response features are optional.",
+    "scope": "CryAssist cry categorization and optional response features assessed in the March 3, 2026 NAD/CARU summary; not a company-wide or privacy-compliance clearance.",
+    "searches": [
+      "\"Dorel\" \"CryAssist\" accuracy NAD 2026",
+      "https://bbbprograms.org/media/newsroom/decisions/dorel"
+    ],
+    "claims": [
+      {
+        "claim": "CryAssist uses AI to categorize infant cries; its response features are optional.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "NAD's March 2026 review supported these express claims after considering model research and device calibration evidence. CARU separately found notice and parental-consent deficiencies and recommended changes; Dorel said it would comply.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Express functionality claims supported by advertising self-regulatory review",
+        "conditional": false,
+        "reasoning": "The advertising review supports 100 within these specific functionality claims. It does not certify all company AI activity, clinical diagnostic accuracy or privacy-law compliance.",
+        "confidence": "Moderate",
+        "limitations": "Full decision and underlying tests were not inspected. Verify subsequent notice/consent remediation and review other product claims separately."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NAD/CARU CryAssist decision summary",
+        "url": "https://bbbprograms.org/media/newsroom/decisions/dorel",
+        "source_type": "Advertising self-regulatory decision",
+        "published_on": "2026-03-03",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and read decision summary; underlying research and subscription-only full decision not inspected."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "The advertising review supports 100 within these specific functionality claims. It does not certify all company AI activity, clinical diagnostic accuracy or privacy-law compliance.",
+    "limitations": "Full decision and underlying tests were not inspected. Verify subsequent notice/consent remediation and review other product claims separately."
+  },
+  {
+    "id": "TSXDUN0006",
+    "company": "DPM Metals Inc.",
+    "symbols": [
+      "DPM"
+    ],
+    "sector": "Mining",
+    "business_summary": "International precious-metals miner, formerly Dundee Precious Metals.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "DPM reports internal Apollo AI use for pilot safety awareness and training.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.dpmmetals.com \"Apollo\" \"2026\"",
+      "https://dpmmetals.com/site/assets/files/18913/2026_circular_final_sedar_and_website.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "DPM reports internal Apollo AI use for pilot safety awareness and training.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2026 management circular identifies a Chelopech pilot. The March 2026 AIF acknowledges existing AI use and potential unreliable outputs and third-party visibility limits.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A named pilot supports relevance but supplies no matched safety outcome or productivity measurement. A risk disclosure is not evidence that a failure occurred.",
+        "confidence": "Limited",
+        "limitations": "Obtain pilot scope, human review procedures and measured training outcomes before attributing safety performance to AI."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "DPM 2026 management circular",
+        "url": "https://dpmmetals.com/site/assets/files/18913/2026_circular_final_sedar_and_website.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "DPM 2025 AIF, AI risks p.89",
+        "url": "https://dpmmetals.com/site/assets/files/18906/2025_aif_final.pdf",
+        "published_on": "2026-03-25",
+        "accessed_on": "2026-11-30",
+        "source_type": "Issuer filing",
+        "review_basis": "Opened and read AI risk section."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A named pilot supports relevance but supplies no matched safety outcome or productivity measurement. A risk disclosure is not evidence that a failure occurred.",
+    "limitations": "Obtain pilot scope, human review procedures and measured training outcomes before attributing safety performance to AI."
+  },
+  {
+    "id": "TSXDRE0005",
+    "company": "Dream Impact Trust",
+    "symbols": [
+      "MPCT.DB",
+      "MPCT.DB.A",
+      "MPCT.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Real-estate trust focused on development, recurring income and social/environmental impact.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI capability or benefit claim identified in reviewed investor overview and impact-report passages.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.investors.dream.ca \"Dream Impact\" \"2026\" \"AI\"",
+      "https://investors.dream.ca/wp-content/uploads/2026/06/Dream-Impact-Report-2025-Final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI capability or benefit claim identified in reviewed investor overview and impact-report passages.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The June 2026 impact report discusses electrification, retrofits and leak detection. Searches of extracted report text found no artificial-intelligence or technology matches.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Sustainability activities cannot be relabeled AI. Limited negative searches do not establish that the trust or its managers never use AI. Other Dream entities' statements are not automatically attributable to this trust.",
+        "confidence": "Limited",
+        "limitations": "Review manager contracts, property systems and current filings for entity-specific AI claims; no exclusion or clean score is warranted."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dream Impact 2025 report, released June 2026",
+        "url": "https://investors.dream.ca/wp-content/uploads/2026/06/Dream-Impact-Report-2025-Final.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened report, searched extracted text and inspected energy/retrofit passages; not an exhaustive reading."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Sustainability activities cannot be relabeled AI. Limited negative searches do not establish that the trust or its managers never use AI. Other Dream entities' statements are not automatically attributable to this trust.",
+    "limitations": "Review manager contracts, property systems and current filings for entity-specific AI claims; no exclusion or clean score is warranted."
+  },
+  {
+    "id": "TSXDUN0011",
+    "company": "Dream Industrial Real Estate Investment Trust",
+    "symbols": [
+      "DIR.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Owner and manager of industrial and logistics real estate.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "The REIT expects its power procurement and data-centre strategy to benefit from hyperscale and AI demand.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Dream Industrial\" \"2026\" \"AI\"",
+      "https://financialfilings.com/filings/dream-industrial-real-estate-investment-trust/interim-quarterly-report/2026/75510573/"
+    ],
+    "claims": [
+      {
+        "claim": "The REIT expects its power procurement and data-centre strategy to benefit from hyperscale and AI demand.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The Q3 2026 report explicitly conditions value on securing power and lists utility, demand and counterparty risks.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is prospective infrastructure exposure, not a claim to build AI models or a demonstrated AI-caused rental return. Adjacent NOI growth cannot be assigned to AI.",
+        "confidence": "Limited",
+        "limitations": "Verify power commitments, signed users, commissioned capacity, capital costs and realized AI-related revenue before assessing delivery."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dream Industrial Q3 2026 report (filing mirror)",
+        "url": "https://financialfilings.com/filings/dream-industrial-real-estate-investment-trust/interim-quarterly-report/2026/75510573/",
+        "source_type": "Issuer filing reproduced by secondary host",
+        "published_on": "2026-11-04",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened filing mirror and inspected power procurement and related risk passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is prospective infrastructure exposure, not a claim to build AI models or a demonstrated AI-caused rental return. Adjacent NOI growth cannot be assigned to AI.",
+    "limitations": "Verify power commitments, signed users, commissioned capacity, capital costs and realized AI-related revenue before assessing delivery."
+  },
+  {
+    "id": "TSXDUN0004",
+    "company": "Dream Office Real Estate Investment Trust",
+    "symbols": [
+      "D.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Canadian office-property REIT focused on downtown Toronto.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No issuer AI performance claim identified in reviewed Q3 2026 results passages and targeted searches.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.investors.dream.ca \"Dream Office\" \"2026\" \"artificial intelligence\"",
+      "https://investors.dream.ca/wp-content/uploads/2026/11/Dream-Office-Q3-2026-Press-Release-FINAL.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No issuer AI performance claim identified in reviewed Q3 2026 results passages and targeted searches.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The release discusses leasing, occupancy and property financial results; extracted-text search for artificial intelligence returned no match.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Office-demand exposure to AI differs from marketing an AI capability. Ordinary occupancy gains and another Dream entity's software use do not support an AI-washing verdict here.",
+        "confidence": "Limited",
+        "limitations": "Check property-management and tenant-service systems and obtain issuer-specific promotional claims. This limited screen does not establish no AI activity."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dream Office Q3 2026 results",
+        "url": "https://investors.dream.ca/wp-content/uploads/2026/11/Dream-Office-Q3-2026-Press-Release-FINAL.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-05",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened results, inspected operating passages and searched extracted text; not an exhaustive audit."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Office-demand exposure to AI differs from marketing an AI capability. Ordinary occupancy gains and another Dream entity's software use do not support an AI-washing verdict here.",
+    "limitations": "Check property-management and tenant-service systems and obtain issuer-specific promotional claims. This limited screen does not establish no AI activity."
+  },
+  {
+    "id": "TSXDRE0004",
+    "company": "DREAM Unlimited Corp.",
+    "symbols": [
+      "DRM"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Real-estate developer, owner and asset manager.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "A 2024 report links a Dream-managed property to YieldStar rent recommendations.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Dream Unlimited\" YieldStar AI",
+      "https://breachmedia.ca/canadian-mega-landlord-ai-pricing-scheme-hikes-rents/"
+    ],
+    "claims": [
+      {
+        "claim": "A 2024 report links a Dream-managed property to YieldStar rent recommendations.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The Breach cites a property-manager affidavit concerning 22 John Street and reports that recommendations were not always adopted. Dream's CEO did not respond to that publication. Canada's Competition Bureau discontinued its supplier-focused inquiry in November 2025 because use was insufficiently widespread to substantially harm competition.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Reported algorithmic pricing use and competition concerns do not establish false AI capability claims. The Bureau's discontinuance is neither an AI-washing finding nor a blanket clearance of landlords.",
+        "confidence": "Limited",
+        "limitations": "Obtain the affidavit, contracts, property/entity ownership, overrides and exact Dream advertising claims; keep competition and misrepresentation questions distinct."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "The Breach investigation of Dream and YieldStar",
+        "url": "https://breachmedia.ca/canadian-mega-landlord-ai-pricing-scheme-hikes-rents/",
+        "source_type": "Investigative reporting",
+        "published_on": "2024-09-04",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened article including reported affidavit and lack of company response; underlying affidavit not independently inspected."
+      },
+      {
+        "id": "s2",
+        "title": "Competition Bureau discontinuance and guidance",
+        "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/competition-bureau-position-statement-regarding-its-civil-investigation-realpages-and-yardis",
+        "published_on": "2025-11-10",
+        "accessed_on": "2026-11-30",
+        "source_type": "Regulator statement",
+        "review_basis": "Opened and read investigation outcome and scope."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Reported algorithmic pricing use and competition concerns do not establish false AI capability claims. The Bureau's discontinuance is neither an AI-washing finding nor a blanket clearance of landlords.",
+    "limitations": "Obtain the affidavit, contracts, property/entity ownership, overrides and exact Dream advertising claims; keep competition and misrepresentation questions distinct."
+  },
+  {
+    "id": "TSXDRI0005",
+    "company": "DRI Healthcare Trust",
+    "symbols": [
+      "DHT.U",
+      "DHT.UN"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Investor in pharmaceutical royalties and healthcare financing.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Management describes internal AI models, two dedicated staff and faster deal processes.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"DRI Healthcare\" \"AI\" \"two\" \"2026\"",
+      "https://stockanalysis.com/quote/tsx/DHT.UN/transcripts/399926-q4-2025/"
+    ],
+    "claims": [
+      {
+        "claim": "Management describes internal AI models, two dedicated staff and faster deal processes.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "In the FY2025 call transcript, executives describe GPUs and models adapted to internal datasets, retaining relationship, domain and structuring expertise. Longer-term EBITDA growth is described as mainly top-line driven, not solely AI efficiency. The ethics code requires approval before confidential inputs.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Concrete deployment descriptions exceed generic branding but do not quantify comparative throughput, accuracy or AI-attributable investment returns. Human expertise is explicitly retained.",
+        "confidence": "Limited",
+        "limitations": "Request task-level validation, error handling, security approvals and before/after timings net of review effort; verify transcript against issuer audio."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "DRI FY2025 earnings call transcript",
+        "url": "https://stockanalysis.com/quote/tsx/DHT.UN/transcripts/399926-q4-2025/",
+        "source_type": "Management statements in third-party transcript",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened AI Q&A and growth/margin qualifications; third-party transcript not checked against audio."
+      },
+      {
+        "id": "s2",
+        "title": "DRI Healthcare Trust ethics code",
+        "url": "https://drihealthcare.com/wp-content/uploads/2025/08/08.-DHT-Code-of-Ethics.pdf",
+        "published_on": "2025-07-01",
+        "accessed_on": "2026-11-30",
+        "source_type": "Issuer policy",
+        "review_basis": "Opened AI/confidential-information requirement on page 7."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Concrete deployment descriptions exceed generic branding but do not quantify comparative throughput, accuracy or AI-attributable investment returns. Human expertise is explicitly retained.",
+    "limitations": "Request task-level validation, error handling, security approvals and before/after timings net of review effort; verify transcript against issuer audio."
+  },
+  {
+    "id": "TSXDUN0002",
+    "company": "Dundee Corporation",
+    "symbols": [
+      "DC.A"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian mining-focused investment and holding company.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No company AI capability claim identified; the Q3 report references possible AI-market bubble risk.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Dundee Corporation\" \"machine learning\" OR \"AI\"",
+      "https://wp-dundeecorporation-2024.s3.ca-central-1.amazonaws.com/media/2026/11/26Q3_DC-MDA-Final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No company AI capability claim identified; the Q3 report references possible AI-market bubble risk.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The November 10 MD&A describes mineral-resource investment and due diligence. Its AI-bubble passage is macroeconomic context. The asset page lists mining investments.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Third-party AI stock analysis, a co-investor's technology and former executives' affiliations are not Dundee product claims. Dundee Corporation is distinct from DPM Metals.",
+        "confidence": "Limited",
+        "limitations": "Obtain internal analytics inventory and investee-level claims attributable to Dundee. No exclusion or numerical score follows from this limited search."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dundee Q3 2026 MD&A",
+        "url": "https://wp-dundeecorporation-2024.s3.ca-central-1.amazonaws.com/media/2026/11/26Q3_DC-MDA-Final.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-10",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened business and AI-bubble passages and searched extracted text."
+      },
+      {
+        "id": "s2",
+        "title": "Dundee key assets",
+        "url": "https://dundeecorporation.com/key-assets/",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and read portfolio description."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Third-party AI stock analysis, a co-investor's technology and former executives' affiliations are not Dundee product claims. Dundee Corporation is distinct from DPM Metals.",
+    "limitations": "Obtain internal analytics inventory and investee-level claims attributable to Dundee. No exclusion or numerical score follows from this limited search."
+  },
+  {
+    "id": "TSXDYE0001",
+    "company": "Dye & Durham Limited",
+    "symbols": [
+      "DND"
+    ],
+    "sector": "Technology",
+    "business_summary": "Provider of legal practice software, registry information and transaction services.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Dye & Durham announced AI-native legal platforms, with additional AI and international workflows planned for 2027.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Dye & Durham\" \"2026\" \"AI\" platforms",
+      "https://dyedurham.com/dye-durham-launches-next-generation-platforms-for-legal-workflows-and-due-diligence/"
+    ],
+    "claims": [
+      {
+        "claim": "Dye & Durham announced AI-native legal platforms, with additional AI and international workflows planned for 2027.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The May release identifies customer previews, June beta plans and expected later availability. It describes registry APIs for customer agents and human checkpoints for sensitive actions; AI-assisted search expansion is prospective.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "API access and a launch announcement do not demonstrate autonomous legal accuracy or achieved productivity. Future capabilities and human controls are disclosed; planned features should not be represented as proven current output.",
+        "confidence": "Limited",
+        "limitations": "Check actual release dates, adoption, feature availability, audit trails and independent accuracy/time comparisons including human correction."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dye & Durham platform announcement",
+        "url": "https://dyedurham.com/dye-durham-launches-next-generation-platforms-for-legal-workflows-and-due-diligence/",
+        "source_type": "Issuer material",
+        "published_on": "2026-05-12",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "API access and a launch announcement do not demonstrate autonomous legal accuracy or achieved productivity. Future capabilities and human controls are disclosed; planned features should not be represented as proven current output.",
+    "limitations": "Check actual release dates, adoption, feature availability, audit trails and independent accuracy/time comparisons including human correction."
+  }
+]

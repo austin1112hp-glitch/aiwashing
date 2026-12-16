@@ -1,0 +1,572 @@
+[
+  {
+    "id": "TSXFIN0003",
+    "company": "Finning International Inc.",
+    "symbols": [
+      "FTT"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Caterpillar equipment dealer providing machinery, parts, maintenance and digital fleet services.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Finning describes potential AI process benefits and requires approved tools with critical review of outputs.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.finning.com \"artificial intelligence\" 2026",
+      "https://www.finning.com/content/dam/finning/Global/Documents/corporate-policies/code-of-conduct/Code_Of_Conduct_Feb2026_ENG.pdf",
+      "https://www.finning.com/content/dam/finning/performance-solutions/cubiq/training-images/CUBIQ%20Insights%20Quick%20Start%20Guide%20PDF.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Finning describes potential AI process benefits and requires approved tools with critical review of outputs.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The February 2026 code identifies an AI Council. A separate CUBIQ guide documents fleet, fault and fuel dashboards without establishing that every feature uses AI.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Governance requirements and dashboard functionality are tangible disclosures, but neither measures AI accuracy or incremental maintenance savings.",
+        "confidence": "Limited",
+        "limitations": "Obtain model-specific deployment details, alert precision and avoided-downtime baselines; do not treat all telematics or analytics as AI."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "February 2026 code of conduct, section 5.4.8",
+        "url": "https://www.finning.com/content/dam/finning/Global/Documents/corporate-policies/code-of-conduct/Code_Of_Conduct_Feb2026_ENG.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "CUBIQ Insights quick-start guide",
+        "url": "https://www.finning.com/content/dam/finning/performance-solutions/cubiq/training-images/CUBIQ%20Insights%20Quick%20Start%20Guide%20PDF.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Governance requirements and dashboard functionality are tangible disclosures, but neither measures AI accuracy or incremental maintenance savings.",
+    "limitations": "Obtain model-specific deployment details, alert precision and avoided-downtime baselines; do not treat all telematics or analytics as AI."
+  },
+  {
+    "id": "TSXCIR0004",
+    "company": "Firan Technology Group Corporation",
+    "symbols": [
+      "FTG"
+    ],
+    "sector": "Technology",
+    "business_summary": "Printed circuit board and avionics hardware manufacturer.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "The located 2026 AI reference concerns data-centre demand affecting circuit-board input costs, not an AI performance promise.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Firan Technology Group\" AI 2026",
+      "https://www.ftgcorp.com/corporate-profile/",
+      "https://www.sahmcapital.com/ar-sa/news/content/firan-technology-group-q2-2026-earnings-call-transcript-2026-07-13"
+    ],
+    "claims": [
+      {
+        "claim": "The located 2026 AI reference concerns data-centre demand affecting circuit-board input costs, not an AI performance promise.",
+        "source_ids": [
+          "s2"
+        ],
+        "evidence": "A Q2 management-transcript search excerpt attributes input-price pressure to AI data-centre demand. The issuer profile describes aerospace/defence boards and avionics hardware; the full transcript retrieval returned 404.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "AI-related supply-chain exposure is not a claim to own an AI system. Existing hardware and communications products cannot automatically be classified as AI.",
+        "confidence": "Limited",
+        "limitations": "Verify the transcript against issuer audio and review FLYHT subsidiary product materials for any specific AI benefit claim; this initial screen is limited."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Issuer corporate profile",
+        "url": "https://www.ftgcorp.com/corporate-profile/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Q2 2026 management call reproduction",
+        "url": "https://www.sahmcapital.com/ar-sa/news/content/firan-technology-group-q2-2026-earnings-call-transcript-2026-07-13",
+        "source_type": "Third-party transcript excerpt",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Search excerpt only; full-page retrieval returned 404."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "AI-related supply-chain exposure is not a claim to own an AI system. Existing hardware and communications products cannot automatically be classified as AI.",
+    "limitations": "Verify the transcript against issuer audio and review FLYHT subsidiary product materials for any specific AI benefit claim; this initial screen is limited."
+  },
+  {
+    "id": "TSXX-1028",
+    "company": "FireFly Metals Ltd.",
+    "symbols": [
+      "FFM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper-gold developer advancing Green Bay in Newfoundland and Labrador.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "FireFly positions copper supply as enabling AI, automation and robotics.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"FireFly Metals\" \"artificial intelligence\"",
+      "https://wcsecure.weblink.com.au/pdf/FFM/03136762.pdf",
+      "https://ca.linkedin.com/company/fireflymetals"
+    ],
+    "claims": [
+      {
+        "claim": "FireFly positions copper supply as enabling AI, automation and robotics.",
+        "source_ids": [
+          "s2"
+        ],
+        "evidence": "A company social-page search excerpt connects these demand themes to Green Bay. The 2026 governance statement includes AI knowledge in its board skills framework.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Materials demand and director skills do not establish an AI-powered mine or discovery system. No specific operational AI outcome was located.",
+        "confidence": "Limited",
+        "limitations": "Check technical and vendor disclosures if a mine-level AI claim emerges; do not infer AI capability from copper-market positioning."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2026 governance statement, technology skills matrix",
+        "url": "https://wcsecure.weblink.com.au/pdf/FFM/03136762.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "FireFly company social page, copper demand discussion",
+        "url": "https://ca.linkedin.com/company/fireflymetals",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Search excerpt of company post; full feed not independently archived."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Materials demand and director skills do not establish an AI-powered mine or discovery system. No specific operational AI outcome was located.",
+    "limitations": "Check technical and vendor disclosures if a mine-level AI claim emerges; do not infer AI capability from copper-market positioning."
+  },
+  {
+    "id": "TSX-FWZ",
+    "company": "Fireweed Metals Corp.",
+    "symbols": [
+      "FWZ"
+    ],
+    "sector": "Not classified",
+    "business_summary": "Critical-minerals explorer developing the Macpass district and Mactung tungsten project.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Fireweed reports successful density-target testing with Ideon's muon-imaging technology; the vendor describes AI-powered services.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fireweed Metals\" \"AI\"",
+      "https://fireweedmetals.com/fireweed-intersects-sulphide-mineralization-at-boundary-zone-muon-targets/",
+      "https://ideon.ai/post/2025/07/31/ideon-pinpoints-sulphide-mineralization-for-fireweed-metals-in-critical-minerals-breakthrough/"
+    ],
+    "claims": [
+      {
+        "claim": "Fireweed reports successful density-target testing with Ideon's muon-imaging technology; the vendor describes AI-powered services.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "The issuer reports mineralized intercepts in four completed target holes and dense unmineralized rock in another; one abandoned hole was redrilled. The vendor separately advertises broad drilling reductions of 40–90%.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Density confirmation is not equivalent to ore discovery. The issuer transparently reports the unmineralized outcome; the vendor's broad savings range is not a measured Fireweed result or independent verification.",
+        "confidence": "Limited",
+        "limitations": "Obtain target-selection denominators, costs without subsidies and a conventional-drilling baseline. Geological assay validation does not isolate the AI component."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Boundary Zone muon-target drilling results",
+        "url": "https://fireweedmetals.com/fireweed-intersects-sulphide-mineralization-at-boundary-zone-muon-targets/",
+        "source_type": "Issuer material",
+        "published_on": "2025-07-30",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Ideon vendor account of Fireweed validation drilling",
+        "url": "https://ideon.ai/post/2025/07/31/ideon-pinpoints-sulphide-mineralization-for-fireweed-metals-in-critical-minerals-breakthrough/",
+        "source_type": "Technology vendor",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened full vendor article; vendor is an interested commercial party."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Density confirmation is not equivalent to ore discovery. The issuer transparently reports the unmineralized outcome; the vendor's broad savings range is not a measured Fireweed result or independent verification.",
+    "limitations": "Obtain target-selection denominators, costs without subsidies and a conventional-drilling baseline. Geological assay validation does not isolate the AI component."
+  },
+  {
+    "id": "TSXFIR0034",
+    "company": "Firm Capital Mortgage Investment Corporation",
+    "symbols": [
+      "FC",
+      "FC.DB.K",
+      "FC.DB.L",
+      "FC.DB.M"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Mortgage investment corporation funding real-estate loans through its mortgage banker.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No attributable AI underwriting or investment-return claim was identified in this scoped search.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Firm Capital\" \"AI\" mortgage",
+      "https://firmcapital.com/wp-content/uploads/2026/11/FCMIC_-_Q3Press_-_Sept2026-1.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No attributable AI underwriting or investment-return claim was identified in this scoped search.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The November 5, 2026 results release describes mortgage investments, portfolio yields and credit allowances. Third-party technographic forecasts surfaced in search but are not issuer deployment evidence.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Credit underwriting and a third-party forecast of technology purchases do not establish AI use or a misleading AI claim. This issuer is separate from Firm Capital Property Trust.",
+        "confidence": "Limited",
+        "limitations": "Review manager/vendor underwriting disclosures if a claim emerges; no score or company-wide no-AI conclusion is supported."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 financial results",
+        "url": "https://firmcapital.com/wp-content/uploads/2026/11/FCMIC_-_Q3Press_-_Sept2026-1.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-05",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Credit underwriting and a third-party forecast of technology purchases do not establish AI use or a misleading AI claim. This issuer is separate from Firm Capital Property Trust.",
+    "limitations": "Review manager/vendor underwriting disclosures if a claim emerges; no score or company-wide no-AI conclusion is supported."
+  },
+  {
+    "id": "TSXV-02695",
+    "company": "Firm Capital Property Trust",
+    "symbols": [
+      "FCD.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Externally managed trust owning and co-owning diversified Canadian properties.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI performance claim was identified in the reviewed corporate overview, Q3 2026 presentation and targeted search.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Firm Capital\" \"artificial intelligence\"",
+      "https://firmcapital.com/wp-content/uploads/2026/11/FCPT-Q3-2026-Investor-Presentation-.pdf",
+      "https://firmcapital.com/fcpt/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI performance claim was identified in the reviewed corporate overview, Q3 2026 presentation and targeted search.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The presentation describes hands-on management, acquisitions, occupancy and property returns. It does not attribute the inspected performance figures to AI.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Property cash-flow growth is not evidence of an AI outcome. Shared branding with the mortgage investment corporation must not merge distinct issuer records.",
+        "confidence": "Limited",
+        "limitations": "Check property-manager and building-control vendor disclosures if AI claims arise; limited search coverage cannot prove no internal AI use."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 investor presentation",
+        "url": "https://firmcapital.com/wp-content/uploads/2026/11/FCPT-Q3-2026-Investor-Presentation-.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Trust corporate overview",
+        "url": "https://firmcapital.com/fcpt/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Property cash-flow growth is not evidence of an AI outcome. Shared branding with the mortgage investment corporation must not merge distinct issuer records.",
+    "limitations": "Check property-manager and building-control vendor disclosures if AI claims arise; limited search coverage cannot prove no internal AI use."
+  },
+  {
+    "id": "TSXCEN0007",
+    "company": "First Capital Real Estate Investment Trust",
+    "symbols": [
+      "FCR.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Canadian owner and developer of grocery-anchored and mixed-use real estate.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "First Capital's recruitment page says AI tools may support application screening while humans make final decisions.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"First Capital\" REIT \"artificial intelligence\"",
+      "https://jobs.jobvite.com/fcr/jobAlerts"
+    ],
+    "claims": [
+      {
+        "claim": "First Capital's recruitment page says AI tools may support application screening while humans make final decisions.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The accessible careers disclosure explicitly retains human judgment and final human hiring decisions.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A conditional hiring disclosure is not a claim of fully automated hiring or superior selection accuracy. Macroeconomic AI commentary does not establish an AI-operated property portfolio.",
+        "confidence": "Limited",
+        "limitations": "Obtain actual recruiting-tool deployment, human review and bias-evaluation evidence before assessing outcomes. No finding of misleading AI performance is established."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "First Capital careers AI disclosure",
+        "url": "https://jobs.jobvite.com/fcr/jobAlerts",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A conditional hiring disclosure is not a claim of fully automated hiring or superior selection accuracy. Macroeconomic AI commentary does not establish an AI-operated property portfolio.",
+    "limitations": "Obtain actual recruiting-tool deployment, human review and bias-evaluation evidence before assessing outcomes. No finding of misleading AI performance is established."
+  },
+  {
+    "id": "TSXFIR0059",
+    "company": "First Majestic Silver Corp.",
+    "symbols": [
+      "AG"
+    ],
+    "sector": "Mining",
+    "business_summary": "Silver and gold producer with exploration and mining operations.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "First Majestic lists predictive AI among San Dimas exploration techniques.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"First Majestic\" \"artificial intelligence\"",
+      "https://www.sec.gov/Archives/edgar/data/1308648/000106299326001765/exhibit99-1.htm"
+    ],
+    "claims": [
+      {
+        "claim": "First Majestic lists predictive AI among San Dimas exploration techniques.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The filed annual information form describes AI alongside mapping, sampling and remote sensing, while identifying underground tunnelling as the most important exploration strategy.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is a bounded technique disclosure rather than an AI-only discovery claim. Mine-wide drilling or production figures cannot measure predictive-model accuracy.",
+        "confidence": "Limited",
+        "limitations": "Request target-level prospectivity tests, false-positive rates and results versus conventional geological methods. The large sustainability PDF could not be fully retrieved."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form, San Dimas exploration",
+        "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326001765/exhibit99-1.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a bounded technique disclosure rather than an AI-only discovery claim. Mine-wide drilling or production figures cannot measure predictive-model accuracy.",
+    "limitations": "Request target-level prospectivity tests, false-positive rates and results versus conventional geological methods. The large sustainability PDF could not be fully retrieved."
+  },
+  {
+    "id": "TSXFIR0127",
+    "company": "First Mining Gold Corp.",
+    "symbols": [
+      "FF"
+    ],
+    "sector": "Mining",
+    "business_summary": "Canadian gold developer focused on Springpole and Duparquet.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "An October 2026 vacancy explicitly states that AI is not used to screen applicants for that position.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"First Mining Gold\" \"artificial intelligence\"",
+      "https://www.firstmininggold.com/_resources/careers/FMG_Environmental_Superintendent_Springpole_Oct_2026.pdf?v=110910"
+    ],
+    "claims": [
+      {
+        "claim": "An October 2026 vacancy explicitly states that AI is not used to screen applicants for that position.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer's Environmental Superintendent posting limits its statement to this recruitment process. No issuer AI benefit promise was located in the targeted search.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Position-specific non-use cannot establish company-wide absence of AI. First Majestic's exploration disclosures belong to a different issuer despite a shared founder.",
+        "confidence": "Limited",
+        "limitations": "If an exploration or operational AI claim emerges, evaluate its model and outcomes separately; current evidence cannot support a numerical company score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Environmental Superintendent vacancy, October 2026",
+        "url": "https://www.firstmininggold.com/_resources/careers/FMG_Environmental_Superintendent_Springpole_Oct_2026.pdf?v=110910",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Position-specific non-use cannot establish company-wide absence of AI. First Majestic's exploration disclosures belong to a different issuer despite a shared founder.",
+    "limitations": "If an exploration or operational AI claim emerges, evaluate its model and outcomes separately; current evidence cannot support a numerical company score."
+  },
+  {
+    "id": "TSXFIR0023",
+    "company": "First Quantum Minerals Ltd.",
+    "symbols": [
+      "FM"
+    ],
+    "sector": "Mining",
+    "business_summary": "International copper producer and mineral explorer.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "First Quantum reports machine-learning-assisted identification of a Kazakhstan porphyry prospect.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.first-quantum.com \"porphyry\" \"machine learning\"",
+      "https://www.first-quantum.com/wp-content/uploads/2025/04/First-Quantum-AR-Final.pdf",
+      "https://firstquantum.wd3.myworkdayjobs.com/en-US/First_Quantum_Careers/job/Superintendent---Projects-and-Software-Engineering_JR12089"
+    ],
+    "claims": [
+      {
+        "claim": "First Quantum reports machine-learning-assisted identification of a Kazakhstan porphyry prospect.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "An indexed annual-report passage says field validation preceded securing tenure. A 2026 digital-innovation vacancy refers to AI governance and implementation responsibilities; the full job page did not yield readable text.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "These are an historical exploration disclosure and recruitment evidence, not a measured 2026 productivity result or economic resource confirmation.",
+        "confidence": "Limited",
+        "limitations": "Retrieve the full exploration discussion and target results, identify model contribution and compare with geological baselines. Large report retrieval failed, so this record has additional source-access limits."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2024 annual report, exploration update",
+        "url": "https://www.first-quantum.com/wp-content/uploads/2025/04/First-Quantum-AR-Final.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Inspected indexed issuer-report passage only; full PDF exceeded retrieval limit."
+      },
+      {
+        "id": "s2",
+        "title": "Digital Innovations superintendent vacancy",
+        "url": "https://firstquantum.wd3.myworkdayjobs.com/en-US/First_Quantum_Careers/job/Superintendent---Projects-and-Software-Engineering_JR12089",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Indexed job-description excerpt; direct page returned no readable text."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "These are an historical exploration disclosure and recruitment evidence, not a measured 2026 productivity result or economic resource confirmation.",
+    "limitations": "Retrieve the full exploration discussion and target results, identify model contribution and compare with geological baselines. Large report retrieval failed, so this record has additional source-access limits."
+  }
+]

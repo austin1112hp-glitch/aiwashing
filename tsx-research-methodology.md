@@ -10,9 +10,9 @@ Six new/unmatched issuers are retained with unclassified sectors, rather than si
 
 ## What is complete and what is not
 
-Roster integration is complete for this stated snapshot and scope. **Company-by-company evidence review is not complete.** Consult tsx-review-progress.json for the current counts.
+Roster integration and **all 664 initial public-source screens are complete as of December 8, 2026** for this stated snapshot and scope. The final 166 screens are saved in tsx-reviews-50.json through tsx-reviews-57.json. These are scoped initial assessments, not completed company-wide investigations: all 664 records retain evidence requests, and no new numerical scores were assigned in this final batch. Consult tsx-review-progress.json for the current counts.
 
-The initial news collector was rate-limited after 12 issuer requests. Of these, 11 returned limited leads and one hit HTTP 429. The other 652 were marked blocked without bypassing the provider limit. The initial compound-query construction also failed to implement two separate intended queries; these records are labeled protocol version 1 and incomplete. The corrected collector creates separate queries and preserves the original discovery limitations. No initial pass is counted as complete.
+The initial news collector was rate-limited after 12 issuer requests. Of these, 11 returned limited leads and one hit HTTP 429. The other 652 were marked blocked without bypassing the provider limit. The initial compound-query construction also failed to implement two separate intended queries; these records are labeled protocol version 1 and incomplete. The corrected collector creates separate queries and preserves the original discovery limitations. Those automated collection attempts remain incomplete; the separately saved manual public-source screens supply initial review coverage without relabelling failed collections as successful.
 
 Direct-source reviews are maintained in tsx-reviews-*.json. They identify actual public claims, examine accessible source text, distinguish company evidence from independent validation, and specify evidence still needed. A search-excerpt-only review is labeled explicitly. Neither these focused reviews nor discovery attempts are exhaustive audits.
 

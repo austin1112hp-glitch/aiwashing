@@ -1,0 +1,222 @@
+[
+  {
+    "id": "TSXROY0006",
+    "company": "Martinrea International Inc.",
+    "symbols": [
+      "MRE"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Automotive structures and propulsion systems manufacturer.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Uses and evaluates AI for manufacturing, quality control and predictive maintenance.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Martinrea International Inc. artificial intelligence 2026",
+      "https://www.martinrea.com/wp-content/uploads/Q3-2026-Management-Discussion-and-Analysis.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Uses and evaluates AI for manufacturing, quality control and predictive maintenance.",
+        "evidence": "November 12 MD&A states implementations are at varying stages. March annual-results release identifies PolyML adaptive welding and press-health monitoring and a 10% equity investment.",
+        "reasoning": "Concrete applications support AI relevance, but investment and aggregate financial improvements do not measure model accuracy or AI-attributable savings.",
+        "limitations": "Need plant-level baselines, inspection errors, downtime comparisons and deployment inventory; equity participation is not independent validation.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 MD&A",
+        "url": "https://www.martinrea.com/wp-content/uploads/Q3-2026-Management-Discussion-and-Analysis.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-12",
+        "accessed_on": "2026-12-06",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2025 annual results and PolyML investment",
+        "url": "https://www.globenewswire.com/news-release/2026/03/05/3250629/0/en/Martinrea-International-Inc-Reports-Year-End-and-Fourth-Quarter-Results-Announces-Dividend-and-Issues-2026-and-2028-Outlook.html",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "review_basis": "Opened issuer release and inspected deployment and investment paragraph."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Concrete applications support AI relevance, but investment and aggregate financial improvements do not measure model accuracy or AI-attributable savings.",
+    "limitations": "Need plant-level baselines, inspection errors, downtime comparisons and deployment inventory; equity participation is not independent validation."
+  },
+  {
+    "id": "TSXSHA0005",
+    "company": "Mattr Corp.",
+    "symbols": [
+      "MATR"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Manufacturer of infrastructure materials, composite systems, wire and cable.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Indexed proxy disclosure reports board education on AI and machine learning for manufacturing.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Mattr Corp. artificial intelligence 2026",
+      "https://s205.q4cdn.com/856650248/files/doc_financials/2025/ar/2025-2026-MIC-vFINAL.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Indexed proxy disclosure reports board education on AI and machine learning for manufacturing.",
+        "evidence": "The 2026 circular lists a February 2025 board session. Opened corporate site confirms industrial materials business; similarly named identity and AI software firms were excluded.",
+        "reasoning": "Board education is not proof of deployed AI, measured manufacturing benefits or deceptive marketing.",
+        "limitations": "Direct circular open failed. Need operating disclosures, named applications and benefit claims; a scoped review cannot establish no AI use.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2026 management information circular",
+        "url": "https://s205.q4cdn.com/856650248/files/doc_financials/2025/ar/2025-2026-MIC-vFINAL.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "review_basis": "Read indexed education table; direct PDF open failed."
+      },
+      {
+        "id": "s2",
+        "title": "Mattr corporate site",
+        "url": "https://www.mattr.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "review_basis": "Opened corporate product overview to verify issuer identity."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Board education is not proof of deployed AI, measured manufacturing benefits or deceptive marketing.",
+    "limitations": "Direct circular open failed. Need operating disclosures, named applications and benefit claims; a scoped review cannot establish no AI use."
+  },
+  {
+    "id": "TSXMAX0010",
+    "company": "Maxim Power Corp.",
+    "symbols": [
+      "MXG"
+    ],
+    "sector": "Utilities & Pipelines",
+    "business_summary": "Independent power generator and Alberta generation-project developer.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Discusses prospective data-centre power demand and project opportunities.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Maxim Power Corp. artificial intelligence 2026",
+      "https://maximpowercorp.com/wp-content/uploads/Q3_2026_FinancialStatements.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Discusses prospective data-centre power demand and project opportunities.",
+        "evidence": "Q3 filing describes Prairie Lights development, prospective 2031 Stage 1 operation and possible long-term contracting. It explicitly says no long-term power-sale commitment existed at the MD&A date.",
+        "reasoning": "Serving possible AI-related demand is not an operational AI claim. Forecast capacity and possible contracts must not be represented as current AI revenue.",
+        "limitations": "Need later contracting and commissioning evidence for infrastructure claims and separate disclosure of any internal AI use. No operational AI performance score is supported.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 financial statements and MD&A",
+        "url": "https://maximpowercorp.com/wp-content/uploads/Q3_2026_FinancialStatements.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "review_basis": "Opened and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Serving possible AI-related demand is not an operational AI claim. Forecast capacity and possible contracts must not be represented as current AI revenue.",
+    "limitations": "Need later contracting and commissioning evidence for infrastructure claims and separate disclosure of any internal AI use. No operational AI performance score is supported."
+  },
+  {
+    "id": "TSXMTC0001",
+    "company": "MCAN Mortgage Corporation",
+    "symbols": [
+      "MKP"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian mortgage investment and lending company operating as MCAN Financial Group.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Recruitment notice confirms AI use with continuing human guidance.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "MCAN Mortgage Corporation artificial intelligence 2026",
+      "https://jobs.dayforcehcm.com/mcan/CANDIDATEPORTAL/jobs/1449"
+    ],
+    "claims": [
+      {
+        "claim": "Recruitment notice confirms AI use with continuing human guidance.",
+        "evidence": "Indexed company recruiting-portal posting states AI is incorporated in recruitment and every stage is guided by the recruitment team. The role's underwriting duties do not establish AI underwriting use.",
+        "reasoning": "A hiring disclosure is a concrete representation about process, not proof of fair outcomes. Unrelated MCAN academic models were excluded.",
+        "limitations": "Direct job page returned only a shell; need tool names, recruitment validation, adverse-impact results and escalation practices. Do not extend hiring evidence to loan decisions.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "MCAN Underwriter recruiting notice",
+        "url": "https://jobs.dayforcehcm.com/mcan/CANDIDATEPORTAL/jobs/1449",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "review_basis": "Read indexed company recruiting notice; direct page exposed no job body."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A hiring disclosure is a concrete representation about process, not proof of fair outcomes. Unrelated MCAN academic models were excluded.",
+    "limitations": "Direct job page returned only a shell; need tool names, recruitment validation, adverse-impact results and escalation practices. Do not extend hiring evidence to loan decisions."
+  }
+]

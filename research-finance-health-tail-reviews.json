@@ -579,14 +579,16 @@
                     ],
         "sector":  "Financials",
         "cik":  "0001403161",
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-09",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "Visa Intelligent Commerce pilot and developer integration controls.",
         "searches":  [
                          "site.visa.com \"Intelligent Commerce\" 2026",
                          "\"Visa\" \"Intelligent Commerce\" security independent testing 2026",
-                         "\"Visa\" \"Intelligent Commerce\" pilot November 2026 results"
+                         "\"Visa\" \"Intelligent Commerce\" pilot November 2026 results",
+                         "\"Visa\" \"Intelligent Commerce\" independent test transactions",
+                         "\"Visa Intelligent Commerce\" \"transactions\" \"completed\" 2026"
                      ],
         "claims":  [
                        {
@@ -612,9 +614,9 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "Concrete controls support a bounded execution pilot. Broad trust claims still need operational testing; describing this as unrestricted autonomous spending would misstate the source.",
+        "overall_reasoning":  "Concrete controls support a bounded execution pilot. Broad trust claims still need operational testing; describing this as unrestricted autonomous spending would misstate the source. Additional 2026-12-09 pass: Visa\u0027s BILL/Billtrust announcement describes an explicitly labeled pilot with payment controls. Product and developer documentation do not establish realized autonomous-payment outcomes. Evidence remains insufficient for a numerical assessment.",
         "exclusion_note":  null,
-        "limitations":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent.",
+        "limitations":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent. Additional evidence request: Obtain pilot transaction outcomes and authorization/failure controls; a pilot announcement is not a promise of unrestricted production availability.",
         "sources":  [
                         {
                             "id":  "S1",
@@ -640,25 +642,73 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-25",
                             "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Visa, BILL, and Billtrust launch pilot for AI payments | Visa",
+                            "url":  "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-bill-billtrust-launch-pilot.html",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Visa\u0027s BILL/Billtrust announcement describes an explicitly labeled pilot with payment controls. Product and developer documentation do not establish realized autonomous-payment outcomes. Publication date not normalized in this follow-up record; consult the linked source."
                         }
                     ],
         "follow_up":  {
-                          "reviewed_on":  "2026-11-25",
-                          "original_questions":  "No consumer authorization dispute testing or audit of every agent provider. Tokenization alone does not guarantee agent behavior.",
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent.",
                           "status":  "addressed",
                           "disposition":  "external_evidence_needed",
                           "checks":  [
-                                         "Read the October Visa/BILL/Billtrust pilot details and its payment-decision FAQ.",
-                                         "Distinguished authenticated execution from autonomous authorization."
+                                         "Visa\u0027s BILL/Billtrust announcement describes an explicitly labeled pilot with payment controls. Product and developer documentation do not establish realized autonomous-payment outcomes.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
                                      ],
                           "remaining_questions":  [
-                                                      "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests.",
-                                                      "Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent."
+                                                      "Obtain pilot transaction outcomes and authorization/failure controls; a pilot announcement is not a promise of unrestricted production availability."
                                                   ],
                           "source_ids":  [
-                                             "F1"
+                                             "DX1"
                                          ]
-                      }
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "No consumer authorization dispute testing or audit of every agent provider. Tokenization alone does not guarantee agent behavior.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Read the October Visa/BILL/Billtrust pilot details and its payment-decision FAQ.",
+                                                    "Distinguished authenticated execution from autonomous authorization."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests.",
+                                                                 "Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Visa\" \"Intelligent Commerce\" independent test transactions",
+                                                    "\"Visa Intelligent Commerce\" \"transactions\" \"completed\" 2026"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Visa\u0027s BILL/Billtrust announcement describes an explicitly labeled pilot with payment controls. Product and developer documentation do not establish realized autonomous-payment outcomes.",
+                                    "remaining_questions":  [
+                                                                "Obtain pilot transaction outcomes and authorization/failure controls; a pilot announcement is not a promise of unrestricted production availability."
+                                                            ]
+                                }
+                            ]
     },
     {
         "id":  "SP0000011544",

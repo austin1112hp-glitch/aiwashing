@@ -1,17 +1,19 @@
-﻿[
+[
     {
         "id":  "SP0000019617",
         "company":  "JPMorgan Chase",
         "symbols":  [
                         "JPM"
                     ],
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-09",
         "ai_relevance":  "identified",
         "review_status":  "limited",
-        "scope":  "LLM Suite and employee assistants in 2025 annual-report letter.",
+        "scope":  "LLM Suite and employee assistants in 2025 annual-report letter. Additional scored scope: Documented deployment of the LLM Suite employee assistant; not quantified productivity or autonomous financial advice.",
         "searches":  [
                          "JPMorgan LLMSuite productivity independent evaluation 2026",
-                         "\"JPMorgan\" \"LLM Suite\" \"productivity\" 2026 study"
+                         "\"JPMorgan\" \"LLM Suite\" \"productivity\" 2026 study",
+                         "\"JPMorgan\" \"LLM Suite\" independent evaluation productivity",
+                         "\"LLM Suite\" JPMorgan Reuters employees 2025"
                      ],
         "claims":  [
                        {
@@ -34,12 +36,33 @@
                            "reasoning":  "This extends the prior source review without converting adoption into measured effectiveness. No matched independent outcome evaluation was established.",
                            "confidence":  "limited",
                            "limitations":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                       },
+                       {
+                           "claim":  "JPMorgan says it released LLM Suite to eligible employees for general-purpose generative-AI assistance with drafting and ideas.",
+                           "source_ids":  [
+                                              "DX1"
+                                          ],
+                           "evidence":  "Bloomberg reported seeing the internal rollout memo in July 2024, including its general-purpose scope and lack of division-specific knowledge. JPMorgan\u0027s June 2025 account describes the employee rollout and plans for further integration.",
+                           "evidence_source_ids":  [
+                                                       "DX2",
+                                                       "DX1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Substantiated functional or implementation claim within a bounded public-evidence scope",
+                           "reasoning":  "100 within this deployment scope: contemporaneous reporting on an actual internal memo corroborates the claimed rollout and its stated limits. This is affirmative implementation evidence, not a score based on the absence of controversy.",
+                           "confidence":  "moderate",
+                           "limitations":  "The accessible Bloomberg passage ends before the spokesperson response. No direct system access, task-accuracy test or independently measured productivity result was obtained. The later 200,000-user figure remains issuer-reported; broader productivity claims stay unscored.",
+                           "research_pass_id":  "expansion-2026-12-09"
                        }
                    ],
-        "overall_score":  null,
-        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "overall_score":  100,
+        "overall_reasoning":  "100 within this deployment scope: contemporaneous reporting on an actual internal memo corroborates the claimed rollout and its stated limits. This is affirmative implementation evidence, not a score based on the absence of controversy. Other previously reviewed claims remain unscored where evidence is insufficient.",
         "exclusion_note":  null,
-        "limitations":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions.",
+        "limitations":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions. Additional pass: The accessible Bloomberg passage ends before the spokesperson response. No direct system access, task-accuracy test or independently measured productivity result was obtained. The later 200,000-user figure remains issuer-reported; broader productivity claims stay unscored.",
         "sources":  [
                         {
                             "id":  "S1",
@@ -74,26 +97,87 @@
                             "published_on":  "2024-07-26",
                             "accessed_on":  "2026-11-25",
                             "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "JPMorgan: LLM Suite Innovation of the Year account",
+                            "url":  "https://www.jpmorganchase.com/about/technology/blog/llmsuite-ab-award",
+                            "published_on":  "2025-06-03",
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and reviewed the relevant claim, method, outcome or response passages on 2026-12-09. "
+                        },
+                        {
+                            "id":  "DX2",
+                            "title":  "Bloomberg: LLM Suite rollout memo",
+                            "url":  "https://news.bloomberglaw.com/banking-law/jpmorgan-gives-staff-ai-powered-research-analyst-chatbot-1",
+                            "published_on":  "2024-07-26",
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "journalism; accessible opening passages",
+                            "review_basis":  "Opened source and reviewed the relevant claim, method, outcome or response passages on 2026-12-09. "
                         }
                     ],
         "follow_up":  {
-                          "reviewed_on":  "2026-11-25",
-                          "original_questions":  "Reuses the existing JPMorgan primary-source review. No score for all bank AI, credit models or trading results.",
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions.",
                           "status":  "addressed",
                           "disposition":  "external_evidence_needed",
                           "checks":  [
-                                         "Reopened the 2025 shareholder letter\u0027s employee-assistant section.",
-                                         "Opened Bloomberg\u0027s memo-based rollout account and searched for independent productivity studies."
+                                         "Bloomberg reported seeing the internal rollout memo in July 2024, including its general-purpose scope and lack of division-specific knowledge. JPMorgan\u0027s June 2025 account describes the employee rollout and plans for further integration.",
+                                         "100 within this deployment scope: contemporaneous reporting on an actual internal memo corroborates the claimed rollout and its stated limits. This is affirmative implementation evidence, not a score based on the absence of controversy."
                                      ],
                           "remaining_questions":  [
-                                                      "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained.",
-                                                      "The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                                                      "The accessible Bloomberg passage ends before the spokesperson response. No direct system access, task-accuracy test or independently measured productivity result was obtained. The later 200,000-user figure remains issuer-reported; broader productivity claims stay unscored.",
+                                                      "Earlier unscored claims remain open: No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions."
                                                   ],
                           "source_ids":  [
-                                             "F1",
-                                             "F2"
+                                             "DX1",
+                                             "DX2"
                                          ]
-                      }
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "Reuses the existing JPMorgan primary-source review. No score for all bank AI, credit models or trading results.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Reopened the 2025 shareholder letter\u0027s employee-assistant section.",
+                                                    "Opened Bloomberg\u0027s memo-based rollout account and searched for independent productivity studies."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "No matched, independently measured net-time or quality evaluation for current LLM Suite obtained.",
+                                                                 "The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1",
+                                                        "F2"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "scored_scoped_claim",
+                                    "queries":  [
+                                                    "\"JPMorgan\" \"LLM Suite\" independent evaluation productivity",
+                                                    "\"LLM Suite\" JPMorgan Reuters employees 2025"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1",
+                                                       "DX2"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "100 within this deployment scope: contemporaneous reporting on an actual internal memo corroborates the claimed rollout and its stated limits. This is affirmative implementation evidence, not a score based on the absence of controversy.",
+                                    "remaining_questions":  [
+                                                                "The accessible Bloomberg passage ends before the spokesperson response. No direct system access, task-accuracy test or independently measured productivity result was obtained. The later 200,000-user figure remains issuer-reported; broader productivity claims stay unscored.",
+                                                                "Earlier unscored claims remain open: No matched, independently measured net-time or quality evaluation for current LLM Suite obtained. The 2024 general-purpose limitation cannot automatically be applied to later versions."
+                                                            ]
+                                }
+                            ]
     },
     {
         "id":  "SP0001418135",

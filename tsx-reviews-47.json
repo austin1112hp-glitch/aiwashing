@@ -1,0 +1,590 @@
+[
+  {
+    "id": "TSXPER0013",
+    "company": "Perseus Mining Limited",
+    "symbols": [
+      "PRU"
+    ],
+    "sector": "Mining",
+    "business_summary": "African gold producer and developer.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No issuer-specific AI-performance claim was established in this targeted screen.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Perseus Mining\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "No issuer-specific AI-performance claim was established in this targeted screen.",
+        "evidence": "The official overview reports mine operations and FY2026 production; search results also included unrelated AI-generated summaries and third-party tags.",
+        "reasoning": "Production and cost figures cannot be attributed to AI without an explicit mechanism and comparison.",
+        "limitations": "Inspect the FY2026 annual report, mine-control vendors and exploration workflows; this limited screen does not establish non-use.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Perseus Mining company overview",
+        "url": "https://perseusmining.com/",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Production and cost figures cannot be attributed to AI without an explicit mechanism and comparison.",
+    "limitations": "Inspect the FY2026 annual report, mine-control vendors and exploration workflows; this limited screen does not establish non-use."
+  },
+  {
+    "id": "TSXPET0027",
+    "company": "Pet Valu Holdings Ltd.",
+    "symbols": [
+      "PET"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Canadian pet-specialty retailer.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "WTD attributes substantial marketing gains to a Pet Valu personalization system using Gemini and pet-specific generated imagery.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Pet Valu\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "WTD attributes substantial marketing gains to a Pet Valu personalization system using Gemini and pet-specific generated imagery.",
+        "evidence": "The opened vendor case study reports clickthrough +959%, active buyers +23%, average spend/user +21% and sales +41%, with 91% of sales in-store.",
+        "reasoning": "A named implementation supports an identifiable use, but the page omits cohort sizes, baseline rates, test duration and controls. Relative clickthrough improvement is not a 959-percentage-point gain or model accuracy.",
+        "limitations": "Request randomized holdouts, baseline rates, attribution windows, campaign costs, consent safeguards and separation of AI from segmentation/platform changes.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "WTD Pet Valu case study",
+        "url": "https://www.wtd.inc/work/pet-valu",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Vendor case study",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A named implementation supports an identifiable use, but the page omits cohort sizes, baseline rates, test duration and controls. Relative clickthrough improvement is not a 959-percentage-point gain or model accuracy.",
+    "limitations": "Request randomized holdouts, baseline rates, attribution windows, campaign costs, consent safeguards and separation of AI from segmentation/platform changes."
+  },
+  {
+    "id": "TSXV-01861",
+    "company": "PetroTal Corp.",
+    "symbols": [
+      "TAL"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Oil producer operating the Bretana field in Peru.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "A company interview describes ML studies for early well-failure detection and a planned AI-platform implementation.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"PetroTal\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "A company interview describes ML studies for early well-failure detection and a planned AI-platform implementation.",
+        "evidence": "The interview calls the model fairly accurate without giving an error rate, and presents repair savings as expected. Nearby realized savings concern rigless interventions.",
+        "reasoning": "The study-to-deployment distinction matters: rigless-operation savings cannot validate the proposed AI platform.",
+        "limitations": "Obtain current deployment status, failure-event labels, false alarms, lead times and matched repair-cost comparisons.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Canada-Peru Chamber: PetroTal technology interview",
+        "url": "https://canadaperu.org/en/noticia/technology-applied-petrotal-sustainable-development-bretana-oil-field-block-95",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Company interview published by chamber of commerce",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The study-to-deployment distinction matters: rigless-operation savings cannot validate the proposed AI platform.",
+    "limitations": "Obtain current deployment status, failure-event labels, false alarms, lead times and matched repair-cost comparisons."
+  },
+  {
+    "id": "TSXPET0026",
+    "company": "Petrus Resources Ltd.",
+    "symbols": [
+      "PRQ"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Canadian oil and natural-gas producer.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No explicit AI benefit was established in the reviewed Q3 2026 release.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Petrus Resources\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "No explicit AI benefit was established in the reviewed Q3 2026 release.",
+        "evidence": "The reproduced issuer release attributes higher production and netback to acquisitions, development activity and commodity prices.",
+        "reasoning": "Conventional operational results are not AI outcomes; similarly named fundraising businesses are unrelated.",
+        "limitations": "Review field analytics vendors and current filings. The embedded corporate presentation was not extractable, so its contents were not treated as reviewed.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Petrus Q3 2026 results, reproduced issuer release",
+        "url": "https://investingnews.com/petrus-resources-announces-third-quarter-2026-financial-and-operating-results/",
+        "published_on": "2026-11-05",
+        "accessed_on": "2026-12-08",
+        "source_type": "Reproduced issuer release",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Conventional operational results are not AI outcomes; similarly named fundraising businesses are unrelated.",
+    "limitations": "Review field analytics vendors and current filings. The embedded corporate presentation was not extractable, so its contents were not treated as reviewed."
+  },
+  {
+    "id": "TSXPEY0001",
+    "company": "Peyto Exploration & Development Corp.",
+    "symbols": [
+      "PEY"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Natural-gas explorer and producer in Alberta's Deep Basin.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No issuer-specific AI claim was established in this targeted screen.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "site.peyto.com \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "No issuer-specific AI claim was established in this targeted screen.",
+        "evidence": "The official site identifies the gas business and links the November 2026 operating release. Searches surfaced unrelated Peyto software and sports-platform businesses.",
+        "reasoning": "Claims from similarly named technology businesses cannot be assigned to this issuer. No AI benefit or contradiction was established.",
+        "limitations": "Inspect operational software, latest filing methods and vendor claims; no inference of company-wide non-use is made.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Peyto official company overview and current disclosures",
+        "url": "https://www.peyto.com/",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Claims from similarly named technology businesses cannot be assigned to this issuer. No AI benefit or contradiction was established.",
+    "limitations": "Inspect operational software, latest filing methods and vendor claims; no inference of company-wide non-use is made."
+  },
+  {
+    "id": "TSXX-1603",
+    "company": "Phoenix Metals Corp.",
+    "symbols": [
+      "PCA"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper-gold exploration and development company focused on Greenwood, British Columbia.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI claim was established in the reviewed corporate overview.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Phoenix Metals Corp\" AI"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI claim was established in the reviewed corporate overview.",
+        "evidence": "The official page identifies the Greenwood project, management and partnership with the Osoyoos Indian Band; generic AI stock-analysis results were excluded.",
+        "reasoning": "Exploration expertise and digital investor summaries do not establish the company's AI deployment.",
+        "limitations": "Inspect exploration models, technical reports and current drilling-data tools before assigning an AI score or non-use classification.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Phoenix Metals corporate overview",
+        "url": "https://phoenixmetalscorp.com/corporate/",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Exploration expertise and digital investor summaries do not establish the company's AI deployment.",
+    "limitations": "Inspect exploration models, technical reports and current drilling-data tools before assigning an AI score or non-use classification."
+  },
+  {
+    "id": "TSXPHO0007",
+    "company": "PHX Energy Services Corp.",
+    "symbols": [
+      "PHX"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Directional-drilling technology and services provider.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "PHX says it is evaluating and implementing AI initiatives for user productivity and strategic projects.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"PHX Energy\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "PHX says it is evaluating and implementing AI initiatives for user productivity and strategic projects.",
+        "evidence": "The 2025 annual report describes potential benefits alongside cybersecurity, privacy, regulatory, third-party and reputational risks.",
+        "reasoning": "This supports an initiative-level disclosure, not quantified realized gains or an autonomous-drilling claim.",
+        "limitations": "Request project inventory, production versus pilot status, drilling-model validation and measured productivity outcomes.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "PHX 2025 Annual Report, AI risk discussion",
+        "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260225/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2327675.pdf",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Mirror of issuer annual report",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This supports an initiative-level disclosure, not quantified realized gains or an autonomous-drilling claim.",
+    "limitations": "Request project inventory, production versus pilot status, drilling-model validation and measured productivity outcomes."
+  },
+  {
+    "id": "TSXPIN0007",
+    "company": "Pine Cliff Energy Ltd.",
+    "symbols": [
+      "PNE"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Alberta natural-gas and oil producer.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "Pine Cliff announced gas supply for a proposed off-grid data centre, rather than its own AI product.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Pine Cliff Energy\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "Pine Cliff announced gas supply for a proposed off-grid data centre, rather than its own AI product.",
+        "evidence": "The January 2025 release describes 3.2–4.8 MMcf/day for an initial 25-year term. Supply depends on commissioning, permits and contractual milestones; PrivateCo is responsible for construction.",
+        "reasoning": "A conditional fuel-supply contract is not operational AI deployment. Contract duration and volumes do not measure AI accuracy or realized revenue.",
+        "limitations": "Verify commissioning, milestone compliance, actual deliveries and workload; inspect any separate internal AI use.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Pine Cliff data-centre gas-supply agreement",
+        "url": "https://www.pinecliffenergy.com/news/pine-cliff-energy-ltd-announces-natural-gas-supply-agreement-for-an-alberta-data-centre-development",
+        "published_on": "2025-01-17",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A conditional fuel-supply contract is not operational AI deployment. Contract duration and volumes do not measure AI accuracy or realized revenue.",
+    "limitations": "Verify commissioning, milestone compliance, actual deliveries and workload; inspect any separate internal AI use."
+  },
+  {
+    "id": "TSXPIN0004",
+    "company": "Pinetree Capital Ltd.",
+    "symbols": [
+      "PNP"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Value-oriented investor focused on enterprise software and technology.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "The reviewed investment approach does not claim an AI-managed investment process or AI-generated returns.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Pinetree Capital\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "The reviewed investment approach does not claim an AI-managed investment process or AI-generated returns.",
+        "evidence": "The official page describes qualitative and quantitative due diligence, software-business selection and long-term intrinsic value.",
+        "reasoning": "Portfolio-company AI and former executives' other firms cannot automatically be attributed to Pinetree's own operations.",
+        "limitations": "Examine current investment disclosures, internal research tools and issuer-specific communications; no-AI use is not established.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Pinetree investment approach",
+        "url": "https://pinetreecapital.com/company/investment-approach/",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Portfolio-company AI and former executives' other firms cannot automatically be attributed to Pinetree's own operations.",
+    "limitations": "Examine current investment disclosures, internal research tools and issuer-specific communications; no-AI use is not established."
+  },
+  {
+    "id": "TSXPIZ0001",
+    "company": "Pizza Pizza Royalty Corp.",
+    "symbols": [
+      "PZA"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Royalty investment company associated with the Pizza Pizza and Pizza 73 restaurant brands.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "An Interactions announcement describes conversational ordering AI at the restaurant operator; it explicitly includes human intelligence.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Pizza Pizza\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "An Interactions announcement describes conversational ordering AI at the restaurant operator; it explicitly includes human intelligence.",
+        "evidence": "The 2019 vendor release names Pizza Pizza and promotes cost, revenue and ordering benefits, while describing a hybrid human/AI understanding system.",
+        "reasoning": "Disclosed human assistance is not evidence of concealed labour. Vendor product-wide promises do not establish measured results for the royalty issuer or all restaurants.",
+        "limitations": "Verify current deployment, operator/royalty-company boundaries, human-intervention rates, order errors and controlled sales/labour outcomes.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Interactions Pizza Pizza partnership announcement, reproduced by CustomerThink",
+        "url": "https://customerthink.com/interactions-brings-its-conversational-ai-to-food-services-partners-with-pizza-pizza/",
+        "published_on": "2019-07-30",
+        "accessed_on": "2026-12-08",
+        "source_type": "Reproduced vendor announcement",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Disclosed human assistance is not evidence of concealed labour. Vendor product-wide promises do not establish measured results for the royalty issuer or all restaurants.",
+    "limitations": "Verify current deployment, operator/royalty-company boundaries, human-intervention rates, order errors and controlled sales/labour outcomes."
+  },
+  {
+    "id": "TSXPLA0024",
+    "company": "Platinum Group Metals Ltd.",
+    "symbols": [
+      "PTM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Developer of the Waterberg platinum-group-metals project.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No issuer-specific AI operating claim was established in the reviewed project material.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Platinum Group Metals\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "No issuer-specific AI operating claim was established in the reviewed project material.",
+        "evidence": "The official Waterberg page describes joint-venture ownership, feasibility work and mineral estimates. AI search results largely concern the metals category or other producers.",
+        "reasoning": "Material demand from AI infrastructure is distinct from this issuer operating AI. Other producers' technology cannot be transferred to this company.",
+        "limitations": "Review project engineering, Lion Battery research methods and current issuer claims; resource estimates are not AI benchmarks.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Platinum Group Metals: Waterberg project",
+        "url": "https://www.platinumgroupmetals.net/waterberg/default.aspx",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Material demand from AI infrastructure is distinct from this issuer operating AI. Other producers' technology cannot be transferred to this company.",
+    "limitations": "Review project engineering, Lion Battery research methods and current issuer claims; resource estimates are not AI benchmarks."
+  },
+  {
+    "id": "TSXPLA0026",
+    "company": "Plaza Retail REIT",
+    "symbols": [
+      "PLZ.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Retail-property real estate investment trust.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "No AI-attributed operating gain was established in the reviewed 2025 results release.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Plaza Retail\" \"artificial intelligence\""
+    ],
+    "claims": [
+      {
+        "claim": "No AI-attributed operating gain was established in the reviewed 2025 results release.",
+        "evidence": "The March 2026 release explains FFO changes through property performance, acquisitions, administrative costs and development initiatives.",
+        "reasoning": "Financial growth cannot be relabelled AI productivity without a disclosed causal link.",
+        "limitations": "Obtain current IT/vendor inventory and inspect the AIF, whose direct retrieval failed. Property analytics and tenant AI use require separate attribution.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Plaza Retail REIT 2025 results",
+        "url": "https://plaza.mediaroom.com/2026-03-02-Plaza-Retail-REIT-Announces-2025-Results",
+        "published_on": "2026-03-02",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Financial growth cannot be relabelled AI productivity without a disclosed causal link.",
+    "limitations": "Obtain current IT/vendor inventory and inspect the AIF, whose direct retrieval failed. Property analytics and tenant AI use require separate attribution."
+  }
+]

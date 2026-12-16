@@ -1,0 +1,1462 @@
+﻿[
+    {
+        "id":  "SP0001664703",
+        "company":  "Bloom Energy",
+        "symbols":  [
+                        "BE"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001664703",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Bloom\u0027s AI-data-center power positioning and 2026 disputed fuel-cell claims.",
+        "searches":  [
+                         "\"Bloom Energy\" \"artificial intelligence\" product operations",
+                         "\"Bloom Energy\" AI claims criticism evaluation",
+                         "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm",
+                         "\"Bloom Energy\" artificial intelligence AI implementation customer deployment",
+                         "\"Bloom Energy\" AI independent review performance limitations claims",
+                         "\"Bloom Energy\" artificial intelligence internal predictive maintenance"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Bloom describes supplying fuel-cell electricity to AI infrastructure customers.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The annual report describes physical power generation, not AI inference by the fuel cells. Hunterbrook challenged fuel-cell output and efficiency; Bloom rejected a separate July 8 accounting/supply-chain report on July 9. These disputes concern power equipment and growth narratives, not evidence that an AI function was fabricated.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "AI-adjacent infrastructure review only; no conclusion on internal AI use. Hunterbrook discloses related short positions; July 9 response predates July 30 analysis."
+                       },
+                       {
+                           "claim":  "Bloom rejected the July 8 Hunterbrook accounting and scandium-supply allegations in a July 9 Form 8-K.",
+                           "evidence":  "The filing asserts audited financial-report integrity and adequate non-China-dependent supply, including visibility to support 25 GW annual production.",
+                           "reasoning":  "This is a company rebuttal, not independent resolution. It predates the separately cited July 30 performance report and must not be presented as answering that later report. AI-related electricity demand alone does not establish misrepresented AI functionality.",
+                           "limitations":  "Obtain independently verified operating efficiency, customer acceptance, enforceable orders and supply capacity. Reconcile each allegation with a dated, claim-specific response; neither short-seller allegations nor issuer denials establish the outcome.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain independently verified operating efficiency, customer acceptance, enforceable orders and supply capacity. Reconcile each allegation with a dated, claim-specific response; neither short-seller allegations nor issuer denials establish the outcome.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Bloom 2025 Form 10-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Hunterbrook fuel-cell performance investigation",
+                            "url":  "https://hntrbrk.com/investigations/bloom-2",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-07-30",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Bloom response to July 8 report",
+                            "url":  "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001664703/359aa104-3d33-4560-890c-27f33ed4552e.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-09",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Bloom July 9 response, Form 8-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm",
+                            "published_on":  "2026-07-09",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Bloom MiTAC power partnership",
+                            "url":  "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/",
+                            "source_type":  "company",
+                            "published_on":  "2026-08-06",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "AI-adjacent infrastructure review only; no conclusion on internal AI use. Hunterbrook discloses related short positions; July 9 response predates July 30 analysis.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the SEC response and verified the chronology against the existing July 30 report."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain independently verified operating efficiency, customer acceptance, enforceable orders and supply capacity. Reconcile each allegation with a dated, claim-specific response; neither short-seller allegations nor issuer denials establish the outcome."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Bloom Energy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Bloom Energy\" AI independent review performance limitations claims",
+                                                  "\"Bloom Energy\" artificial intelligence internal predictive maintenance"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain independently verified operating efficiency, customer acceptance, enforceable orders and supply capacity. Reconcile each allegation with a dated, claim-specific response; neither short-seller allegations nor issuer denials establish the outcome."
+                                                          ]
+                              },
+        "deep_review_notes":  "The MiTAC release describes electricity supply to AI-server manufacturing, distinguishing an existing San Jose installation from planned Fremont deployment. Supplying fuel-cell power is not itself a claim that fuel cells use AI. A narrower internal-monitoring query located an impact-report lead, but direct access failed. This pass does not resolve efficiency, capacity or contested allegations retained in the record."
+    },
+    {
+        "id":  "SP0001390777",
+        "company":  "BNY Mellon",
+        "symbols":  [
+                        "BNY"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Eliza employee AI platform and client-inquiry time claim.",
+        "searches":  [
+                         "site.bny.com \"2026\" \"Eliza\"",
+                         "BNY Eliza AI productivity independent evaluation limitations",
+                         "https://www.microsoft.com/en/customers/story/27322-bny-microsoft-365-copilot",
+                         "\"BNY Mellon\" artificial intelligence AI implementation customer deployment",
+                         "\"BNY Mellon\" AI independent review performance limitations claims",
+                         "\"BNY\" \"Eliza\" AI Reuters 2026 employees"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "BNY describes Eliza as a governed AI-tools marketplace; a Microsoft case study reports client inquiries resolved 80% faster.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Microsoft corroborates platform use and employee training but is a supplier; the case study does not provide an independently reproduced outcome evaluation.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Partner-corroborated deployment; benefit metric supplier-reported.",
+                           "conditional":  false,
+                           "reasoning":  "Implementation is credible, but the selected performance claim cannot be assigned a defensible score from this record.",
+                           "confidence":  "limited",
+                           "limitations":  "A workflow-specific improvement is not an 80% reduction in all banking work or proof of fully autonomous digital employees."
+                       },
+                       {
+                           "claim":  "BNY\u0027s partner reports faster settlement inquiries and onboarding.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The case study reports 80% faster settlement inquiries, 20% faster onboarding and 10% of payment validations handled by digital employees. These are separate workflows and denominators, not firm-wide labor savings.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Named deployments and bounded self-reported results support relevance; vendor promotion is not independent replication.",
+                           "confidence":  "limited",
+                           "limitations":  "Need inquiry sample sizes, comparable complexity, error/rework rates, human time and validation coverage; do not equate training access with use or benefit."
+                       },
+                       {
+                           "claim":  "BNY operates Eliza as a model-backed AI platform with agent-building tools and operational assistance.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Microsoft\u0027s account explains Eliza\u0027s Azure/Foundry model access, inference monitoring and agent-building architecture; BNY separately describes operational assistants. This affirmatively establishes a model-backed enterprise platform. Training, usage and benefit statistics remain company/partner accounts, and no comparable independent inquiry-time/error study was located.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The customer and implementation provider describe the actual model infrastructure, governance interfaces and production functions. This substantiates deployment of AI tools, not the retained 80%-faster benefit claim, universal active use or audited compliance.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need inquiry sample sizes, comparable complexity, error/rework rates, human time and validation coverage; do not equate training access with use or benefit.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "BNY artificial-intelligence platform",
+                            "url":  "https://www.bny.com/corporate/global/en/about-us/technology-innovation/artificial-intelligence.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Microsoft BNY inquiry case study",
+                            "url":  "https://www.microsoft.com/en/customers/story/27322-bny-microsoft-365-copilot",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Microsoft BNY workflow case study",
+                            "url":  "https://www.microsoft.com/en/customers/story/27322-bny-microsoft-365-copilot",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-09-24",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "BNY enterprise AI platform",
+                            "url":  "https://www.bny.com/corporate/global/en/insights/unlocking-potential-enterprise-ai-platform-bny.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Microsoft: BNY Eliza implementation",
+                            "url":  "https://www.microsoft.com/en/customers/story/27320-bny-microsoft-foundry",
+                            "source_type":  "partner",
+                            "published_on":  "2026-09-24",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "A workflow-specific improvement is not an 80% reduction in all banking work or proof of fully autonomous digital employees.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Compared the partner case study with the April issuer presentation and separated adoption counts from workflow outcomes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need inquiry sample sizes, comparable complexity, error/rework rates, human time and validation coverage; do not equate training access with use or benefit."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"BNY Mellon\" artificial intelligence AI implementation customer deployment",
+                                                  "\"BNY Mellon\" AI independent review performance limitations claims",
+                                                  "\"BNY\" \"Eliza\" AI Reuters 2026 employees"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need inquiry sample sizes, comparable complexity, error/rework rates, human time and validation coverage; do not equate training access with use or benefit."
+                                                          ]
+                              },
+        "deep_review_notes":  "Microsoft\u0027s account explains Eliza\u0027s Azure/Foundry model access, inference monitoring and agent-building architecture; BNY separately describes operational assistants. This affirmatively establishes a model-backed enterprise platform. Training, usage and benefit statistics remain company/partner accounts, and no comparable independent inquiry-time/error study was located."
+    },
+    {
+        "id":  "SP0000012927",
+        "company":  "Boeing",
+        "symbols":  [
+                        "BA"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000012927",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Boeing photo-assisted part-tag validation tool, reported December 2025.",
+        "searches":  [
+                         "\"Boeing\" artificial intelligence inspection official",
+                         "\"Boeing\" AI inspection claims independent evaluation",
+                         "https://www.boeing.com/features/2025/12/engineers-use-photo-driven-ai-to-simplify-part-validation",
+                         "\"Boeing\" artificial intelligence AI implementation customer deployment",
+                         "\"Boeing\" AI independent review performance limitations claims",
+                         "\"Boeing Dataliner\" independent test AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Boeing says its AI-assisted part-tag capture tool saves more than 17 inspection hours per airplane.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company describes inspectors guiding development, a January 2024 rollout at Renton/Everett and manual-entry replacement. Searches found wider aircraft quality controversies, not a controlled evaluation of this specific tool.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Self-reported time savings; no independent accuracy or duration study located. Unrelated aviation safety failures are not assigned to this AI tool."
+                       },
+                       {
+                           "claim":  "Boeing reports an OCR part-tag tool supports over 1,400 parts and saves over 17 inspection hours per airplane.",
+                           "evidence":  "The development account identifies more than 2,250 training images and nearly 38,100 manually labelled text boxes. These are training quantities, not a held-out accuracy benchmark.",
+                           "reasoning":  "The account identifies a specific workflow and human inspectors, but training scale cannot verify first-pass accuracy or net time savings. Wider aircraft safety findings cannot be assigned to this OCR tool without a causal link.",
+                           "limitations":  "Need held-out serial-number error rates by tag condition, manual exception rates, timing-study sample and correction workload. Verify current rollout separately from the January 2024 deployment.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need held-out serial-number error rates by tag condition, manual exception rates, timing-study sample and correction workload. Verify current rollout separately from the January 2024 deployment.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Boeing part-validation tool",
+                            "url":  "https://www.boeing.com/content/theboeingcompany/us/en/features/2025/12/engineers-use-photo-driven-ai-to-simplify-part-validation.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Boeing OCR engineering account",
+                            "url":  "https://www.boeing.com/features/2025/12/engineers-use-photo-driven-ai-to-simplify-part-validation",
+                            "published_on":  "2025-12-17",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Michigan Boeing production AI research grant",
+                            "url":  "https://ioe.engin.umich.edu/2026/09/18/jin-explores-new-ai-approaches-for-boeing-production-systems/",
+                            "source_type":  "partner",
+                            "published_on":  "2026-09-18",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Self-reported time savings; no independent accuracy or duration study located. Unrelated aviation safety failures are not assigned to this AI tool.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Inspected training-data and deployment details and searched for tool-specific independent outcome evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need held-out serial-number error rates by tag condition, manual exception rates, timing-study sample and correction workload. Verify current rollout separately from the January 2024 deployment."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Boeing\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Boeing\" AI independent review performance limitations claims",
+                                                  "\"Boeing Dataliner\" independent test AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need held-out serial-number error rates by tag condition, manual exception rates, timing-study sample and correction workload. Verify current rollout separately from the January 2024 deployment."
+                                                          ]
+                              },
+        "deep_review_notes":  "Michigan\u0027s account concerns a Boeing-funded $200,000 exploratory AI production-research project, not proof of production deployment. The Dataliner search found launch coverage without an outcome test. A further part-tag OCR query located repeated Boeing-reported deployment and timing figures, but no held-out tag-condition accuracy, exceptions or correction-time audit. Prior OCR benefits remain unresolved."
+    },
+    {
+        "id":  "SP0000885725",
+        "company":  "Boston Scientific",
+        "symbols":  [
+                        "BSX"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI-assisted clinical innovation and LUX-Dx arrhythmia-alert algorithms.",
+        "searches":  [
+                         "site.bostonscientific.com artificial intelligence 2026 product",
+                         "Boston Scientific AI product clinical validation limitations",
+                         "site.bostonscientific.com \"LUX-Dx\" \"AI\"",
+                         "Boston Scientific LUX Dx AI false positives clinical study",
+                         "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.2008276/full",
+                         "\"Boston Scientific\" artificial intelligence AI implementation customer deployment",
+                         "\"Boston Scientific\" AI independent review performance limitations claims",
+                         "\"Boston Scientific\" \"BeatLogic\" sensitivity validation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Boston Scientific positions AI as supporting clinicians and describes LUX-Dx algorithms as reducing false-positive alerts.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Primary clinical literature documents substantial remaining false positives, while the company links comparative clinical data and avoids claiming zero errors. Algorithms and generative AI are not interchangeable.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Clinical algorithm evidence with incomplete AI-specific attribution.",
+                           "conditional":  false,
+                           "reasoning":  "Remaining errors do not refute a reduction claim. This review cannot resolve the AI-specific contribution or a comparative-benefit score.",
+                           "confidence":  "limited",
+                           "limitations":  "Device/version/programming matter. General AI positioning should not be read as a claim that every LUX-Dx component is machine learning."
+                       },
+                       {
+                           "claim":  "LUX-Dx performance depends on population, programming and detection category.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "A 133-patient retrospective study reports approximately 82% episode-level PPV. Only 41% of recorded episodes were adjudicated. The authors could not assess sensitivity or specificity without an independent reference; reprogramming\u0027s association was not significant after patient clustering.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "These data qualify broad accuracy language but do not establish false AI marketing: dual-stage detection is not automatically machine learning, and PPV is not overall accuracy.",
+                           "confidence":  "limited",
+                           "limitations":  "Need exact marketed device/version and matched algorithm testing; selective adjudication and observational programming changes limit inference."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need exact marketed device/version and matched algorithm testing; selective adjudication and observational programming changes limit inference.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Boston Scientific innovation and AI approach",
+                            "url":  "https://www.bostonscientific.com/en-EU/about-us/corporate-responsibility/care/product-innovation-for-patient-needs.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "LUX-Dx clinical-data explanation",
+                            "url":  "https://www.bostonscientific.com/en-US/products/cardiac-monitors/icm-lux-dx/clinical-data.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Primary ILR false-positive study",
+                            "url":  "https://www.ahajournals.org/doi/pdf/10.1161/JAHA.123.032890?download=true",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "LUX-Dx single-center real-world evaluation",
+                            "url":  "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.2008276/full",
+                            "source_type":  "Primary research",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "BeatLogic architecture and validation references",
+                            "url":  "https://www.cdx.bostonscientific.com/us/en/healthcare-professionals/actionable-accuracy/beatlogic.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Device/version/programming matter. General AI positioning should not be read as a claim that every LUX-Dx component is machine learning.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the new study\u0027s cohort, results and limitations; separated device algorithms from future AI overread capabilities."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need exact marketed device/version and matched algorithm testing; selective adjudication and observational programming changes limit inference."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Boston Scientific\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Boston Scientific\" AI independent review performance limitations claims",
+                                                  "\"Boston Scientific\" \"BeatLogic\" sensitivity validation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need exact marketed device/version and matched algorithm testing; selective adjudication and observational programming changes limit inference."
+                                                          ]
+                              },
+        "deep_review_notes":  "Boston Scientific\u0027s BeatLogic page identifies deep-learning architecture and links specific validation publications, unlike a generic AI label. These concern ECG annotation and particular arrhythmia settings, not automatically the retained LUX-Dx configuration. Direct PMC and alternate full-paper retrieval failed; indexed paper results were not treated as full-text validation or mapped to the marketed device version. Retain null until that mapping and study limitations are checked."
+    },
+    {
+        "id":  "SP0000014272",
+        "company":  "Bristol Myers Squibb",
+        "symbols":  [
+                        "BMY"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "May 2026 Claude Enterprise agreement for global operations and research.",
+        "searches":  [
+                         "site.bms.com artificial intelligence 2026",
+                         "Bristol Myers Squibb AI drug discovery validation limitations",
+                         "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm",
+                         "\"Bristol Myers Squibb\" artificial intelligence AI implementation customer deployment",
+                         "\"Bristol Myers Squibb\" AI independent review performance limitations claims",
+                         "\"Bristol Myers Squibb\" Copilot RABIT independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "BMS plans to use Claude Enterprise across research and operations to extract insights and accelerate innovation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement describes planned shared infrastructure, while its responsible-AI policy retains research, governance and human oversight. No independently verified end-to-end drug-development gain was located.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Prospective enterprise rollout; benefits unverified.",
+                           "conditional":  false,
+                           "reasoning":  "Ambitious expected benefits are not observed outcomes; insufficient basis to score either success or washing.",
+                           "confidence":  "limited",
+                           "limitations":  "A policy is not proof of compliance. An inaccessible pharmacovigilance article was not treated as verified counterevidence."
+                       },
+                       {
+                           "claim":  "Anthropic reports BMS real-world-data answers reduced from up to two months to five minutes or less.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The supplier describes more than 3,000 developers/data scientists and access across 30–40 external medical/claims databases; wider Cowork rollout remains planned.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "This adds a specific supplier-reported workflow outcome to the earlier deployment plan, but answer generation is not validated research completion or drug-development acceleration.",
+                           "confidence":  "limited",
+                           "limitations":  "Need task definitions, quality checks, human validation time and independent replication of the time comparison; do not extrapolate to clinical efficacy."
+                       },
+                       {
+                           "claim":  "BMS implemented a Copilot Studio agent that analyzes meeting transcripts and surfaces risk/action information for employees.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Microsoft describes BMS\u0027s RABIT agent built with Copilot Studio to analyze meeting transcripts, identify risks and surface action items in Microsoft 365. Named BMS staff describe the implemented workflow and human governance. This is affirmative evidence of a specific generative-AI function, not validation of the separately claimed two-month-to-five-minute research comparison or clinical outcomes.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The provider account identifies a named built agent, its inputs, output tasks and host workflow, substantiating a narrow AI-assisted workplace implementation. Unverified benefit magnitudes and research/clinical claims remain unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need task definitions, quality checks, human validation time and independent replication of the time comparison; do not extrapolate to clinical efficacy.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "BMS Anthropic agreement",
+                            "url":  "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Bristol-Myers-Squibb-Announces-Strategic-Agreement-with-Anthropic-to-Position-Claude-Enterprise-as-the-Shared-Intelligence-Platform-Across-Its-Global-Operations/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-05-20",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "BMS responsible-AI position",
+                            "url":  "https://www.bms.com/our-commitments/position-on-key-issues/responsible-ai-position-statement.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Anthropic prospectus BMS customer account",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-11-11",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "BMS Microsoft Copilot and RABIT implementation",
+                            "url":  "https://www.microsoft.com/en/customers/story/27424-bristol-myers-squibb-microsoft-365-copilot",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "A policy is not proof of compliance. An inaccessible pharmacovigilance article was not treated as verified counterevidence.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched post-announcement disclosures and read the supplier prospectus BMS case study."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need task definitions, quality checks, human validation time and independent replication of the time comparison; do not extrapolate to clinical efficacy."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Bristol Myers Squibb\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Bristol Myers Squibb\" AI independent review performance limitations claims",
+                                                  "\"Bristol Myers Squibb\" Copilot RABIT independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need task definitions, quality checks, human validation time and independent replication of the time comparison; do not extrapolate to clinical efficacy."
+                                                          ]
+                              },
+        "deep_review_notes":  "Microsoft describes BMS\u0027s RABIT agent built with Copilot Studio to analyze meeting transcripts, identify risks and surface action items in Microsoft 365. Named BMS staff describe the implemented workflow and human governance. This is affirmative evidence of a specific generative-AI function, not validation of the separately claimed two-month-to-five-minute research comparison or clinical outcomes."
+    },
+    {
+        "id":  "SP0001730168",
+        "company":  "Broadcom",
+        "symbols":  [
+                        "AVGO"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "OpenAI custom-accelerator collaboration",
+        "searches":  [
+                         "Broadcom AI Ethernet AI artificial intelligence",
+                         "\"Broadcom\" AI Ethernet AI limitations review failure",
+                         "site.investors.broadcom.com \"10 gigawatts\" \"2026\"",
+                         "\"Broadcom\" artificial intelligence AI implementation customer deployment",
+                         "\"Broadcom\" AI independent review performance limitations claims",
+                         "\"Broadcom\" \"Scalers.AI\" training benchmark independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Broadcom and OpenAI announced plans for 10 gigawatts of custom accelerators and Ethernet systems.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release describes planned deployment and explicitly lists timing, supply-chain and customer-demand uncertainties.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "An announced infrastructure plan is not evidence of completed deployment or realized performance.",
+                           "confidence":  "limited",
+                           "limitations":  "No verification of installed capacity or accelerator benchmarks; forward-looking language retained."
+                       },
+                       {
+                           "claim":  "The 10-GW collaboration targets initial deployment in the second half of 2026 and completion by the end of 2029.",
+                           "evidence":  "The original PDF dates the announcement to October 2025 and distinguishes supply/co-development agreements from a rack-deployment term sheet. Search freshness labels are not publication dates.",
+                           "reasoning":  "The target is neither 10 GW already operating nor a 2026 completion promise. Neither endpoint has elapsed as of December 6, 2026; this source does not confirm initial commissioning.",
+                           "limitations":  "Need dated site commissioning, energized IT capacity, hardware acceptance and customer confirmation; distinguish orders, shipments and usable capacity without summing overlapping partner plans.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "A demonstrated Dell/Broadcom networking configuration supported distributed fine-tuning of specified Llama models across three nodes.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Dell\u0027s lab report describes Scalers.AI fine-tuning Llama models on a three-node Dell cluster with Broadcom networking, versus a single node. It reports 120-to-46-minute and 411-to-148-minute examples, expressly dependent on hardware/model/data. These are partner-demonstration results, not independent proof of 10 GW deployed for OpenAI. The historical technical configuration is substantiated while capacity commitments remain unresolved.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The technical account supplies actual model, hardware and comparative runs, supporting the limited demonstrated AI-infrastructure capability. It is not a guarantee of general speedup, medical accuracy, current deployment scale or delivery of the separate 10-GW plan.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need dated site commissioning, energized IT capacity, hardware acceptance and customer confirmation; distinguish orders, shipments and usable capacity without summing overlapping partner plans.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators | Broadcom Inc.",
+                            "url":  "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Broadcom/OpenAI announcement: original dated capacity timeline",
+                            "url":  "https://investors.broadcom.com/node/63631/pdf",
+                            "published_on":  "2025-10-13",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Dell/Broadcom scale-out AI laboratory demonstration",
+                            "url":  "https://www.dell.com/en-us/infohub/articles/lab-insight-dell-and-broadcom-deliver-scale-out-ai-platform-for-industry",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "No verification of installed capacity or accelerator benchmarks; forward-looking language retained.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the original PDF to resolve date/timeline ambiguity and searched for current deployment evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need dated site commissioning, energized IT capacity, hardware acceptance and customer confirmation; distinguish orders, shipments and usable capacity without summing overlapping partner plans."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Broadcom\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Broadcom\" AI independent review performance limitations claims",
+                                                  "\"Broadcom\" \"Scalers.AI\" training benchmark independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need dated site commissioning, energized IT capacity, hardware acceptance and customer confirmation; distinguish orders, shipments and usable capacity without summing overlapping partner plans."
+                                                          ]
+                              },
+        "deep_review_notes":  "Dell\u0027s lab report describes Scalers.AI fine-tuning Llama models on a three-node Dell cluster with Broadcom networking, versus a single node. It reports 120-to-46-minute and 411-to-148-minute examples, expressly dependent on hardware/model/data. These are partner-demonstration results, not independent proof of 10 GW deployed for OpenAI. The historical technical configuration is substantiated while capacity commitments remain unresolved."
+    },
+    {
+        "id":  "SP0001383312",
+        "company":  "Broadridge Financial Solutions",
+        "symbols":  [
+                        "BR"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001383312",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Broadridge LTX BondGPT workflow assistance and June 2026 agentic release.",
+        "searches":  [
+                         "\"Broadridge\" \"BondGPT\" official",
+                         "\"Broadridge\" \"BondGPT\" accuracy evaluation",
+                         "https://a-teaminsight.com/blog/ltx-takes-agentic-bondgpt-into-live-trading-as-institutional-adoption-begins/?brand=tti",
+                         "\"Broadridge Financial Solutions\" artificial intelligence AI implementation customer deployment",
+                         "\"Broadridge Financial Solutions\" AI independent review performance limitations claims",
+                         "\"Broadridge\" \"30%\" \"agentic\" independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "BondGPT agents can create alerts, trade tickets and execution actions under trader-defined limits and human oversight.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The 2026 release specifies approvals, trade-size limits, explanations and audits. Trade reporting on the 2025 predecessor describes workflow integration and non-generative response controls, but is based mainly on company statements.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Not a promised investment return. No independent trade-outcome or response-accuracy benchmark located; predecessor reporting does not validate all new agent functions."
+                       },
+                       {
+                           "claim":  "LTX began client rollout of Agentic BondGPT in September 2026 after testing, according to an October executive interview.",
+                           "evidence":  "The interview reports roughly a dozen institutions using the tool by mid-October and some agents launching trades; it explicitly says autonomous client execution had not been confirmed.",
+                           "reasoning":  "The interview adds deployment chronology but is management-sourced, not an independent transaction audit. Launching a trade workflow is distinct from autonomous execution and achieved investment returns.",
+                           "limitations":  "Need independently reconciled execution logs, intervention frequency, limit breaches, response errors, transaction costs and version-specific test results. Do not extrapolate adoption to profitability or autonomous trading.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need independently reconciled execution logs, intervention frequency, limit breaches, response errors, transaction costs and version-specific test results. Do not extrapolate adoption to profitability or autonomous trading.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Agentic BondGPT launch",
+                            "url":  "https://s203.q4cdn.com/209299927/files/doc_news/LTX-Launches-Agentic-AI-in-BondGPT-Turning-AI-Insights-into-Trading-Action-2026.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-16",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "The DESK BondGPT update",
+                            "url":  "https://www.fi-desk.com/broadridge-preempts-trader-demands-with-bondgpt-update/",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-06-10",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "LTX executive interview on live BondGPT rollout",
+                            "url":  "https://a-teaminsight.com/blog/ltx-takes-agentic-bondgpt-into-live-trading-as-institutional-adoption-begins/?brand=tti",
+                            "published_on":  "2026-10-24",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "Executive interview",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Broadridge institutional agentic AI announcement",
+                            "url":  "https://www.broadridge.com/press-release/2026/broadridge-deploys-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block",
+                            "source_type":  "company",
+                            "published_on":  "2026-05-11",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Not a promised investment return. No independent trade-outcome or response-accuracy benchmark located; predecessor reporting does not validate all new agent functions.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked post-announcement adoption reporting and distinguished launching workflows from confirmed autonomous execution."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need independently reconciled execution logs, intervention frequency, limit breaches, response errors, transaction costs and version-specific test results. Do not extrapolate adoption to profitability or autonomous trading."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Broadridge Financial Solutions\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Broadridge Financial Solutions\" AI independent review performance limitations claims",
+                                                  "\"Broadridge\" \"30%\" \"agentic\" independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need independently reconciled execution logs, intervention frequency, limit breaches, response errors, transaction costs and version-specific test results. Do not extrapolate adoption to profitability or autonomous trading."
+                                                          ]
+                              },
+        "deep_review_notes":  "Broadridge\u0027s May release asserts production agentic exception-handling and up-to-30% initial cost reduction through managed-service or platform routes. The targeted cost query mainly located copies of that announcement. It does not independently reconcile BondGPT execution logs, trader limits or transaction costs, and managed-service savings cannot be attributed solely to AI without a cost breakdown."
+    },
+    {
+        "id":  "SP0000079282",
+        "company":  "Brown \u0026 Brown",
+        "symbols":  [
+                        "BRO"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "July 2026 Claude Code pilot and AI-first transformation.",
+        "searches":  [
+                         "\"Brown \u0026 Brown\" \"AI\" \"2026\"",
+                         "\"Brown \u0026 Brown\" artificial intelligence evidence productivity",
+                         "https://investor.bbrown.com/node/22956/pdf",
+                         "\"Brown \u0026 Brown\" artificial intelligence AI implementation customer deployment",
+                         "\"Brown \u0026 Brown\" AI independent review performance limitations claims",
+                         "\"Brown \u0026 Brown\" \"AI\" pilots productivity Anthropic"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Brown \u0026 Brown reports up-to-eightfold productivity and 80–90% faster troubleshooting in early Claude Code projects.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The release identifies these as pilot results and describes wider deployment as the next phase. Executive reporting discusses organizational plans, not independent reproduction of the pilot metrics.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Qualified company pilot metrics; independent verification absent.",
+                           "conditional":  false,
+                           "reasoning":  "The up-to and pilot qualifiers matter; insufficient evidence to score extrapolated enterprise benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Do not apply maximum coding-task gains to all employees or use the AI-first label as proof of deception."
+                       },
+                       {
+                           "claim":  "Selected software pilot teams report 2–8x productivity and 80–90% faster troubleshooting.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The release limits the figures to participating teams and certain use cases; 80% rating value 5/5 is satisfaction, not accuracy. Enterprise deployment is described as expansion.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "The headline maximum has a disclosed pilot scope; a mismatch has not been established, but measurement methods are insufficient for a numerical integrity score.",
+                           "confidence":  "limited",
+                           "limitations":  "Need pilot sample size, task mix, baseline timing, quality/rework measures and representative rollout outcomes."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need pilot sample size, task mix, baseline timing, quality/rework measures and representative rollout outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Brown \u0026 Brown AI transformation",
+                            "url":  "https://brownandbrown.gcs-web.com/news-releases/news-release-details/brown-brown-enlists-anthropic-mckinsey-and-accenture-help",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-23",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "CEO discussion of AI deployment",
+                            "url":  "https://www.insurancebusinessmag.com/us/news/technology/ai-push-wont-trigger-major-layoffs-brown-and-brown-ceo-584689.aspx",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-08-03",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Brown \u0026 Brown Claude pilot details",
+                            "url":  "https://investor.bbrown.com/node/22956/pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-07-23",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Brown \u0026 Brown Claude pilot and rollout announcement",
+                            "url":  "https://brownandbrown.gcs-web.com/news-releases/news-release-details/brown-brown-enlists-anthropic-mckinsey-and-accenture-help",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-23",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Do not apply maximum coding-task gains to all employees or use the AI-first label as proof of deception.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read both pages of the issuer release and checked whether maxima, satisfaction and enterprise plans describe the same population."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need pilot sample size, task mix, baseline timing, quality/rework measures and representative rollout outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Brown \u0026 Brown\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Brown \u0026 Brown\" AI independent review performance limitations claims",
+                                                  "\"Brown \u0026 Brown\" \"AI\" pilots productivity Anthropic"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need pilot sample size, task mix, baseline timing, quality/rework measures and representative rollout outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Brown \u0026 Brown\u0027s accessible issuer announcement explicitly limits 2–8x productivity and estimated 80–90% troubleshooting reductions to selected pilot teams/use cases. Anthropic\u0027s quoted endorsement is an interested provider account. Broader rollout is planned; the external trade page was inaccessible. No representative error-adjusted baseline or sample-size disclosure was verified, so pilot benefits remain unscored."
+    },
+    {
+        "id":  "SP0000014693",
+        "company":  "Brown–Forman",
+        "symbols":  [
+                        "BF.B"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000014693",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Employee HR virtual assistant",
+        "searches":  [
+                         "\"Brown-Forman\" \"AI\" operations",
+                         "site.brown-forman.com 2026 \"AI\"",
+                         "\"Brown–Forman\" artificial intelligence AI implementation customer deployment",
+                         "\"Brown–Forman\" AI independent review performance limitations claims",
+                         "\"Brown-Forman\" AI marketing implemented"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Brown-Forman describes an employee AI assistant and governance.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2026 integrated report identifies the platform and security framework.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Use disclosure lacks an independently reviewed productivity result.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "People Place provides employees an AI assistant for development and benefits questions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Annual report page 23 identifies a recent launch and intended quick answers, without controlled time or accuracy measurements.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "An identifiable use case does not establish achieved savings; restructuring and workforce geography are separate facts.",
+                           "confidence":  "limited",
+                           "limitations":  "Request HR answer accuracy by topic, escalation rates, usage and task-time measurements; exclude restructuring savings unless attribution is supported."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Request HR answer accuracy by topic, escalation rates, usage and task-time measurements; exclude restructuring savings unless attribution is supported.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 integrated report",
+                            "url":  "https://s28.q4cdn.com/657950427/files/doc_financials/2026/ar/BFB-010_2026-Integrated-AR_v4a_wLinks_ADA_sprds_10K.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Reopened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "NABCA supplier interviews on AI marketing",
+                            "url":  "https://www.nabca.org/sites/default/files/assets/files/AI%20and%20Marketing%20Pernod%20and%20B-F%20Responses%20Combined_branded1.rev1.pdf#page=9",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the annual report and located the named assistant, business scope and absence of a quantified benefit in that passage."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request HR answer accuracy by topic, escalation rates, usage and task-time measurements; exclude restructuring savings unless attribution is supported."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Brown–Forman\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Brown–Forman\" AI independent review performance limitations claims",
+                                                  "\"Brown-Forman\" AI marketing implemented"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Request HR answer accuracy by topic, escalation rates, usage and task-time measurements; exclude restructuring savings unless attribution is supported."
+                                                          ]
+                              },
+        "deep_review_notes":  "The NABCA interview separates Brown-Forman\u0027s remarks from Pernod Ricard\u0027s. Brown-Forman discusses AI-assisted campaign development and the importance of data quality, compliance and human review, but does not validate People Place HR answers. Marketing possibilities and risk awareness do not substantiate a specific employee assistant\u0027s effectiveness; the retained HR claim remains unresolved."
+    },
+    {
+        "id":  "SP0001996862",
+        "company":  "Bunge Global",
+        "symbols":  [
+                        "BG"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0001996862",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Logistics development and AI governance",
+        "searches":  [
+                         "site:bunge.com \"artificial intelligence\" \"operations\"",
+                         "site.bunge.com 2026 \"artificial intelligence\"",
+                         "\"Bunge Global\" artificial intelligence AI implementation customer deployment",
+                         "\"Bunge Global\" AI independent review performance limitations claims",
+                         "\"Bunge\" AI machine learning plant operations"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Bunge recruits for AI-supported logistics analytics.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "November 2026 role identifies predictive modeling and opportunities for generative AI.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Recruitment supports planned relevance, not proof of deployed performance.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "Bunge added responsible-AI guidance to its code in August 2026.",
+                           "source_ids":  [
+                                              "F2"
+                                          ],
+                           "evidence":  "Issuer\u0027s amendment notice dates board approval to August 17 and explicitly identifies AI guidance.",
+                           "evidence_source_ids":  [
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "Governance guidance does not turn recruitment language into proof of deployed logistics benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Request production-use inventory, logistics forecast backtests, cost baselines and policy-enforcement records."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Request production-use inventory, logistics forecast backtests, cost baselines and policy-enforcement records.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Logistics analyst role",
+                            "url":  "https://jobs.bunge.com/job/Sant-Just-Desvern-Global-Logistics%2C-Senior-Analyst-B-08960/1439418233/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Bunge global code amendment notice",
+                            "url":  "https://www.bunge.com/we-are-bunge/global-code-of-conduct",
+                            "source_type":  "company",
+                            "published_on":  "2026-08-17",
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Bunge 2026 investor day operational algorithms",
+                            "url":  "https://stockanalysis.com/stocks/bg/transcripts/545366-investor-day-2026/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Checked the current issuer code-amendment notice to add governance evidence beyond the original recruiting source."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request production-use inventory, logistics forecast backtests, cost baselines and policy-enforcement records."
+                                                  ],
+                          "source_ids":  [
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Bunge Global\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Bunge Global\" AI independent review performance limitations claims",
+                                                  "\"Bunge\" AI machine learning plant operations"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Request production-use inventory, logistics forecast backtests, cost baselines and policy-enforcement records."
+                                                          ]
+                              },
+        "deep_review_notes":  "Bunge\u0027s investor-day management transcript identifies a lighthouse crushing plant using algorithms and claims a 0.5% extraction-yield improvement, while cautioning that clean data and model development precede scaling. This is a concrete operational lead beyond job advertisements, but no independent plant-level comparator, operating-condition controls or logistics forecast test was found. Do not extrapolate one management-reported example across the network."
+    }
+]

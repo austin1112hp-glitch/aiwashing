@@ -1,0 +1,277 @@
+[
+  {
+    "id": "SP0001111711",
+    "company": "NiSource",
+    "symbols": [
+      "NI"
+    ],
+    "sector": "Utilities",
+    "cik": "0001111711",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Work Management Intelligence scheduling. December review: NiSource uses a learned risk model to assist human prioritization of 811 excavation tickets.",
+    "searches": [
+      "\"NiSource\" \"AI\" operations site:nisource.com",
+      "site.nisource.com \"24%\" \"productivity\"",
+      "NiSource artificial intelligence scheduling 24% productivity Operation AI April 2024",
+      "NiSource AI scheduling deployment customer operations independent results"
+    ],
+    "claims": [
+      {
+        "claim": "NiSource claims AI-enabled scheduling yielded a 24% field-productivity boost.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "2025 annual report describes machine learning balancing crew and equipment availability across operating companies. Follow-up: The report separately discusses WAM modernization, WMI scheduling, storm prediction pilots and injury reductions. It does not attribute all adjacent safety improvements to WMI.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "The 24% result is a specific management assertion; adjacent safety percentages and broader system upgrades cannot serve as independent corroboration or be credited wholly to AI.",
+        "confidence": "limited",
+        "limitations": "Obtain the productivity definition, baseline dates, hours/jobs denominator, rollout cohort comparisons and controls for the simultaneous WAM platform change."
+      },
+      {
+        "claim": "NiSource uses a learned risk model to assist human prioritization of 811 excavation tickets.",
+        "source_ids": [
+          "D10RNI1"
+        ],
+        "evidence": "A trade-association magazine interviews named operational leaders about model inputs, work prioritization, staff decisions and vendor feedback. This is detailed implementation testimony, not independent testing.",
+        "evidence_source_ids": [
+          "D10RNI1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Positive implementation evidence; no independent outcome audit.",
+        "conditional": false,
+        "reasoning": "The documented operating workflow substantiates this bounded AI-use claim. Transparent limitations do not establish misrepresentation. Retained broader benefit claims remain unscored.",
+        "confidence": "moderate",
+        "limitations": "Scope is the ticket-prioritization implementation, not the separate 24% scheduling-productivity claim. Evidence comes from an industry publication's company interviews; independent outcome replication and model access remain unavailable.",
+        "company_response": "Named managers describe human prioritization and iterative vendor updates."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the appended, bounded implementation claim. Earlier benefit claims remain unresolved.",
+    "exclusion_note": null,
+    "limitations": "Obtain the productivity definition, baseline dates, hours/jobs denominator, rollout cohort comparisons and controls for the simultaneous WAM platform change. Scope is the ticket-prioritization implementation, not the separate 24% scheduling-productivity claim. Evidence comes from an industry publication's company interviews; independent outcome replication and model access remain unavailable.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "2025 annual report",
+        "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2025/nisource_2025_annual_report.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "D10RNI1",
+        "title": "American Gas, April 2024: Operation AI",
+        "url": "https://read.nxtbook.com/aga/american_gas_magazine/american_gas_april_2024/operation_ai.html",
+        "published_on": null,
+        "publication_period": "2024-04",
+        "accessed_on": "2026-12-12",
+        "source_type": "industry-association reporting; issuer interviews",
+        "review_basis": "Opened and read relevant full article passages, including human review or performance limitations."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-25",
+      "original_questions": "Do not treat unaudited AI KPI as false or independently verified.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the annual report around the 24% WMI productivity statement and separated adjacent safety and technology metrics."
+      ],
+      "remaining_questions": [
+        "Obtain the productivity definition, baseline dates, hours/jobs denominator, rollout cohort comparisons and controls for the simultaneous WAM platform change."
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Named company representatives describe an implemented AI workflow.",
+      "source_ids": [
+        "D10RNI1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "NiSource artificial intelligence scheduling 24% productivity Operation AI April 2024",
+        "NiSource AI scheduling deployment customer operations independent results"
+      ],
+      "opened_source_ids": [
+        "D10RNI1"
+      ],
+      "alternative_strategy": "Sought operational interviews beyond investor productivity announcements; independent performance testing remains unavailable.",
+      "remaining_questions": [
+        "Scope is the ticket-prioritization implementation, not the separate 24% scheduling-productivity claim. Evidence comes from an industry publication's company interviews; independent outcome replication and model access remain unavailable."
+      ]
+    }
+  },
+  {
+    "id": "SP0000797468",
+    "company": "Occidental Petroleum",
+    "symbols": [
+      "OXY"
+    ],
+    "sector": "Energy",
+    "cik": "0000797468",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Initial public-source screening: Internal AI policy and productivity goals. December review: Occidental implemented a gas-lift surveillance prototype using LLMs, then moved toward structured-data machine learning after identifying limitations.",
+    "searches": [
+      "site.oxy.com AI artificial intelligence Palantir",
+      "Occidental AI gas lift surveillance SPE 232983 limitations 2026",
+      "Occidental artificial intelligence well surveillance independent performance false positives"
+    ],
+    "claims": [
+      {
+        "claim": "Oxy describes responsible use of AI to improve efficiency, productivity and profitability.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its sustainability report identifies a 2024 internal AI policy and Oxy-managed applications.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "A policy and stated goals do not demonstrate measured improvements or misrepresentation. Operational AI claims require broader review.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "Occidental attributes production and reliability gains partly to AI-supported operations.",
+        "source_ids": [
+          "S2"
+        ],
+        "evidence": "CEO reports about 9,000 artificial-lift wells, or 68%, under AI surveillance, up to 7% annual production uplift and 22% lower failure frequency versus 2023. Q&A says approximately half the surveillance subset operates autonomously.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened issuer-hosted transcript and read prepared remarks and autonomy Q&A. Outcome assertions are not independently verified.",
+        "conditional": false,
+        "reasoning": "These are concrete issuer outcomes, beyond the prior governance-only review. Surveillance coverage is not full autonomy; combined recovery technologies and changing well populations complicate causal attribution.",
+        "confidence": "limited",
+        "limitations": "Request matched-well data, failure definitions and denominators, production-normalization methods, model intervention logs and independent verification of uplift."
+      },
+      {
+        "claim": "Occidental implemented a gas-lift surveillance prototype using LLMs, then moved toward structured-data machine learning after identifying limitations.",
+        "source_ids": [
+          "D10ROXY1"
+        ],
+        "evidence": "A technical journal describes the prototype, error analysis and subsequent architecture change. The disclosed LLM miss-rate range was 15.8–84.2%; the article distinguishes this experiment from later machine learning.",
+        "evidence_source_ids": [
+          "D10ROXY1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Positive implementation evidence; no independent outcome audit.",
+        "conditional": false,
+        "reasoning": "The documented operating workflow substantiates this bounded AI-use claim. Transparent limitations do not establish misrepresentation. Retained broader benefit claims remain unscored.",
+        "confidence": "moderate",
+        "limitations": "Scope is the implemented and transparently qualified prototype. Do not extrapolate its errors to all Occidental systems. Later near-zero misses and 92% positive feedback are reported project results, not independently replicated or representative accuracy guarantees.",
+        "company_response": "The technical account reports changing architecture after the LLM experiment failed scaling requirements."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the appended, bounded implementation claim. Earlier benefit claims remain unresolved.",
+    "exclusion_note": null,
+    "limitations": "Request matched-well data, failure definitions and denominators, production-normalization methods, model intervention logs and independent verification of uplift. Scope is the implemented and transparently qualified prototype. Do not extrapolate its errors to all Occidental systems. Later near-zero misses and 92% positive feedback are reported project results, not independently replicated or representative accuracy guarantees.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Oxy 2025 sustainability report",
+        "url": "https://www.oxy.com/siteassets/documents/publications/2025-sustainability-report-web.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S2",
+        "title": "Occidental Q3 2026 earnings call, pages 4 and 13–14",
+        "url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy3q26transcript.pdf",
+        "source_type": "issuer-hosted earnings transcript",
+        "published_on": "2026-11-10",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened issuer-hosted transcript and read prepared remarks and autonomy Q&A."
+      },
+      {
+        "id": "D10ROXY1",
+        "title": "Oil & Gas Journal: LLMs reveal limitations for well surveillance",
+        "url": "https://www.ogj.com/drilling-production/article/55417365/llms-reveal-limitations-for-well-surveillance",
+        "published_on": "2026-12-01",
+        "publication_period": "2026-12",
+        "accessed_on": "2026-12-12",
+        "source_type": "technical journalism based on issuer technical paper",
+        "review_basis": "Opened and read relevant full article passages, including human review or performance limitations."
+      },
+      {
+        "id": "D10ROXY2",
+        "title": "From Routes to Exceptions: Automating Plunger Lift Well Management",
+        "url": "https://www.swpshortcourse.org/sites/default/files/papers/2026031%20-%20From%20Routes%20to%20Exceptions%20Automating%20Plunger%20Lift%20Well%20Management.pdf",
+        "published_on": null,
+        "publication_period": "2026",
+        "accessed_on": "2026-12-12",
+        "source_type": "issuer-authored technical paper",
+        "review_basis": "Read introduction, ML architecture and human escalation passages; separate plunger-lift implementation, not independent corroboration of gas-lift performance."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Occidental Q3 2026 earnings call, pages 4 and 13–14: Opened issuer-hosted transcript and read prepared remarks and autonomy Q&A. These are concrete issuer outcomes, beyond the prior governance-only review. Surveillance coverage is not full autonomy; combined recovery technologies and changing well populations complicate causal attribution."
+      ],
+      "remaining_questions": [
+        "Request matched-well data, failure definitions and denominators, production-normalization methods, model intervention logs and independent verification of uplift."
+      ],
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Named company representatives describe an implemented AI workflow.",
+      "source_ids": [
+        "D10ROXY1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Occidental AI gas lift surveillance SPE 232983 limitations 2026",
+        "Occidental artificial intelligence well surveillance independent performance false positives"
+      ],
+      "opened_source_ids": [
+        "D10ROXY1"
+      ],
+      "alternative_strategy": "Compared limitations reporting with a separate issuer-authored plunger-lift paper; different systems cannot be pooled.",
+      "remaining_questions": [
+        "Scope is the implemented and transparently qualified prototype. Do not extrapolate its errors to all Occidental systems. Later near-zero misses and 92% positive feedback are reported project results, not independently replicated or representative accuracy guarantees."
+      ]
+    }
+  }
+]

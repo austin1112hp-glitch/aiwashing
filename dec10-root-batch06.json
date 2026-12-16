@@ -1,0 +1,784 @@
+[
+    {
+        "id":  "SP0001781335",
+        "company":  "Otis Worldwide",
+        "symbols":  [
+                        "OTIS"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001781335",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Initial public-source screening: Otis ONE predictive maintenance. Extended review: Otis ONE combines predictive analytics with technician-directed maintenance; the Netherlands implementation computes elevator health indicators.",
+        "searches":  [
+                         "site.otis.com AI Otis ONE predictive maintenance",
+                         "Otis ONE predictive maintenance Microsoft Azure deployment customer technical case",
+                         "Otis ONE predictive maintenance independent customer results limitations",
+                         "Otis ONE predictive maintenance customer independent machine learning verification",
+                         "Otis ONE machine learning Microsoft Azure case study predictive maintenance algorithms"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Otis markets monitoring and predictive insights to anticipate elevator problems.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its product materials describe alerts and maintenance packages; Digi describes cloud, IoT and machine-learning integration.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Architecture and service descriptions identify the technology, but predictive maintenance effectiveness needs failure-rate and downtime comparisons.",
+                           "confidence":  "limited",
+                           "limitations":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+                       },
+                       {
+                           "claim":  "Otis introduces AI-assisted condition assessment and predictive services at CIIE in Shanghai.",
+                           "source_ids":  [
+                                              "S3"
+                                          ],
+                           "evidence":  "Gen Nexus combines electronic safety diagnostics, door monitoring, AI health indicators and a fault-recording digital twin. Separate Gen3 Comfort 2.0 claims include fall/scooter detection and an AI interaction agent; drone applications remain exploratory.",
+                           "evidence_source_ids":  [
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Opened source and read relevant passages. Outcome assertions are not independently verified.",
+                           "conditional":  false,
+                           "reasoning":  "A product launch identifies specific functionality, not field-proven safety gains. Electronic safety circuits and AI monitoring are distinct components; proposed compliance requirements are not certification.",
+                           "confidence":  "limited",
+                           "limitations":  "Request shipping and installation counts, fall/scooter false-negative tests, matched downtime data, safety approvals and separation of certified controls from AI services."
+                       },
+                       {
+                           "claim":  "Otis ONE combines predictive analytics with technician-directed maintenance; the Netherlands implementation computes elevator health indicators.",
+                           "source_ids":  [
+                                              "D14RSP0001781335-0",
+                                              "D14RSP0001781335-1",
+                                              "D14RSP0001781335-2"
+                                          ],
+                           "evidence":  "Digi describes its connectivity integration. Digital Power documents a deployed time-series health model, thresholds and Remote Engineer review. CIO describes the Azure architecture but attributes AI and benefit assertions to Otis executives; the executive declined to identify the analytics.",
+                           "evidence_source_ids":  [
+                                                       "D14RSP0001781335-0",
+                                                       "D14RSP0001781335-1",
+                                                       "D14RSP0001781335-2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Implementation context reviewed; material AI-specific substantiation remains incomplete.",
+                           "reasoning":  "Operational monitoring is supported, but these records do not distinguish learned prediction from statistical thresholds sufficiently to validate the material AI-specific claim. This is an evidence gap, not evidence of fictitious AI.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain model provenance and validation, prospective fault detection and false-alarm results. The Dutch health-report implementation is not proof of every Otis ONE feature or newer Chinese product. Partner-reported complaint reductions are not independently measured AI effects.",
+                           "company_response":  "Otis executives describe technician support and ongoing model development; no response to an allegation was requested."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Operational monitoring is supported, but these records do not distinguish learned prediction from statistical thresholds sufficiently to validate the material AI-specific claim. This is an evidence gap, not evidence of fictitious AI.",
+        "exclusion_note":  null,
+        "limitations":  "Request shipping and installation counts, fall/scooter false-negative tests, matched downtime data, safety approvals and separation of certified controls from AI services. Obtain model provenance and validation, prospective fault detection and false-alarm results. The Dutch health-report implementation is not proof of every Otis ONE feature or newer Chinese product. Partner-reported complaint reductions are not independently measured AI effects.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Otis ONE service",
+                            "url":  "https://www.otis.com/en/us/products-services/otis-signature-service/otis-one",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Search-returned source text reviewed; full document not reviewed."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Digi: Otis predictive maintenance",
+                            "url":  "https://www.digi.com/resources/customer-stories/worlds-largest-elevator-company-incorporates-iot",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Search-returned source text reviewed; full document not reviewed."
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Otis Gen Nexus and China product launches",
+                            "url":  "https://www.otis.com/it-IT/web/company/w/otis-unveils-the-gen-nexus-intelligent-elevator-platform-advancing-ai-to-improve-elevator-safety-and-performance",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-06",
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Opened source and read relevant passages."
+                        },
+                        {
+                            "title":  "Digi: Otis predictive maintenance connectivity",
+                            "url":  "https://www.digi.com/resources/customer-stories/worlds-largest-elevator-company-incorporates-iot",
+                            "published_on":  null,
+                            "source_type":  "commercial connectivity partner",
+                            "id":  "D14RSP0001781335-0",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Digital Power: Otis maintenance health model",
+                            "url":  "https://digital-power.com/en/inspiration/otis-20-fewer-complaints-thanks-to-data-driven-maintenance-reports/",
+                            "published_on":  "2023-11-23",
+                            "source_type":  "implementation partner",
+                            "id":  "D14RSP0001781335-1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "CIO: Otis takes the smart elevator to new heights",
+                            "url":  "https://www.cio.com/article/401381/otis-takes-the-smart-elevator-to-new-heights.html",
+                            "published_on":  "2022-06-20",
+                            "source_type":  "trade journalism; executive interview",
+                            "id":  "D14RSP0001781335-2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        }
+                    ],
+        "review_depth":  "initial",
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Otis Gen Nexus and China product launches: Opened source and read relevant passages. A product launch identifies specific functionality, not field-proven safety gains. Electronic safety circuits and AI monitoring are distinct components; proposed compliance requirements are not certification."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request shipping and installation counts, fall/scooter false-negative tests, matched downtime data, safety approvals and separation of certified controls from AI services."
+                                                  ],
+                          "source_ids":  [
+                                             "S3"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Otis ONE combines predictive analytics with technician-directed maintenance; the Netherlands implementation computes elevator health indicators.",
+                            "source_ids":  [
+                                               "D14RSP0001781335-0",
+                                               "D14RSP0001781335-1",
+                                               "D14RSP0001781335-2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "Otis ONE predictive maintenance Microsoft Azure deployment customer technical case",
+                                                  "Otis ONE predictive maintenance independent customer results limitations",
+                                                  "Otis ONE predictive maintenance customer independent machine learning verification",
+                                                  "Otis ONE machine learning Microsoft Azure case study predictive maintenance algorithms"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D14RSP0001781335-0",
+                                                            "D14RSP0001781335-1",
+                                                            "D14RSP0001781335-2"
+                                                        ],
+                                  "alternative_strategy":  "Examined implementation-partner architecture and trade reporting instead of treating IoT alerts as proof of machine learning.",
+                                  "remaining_questions":  [
+                                                              "Obtain model provenance and validation, prospective fault detection and false-alarm results. The Dutch health-report implementation is not proof of every Otis ONE feature or newer Chinese product. Partner-reported complaint reductions are not independently measured AI effects."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "SP0000075362",
+        "company":  "Paccar",
+        "symbols":  [
+                        "PCAR"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000075362",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "unclear",
+        "review_status":  "limited",
+        "scope":  "Initial public-source screening: AI in annual reporting. Extended review: PACCAR says AI Studio supports agentic tools and AI inventory management improves parts fill rates.",
+        "searches":  [
+                         "site.paccar.com artificial intelligence 2026",
+                         "PACCAR Parts Blue Yonder machine learning demand forecasting deployment",
+                         "PACCAR Parts artificial intelligence forecasting independent customer implementation review",
+                         "PACCAR parts AI demand forecasting implementation machine learning Blue Yonder results",
+                         "PACCAR Parts artificial intelligence demand forecasting inventory annual report 2025 site:paccar.com"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "PACCAR describes AI and technology intended to enhance business processes.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2025 annual report discusses AI within business technology activities.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "This establishes relevant disclosure, not comparative proof of quality gains. Truck automation claims require a separate operational review.",
+                           "confidence":  "limited",
+                           "limitations":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+                       },
+                       {
+                           "claim":  "PACCAR reports deployed AI demand forecasting and inventory recommendations for its parts network.",
+                           "source_ids":  [
+                                              "S2"
+                                          ],
+                           "evidence":  "Report identifies a 2025 implementation, software-development tools, and predictive-maintenance expansion in PACCAR Connect. April 2026 investor slides were located but full retrieval exceeded the tool size limit.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Opened annual report and inspected IT-division passages; separate 11.1 MB presentation retrieval failed. Outcome assertions are not independently verified.",
+                           "conditional":  false,
+                           "reasoning":  "This establishes named operational claims beyond generic governance, but does not quantify forecast accuracy, stockout reductions or AI-only uptime gains.",
+                           "confidence":  "limited",
+                           "limitations":  "Request deployment coverage, non-AI forecasting comparisons, parts availability metrics and predictive-maintenance false alarms."
+                       },
+                       {
+                           "claim":  "PACCAR says AI Studio supports agentic tools and AI inventory management improves parts fill rates.",
+                           "source_ids":  [
+                                              "D14RSP0000075362-0",
+                                              "D14RSP0000075362-1"
+                                          ],
+                           "evidence":  "The January 2026 earnings release identifies those initiatives. Blue Yonder documents deployed order slotting, sequencing and constraint-based production optimization; it does not establish that this manufacturing implementation is the parts forecasting AI described by PACCAR.",
+                           "evidence_source_ids":  [
+                                                       "D14RSP0000075362-0",
+                                                       "D14RSP0000075362-1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Implementation context reviewed; material AI-specific substantiation remains incomplete.",
+                           "reasoning":  "A functioning scheduling product cannot by itself verify a different AI inventory model or its incremental benefits. Claims remain eligible but unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Identify the inventory model, training and evaluation process, deployed version, customer cohorts and matched fill-rate baseline. Annual-report PDF retrieval failed; the accessible earnings release independently establishes the company claim. Autonomous trucks are outside this pass.",
+                           "company_response":  "PACCAR\u0027s CIO publicly attributes inventory and configuration recommendations to AI; no separate response to a discrepancy was found in the reviewed sources."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A functioning scheduling product cannot by itself verify a different AI inventory model or its incremental benefits. Claims remain eligible but unscored.",
+        "exclusion_note":  null,
+        "limitations":  "Request deployment coverage, non-AI forecasting comparisons, parts availability metrics and predictive-maintenance false alarms. Identify the inventory model, training and evaluation process, deployed version, customer cohorts and matched fill-rate baseline. Annual-report PDF retrieval failed; the accessible earnings release independently establishes the company claim. Autonomous trucks are outside this pass.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "PACCAR 2025 annual report",
+                            "url":  "https://prod-cms.paccar.com/media/slob3gnu/2025-annual-report-final.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Search-returned source text reviewed; full document not reviewed."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "PACCAR 2025 annual report: IT division, printed page 23",
+                            "url":  "https://prod-cms.paccar.com/media/slob3gnu/2025-annual-report-final.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-30",
+                            "review_basis":  "Opened annual report and inspected IT-division passages; separate 11.1 MB presentation retrieval failed."
+                        },
+                        {
+                            "title":  "PACCAR annual results and AI initiatives",
+                            "url":  "https://investors.paccar.com/financial-news/news-details/2026/PACCAR-Achieves-Very-Good-Annual-Revenues-and-Net-Income/default.aspx",
+                            "published_on":  "2026-01-27",
+                            "source_type":  "issuer",
+                            "id":  "D14RSP0000075362-0",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Blue Yonder: PACCAR production planning and scheduling",
+                            "url":  "https://blueyonder.com/customers/paccar",
+                            "published_on":  null,
+                            "source_type":  "implementation vendor",
+                            "id":  "D14RSP0000075362-1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        }
+                    ],
+        "review_depth":  "initial",
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-30",
+                          "original_questions":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "PACCAR 2025 annual report: IT division, printed page 23: Opened annual report and inspected IT-division passages; separate 11.1 MB presentation retrieval failed. This establishes named operational claims beyond generic governance, but does not quantify forecast accuracy, stockout reductions or AI-only uptime gains."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request deployment coverage, non-AI forecasting comparisons, parts availability metrics and predictive-maintenance false alarms."
+                                                  ],
+                          "source_ids":  [
+                                             "S2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "PACCAR says AI Studio supports agentic tools and AI inventory management improves parts fill rates.",
+                            "source_ids":  [
+                                               "D14RSP0000075362-0",
+                                               "D14RSP0000075362-1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "PACCAR Parts Blue Yonder machine learning demand forecasting deployment",
+                                                  "PACCAR Parts artificial intelligence forecasting independent customer implementation review",
+                                                  "PACCAR parts AI demand forecasting implementation machine learning Blue Yonder results",
+                                                  "PACCAR Parts artificial intelligence demand forecasting inventory annual report 2025 site:paccar.com"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D14RSP0000075362-0",
+                                                            "D14RSP0000075362-1"
+                                                        ],
+                                  "alternative_strategy":  "Read an accessible issuer earnings release after annual-report PDF retrieval failed, and compared the named supplier\u0027s actual scheduling implementation with the inventory claim.",
+                                  "remaining_questions":  [
+                                                              "Identify the inventory model, training and evaluation process, deployed version, customer cohorts and matched fill-rate baseline. Annual-report PDF retrieval failed; the accessible earnings release independently establishes the company claim. Autonomous trucks are outside this pass."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "SP0000723531",
+        "company":  "Paychex",
+        "symbols":  [
+                        "PAYX"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000723531",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Initial public-source screening: WISE agentic payroll and HR platform. Extended review: Paychex markets deployed payroll voice agents and near-100% accuracy; Sierra describes transactional payroll calls handled by its agent.",
+        "searches":  [
+                         "site.paychex.com AI 2026 agent",
+                         "Paychex WISE voice agent near 100 accuracy evaluation methodology",
+                         "Paychex AI voice agent implementation customer independent testing",
+                         "Paychex Sierra payroll voice agent independent review accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Paychex markets WISE as an intelligence layer spanning its HR platforms.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The 2026 launch and product materials describe agents, assistants and expert advisory across payroll and HR.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Product breadth and awards cannot establish payroll accuracy or compliance efficacy. Independent task-level testing is needed before scoring.",
+                           "confidence":  "limited",
+                           "limitations":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+                       },
+                       {
+                           "claim":  "Paychex reports near-100% voice-agent accuracy and faster service through WISE.",
+                           "source_ids":  [
+                                              "S2"
+                                          ],
+                           "evidence":  "Release describes over 50,000 business adopters, nearly 90% of identified time/pay-rate errors corrected before payroll, over 350,000 conversations with over 20% resolved without people, and email handling over 80% faster.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Opened source and read relevant passages. Outcome assertions are not independently verified.",
+                           "conditional":  false,
+                           "reasoning":  "Identified-error correction is not overall payroll accuracy; voice accuracy differs from autonomous resolution. The release supplies outcomes but not enough metric definitions or independent test evidence for scoring.",
+                           "confidence":  "limited",
+                           "limitations":  "Request accuracy denominator, sampled conversations and adjudication rules, unflagged errors, escalation/rework time, comparable human workloads and independent replication."
+                       },
+                       {
+                           "claim":  "Paychex markets deployed payroll voice agents and near-100% accuracy; Sierra describes transactional payroll calls handled by its agent.",
+                           "source_ids":  [
+                                              "D14RSP0000723531-0",
+                                              "D14RSP0000723531-1",
+                                              "D14RSP0000723531-2"
+                                          ],
+                           "evidence":  "Sierra\u0027s customer account documents iterative voice-agent deployment and separates transactional calls from human expert advice. Paychex\u0027s August 2026 release reports near-100% voice accuracy separately from the share of voice/email conversations resolved without humans. Neither source supplies a reproducible accuracy test.",
+                           "evidence_source_ids":  [
+                                                       "D14RSP0000723531-0",
+                                                       "D14RSP0000723531-1",
+                                                       "D14RSP0000723531-2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Implementation context reviewed; material AI-specific substantiation remains incomplete.",
+                           "reasoning":  "A named supplier and customer corroborate deployment, but the examined descriptions lack technical evaluation sufficient to assess the material accuracy assurance. Satisfaction measures do not validate transaction accuracy; human escalation is not inherently AI washing.",
+                           "confidence":  "limited",
+                           "limitations":  "Request accuracy denominator, errors and corrections, call selection, escalation handling, sampled outputs and an independent evaluation. Vendor interviews and derivative case aggregators are not independent performance corroboration.",
+                           "company_response":  "Paychex describes a deliberately gradual rollout and human expertise for complex needs in the Sierra interview; this is product context, not an allegation response."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "A named supplier and customer corroborate deployment, but the examined descriptions lack technical evaluation sufficient to assess the material accuracy assurance. Satisfaction measures do not validate transaction accuracy; human escalation is not inherently AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Request accuracy denominator, sampled conversations and adjudication rules, unflagged errors, escalation/rework time, comparable human workloads and independent replication. Request accuracy denominator, errors and corrections, call selection, escalation handling, sampled outputs and an independent evaluation. Vendor interviews and derivative case aggregators are not independent performance corroboration.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Paychex WISE",
+                            "url":  "https://www.paychex.com/ai",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-24",
+                            "review_basis":  "Source page opened; relevant text reviewed, not a technical audit."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Paychex WISE early-adopter results",
+                            "url":  "https://www.paychex.com/newsroom/news-releases/paychex-wise-payroll-accuracy-efficiency-results",
+                            "source_type":  "company",
+                            "published_on":  "2026-08-31",
+                            "accessed_on":  "2026-11-30",
+                            "review_basis":  "Opened source and read relevant passages."
+                        },
+                        {
+                            "title":  "Sierra: Behind the Build, Paychex",
+                            "url":  "https://sierra.ai/customers/paychex",
+                            "published_on":  null,
+                            "source_type":  "commercial AI supplier; customer interview",
+                            "id":  "D14RSP0000723531-0",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Paychex AI workforce management announcement",
+                            "url":  "https://www.paychex.com/newsroom/news-releases/paychex-unveils-workforce-management-ai-solutions",
+                            "published_on":  "2025-12-08",
+                            "source_type":  "issuer",
+                            "id":  "D14RSP0000723531-1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Paychex WISE early results",
+                            "url":  "https://www.paychex.com/newsroom/news-releases/paychex-wise-payroll-accuracy-efficiency-results",
+                            "published_on":  "2026-08-31",
+                            "source_type":  "issuer",
+                            "id":  "D14RSP0000723531-2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        }
+                    ],
+        "review_depth":  "initial",
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-30",
+                          "original_questions":  "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Paychex WISE early-adopter results: Opened source and read relevant passages. Identified-error correction is not overall payroll accuracy; voice accuracy differs from autonomous resolution. The release supplies outcomes but not enough metric definitions or independent test evidence for scoring."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Request accuracy denominator, sampled conversations and adjudication rules, unflagged errors, escalation/rework time, comparable human workloads and independent replication."
+                                                  ],
+                          "source_ids":  [
+                                             "S2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Paychex markets deployed payroll voice agents and near-100% accuracy; Sierra describes transactional payroll calls handled by its agent.",
+                            "source_ids":  [
+                                               "D14RSP0000723531-0",
+                                               "D14RSP0000723531-1",
+                                               "D14RSP0000723531-2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "Paychex WISE voice agent near 100 accuracy evaluation methodology",
+                                                  "Paychex AI voice agent implementation customer independent testing",
+                                                  "Paychex Sierra payroll voice agent independent review accuracy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D14RSP0000723531-0",
+                                                            "D14RSP0000723531-1",
+                                                            "D14RSP0000723531-2"
+                                                        ],
+                                  "alternative_strategy":  "Compared supplier deployment details with issuer metric definitions and searched independent reviews; derivative case aggregators repeat the supplier rather than testing the outcome.",
+                                  "remaining_questions":  [
+                                                              "Request accuracy denominator, errors and corrections, call selection, escalation handling, sampled outputs and an independent evaluation. Vendor interviews and derivative case aggregators are not independent performance corroboration."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "SP0001327567",
+        "company":  "Palo Alto Networks",
+        "symbols":  [
+                        "PANW"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Cortex frontier-model integration Extended review: Cortex XDR combines ML-assisted local malware analysis with other controls and has independently tested endpoint prevention and response capability.",
+        "searches":  [
+                         "Palo Alto Networks Cortex AI AI artificial intelligence",
+                         "\"Palo Alto Networks\" Cortex AI AI limitations review failure",
+                         "Palo Alto Cortex frontier general availability November 2026",
+                         "\"Palo Alto Networks\" Cortex MITRE ATT\u0026CK evaluation 2025 2026",
+                         "site.attackevals.mitre-engenuity.org \"Palo Alto\" \"2024\"",
+                         "\"Cortex XDR\" \"2024\" site:evals.mitre.org",
+                         "Palo Alto Cortex XDR MITRE ATT\u0026CK evaluation 2025 2026 results independent",
+                         "Palo Alto Cortex XSIAM autonomous investigations AI independent test limitations",
+                         "Palo Alto Cortex XDR AV Comparatives EPR 2025 test machine learning results",
+                         "site.docs.paloaltonetworks.com cortex xdr local analysis machine learning malware"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Palo Alto Networks says frontier models support autonomous investigations and analyst assistance in Cortex.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The June 2026 release identifies models and workflows but labels the feature private preview with later general availability.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A preview description cannot establish autonomous case-resolution effectiveness or current rollout coverage.",
+                           "confidence":  "limited",
+                           "limitations":  "No independent detection/response test; analyst handoff and preview qualifiers remain material."
+                       },
+                       {
+                           "claim":  "November webinar descriptions promote XSIAM 4.0 and broader agentic capabilities; an older frontier-model post still carries preview wording.",
+                           "evidence":  "Opened current webinar page advertises 98% faster MTTR and up-to-75% less manual work for different contexts. Reopened original blog retains Q4FY26 general-availability wording without a release confirmation.",
+                           "reasoning":  "Later demonstrations do not verify the original model feature\u0027s exact release status. Marketing metrics need their own product, cohort and baseline rather than being merged.",
+                           "limitations":  "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "Cortex XDR combines ML-assisted local malware analysis with other controls and has independently tested endpoint prevention and response capability.",
+                           "source_ids":  [
+                                              "D14RSP0001327567-0",
+                                              "D14RSP0001327567-1",
+                                              "D14RSP0001327567-2",
+                                              "D14RSP0001327567-3"
+                                          ],
+                           "evidence":  "Developer documentation explains statistical learning alongside pattern rules. AV-Comparatives\u0027 2026 Cortex XDR Prevent report records 47/50 scenarios stopped in phase one and the remaining three stopped in phase two. This supports the bounded product-level containment claim; it does not isolate ML\u0027s contribution.",
+                           "evidence_source_ids":  [
+                                                       "D14RSP0001327567-0",
+                                                       "D14RSP0001327567-1",
+                                                       "D14RSP0001327567-2",
+                                                       "D14RSP0001327567-3"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped capability supported by technical documentation and independent product testing.",
+                           "reasoning":  "Technical documentation plus an independent, scenario-defined product test positively substantiate the narrow implemented endpoint capability. No discrepancy is established in that scope. The retained frontier-model autonomy and productivity claims remain unscored.",
+                           "confidence":  "moderate",
+                           "limitations":  "100 is a scoped screening judgment, not a guarantee or 100% first-stage detection rate. Whole-product testing cannot attribute outcomes solely to ML, establish future protection, or validate XSIAM frontier-model investigations. Cost outputs are modeled. Seven-year exclusivity and universal zero-friction language were not validated. Three scenarios reached phase two; phase-three metrics are N/A, not separately tested perfection.",
+                           "company_response":  "The company identifies phase-one and phase-two results in its September 2026 post. Its September 2025 notice explicitly discloses nonparticipation in that year\u0027s MITRE evaluation; historical MITRE results are not current-year results."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Technical documentation plus an independent, scenario-defined product test positively substantiate the narrow implemented endpoint capability. No discrepancy is established in that scope. The retained frontier-model autonomy and productivity claims remain unscored.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates. Additional evidence request: Retrieve the original MITRE scenario-level record and match it to the marketing scope; detection percentage is not universal protection. 100 is a scoped screening judgment, not a guarantee or 100% first-stage detection rate. Whole-product testing cannot attribute outcomes solely to ML, establish future protection, or validate XSIAM frontier-model investigations. Cost outputs are modeled. Seven-year exclusivity and universal zero-friction language were not validated. Three scenarios reached phase two; phase-three metrics are N/A, not separately tested perfection.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "The Frontier AI SOC Has Arrived - Palo Alto Networks Blog",
+                            "url":  "https://www.paloaltonetworks.com/blog/security-operations/cortex-frontier-ai/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Palo Alto Networks Cortex Forward webinar descriptions",
+                            "url":  "https://www.paloaltonetworks.com/cortex/cortex-forward-series",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Cortex XDR Delivers Unmatched 100% Detection in MITRE Evals 2024",
+                            "url":  "https://www.paloaltonetworks.com/blog/2024/12/historic-results-in-the-2024-mitre-attck-enterprise-evaluations/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Palo Alto\u0027s 2024 MITRE results article distinguishes detection from prevention and discusses two prevention steps. This pass did not independently reconstruct the original evaluation results. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "title":  "AV-Comparatives: Cortex XDR Prevent product validation 2026",
+                            "url":  "https://www.av-comparatives.org/wp-content/uploads/2026/09/EPR_PaloAlto_2026.pdf",
+                            "published_on":  null,
+                            "source_type":  "independent laboratory product test",
+                            "id":  "D14RSP0001327567-0",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Cortex XSOAR: Local Analysis alert Investigation",
+                            "url":  "https://xsoar.pan.dev/docs/reference/playbooks/local-analysis-alert-investigation",
+                            "published_on":  null,
+                            "source_type":  "developer documentation",
+                            "id":  "D14RSP0001327567-1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Palo Alto: 2026 EPR results",
+                            "url":  "https://www.paloaltonetworks.com/blog/security-operations/cortex-xdr-is-the-only-endpoint-security-market-leader-to-be-certified-by-av-comparatives-7-years-in-a-row/",
+                            "published_on":  "2026-09-16",
+                            "source_type":  "issuer",
+                            "id":  "D14RSP0001327567-2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        },
+                        {
+                            "title":  "Palo Alto: 2025 MITRE participation notice",
+                            "url":  "https://www.paloaltonetworks.com/blog/security-operations/palo-alto-networks-and-mitre-attck-evaluations-enterprise-2025/",
+                            "published_on":  "2025-09-12",
+                            "source_type":  "issuer",
+                            "id":  "D14RSP0001327567-3",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; source type and assessment limitations distinguish interested accounts from independent tests."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Palo Alto\u0027s 2024 MITRE results article distinguishes detection from prevention and discusses two prevention steps. This pass did not independently reconstruct the original evaluation results.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Retrieve the original MITRE scenario-level record and match it to the marketing scope; detection percentage is not universal protection."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-12-06",
+                                     "original_questions":  "No independent detection/response test; analyst handoff and preview qualifiers remain material.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Checked newer material without treating an elapsed planned availability date as confirmed shipment."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Palo Alto Networks\" Cortex MITRE ATT\u0026CK evaluation 2025 2026",
+                                                    "site.attackevals.mitre-engenuity.org \"Palo Alto\" \"2024\"",
+                                                    "\"Cortex XDR\" \"2024\" site:evals.mitre.org"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Palo Alto\u0027s 2024 MITRE results article distinguishes detection from prevention and discusses two prevention steps. This pass did not independently reconstruct the original evaluation results.",
+                                    "remaining_questions":  [
+                                                                "Retrieve the original MITRE scenario-level record and match it to the marketing scope; detection percentage is not universal protection."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Cortex XDR combines ML-assisted local malware analysis with other controls and has independently tested endpoint prevention and response capability.",
+                            "source_ids":  [
+                                               "D14RSP0001327567-0",
+                                               "D14RSP0001327567-1",
+                                               "D14RSP0001327567-2",
+                                               "D14RSP0001327567-3"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "Palo Alto Cortex XDR MITRE ATT\u0026CK evaluation 2025 2026 results independent",
+                                                  "Palo Alto Cortex XSIAM autonomous investigations AI independent test limitations",
+                                                  "Palo Alto Cortex XDR AV Comparatives EPR 2025 test machine learning results",
+                                                  "site.docs.paloaltonetworks.com cortex xdr local analysis machine learning malware"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D14RSP0001327567-0",
+                                                            "D14RSP0001327567-1",
+                                                            "D14RSP0001327567-2",
+                                                            "D14RSP0001327567-3"
+                                                        ],
+                                  "alternative_strategy":  "Followed independent lab reports instead of relying on rankings and issuer summaries; checked technical ML documentation and separated endpoint testing from generative-agent claims.",
+                                  "remaining_questions":  [
+                                                              "100 is a scoped screening judgment, not a guarantee or 100% first-stage detection rate. Whole-product testing cannot attribute outcomes solely to ML, establish future protection, or validate XSIAM frontier-model investigations. Cost outputs are modeled. Seven-year exclusivity and universal zero-friction language were not validated. Three scenarios reached phase two; phase-three metrics are N/A, not separately tested perfection."
+                                                          ]
+                              }
+    }
+]

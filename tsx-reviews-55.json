@@ -1,0 +1,1086 @@
+[
+    {
+        "id":  "TSXV-04614",
+        "company":  "Tiny Ltd.",
+        "symbols":  [
+                        "TINY",
+                        "TINY.WT"
+                    ],
+        "sector":  "Technology",
+        "business_summary":  "Holding company owning digital businesses.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "The group reports incorporating generative AI into some products.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Tiny Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The group reports incorporating generative AI into some products.",
+                           "evidence":  "The 2024 management discussion describes product integration and associated technology risks.",
+                           "reasoning":  "A historical group-level integration statement does not establish current availability, proprietary model ownership or measured benefit across all subsidiaries.",
+                           "limitations":  "Request current product names, versions, ownership boundaries, vendor attribution and customer task-quality/cost comparisons.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "TINY LTD. Management’s Discussion and Analysis For",
+                            "url":  "https://s202.q4cdn.com/676416790/files/doc_financials/2024/q3/Tiny-Ltd-Q3-2024-MD-A-SEDAR.pdf#page=31",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A historical group-level integration statement does not establish current availability, proprietary model ownership or measured benefit across all subsidiaries.",
+        "limitations":  "Request current product names, versions, ownership boundaries, vendor attribution and customer task-quality/cost comparisons."
+    },
+    {
+        "id":  "TSXTIT0006",
+        "company":  "Titan Mining Corporation",
+        "symbols":  [
+                        "TI"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Mining company associated with zinc and graphite projects.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "The inspected technical-report passage contains an AI glossary entry, not a capability demonstration.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Titan Mining Corporation\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The inspected technical-report passage contains an AI glossary entry, not a capability demonstration.",
+                           "evidence":  "Search-returned text defines AI as artificial intelligence and separately defines Ai as a mineral-processing abrasion index; opening the full report failed.",
+                           "reasoning":  "A glossary hit and similarly spelled engineering abbreviation cannot establish AI use or effectiveness.",
+                           "limitations":  "Obtain the complete report and locate any actual model methodology or claim; no company-wide conclusion follows from the inaccessible document.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Titan Mining Corporation",
+                            "url":  "https://www.titanminingcorp.com/_resources/reports/Titan_Mining_Technical_Report_15Dec2025.pdf#page=32",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A glossary hit and similarly spelled engineering abbreviation cannot establish AI use or effectiveness.",
+        "limitations":  "Obtain the complete report and locate any actual model methodology or claim; no company-wide conclusion follows from the inaccessible document."
+    },
+    {
+        "id":  "TSXTSX0001",
+        "company":  "TMX Group Limited",
+        "symbols":  [
+                        "X"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Exchange, market infrastructure and information services group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Generative-AI acceptable-use procedures are disclosed.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"TMX Group Limited\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Generative-AI acceptable-use procedures are disclosed.",
+                           "evidence":  "Sustainability material describes an executive-approved procedure and technology risks.",
+                           "reasoning":  "Internal governance is distinct from independently tested market surveillance, trading or analytics capability. A regulatory consultation submission is not a product benchmark.",
+                           "limitations":  "Request deployed applications, model validation, false alerts, human review and any customer-facing AI performance representations.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "TMX Group Limited - Environmental \u0026 Social Information 2025 | FinancialFilings",
+                            "url":  "https://financialfilings.com/filings/tmx-group-limited/environmental-social-information/2026/74610995/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Internal governance is distinct from independently tested market surveillance, trading or analytics capability. A regulatory consultation submission is not a product benchmark.",
+        "limitations":  "Request deployed applications, model validation, false alerts, human review and any customer-facing AI performance representations."
+    },
+    {
+        "id":  "TSXTOP0006",
+        "company":  "Topaz Energy Corp.",
+        "symbols":  [
+                        "TPZ"
+                    ],
+        "sector":  "Oil \u0026 Gas",
+        "business_summary":  "Energy royalty and infrastructure investment company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No own AI capability established in the sampled financial material.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Topaz Energy Corp.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No own AI capability established in the sampled financial material.",
+                           "evidence":  "The filing describes royalty and infrastructure interests.",
+                           "reasoning":  "Operators\u0027 technologies and production performance are not automatically attributable to the royalty holder\u0027s own systems.",
+                           "limitations":  "Confirm who operates each asset and makes each claim; request issuer-specific investment or operational model evidence if AI is promoted.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "TOPAZ ENERGY CORP.",
+                            "url":  "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260506/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2398802.pdf#page=6",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Operators\u0027 technologies and production performance are not automatically attributable to the royalty holder\u0027s own systems.",
+        "limitations":  "Confirm who operates each asset and makes each claim; request issuer-specific investment or operational model evidence if AI is promoted."
+    },
+    {
+        "id":  "TSX-TXR",
+        "company":  "Torex Resources Inc.",
+        "symbols":  [
+                        "TXR"
+                    ],
+        "sector":  "Not classified",
+        "business_summary":  "Gold mining and mineral development company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "An attributed recruitment listing states that applicants are not screened using AI.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Torex Resources Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "An attributed recruitment listing states that applicants are not screened using AI.",
+                           "evidence":  "The external vacancy includes a no-AI applicant-screening statement.",
+                           "reasoning":  "This is limited to recruitment and is not evidence that the mining business never uses AI. Another issuer\u0027s shareholder proposal is excluded.",
+                           "limitations":  "Confirm the original employer notice and separately review mine planning, exploration and administrative applications.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Director, Mineral Resources – Hybrid · Toronto, ON | Jobs.ca",
+                            "url":  "https://www.jobs.ca/torex-resources-inc/jobs/director-mineral-resources-toronto-on-4a78b4bec5eb",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Recruitment listing",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is limited to recruitment and is not evidence that the mining business never uses AI. Another issuer\u0027s shareholder proposal is excluded.",
+        "limitations":  "Confirm the original employer notice and separately review mine planning, exploration and administrative applications."
+    },
+    {
+        "id":  "TSXTOR0006",
+        "company":  "Toromont Industries Ltd.",
+        "symbols":  [
+                        "TIH"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "Industrial equipment dealer and services group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Sustainability reporting describes AI pilots and smart building controls.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Toromont Industries Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Sustainability reporting describes AI pilots and smart building controls.",
+                           "evidence":  "The 2024 report describes AI/cloud-controlled thermostats at two large facilities; the 2025 report discusses further pilot activity.",
+                           "reasoning":  "A pilot at selected sites cannot establish portfolio-wide energy savings or general AI capability, and conventional controls may contribute.",
+                           "limitations":  "Request rollout status, weather-normalized energy data, installation costs and the incremental effect of AI over standard thermostats.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "DISCIPLINED.",
+                            "url":  "https://filecache.investorroom.com/mr5ircnw_toromont/327/download/Toromont_2025_Sustainability_Report.pdf#page=40",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "| DISCIPLINED. DEDICATED. DRIVEN. | | --- | --- |",
+                            "url":  "https://filecache.investorroom.com/mr5ircnw_toromont/306/download/Toromont_2024_Sustainability_Report.pdf#page=21",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A pilot at selected sites cannot establish portfolio-wide energy savings or general AI capability, and conventional controls may contribute.",
+        "limitations":  "Request rollout status, weather-normalized energy data, installation costs and the incremental effect of AI over standard thermostats."
+    },
+    {
+        "id":  "TSXTOT0001",
+        "company":  "Total Energy Services Inc.",
+        "symbols":  [
+                        "TOT"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "Energy services company supplying drilling, equipment and related services.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific benefit claim established in the selected quarterly announcement.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Total Energy Services Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific benefit claim established in the selected quarterly announcement.",
+                           "evidence":  "The release reports equipment investment, capacity and financial/operating results.",
+                           "reasoning":  "Capital expenditure and operating capacity are not evidence of AI optimization; the company is distinct from similarly named energy majors.",
+                           "limitations":  "Request named automation/model deployments and measured service-quality, downtime or efficiency comparisons if marketed as AI.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Total Energy Services Inc. Announces Q3 2026 Results | Total Energy Services Inc",
+                            "url":  "https://www.totalenergy.ca/news/total-energy-services-inc-announces-q3-2026-results/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Capital expenditure and operating capacity are not evidence of AI optimization; the company is distinct from similarly named energy majors.",
+        "limitations":  "Request named automation/model deployments and measured service-quality, downtime or efficiency comparisons if marketed as AI."
+    },
+    {
+        "id":  "TSXPET0007",
+        "company":  "Touchstone Exploration Inc.",
+        "symbols":  [
+                        "TXP"
+                    ],
+        "sector":  "Oil \u0026 Gas",
+        "business_summary":  "Oil and gas exploration and production company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI-related seismic and drilling analytics risks are discussed.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Touchstone Exploration Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI-related seismic and drilling analytics risks are discussed.",
+                           "evidence":  "The AIF addresses information systems, machine learning and possible bias or inaccuracies.",
+                           "reasoning":  "Risk disclosure does not verify an exploration advantage. External misuse of AI involving the company\u0027s name would not establish AI washing by the issuer.",
+                           "limitations":  "Request deployed model details, prediction validation and claim attribution; keep external fraud allegations separate from issuer representations.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Touchstone Exploration Inc.",
+                            "url":  "https://www.touchstoneexploration.com/content/uploads/2026/03/TXP-December-31-2025-AIF-vF.pdf#page=91",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Risk disclosure does not verify an exploration advantage. External misuse of AI involving the company\u0027s name would not establish AI washing by the issuer.",
+        "limitations":  "Request deployed model details, prediction validation and claim attribution; keep external fraud allegations separate from issuer representations."
+    },
+    {
+        "id":  "TSXTOU0002",
+        "company":  "Tourmaline Oil Corp.",
+        "symbols":  [
+                        "TOU"
+                    ],
+        "sector":  "Oil \u0026 Gas",
+        "business_summary":  "Canadian natural gas and oil producer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "A corporate presentation promotes integrated machine-learning analytical and predictive capability.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Tourmaline Oil Corp.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "A corporate presentation promotes integrated machine-learning analytical and predictive capability.",
+                           "evidence":  "The mirrored presentation links integrated data and AI to enhanced analytical tools.",
+                           "reasoning":  "This is a functionality claim, but no normalized well-level benefit or prediction accuracy is established in the selected passage.",
+                           "limitations":  "Obtain the original presentation, model workflows, forecast errors and matched production/cost results; exclude another issuer\u0027s proxy-vote AI proposal.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Tourmaline Oil Corp.",
+                            "url":  "https://docs.publicnow.com/viewDoc?filename=118490%5CEXT%5CDD3B5727F6013C640A369232A1E688FAB45B93AF_89D5A44B51ED7161A6F3469E59CA79272278342E.PDF#page=31",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is a functionality claim, but no normalized well-level benefit or prediction accuracy is established in the selected passage.",
+        "limitations":  "Obtain the original presentation, model workflows, forecast errors and matched production/cost results; exclude another issuer\u0027s proxy-vote AI proposal."
+    },
+    {
+        "id":  "TSXTRA0010",
+        "company":  "TransAlta Corporation",
+        "symbols":  [
+                        "TA",
+                        "TA.PR.D",
+                        "TA.PR.E",
+                        "TA.PR.F",
+                        "TA.PR.G",
+                        "TA.PR.H",
+                        "TA.PR.J"
+                    ],
+        "sector":  "Utilities \u0026 Pipelines",
+        "business_summary":  "Power generation company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Performance analytics using machine learning are described for fleet optimization.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"TransAlta Corporation\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Performance analytics using machine learning are described for fleet optimization.",
+                           "evidence":  "The management discussion describes analytics and data-science models supporting operators.",
+                           "reasoning":  "Decision support is a concrete use, but fleet performance changes cannot establish AI-only benefits without controlling for dispatch, fuel and maintenance.",
+                           "limitations":  "Request current deployment coverage, asset-level availability and maintenance outcomes, baseline periods and total implementation costs.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "2023.12.31 TAC EX 13.2 MD\u0026A",
+                            "url":  "https://transalta.com/wp-content/uploads/2024/02/2023.12.31-TAC-EX-13.2-MDA-FINAL.pdf#page=96",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Decision support is a concrete use, but fleet performance changes cannot establish AI-only benefits without controlling for dispatch, fuel and maintenance.",
+        "limitations":  "Request current deployment coverage, asset-level availability and maintenance outcomes, baseline periods and total implementation costs."
+    },
+    {
+        "id":  "TSXTRA0012",
+        "company":  "Transat A.T. Inc.",
+        "symbols":  [
+                        "TRZ"
+                    ],
+        "sector":  "Consumer Products \u0026 Services",
+        "business_summary":  "Airline and travel services group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is linked to contact-centre efficiency and passenger revenue management.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Transat A.T. Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is linked to contact-centre efficiency and passenger revenue management.",
+                           "evidence":  "Quarterly and annual reporting describes contact-centre implementation and AI contributions to revenue performance within broader improvement programs.",
+                           "reasoning":  "Combined cost programs and revenue changes do not isolate AI\u0027s effect; service quality and demand conditions also matter.",
+                           "limitations":  "Request realized AI-specific savings, call-resolution/error measures, pricing comparisons and controls for route, capacity and demand changes.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Transat A.T. Inc. - Interim / Quarterly Report 2025 | FinancialFilings",
+                            "url":  "https://financialfilings.com/filings/transat-at-inc/interim-quarterly-report/2025/13800576/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Transat A.T. Inc. Annual Report FY2025 - Annual report",
+                            "url":  "https://financialfilings.com/filings/transat-at-inc/annual-report/2025/32369606/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Combined cost programs and revenue changes do not isolate AI\u0027s effect; service quality and demand conditions also matter.",
+        "limitations":  "Request realized AI-specific savings, call-resolution/error measures, pricing comparisons and controls for route, capacity and demand changes."
+    },
+    {
+        "id":  "TSXGTC0001",
+        "company":  "Transcontinental Inc.",
+        "symbols":  [
+                        "TCL.A",
+                        "TCL.B"
+                    ],
+        "sector":  "Comm. \u0026 Media",
+        "business_summary":  "Printing, packaging and media/publishing group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is described as automating flyer content and supporting educational publishing.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Transcontinental Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is described as automating flyer content and supporting educational publishing.",
+                           "evidence":  "The annual report describes active AI projects; Scale AI\u0027s project page identifies an editorial-workflow initiative and investment.",
+                           "reasoning":  "Funding demonstrates project support, not time-to-market or educational-quality improvement. Active use and intended outcomes must remain distinct.",
+                           "limitations":  "Request production-time baselines, editing burden, factual and rights checks, educational review and net costs for each workflow.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "TC Publishing - Scale AI",
+                            "url":  "https://www.scaleai.ca/funded-projects/tc-publishing/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Project partner material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "CREATING VALUE 2025 ANNUAL REPORT",
+                            "url":  "https://tctranscontinental.com/sites/default/files/2026-01/TCL_2025_Annual%20Report_EN_1.pdf#page=6",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Funding demonstrates project support, not time-to-market or educational-quality improvement. Active use and intended outcomes must remain distinct.",
+        "limitations":  "Request production-time baselines, editing burden, factual and rights checks, educational review and net costs for each workflow."
+    },
+    {
+        "id":  "TSXTRE0002",
+        "company":  "Tree Island Steel Ltd.",
+        "symbols":  [
+                        "TSL"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "Steel wire and related products manufacturer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific performance claim established in the sampled results release.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Tree Island Steel Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific performance claim established in the sampled results release.",
+                           "evidence":  "The issuer reports manufacturing, financial and market results.",
+                           "reasoning":  "Changes in volume, pricing and product mix are not evidence of AI-enabled production.",
+                           "limitations":  "Review plant technology and quality-control representations; request defect, throughput and maintenance baselines if a learned-model benefit is claimed.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Tree Island Steel Announces Second Quarter 2026 Results",
+                            "url":  "https://www.globenewswire.com/news-release/2026/08/13/3345023/0/en/tree-island-steel-announces-second-quarter-2026-results.html",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Changes in volume, pricing and product mix are not evidence of AI-enabled production.",
+        "limitations":  "Review plant technology and quality-control representations; request defect, throughput and maintenance baselines if a learned-model benefit is claimed."
+    },
+    {
+        "id":  "TSXTAS0002",
+        "company":  "Trekor Metals Limited",
+        "symbols":  [
+                        "TKO"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Copper mining company with operations including Gibraltar.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "An employer vacancy states that machine-learning tools already support milling.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Trekor Metals Limited\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "An employer vacancy states that machine-learning tools already support milling.",
+                           "evidence":  "The data-scientist posting describes maintaining and optimizing existing Gibraltar milling models.",
+                           "reasoning":  "This is stronger deployment evidence than a generic skills list, but does not independently establish recovery or throughput gains. AI-related copper demand is a separate market theme.",
+                           "limitations":  "Request model objectives, operating dates, ore-adjusted recovery/throughput, overrides and comparator periods.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Trekor Metals Limited Careers - Data Scientist",
+                            "url":  "https://jobs.jobvite.com/tasekomines/job/oFq3zfwr",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Recruitment listing",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Trekor Metals Limited - issuer filing",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/878518/000106299326004043/exhibit99-2.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Regulatory filing or public record",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is stronger deployment evidence than a generic skills list, but does not independently establish recovery or throughput gains. AI-related copper demand is a separate market theme.",
+        "limitations":  "Request model objectives, operating dates, ore-adjusted recovery/throughput, overrides and comparator periods."
+    },
+    {
+        "id":  "TSX-TBX",
+        "company":  "Tributary Exploration Inc",
+        "symbols":  [
+                        "TBX",
+                        "TBX.WT"
+                    ],
+        "sector":  "Not classified",
+        "business_summary":  "Oil and gas exploration and development company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific capability established in the sampled corporate overview.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Tributary Exploration Inc\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific capability established in the sampled corporate overview.",
+                           "evidence":  "The issuer describes petroleum exploration and development.",
+                           "reasoning":  "Exchange listing and conventional exploration do not demonstrate a learned model or its benefit.",
+                           "limitations":  "Review seismic and drilling contractor methods for attributable AI claims; request predictive validation rather than using production expectations as a proxy.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Tributary Exploration – Oil \u0026 Gas Exploration and Development",
+                            "url":  "https://tributaryexp.ca/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Exchange listing and conventional exploration do not demonstrate a learned model or its benefit.",
+        "limitations":  "Review seismic and drilling contractor methods for attributable AI claims; request predictive validation rather than using production expectations as a proxy."
+    },
+    {
+        "id":  "TSXTRI0014",
+        "company":  "Trican Well Service Ltd.",
+        "symbols":  [
+                        "TCW"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "Well services company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI incorporation is described as part of future systems improvement.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Trican Well Service Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI incorporation is described as part of future systems improvement.",
+                           "evidence":  "The 2025 discussion anticipates AI and enhanced analytics over subsequent years alongside enterprise-system modernization.",
+                           "reasoning":  "A roadmap is not evidence of completed deployment or achieved cost savings.",
+                           "limitations":  "Request current milestones, actual applications and measured service outcomes, separating ERP modernization from incremental AI effects.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "TRICANTRICAN WELL SERVICE LTD.Management\u0027s Discussion \u0026 Analysis",
+                            "url":  "https://tricanwellservice.com/app/uploads/2025/07/Q2-2025-MDA.pdf#page=5",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A roadmap is not evidence of completed deployment or achieved cost savings.",
+        "limitations":  "Request current milestones, actual applications and measured service outcomes, separating ERP modernization from incremental AI effects."
+    },
+    {
+        "id":  "TSXNOV0021",
+        "company":  "Trilogy Metals Inc.",
+        "symbols":  [
+                        "TMQ"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Mineral exploration and development company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "The board mandate includes oversight of AI strategy and risks.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Trilogy Metals Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The board mandate includes oversight of AI strategy and risks.",
+                           "evidence":  "The proxy circular assigns directors responsibilities for cybersecurity and AI systems.",
+                           "reasoning":  "Board responsibility does not establish deployed exploration models or validated discoveries.",
+                           "limitations":  "Request actual AI projects, contractors and prospective geological tests; do not translate governance wording into a clean or adverse score.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Appendix A Board Mandate",
+                            "url":  "https://wp-trilogymetals-2025.s3.ca-central-1.amazonaws.com/media/2025/12/Trilogy-2026-Proxy-Circular-FINAL.pdf#page=70",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "TRILOGY METALS INC._November 30, 2025",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1543418/000110465926015668/tmq-20251130x10k.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Regulatory filing or public record",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Board responsibility does not establish deployed exploration models or validated discoveries.",
+        "limitations":  "Request actual AI projects, contractors and prospective geological tests; do not translate governance wording into a clean or adverse score."
+    },
+    {
+        "id":  "TSXTRI0058",
+        "company":  "Triple Flag Precious Metals Corp.",
+        "symbols":  [
+                        "TFPM"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Precious-metals streaming and royalty company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Annual disclosure discusses emerging machine-learning and generative-AI risks.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Triple Flag Precious Metals Corp.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Annual disclosure discusses emerging machine-learning and generative-AI risks.",
+                           "evidence":  "The report identifies rapidly evolving technologies and related uncertainties.",
+                           "reasoning":  "Risk exposure is not a claim of AI-driven investment returns. Mine operators\u0027 systems are separate from the royalty company\u0027s capabilities.",
+                           "limitations":  "Request internal analytical uses and any explicit investment-performance claims, with entity boundaries and relevant validation.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Triple Flag Precious Metals Corp. - Annual Report 2025 | FinancialFilings",
+                            "url":  "https://financialfilings.com/filings/triple-flag-precious-metals-corp-1/annual-report/2026/69177024/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Risk exposure is not a claim of AI-driven investment returns. Mine operators\u0027 systems are separate from the royalty company\u0027s capabilities.",
+        "limitations":  "Request internal analytical uses and any explicit investment-performance claims, with entity boundaries and relevant validation."
+    },
+    {
+        "id":  "TSXTRI0057",
+        "company":  "Trisura Group Ltd.",
+        "symbols":  [
+                        "TSU"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Specialty insurance group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is identified among business risks.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Trisura Group Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is identified among business risks.",
+                           "evidence":  "The 2025 management discussion includes AI risk in its cautionary disclosures.",
+                           "reasoning":  "A risk reference does not establish automated underwriting deployment or accurate claims decisions. Conference participation likewise would not validate a product.",
+                           "limitations":  "Request underwriting and claims model inventories, false-decision rates, human escalation and fairness evidence for any specific benefit claim.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Trisura Group Ltd.",
+                            "url":  "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260213/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2319674.pdf#page=3",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A risk reference does not establish automated underwriting deployment or accurate claims decisions. Conference participation likewise would not validate a product.",
+        "limitations":  "Request underwriting and claims model inventories, false-decision rates, human escalation and fairness evidence for any specific benefit claim."
+    },
+    {
+        "id":  "TSXTRO0007",
+        "company":  "Troilus Mining Corp.",
+        "symbols":  [
+                        "TLG"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Quebec gold and copper mine developer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific benefit established in the sampled issuer overview.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Troilus Mining Corp.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific benefit established in the sampled issuer overview.",
+                           "evidence":  "The project description discusses mine development and conventional processing plans.",
+                           "reasoning":  "Processing capacity and feasibility projections are not AI outcomes; a person\u0027s skills profile is not reliable proof of issuer deployment.",
+                           "limitations":  "Review engineering and exploration-vendor materials for explicit models and require project-specific validation before scoring.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Troilus Mining Corporation - Home",
+                            "url":  "https://www.troilusmining.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Processing capacity and feasibility projections are not AI outcomes; a person\u0027s skills profile is not reliable proof of issuer deployment.",
+        "limitations":  "Review engineering and exploration-vendor materials for explicit models and require project-specific validation before scoring."
+    }
+]

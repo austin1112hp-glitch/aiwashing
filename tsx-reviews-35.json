@@ -1,0 +1,314 @@
+[
+  {
+    "id": "TSXV-5087",
+    "company": "LunR Royalties Corp.",
+    "symbols": [
+      "LUNR"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mining royalty and streaming company.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Quarterly risk language refers to generative AI, without a specific performance promise in the reviewed passages.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"LunR Royalties\" artificial intelligence use",
+      "https://www.lunrroyalties.com/_resources/financials/MDA_20260630.pdf?v=102708"
+    ],
+    "claims": [
+      {
+        "claim": "Quarterly risk language refers to generative AI, without a specific performance promise in the reviewed passages.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Indexed June 2026 MD&A identifies information systems and generative AI among risks affecting royalty and stream interests.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Risk disclosure does not establish a deployment, an AI benefit or deceptive marketing. Underlying mine operators are separate entities.",
+        "confidence": "Limited",
+        "limitations": "Direct PDF access failed; full annual risk discussion, deployment details and any claimed benefits require follow-up. No no-AI exclusion or numerical score is justified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "June 2026 MD&A",
+        "url": "https://www.lunrroyalties.com/_resources/financials/MDA_20260630.pdf?v=102708",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Read indexed issuer MD&A passages; direct PDF attempts failed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Risk disclosure does not establish a deployment, an AI benefit or deceptive marketing. Underlying mine operators are separate entities.",
+    "limitations": "Direct PDF access failed; full annual risk discussion, deployment details and any claimed benefits require follow-up. No no-AI exclusion or numerical score is justified."
+  },
+  {
+    "id": "TSXMAD0006",
+    "company": "Madison Pacific Properties Inc.",
+    "symbols": [
+      "MPC",
+      "MPC.C"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Canadian owner and developer of commercial, industrial and residential real estate.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "No specific issuer AI performance claim found in reviewed earnings material.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Madison Pacific Properties\" artificial intelligence",
+      "https://madisonpacific.ca/wp-content/uploads/2026/08/Madpac-Press-Release-Q1-2026.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No specific issuer AI performance claim found in reviewed earnings material.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "May 14 quarterly release describes rental assets, leasing and financial results. Search hits describing AI-generated summaries concern the publisher's production method.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "An AI-written news summary is not evidence that Madison uses or markets AI. Financial and occupancy metrics are not AI outcomes.",
+        "confidence": "Limited",
+        "limitations": "Focused review only; need annual filings, tenant technology and vendor records before any company-wide exclusion. No AI-benefit comparison available."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "First-quarter 2026 earnings release",
+        "url": "https://madisonpacific.ca/wp-content/uploads/2026/08/Madpac-Press-Release-Q1-2026.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-05-14",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An AI-written news summary is not evidence that Madison uses or markets AI. Financial and occupancy metrics are not AI outcomes.",
+    "limitations": "Focused review only; need annual filings, tenant technology and vendor records before any company-wide exclusion. No AI-benefit comparison available."
+  },
+  {
+    "id": "TSXMAG0001",
+    "company": "Magellan Aerospace Corporation",
+    "symbols": [
+      "MAL"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Manufacturer of aerospace components, assemblies and systems.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Hiring notice permits AI note-taking while explicitly excluding candidate evaluation by that tool.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Magellan Aerospace\" AI note-taking",
+      "https://careers.magellan.aero/job/Corona-Administrative-Assistant-HR-%26-Office-Administration-NY-11368/608138317/"
+    ],
+    "claims": [
+      {
+        "claim": "Hiring notice permits AI note-taking while explicitly excluding candidate evaluation by that tool.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Issuer job notice states administrative use, retained human hiring discretion and applicant opt-out; also makes privacy and third-party retention representations.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The disclosed scope is narrower than automated hiring. Policy statements establish representations, not independently tested compliance or transcription accuracy.",
+        "confidence": "Limited",
+        "limitations": "Need tool identity, data-flow and retention audit, error handling and evidence that opt-out works. This review does not assess all aerospace operations."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Administrative Assistant — AI recruitment notice",
+        "url": "https://careers.magellan.aero/job/Corona-Administrative-Assistant-HR-%26-Office-Administration-NY-11368/608138317/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The disclosed scope is narrower than automated hiring. Policy statements establish representations, not independently tested compliance or transcription accuracy.",
+    "limitations": "Need tool identity, data-flow and retention audit, error handling and evidence that opt-out works. This review does not assess all aerospace operations."
+  },
+  {
+    "id": "TSXMAG0003",
+    "company": "Magna International Inc.",
+    "symbols": [
+      "MG"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Global automotive parts, systems and vehicle manufacturing supplier.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Describes AI inspection, maintenance and plant optimization; targets broader deployment by 2029.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Magna International\" AI manufacturing 2026",
+      "https://www.magna.com/stories/blog/2026/ai-at-work--5-ways-magna-is-reimagining-manufacturing"
+    ],
+    "claims": [
+      {
+        "claim": "Describes AI inspection, maintenance and plant optimization; targets broader deployment by 2029.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "January issuer blog identifies vision inspection, condition monitoring, mobile robots and utility optimization. November investor release targets combined data, automation and AI deployment at facilities representing about 70% of sales by 2029.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Named uses support relevance, but broad quality and efficiency claims lack comparable outcomes. The 70% target is future sales coverage, not current AI accuracy or savings.",
+        "confidence": "Limited",
+        "limitations": "Need plant-specific deployments, inspection errors, downtime and energy baselines, matched comparisons and AI-only attribution. Aggregate margin improvement includes many changes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "AI at Work: five manufacturing applications",
+        "url": "https://www.magna.com/stories/blog/2026/ai-at-work--5-ways-magna-is-reimagining-manufacturing",
+        "source_type": "Issuer material",
+        "published_on": "2026-01-28",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2026 Investor Day strategy and deployment target",
+        "url": "https://www.magna.com/stories/news-press-release/2026/magna-outlines-path-to-turn-enterprise-strength-into-lasting-value-at-investor-day",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "source_type": "Issuer release",
+        "review_basis": "Opened release and inspected margin and deployment target with forward-looking qualification."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Named uses support relevance, but broad quality and efficiency claims lack comparable outcomes. The 70% target is future sales coverage, not current AI accuracy or savings.",
+    "limitations": "Need plant-specific deployments, inspection errors, downtime and energy baselines, matched comparisons and AI-only attribution. Aggregate margin improvement includes many changes."
+  },
+  {
+    "id": "TSXV-03887",
+    "company": "Magna Mining Inc.",
+    "symbols": [
+      "NICU"
+    ],
+    "sector": "Mining",
+    "business_summary": "Sudbury-focused copper, nickel and precious-metals miner and developer.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI capability or benefit identified in the reviewed company results.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Magna Mining\" artificial intelligence machine learning",
+      "https://magnamining.com/magna-mining-reports-operating-and-financial-results-for-the-third-quarter-of-2026/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI capability or benefit identified in the reviewed company results.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "November quarterly results and news index describe mine operations, development and studies. A third-party AI-related search snippet was not verified as an issuer claim.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Mining development and geological modeling alone are not AI claims; automotive Magna International's technologies must not be attributed here.",
+        "confidence": "Limited",
+        "limitations": "Need full technical and vendor materials to establish any AI use or marketed benefit. Presentation PDF was inaccessible; no company-wide exclusion warranted."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 operating and financial results",
+        "url": "https://magnamining.com/magna-mining-reports-operating-and-financial-results-for-the-third-quarter-of-2026/",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-11",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Mining development and geological modeling alone are not AI claims; automotive Magna International's technologies must not be attributed here.",
+    "limitations": "Need full technical and vendor materials to establish any AI use or marketed benefit. Presentation PDF was inaccessible; no company-wide exclusion warranted."
+  },
+  {
+    "id": "TSXMAI0002",
+    "company": "Mainstreet Equity Corp.",
+    "symbols": [
+      "MEQ"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Owner and operator of multifamily rental housing in Western Canada.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Discloses potential risks from AI integration without a quantified AI benefit in the reviewed section.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Mainstreet Equity\" artificial intelligence",
+      "https://assets.rentsync.com/mainstreet/documents/1778608677519_MEQ_Q2_2026_SEDAR.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Discloses potential risks from AI integration without a quantified AI benefit in the reviewed section.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Q2 2026 report discusses AI-related cyber threats and potential inaccuracy, bias and regulatory risks from integration into its systems.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Risk language supports continued investigation but does not demonstrate specific deployments, benefits or misrepresentation. Industry rent-algorithm controversies are not automatically company-specific AI-washing evidence.",
+        "confidence": "Limited",
+        "limitations": "Need named applications, vendor contracts, tenant-facing claims and validation. No inference of no AI use or of proven rent-algorithm misconduct from this scoped review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q2 2026 report — cybersecurity and AI integration risks",
+        "url": "https://assets.rentsync.com/mainstreet/documents/1778608677519_MEQ_Q2_2026_SEDAR.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Risk language supports continued investigation but does not demonstrate specific deployments, benefits or misrepresentation. Industry rent-algorithm controversies are not automatically company-specific AI-washing evidence.",
+    "limitations": "Need named applications, vendor contracts, tenant-facing claims and validation. No inference of no AI use or of proven rent-algorithm misconduct from this scoped review."
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "summary": "BCG's implementation account describes transcript-derived signals added to existing customer features and alerts routed to service representatives. This supports a working human-supported prediction workflow, but its 3x/71% outcomes are partner-reported and do not independently validate claims-email accuracy or satisfaction.",
+    "claim": "Allstate and BCG implemented a predictive customer-service model using generative-AI-derived signals to alert human representatives.",
+    "score": 100,
+    "reason": "A named implementation partner explains the actual data inputs, existing-system integration and human action pathway. The scope is implementation, not the magnitude or causal validity of benefits; the existing email-performance question remains open.",
+    "id": "SP0000899051",
+    "queries": [
+      "\"Allstate\" artificial intelligence AI implementation customer deployment",
+      "\"Allstate\" AI independent review performance limitations claims",
+      "\"Allstate\" AI claims emails human review independent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bcg.com/about/client-impact/improving-customer-experiences-with-gen-ai-tools",
+        "title": "Improving Customer Experiences with Gen AI Tools | BCG",
+        "source_type": "partner",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Altria's May 2024 account says AltriaGPT was introduced internally and describes potential efficiency benefits using conditional language. Alternative AltriaGPT-specific research found issuer material and derivative case summaries, not task-level evaluation or corroborated productivity results. The initiative is eligible, but its effectiveness remains unscored.",
+    "id": "SP0000764180",
+    "queries": [
+      "\"Altria\" artificial intelligence AI implementation customer deployment",
+      "\"Altria\" AI independent review performance limitations claims",
+      "\"AltriaGPT\" independent implementation productivity"
+    ],
+    "sources": [
+      {
+        "url": "https://www.altria.com/en/about-altria/our-voice-and-actions/unlocking-the-power-of-technology-to-advance-our-progress",
+        "title": "Unlocking the Power of Technology to Advance Our Progress - Altria",
+        "source_type": "company",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "AVERI manually examined 800 internal safety-evaluation prompts and found Amazon's descriptions of methods and covered safety categories consistent with the sample. It also identified weak attack sophistication, superficial refusal cues and language gaps; Amazon reports revisions. AVERI relied on Amazon's sampling assurance, received prior API donations, and granted Amazon publication approval. This evaluates test descriptions, not model safety or Just Walk Out accuracy.",
+    "claim": "Amazon describes internal model-safety evaluation methods and risk-category coverage consistent with the prompt sample examined by AVERI.",
+    "score": 100,
+    "reason": "A documented external metaevaluation affirmatively checked the specific description against internal artifacts. Its disclosed sampling, conflict and publication limits restrict confidence; it does not clear model outputs or retained checkout/human-intervention claims.",
+    "id": "SP0001018724",
+    "queries": [
+      "\"Amazon\" artificial intelligence AI implementation customer deployment",
+      "\"Amazon\" AI independent review performance limitations claims"
+    ],
+    "sources": [
+      {
+        "url": "https://www.averi.org/ourwork/averi-pilot-report-internal-safety-evaluation-quality-at-amazon",
+        "title": "AVERI Pilot Report: Internal Safety Evaluation Quality at Amazon — AVERI",
+        "source_type": "independent",
+        "published_on": "2026-10-09"
+      },
+      {
+        "url": "https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review",
+        "title": "Strengthening AI safety evaluation through independent third-party review",
+        "source_type": "company",
+        "published_on": "2026-10-20"
+      }
+    ]
+  },
+  {
+    "summary": "Uncrewed Systems interviews both Buzz Solutions and Ameren's James Pierce. PowerAI flags solar-panel anomalies with geolocation for crews; broader GIS integration remains in development and engineers decide what to do. Vendor savings estimates are not an independent benchmark. This supports the limited existing inspection-assistance functionality while preserving unresolved regulatory oversight and wider benefit questions.",
+    "claim": "Ameren uses AI-assisted drone-image inspection to flag potential equipment problems for human teams; wider workflow integration is still developing.",
+    "score": 100,
+    "reason": "The trade account provides customer and supplier descriptions, concrete output fields and explicit human validation/future-integration boundaries. No mismatch was found in this bounded assistance claim; cost savings and complete autonomous operation are not validated.",
+    "id": "SP0001002910",
+    "queries": [
+      "\"Ameren\" artificial intelligence AI implementation customer deployment",
+      "\"Ameren\" AI independent review performance limitations claims"
+    ],
+    "sources": [
+      {
+        "url": "https://www.uncrewed-systems.com/buzz-solutions-powerai/",
+        "title": "Buzz Solutions PowerAI - Uncrewed Systems",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Payments Dive attributes the 11,000-engineer and over-30% coding-time figures to the chairman's letter. It adds an earlier executive interview about gradual customer-service adoption but no controlled coding-quality or fraud benchmark. The targeted coding query likewise located issuer claims rather than independent measurement. Benefits remain unscored.",
+    "id": "SP0000004962",
+    "queries": [
+      "\"American Express\" artificial intelligence AI implementation customer deployment",
+      "\"American Express\" AI independent review performance limitations claims",
+      "\"American Express\" \"AI\" \"coding\" measured 30% independent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.paymentsdive.com/news/how-amex-exploits-new-ai-tools/816000/",
+        "title": "How Amex exploits new AI tools",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Insurance Journal reports AIG's CEO describing AIG Assist as a companion to underwriters and portfolio matching using Palantir. The annual report confirms strategy and deployments, but these remain management accounts. Claims that submissions scaled without extra staff, work dropped to minutes, and information is unbiased require denominator, accuracy and workflow evidence beyond the reviewed accounts.",
+    "id": "SP0000005272",
+    "queries": [
+      "\"American International Group\" artificial intelligence AI implementation customer deployment",
+      "\"American International Group\" AI independent review performance limitations claims",
+      "\"AIG Assist\" Palantir underwriting independent implementation"
+    ],
+    "sources": [
+      {
+        "url": "https://www.insurancejournal.com/news/national/2026/02/13/858033.htm",
+        "title": "AIG’s Zaffino: Outcomes From AI Use Went From ‘Aspirational’ to ‘Beyond Expectations’",
+        "source_type": "reporting",
+        "published_on": null
+      },
+      {
+        "url": "https://www.aig.com/home/investor-relations/aig-2025-annual-report",
+        "title": "AIG 2025 Annual Report",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Wireless Infrastructure Association describes data-driven dispatch and anomaly checks while explicitly calling invoice flags rules-based and distinguishing present data analysis from future AI decision-making. It identifies operational inputs and equipment normalization. This supports bounded analytics assistance, not completed phase-two autonomous decisions or a verified savings magnitude.",
+    "claim": "American Tower uses operational data analytics to support dispatch and maintenance while describing advanced AI decision-making as a later phase.",
+    "score": 100,
+    "reason": "The trade account distinguishes current functions, rules-based automation and future AI stages instead of conflating them. It supports a limited assessment of the accurately bounded operational-use claim; field outcome and savings validation remains open.",
+    "id": "SP0001053507",
+    "queries": [
+      "\"American Tower\" artificial intelligence AI implementation customer deployment",
+      "\"American Tower\" AI independent review performance limitations claims",
+      "\"American Tower\" \"AI\" \"dispatch\""
+    ],
+    "sources": [
+      {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/american-tower-amt-q3-2026-earnings-call-transcript/",
+        "title": "American Tower (AMT) Q3 2026 Earnings Call Transcript | The Motley Fool",
+        "source_type": "reporting",
+        "published_on": null
+      },
+      {
+        "url": "https://wia.org/ai-and-analytics-at-the-core-how-american-tower-is-reimagining-network-operations/",
+        "title": "AI and Analytics at the Core: How American Tower is Reimagining Network Operations | Wireless Infrastructure Association",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "The first trade result concerns Spartanburg's SJWD utility, not listed American Water, and was excluded as entity-mismatched. American Water's own February 2026 conference release describes an AI panel on sector applications, not measured company deployment. A narrower company query did not resolve a named operational model; eligibility remains pending rather than assuming no AI use.",
+    "pending": true,
+    "id": "SP0001410636",
+    "queries": [
+      "\"American Water Works\" artificial intelligence AI implementation customer deployment",
+      "\"American Water Works\" AI independent review performance limitations claims",
+      "\"American Water\" \"artificial intelligence\" operations technology"
+    ],
+    "sources": [
+      {
+        "url": "https://www.awwa.org/AWWA-Articles/rocket-fuel-for-employees-inside-a-utilitys-ai-journey/",
+        "title": "‘Rocket fuel’ for employees: Inside a utility’s AI journey - American Water Works Association",
+        "source_type": "reporting",
+        "published_on": null
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/american-water-joins-dialogue-on-resilience-affordability-innovation-and-reliability-at-2026-naruc-winter-policy-summit-302682634.html",
+        "title": "American Water Joins Dialogue on Resilience, Affordability, Innovation and Reliability at 2026 NARUC Winter Policy Summit",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Ameriprise's release says the $1 billion annual spend includes technology, platform and infrastructure alongside AI; it is not $1 billion of AI-only spending. Its higher-net-flow comparison remains an internal advisor user/non-user benchmark. Targeted searches found earnings descriptions but not controls for advisor selection or a causal client-outcome test.",
+    "id": "SP0000820027",
+    "queries": [
+      "\"Ameriprise Financial\" artificial intelligence AI implementation customer deployment",
+      "\"Ameriprise Financial\" AI independent review performance limitations claims",
+      "\"Ameriprise\" \"AI\" \"insights\" advisors independent"
+    ],
+    "sources": [
+      {
+        "url": "https://ir.ameriprise.com/news/news-details/2026/Ameriprise-Advances-AI-Innovation-Across-the-Advisor-and-Client-Experience-with-1B-Annual-Spend-on-Technology-and-AI-Capabilities/default.aspx",
+        "title": "Ameriprise Financial, Inc. - Ameriprise Advances AI Innovation Across the Advisor and Client Experience with $1B Annual Spend on Technology and AI Capabilities",
+        "source_type": "company",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Tyre Trends interviews Micro-Poise's Shaun Immel about deep learning added to Coll-Tech ADR and asserts inspector-free operation at multiple unnamed factories. This is attributed supplier testimony, not a customer inspection test. Defect sensitivity, false rejects, deployed software versions and representative independent plant outcomes remain unavailable, so the autonomous inspection assurance remains unscored.",
+    "id": "SP0001037868",
+    "queries": [
+      "\"Ametek\" artificial intelligence AI implementation customer deployment",
+      "\"Ametek\" AI independent review performance limitations claims",
+      "\"Micro-Poise\" \"deep learning\" \"defect\""
+    ],
+    "sources": [
+      {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/ametek-ame-q2-2026-earnings-call-transcript/?referring_guid=12024077-4b80-46fc-8c85-18d951990806&source=financialcontent",
+        "title": "AMETEK (AME) Q2 2026 Earnings Call Transcript | The Motley Fool",
+        "source_type": "reporting",
+        "published_on": null
+      },
+      {
+        "url": "https://tyre-trends.com/spotlight/lowering-costs-and-changing-testing-parameters-with-advanced-systems",
+        "title": "Lowering Costs And Changing Testing Parameters With Advanced Systems",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  }
+]

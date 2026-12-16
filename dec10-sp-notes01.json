@@ -1,0 +1,220 @@
+[
+  {
+    "summary": "AWS describes a deployed sales assistant with retrieval connectors and staged predictive/coaching/action workflows. A Frost & Sullivan workshop report separately describes 3M's enterprise assistant rollout. The December announcement's 30,000-employee expansion remains a plan, not a measured deployment count.",
+    "claim": "3M has deployed enterprise generative-AI assistance, including a sales workflow assistant.",
+    "score": 100,
+    "reason": "A specific operational implementation is described by its provider and in a workshop account. No mismatch was identified for this narrow deployment claim; productivity, materials accuracy and planned rollout benefits remain unverified.",
+    "extra": [
+      {
+        "url": "https://www.frost.com/events/innovation/innovating-with-genai-key-takeaways-from-the-innovation-workshop-tour-a-quarterly-series-at-3m/",
+        "title": "3M innovation workshop: enterprise GenAI deployment",
+        "source_type": "reporting",
+        "published_on": "2025-09-04"
+      }
+    ],
+    "id": "SP0000066740",
+    "queries": [
+      "\"3M\" artificial intelligence AI implementation customer deployment",
+      "\"3M\" AI independent review performance limitations claims",
+      "\"Ask 3M\" review CES assistant tested materials"
+    ],
+    "sources": [
+      {
+        "url": "https://aws.amazon.com/solutions/case-studies/3m-aws-quick/",
+        "title": "3M's journey with AWS Quick",
+        "source_type": "partner",
+        "published_on": null
+      },
+      {
+        "url": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+        "title": "3M: reviewed follow-up source",
+        "source_type": "research follow-up source",
+        "published_on": null
+      },
+      {
+        "url": "https://www.frost.com/events/innovation/innovating-with-genai-key-takeaways-from-the-innovation-workshop-tour-a-quarterly-series-at-3m/",
+        "title": "3M innovation workshop: enterprise GenAI deployment",
+        "source_type": "reporting",
+        "published_on": "2025-09-04"
+      }
+    ]
+  },
+  {
+    "summary": "The April 2026 earnings transcript describes AI agents for order, warranty and technical-support processes as early-stage initiatives. It provides no controlled timing or warranty-error comparison. The alternative warranty-specific search did not establish independent operational outcomes.",
+    "id": "SP0000091142",
+    "queries": [
+      "\"A. O. Smith\" artificial intelligence AI implementation customer deployment",
+      "\"A. O. Smith\" AI independent review performance limitations claims",
+      "\"A O Smith\" \"AI\" \"warranty\" customer implementation"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/a-o-smith-aos-q1-2026-earnings-transcript/",
+        "title": "A O Smith (AOS) Q1 2026 Earnings Transcript | The Motley Fool",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "GPTZero reports suspected hallucinated citations in three Accenture research papers, but explicitly cannot prove use of an LLM. This is a vendor investigation, not independent verification of AI Refinery campaign results. The response search found no adjudicated finding or company response resolving this specific issue. Neither the existing forecast nor suspected citation errors establishes the required campaign claim-output comparison.",
+    "id": "SP0001467373",
+    "queries": [
+      "\"Accenture\" artificial intelligence AI implementation customer deployment",
+      "\"Accenture\" AI independent review performance limitations claims",
+      "\"Accenture\" \"GPTZero\" response hallucinated November 2026"
+    ],
+    "sources": [
+      {
+        "url": "https://gptzero.me/news/investigations-accenture",
+        "title": "Accenture \"Upskills\" Its Hallucinations Game",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Macworld's hands-on Photoshop test found small-object removal convincing while complex-background removal and generated boats failed. This supports limited real functionality but does not resolve Firefly training-rights/commercial-safety claims. The prior commercial-safety claim remains unscored; neither a working edit nor a failed edit adjudicates training rights.",
+    "id": "SP0000796343",
+    "queries": [
+      "\"Adobe Inc.\" artificial intelligence AI implementation customer deployment",
+      "\"Adobe Inc.\" AI independent review performance limitations claims",
+      "\"Adobe Firefly\" review tested generative fill Photoshop"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+        "title": "adbe-20260828",
+        "source_type": "research follow-up source",
+        "published_on": null
+      },
+      {
+        "url": "https://www.macworld.com/article/2882655/i-used-all-of-photoshops-new-ai-features-on-my-mac-here-are-the-wild-results.html",
+        "title": "Adobe Inc.: reviewed follow-up source",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Latitude Media reports an AES/AI Fund startup-building partnership with future internal deployment plans. A Maximo-specific alternative search found company claims and repetitions, not an independent cost/time denominator. This does not resolve the existing half-time/half-cost installation claim.",
+    "id": "SP0000874761",
+    "queries": [
+      "\"AES Corporation\" artificial intelligence AI implementation customer deployment",
+      "\"AES Corporation\" AI independent review performance limitations claims",
+      "\"AES\" \"Maximo\" robot solar installation independent review"
+    ],
+    "sources": [
+      {
+        "url": "https://www.latitudemedia.com/news/how-to-create-an-ai-energy-startup-in-under-six-months/",
+        "title": "How to create an AI-energy startup in under six months",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Chief Marketer's interview describes a human-agent support pilot with knowledge assistance and explicitly early customer-satisfaction results. This corroborates a bounded pilot claim, but the account is executive testimony rather than independent accuracy measurement; prior payment-speed/claims-automation benefits remain unverified.",
+    "claim": "Aflac pilots AI knowledge assistance for customer-service agents while retaining human customer contact.",
+    "score": 100,
+    "reason": "The described use is a bounded pilot with human agents and preliminary results, rather than guaranteed automated service. The interview establishes the operational scope sufficiently for a limited-confidence deployment-only assessment; no payment-speed or customer-satisfaction magnitude is cleared.",
+    "id": "SP0000004977",
+    "queries": [
+      "\"Aflac\" artificial intelligence AI implementation customer deployment",
+      "\"Aflac\" AI independent review performance limitations claims",
+      "\"Aflac\" \"AI\" call center \"Farley\" pilot"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chiefmarketer.com/when-aflac-integrates-ai-into-customer-service-and-when-it-doesnt/",
+        "title": "When Aflac Integrates AI into Customer Service — And When It Doesn’t - Chief Marketer",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Automation World's technical reporting describes ProcessMD connected through Siemens MindSphere, with human engineers interpreting plant signals and a specific compressor/cooling-water diagnosis. MIT's disclosure explorer separately identifies ProcessMD as predictive machine-learning monitoring. These sources support an actual analytics implementation, not autonomous plant operation or independently verified savings.",
+    "claim": "Air Products uses predictive analytics and machine learning in ProcessMD to support human monitoring of industrial plants.",
+    "score": 100,
+    "reason": "The implementation is described through a named architecture, operating example and independent trade reporting, consistent with human-supported monitoring. No mismatch is identified in that scope. Historical expected annual savings and current performance remain outside the score.",
+    "id": "SP0000002969",
+    "queries": [
+      "\"Air Products\" artificial intelligence AI implementation customer deployment",
+      "\"Air Products\" AI independent review performance limitations claims",
+      "\"Air Products\" \"ProcessMD\" \"Siemens\""
+    ],
+    "sources": [
+      {
+        "url": "https://airisk.mit.edu/company-disclosures-explorer/companies/air-products-and-chemicals",
+        "title": "Air Products and Chemicals AI risk disclosures | MIT AI Risk Initiative",
+        "source_type": "reporting",
+        "published_on": null
+      },
+      {
+        "url": "https://www.automationworld.com/home/article/13320033/air-products-extends-business-with-mindsphere-enabled-services",
+        "title": "Air Products: reviewed follow-up source",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "The 2025 annual report explicitly says employees use generative AI/automated decision-making and describes privacy obligations. Searches also surface tenants' AI activity, which is not Alexandria's own validated capability. This establishes relevance but no measurable internal outcome to score.",
+    "id": "SP0001035443",
+    "queries": [
+      "\"Alexandria Real Estate Equities\" artificial intelligence AI implementation customer deployment",
+      "\"Alexandria Real Estate Equities\" AI independent review performance limitations claims",
+      "\"Alexandria\" \"AI\" \"Labspace\" 2026 tenant"
+    ],
+    "sources": [
+      {
+        "url": "https://www.are.com/ar/ARE2025.pdf#page=136",
+        "title": "2025 ANNUAL REPORT",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Targeted searches located indexed chatbot terms and an AXA-brand terms page, but opened pages did not expose the operative chatbot passages. Job advertisements are not implementation tests. The inaccessible terms prevent completion of the claim-specific evidence check.",
+    "incomplete": true,
+    "id": "SP0001579241",
+    "queries": [
+      "\"Allegion\" artificial intelligence AI implementation customer deployment",
+      "\"Allegion\" AI independent review performance limitations claims",
+      "\"Allegion\" \"chatbot\" customer support AI"
+    ],
+    "sources": [
+      {
+        "url": "https://mea.allegion.com/en/terms-of-use.html",
+        "title": "Terms of Use",
+        "source_type": "research follow-up source",
+        "published_on": null
+      },
+      {
+        "url": "https://axasecurity.com/en/terms-of-use/",
+        "title": "Allegion: reviewed follow-up source",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "The conduct code requires approved tools, output review and human judgment, and warns against assuming AI output is inherently accurate. These are governance rules, not audited implementation or operational-result evidence. The maintenance-focused alternative search did not establish a company-specific measured AI deployment.",
+    "id": "SP0000352541",
+    "queries": [
+      "\"Alliant Energy\" artificial intelligence AI implementation customer deployment",
+      "\"Alliant Energy\" AI independent review performance limitations claims",
+      "\"Alliant Energy\" \"artificial intelligence\" \"maintenance\""
+    ],
+    "sources": [
+      {
+        "url": "https://www.alliantenergy.com/-/media/alliant/documents/aboutus/alliant-energy-code-of-conduct.pdf?hash=50A6551826CEF256D69540B762C7A7D5&sc_lang=en#page=15",
+        "title": "# How we conduct business",
+        "source_type": "research follow-up source",
+        "published_on": null
+      }
+    ]
+  }
+]

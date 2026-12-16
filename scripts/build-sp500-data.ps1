@@ -1,6 +1,8 @@
 param([string]$AsOf='2026-11-22')
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
+$eligibility=@{}
+if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
 $roster=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-roster.json')|ConvertFrom-Json
 $research=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-research.json')|ConvertFrom-Json
 if($roster.retrieved_on -ne $AsOf -or $research.collected_on -ne $AsOf){throw 'Roster and research snapshot dates must match AsOf. Refresh and reconcile the roster before advancing the snapshot date.'}
@@ -30,6 +32,7 @@ $records=@($roster.companies|ForEach-Object {
     id=$c.id;kind='sp500';company=$c.company;symbols=@($c.symbols);sector=$c.sector;industry=$c.industry;headquarters=$c.headquarters;cik=$c.cik
     historical_case_ids=$caseIds;research=$r
     company_review=$assessmentMap[$c.id]
+    eligibility=$eligibility[$c.id]
     primary_claims=@($reviewed.company_claims|Where-Object {$c.symbols -contains $_.symbol})
     related_evidence=@($reviewed.related_evidence|Where-Object {$c.symbols -contains $_.symbol})
   }

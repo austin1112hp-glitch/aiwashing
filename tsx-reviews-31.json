@@ -1,0 +1,212 @@
+[
+  {
+    "id": "TSXBNK0001",
+    "company": "Kolibri Global Energy Inc.",
+    "symbols": [
+      "KEI"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Oil and gas producer operating US energy properties.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI capability or benefit claim identified in the reviewed MD&A.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Kolibri Global Energy\" \"artificial intelligence\"",
+      "https://www.sec.gov/Archives/edgar/data/1477081/000149315226051535/ex99-2.htm"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI capability or benefit claim identified in the reviewed MD&A.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The September-quarter MD&A describes oil and gas production, prices, acquisitions and operational expertise.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Production and financial measures have no demonstrated AI attribution in this source. AI-generated third-party news is not evidence of issuer AI use.",
+        "confidence": "Limited",
+        "limitations": "Need technical and supplier disclosures before assessing AI use; this limited search cannot establish absence of AI."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Kolibri Q3 2026 MD&A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1477081/000149315226051535/ex99-2.htm",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-12",
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Production and financial measures have no demonstrated AI attribution in this source. AI-generated third-party news is not evidence of issuer AI use.",
+    "limitations": "Need technical and supplier disclosures before assessing AI use; this limited search cannot establish absence of AI."
+  },
+  {
+    "id": "TSXKPT0001",
+    "company": "KP Tissue Inc.",
+    "symbols": [
+      "KPT"
+    ],
+    "sector": "Clean Technology & Renewable Energy",
+    "business_summary": "Investment company holding a 12.0% interest in tissue manufacturer Kruger Products, per the November 2026 shareholder page.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "Kruger Products implemented a Sherbrooke supply-chain digital twin with predictive and prescriptive AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"KP Tissue\" \"Kruger\" artificial intelligence",
+      "https://ised-isde.canada.ca/site/global-innovation-clusters/en/success-stories/digital-twin-supply-chain-win"
+    ],
+    "claims": [
+      {
+        "claim": "Kruger Products implemented a Sherbrooke supply-chain digital twin with predictive and prescriptive AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The government project profile describes real-time data supporting plant-manager decisions. It supplies no quantified efficiency comparison.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This supports a named implementation at the investee, not a measured return or proof of group-wide deployment. The wider private Kruger group is a separate attribution boundary.",
+        "confidence": "Limited",
+        "limitations": "Need current deployment coverage, measured baseline and results, and independent validation. Older implementation evidence does not establish 2026 outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "ISED: Digital twin is a supply chain win",
+        "url": "https://ised-isde.canada.ca/site/global-innovation-clusters/en/success-stories/digital-twin-supply-chain-win",
+        "source_type": "Government project profile",
+        "published_on": "2023-03-15",
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "KP Tissue shareholder information",
+        "url": "https://www.kptissueinc.com/investor-relations/shareholder-information",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened page; ownership stated as of November 11, 2026."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This supports a named implementation at the investee, not a measured return or proof of group-wide deployment. The wider private Kruger group is a separate attribution boundary.",
+    "limitations": "Need current deployment coverage, measured baseline and results, and independent validation. Older implementation evidence does not establish 2026 outcomes."
+  },
+  {
+    "id": "TSXLAB0003",
+    "company": "Labrador Iron Ore Royalty Corporation",
+    "symbols": [
+      "LIF"
+    ],
+    "sector": "Mining",
+    "business_summary": "Royalty and equity-interest holder associated with Iron Ore Company of Canada.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI benefit claim established in the reviewed quarterly release.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Labrador Iron Ore Royalty\" \"artificial intelligence\"",
+      "https://labradorironore.com/news/labrador-iron-ore-royalty-corporation-results-fo-17799/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI benefit claim established in the reviewed quarterly release.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The release reports royalty revenue and IOC equity earnings, explaining results through sales volumes, pricing and shipping costs.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Financial results are not AI outcomes. Any AI claim by a mine operator must be attributed to that operator rather than automatically to the royalty holder.",
+        "confidence": "Limited",
+        "limitations": "Need separate IOC technical disclosures and any issuer AI representations. No company-wide no-AI conclusion is supported."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "LIORC Q3 2026 results",
+        "url": "https://labradorironore.com/news/labrador-iron-ore-royalty-corporation-results-fo-17799/",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-04",
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Financial results are not AI outcomes. Any AI claim by a mine operator must be attributed to that operator rather than automatically to the royalty holder.",
+    "limitations": "Need separate IOC technical disclosures and any issuer AI representations. No company-wide no-AI conclusion is supported."
+  },
+  {
+    "id": "TSXLAR0004",
+    "company": "Laramide Resources Ltd.",
+    "symbols": [
+      "LAM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Uranium exploration and development company with projects in the US and Australia.",
+    "reviewed_on": "2026-12-04",
+    "review_status": "limited",
+    "ai_relevance": "No specific company AI capability claim established in the reviewed homepage and targeted search.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site:laramide.com \"artificial intelligence\"",
+      "https://laramide.com/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific company AI capability claim established in the reviewed homepage and targeted search.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer describes uranium projects, licensing and nuclear electricity demand; those descriptions do not demonstrate an AI product or AI-driven operational result.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Energy demand exposure is distinct from AI capability. Geological research about the Laramide orogeny is not evidence about this issuer.",
+        "confidence": "Limited",
+        "limitations": "Need additional investor presentations, technical reports and supplier disclosures; the scoped result does not exclude undisclosed AI use."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Laramide corporate homepage",
+        "url": "https://laramide.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-04",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Energy demand exposure is distinct from AI capability. Geological research about the Laramide orogeny is not evidence about this issuer.",
+    "limitations": "Need additional investor presentations, technical reports and supplier disclosures; the scoped result does not exclude undisclosed AI use."
+  }
+]

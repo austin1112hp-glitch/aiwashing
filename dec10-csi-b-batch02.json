@@ -1,0 +1,1389 @@
+[
+    {
+        "id":  "CSI600570",
+        "company":  "Hundsun Technologies Inc.",
+        "symbols":  [
+                        "600570.SS"
+                    ],
+        "sector":  "Financial software",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Hundsun describes AI-assisted software development and financial-product upgrades. December follow-up: Hundsun uses an Inspur AI server/AIStation environment for LightGPT pretraining, fine-tuning and inference testing.",
+        "searches":  [
+                         "恒生电子 600570 人工智能 AI 2026",
+                         "\"恒生电子\" 600570 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"恒生电子\" \"LightGPT\" 测评 幻觉",
+                         "恒生电子 光子 大模型 客户 落地 AI 评测",
+                         "恒生电子 LightGPT AI 金融 独立 测试 客户 使用",
+                         "恒生电子 LightGPT 国泰君安 客户 实际 智能 助手",
+                         "\"恒生电子\" \"LightGPT\" \"浪潮\" AIStation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Hundsun describes AI-assisted software development and financial-product upgrades.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2026 interim report identifies AI+Code efficiency efforts and plans to translate internal capabilities into customer products.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "The report supports an active development direction but does not establish accuracy, investment returns or independently measured coding productivity.",
+                           "confidence":  "limited",
+                           "limitations":  "Request defect-adjusted coding output, security review and financial-client validation; distinguish internal developer assistance from autonomous investment advice."
+                       },
+                       {
+                           "claim":  "Hundsun uses an Inspur AI server/AIStation environment for LightGPT pretraining, fine-tuning and inference testing.",
+                           "source_ids":  [
+                                              "D10B600570A"
+                                          ],
+                           "evidence":  "The hardware/software supplier describes distributed fine-tuning, shared resource scheduling and integration with Hundsun\u0027s inference-test platform. This provides a specific technical counterpart to Hundsun\u0027s model-development representation.",
+                           "evidence_source_ids":  [
+                                                       "D10B600570A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Named supplier-confirmed AI model implementation supports this narrowly scoped use claim. Syndication is not an independent evaluation; the claimed speedup and financial-advice quality are not endorsed.",
+                           "limitations":  "Commercial partner source. No training logs or external tests obtained; faster document auditing, investment returns and financial-answer correctness remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Hundsun Electronics 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505909.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "恒生电子大模型LightGPT正式开放产品公测，机构将面向大模型原生数字化架构演进",
+                            "url":  "https://www.cls.cn/detail/1490264",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. CLS coverage of LightGPT describes launch demonstrations, application tools and the company\u0027s comparison percentages. The opened account supplies no independent comparable benchmark protocol. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B600570A",
+                            "title":  "Inspur partner case: Hundsun LightGPT training platform (PR Newswire syndication)",
+                            "url":  "https://finance.sina.com.cn/roll/2024-06-28/doc-incaheis6212206.shtml",
+                            "published_on":  "2024-06-28",
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "partner promotional case",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "Commercial partner source. No training logs or external tests obtained; faster document auditing, investment returns and financial-answer correctness remain unscored.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Request defect-adjusted coding output, security review and financial-client validation; distinguish internal developer assistance from autonomous investment advice.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "CLS coverage of LightGPT describes launch demonstrations, application tools and the company\u0027s comparison percentages. The opened account supplies no independent comparable benchmark protocol.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the comparison dataset, baseline models and customer outcomes for the advertised financial-task gains."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"恒生电子\" 600570 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"恒生电子\" \"LightGPT\" 测评 幻觉"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "CLS coverage of LightGPT describes launch demonstrations, application tools and the company\u0027s comparison percentages. The opened account supplies no independent comparable benchmark protocol.",
+                                    "remaining_questions":  [
+                                                                "Obtain the comparison dataset, baseline models and customer outcomes for the advertised financial-task gains."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Hundsun uses an Inspur AI server/AIStation environment for LightGPT pretraining, fine-tuning and inference testing.",
+                            "source_ids":  [
+                                               "D10B600570A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "恒生电子 光子 大模型 客户 落地 AI 评测",
+                                                  "恒生电子 LightGPT AI 金融 独立 测试 客户 使用",
+                                                  "恒生电子 LightGPT 国泰君安 客户 实际 智能 助手",
+                                                  "\"恒生电子\" \"LightGPT\" \"浪潮\" AIStation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600570A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Commercial partner source. No training logs or external tests obtained; faster document auditing, investment returns and financial-answer correctness remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600588",
+        "company":  "Yonyou Network Technology Co., Ltd.",
+        "symbols":  [
+                        "600588.SS"
+                    ],
+        "sector":  "Enterprise software",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Yonyou markets enterprise work, data and coding agents. December follow-up: Yonyou describes YonGPT-based enterprise applications and BIP 5 integration across 19 process categories and more than 2,500 scenarios.",
+        "searches":  [
+                         "用友网络 600588 人工智能 AI 2026",
+                         "\"用友网络\" 600588 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"用友\" \"友间\" \"实测\"",
+                         "用友 YonGPT AI 客户 实际 应用 2026",
+                         "用友 YonGPT BIP AI 记者 实测 客户 验收",
+                         "YonGPT 用友 华新 水泥 客户 智能体 实施",
+                         "\"用友\" \"YonGPT\" \"客户\" \"实测\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Yonyou markets enterprise work, data and coding agents.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its interim report names YonWork, YonData and YonCode and describes workflow execution, data analysis and software-development capabilities.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "Named products provide a concrete review target; broad end-to-end capability language still needs task-level validation and does not establish unrestricted autonomy.",
+                           "confidence":  "limited",
+                           "limitations":  "Test authorization boundaries, failed-task recovery, data leakage and defect-adjusted coding outcomes; management-system certification is not proof every generated output is correct."
+                       },
+                       {
+                           "claim":  "Yonyou describes YonGPT-based enterprise applications and BIP 5 integration across 19 process categories and more than 2,500 scenarios.",
+                           "source_ids":  [
+                                              "D10B600588A"
+                                          ],
+                           "evidence":  "The opened annual report defines YonGPT and the model/application stack. Follow-up searches found reseller self-described tests and issuer HR claims; the reseller article could not be opened, and its promotional attribution would not establish independent testing.",
+                           "evidence_source_ids":  [
+                                                       "D10B600588A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant evidence reviewed; numerical judgment remains unsupported.",
+                           "conditional":  false,
+                           "confidence":  "limited",
+                           "reasoning":  "AI relevance is clear, but the reviewed filing and inaccessible/promotional tests do not verify realized workflow accuracy or the claimed delivery improvement.",
+                           "limitations":  "Seek named customer acceptance tests, reconciled process counts and before/after delivery data. Financial audit of the annual report is not AI-performance assurance."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Yonyou Network 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490345.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Yonyou Network Technology Co., Ltd. Annual Report 2025",
+                            "url":  "https://financialfilings.com/filings/yonyou-network-technology-co-ltd/annual-report/2026/34820329/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. A Yonyou annual-report mirror was opened and identified, including explicit forward-looking qualifications. The retrieved excerpt was insufficient to evaluate the specific enterprise-agent outcomes. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B600588A",
+                            "title":  "Yonyou 2025 annual report, definition and AI business sections",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-04-18/1225120765.PDF",
+                            "published_on":  "2026-04-18",
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "company filing",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "AI relevance is clear, but the reviewed filing and inaccessible/promotional tests do not verify realized workflow accuracy or the claimed delivery improvement.",
+        "limitations":  "Seek named customer acceptance tests, reconciled process counts and before/after delivery data. Financial audit of the annual report is not AI-performance assurance.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Test authorization boundaries, failed-task recovery, data leakage and defect-adjusted coding outcomes; management-system certification is not proof every generated output is correct.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "A Yonyou annual-report mirror was opened and identified, including explicit forward-looking qualifications. The retrieved excerpt was insufficient to evaluate the specific enterprise-agent outcomes.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Retrieve the relevant full product sections plus independent customer evidence; financial audit opinions do not validate all AI performance claims."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"用友网络\" 600588 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"用友\" \"友间\" \"实测\""
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "A Yonyou annual-report mirror was opened and identified, including explicit forward-looking qualifications. The retrieved excerpt was insufficient to evaluate the specific enterprise-agent outcomes.",
+                                    "remaining_questions":  [
+                                                                "Retrieve the relevant full product sections plus independent customer evidence; financial audit opinions do not validate all AI performance claims."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Yonyou describes YonGPT-based enterprise applications and BIP 5 integration across 19 process categories and more than 2,500 scenarios.",
+                            "source_ids":  [
+                                               "D10B600588A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "用友 YonGPT AI 客户 实际 应用 2026",
+                                                  "用友 YonGPT BIP AI 记者 实测 客户 验收",
+                                                  "YonGPT 用友 华新 水泥 客户 智能体 实施",
+                                                  "\"用友\" \"YonGPT\" \"客户\" \"实测\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600588A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Seek named customer acceptance tests, reconciled process counts and before/after delivery data. Financial audit of the annual report is not AI-performance assurance."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600941",
+        "company":  "China Mobile Limited",
+        "symbols":  [
+                        "600941.SS"
+                    ],
+        "sector":  "Telecommunications",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use. December follow-up: China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+        "searches":  [
+                         "中国移动 600941 2026 人工智能 九天 成效",
+                         "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询",
+                         "\"中国移动\" 600941 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"中国移动\" \"九天\" \"开源\" 评测",
+                         "中国移动 MoMA 大模型 开源 模型 测试 GitHub",
+                         "中国移动 九天 MoMA 模型 独立 评测 MMLU",
+                         "中国移动 九天 模型 HuggingFace JIUTIAN 开源 代码 权重"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The interim report describes token-service trials in multiple locations and over 90,000 active digital workers across operations. It separates rollout plans, computing resources and intelligent services.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Digital-worker counts and bundled service revenue do not measure autonomous task completion or model accuracy. Product and deployment detail establishes AI relevance, but not an independently measured representation gap.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results."
+                       },
+                       {
+                           "claim":  "China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+                           "source_ids":  [
+                                              "D10B600941A",
+                                              "D10B600941B"
+                                          ],
+                           "evidence":  "The opened model card identifies an 8B decoder model, training data and table-processing workflow. The public repository file tree exposes four weight shards, configuration, tokenizer and modeling_jiutian.py, with an Apache-2.0 licence.",
+                           "evidence_source_ids":  [
+                                                       "D10B600941A",
+                                                       "D10B600941B"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Inspectable model artifacts positively substantiate this narrow model-publication claim. This is not an untested default score, and it does not validate benchmark superiority or MoMA cost savings.",
+                           "limitations":  "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "China Mobile 2026 interim report",
+                            "url":  "https://docs.publicnow.com/viewDoc?filename=41879%5CEXT%5CA4A9462E13CACD1CE74B2ABFDAC30FA1ED587B77_744AD5C0638485850C6E680732935498EF2AFF53.PDF",
+                            "source_type":  "filing mirror",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "中国移动“九天”通用基础大模型 3.0 发布，核心技术开源 - IT之家",
+                            "url":  "https://www.ithome.com/0/870/968.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B600941A",
+                            "title":  "China Mobile Jiutian JT-DA-8B model card and technical method",
+                            "url":  "https://huggingface.co/JT-LM/JT-DA-8B",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "company technical artifact",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        },
+                        {
+                            "id":  "D10B600941B",
+                            "title":  "JT-DA-8B public repository files",
+                            "url":  "https://huggingface.co/JT-LM/JT-DA-8B/tree/main",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "company technical artifact",
+                            "review_basis":  "Opened and read the linked source; the appended claim explains the exact inspected evidence and its limits."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Retrieve model weights, benchmark protocol and failure tests for the zero-hallucination scope; reported ranks alone cannot establish either validity or deception."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"中国移动\" 600941 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"中国移动\" \"九天\" \"开源\" 评测"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation.",
+                                    "remaining_questions":  [
+                                                                "Retrieve model weights, benchmark protocol and failure tests for the zero-hallucination scope; reported ranks alone cannot establish either validity or deception."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+                            "source_ids":  [
+                                               "D10B600941A",
+                                               "D10B600941B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "中国移动 MoMA 大模型 开源 模型 测试 GitHub",
+                                                  "中国移动 九天 MoMA 模型 独立 评测 MMLU",
+                                                  "中国移动 九天 模型 HuggingFace JIUTIAN 开源 代码 权重"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600941A",
+                                                            "D10B600941B"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601012",
+        "company":  "Longi Green Energy Technology Co., Ltd.",
+        "symbols":  [
+                        "601012.SS"
+                    ],
+        "sector":  "Solar equipment and energy technology",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "LONGi and OSW market GreenSketch\u0027s Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates. December follow-up: LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+        "searches":  [
+                         "隆基绿能 601012 2026 人工智能 工厂 成效",
+                         "LONGi GreenSketch Emily AI 2026 site:longi.com",
+                         "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传",
+                         "LONGi OSW GreenSketch Emily AI solar roof independent review",
+                         "OSW GreenSketch Emily AI customer demonstration limitations",
+                         "隆基 AI 视觉 检测 华为 工厂 记者 实地",
+                         "\"张玄玄\" \"隆基\" AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "LONGi and OSW market GreenSketch\u0027s Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The June launch describes satellite-based roof modeling in minutes and hardware-linked predictions. A related white paper projects German household solar economics; these are estimates, not observed returns from all installed systems.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "A concrete planning tool is identifiable, but incorporating module specifications does not prove predicted energy or financial returns match reality. National roof potential and modeled household returns must remain projections.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain measured roof/shading error, local weather and tariff assumptions, out-of-sample generation validation, installation-cost sensitivity and comparison with actual customer returns."
+                       },
+                       {
+                           "claim":  "LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+                           "source_ids":  [
+                                              "D10B601012A"
+                                          ],
+                           "evidence":  "Reporters visited the factory and interviewed named operators who label defect examples and review flagged components. They describe a difficult broken-grid defect, model training and a central human-review room, rather than depicting all inspection as autonomous.",
+                           "evidence_source_ids":  [
+                                                       "D10B601012A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Named firsthand operational evidence supports actual AI-assisted inspection with disclosed human involvement. It does not independently establish every detection-speed or accuracy claim.",
+                           "limitations":  "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "LONGi GreenSketch and Emily launch",
+                            "url":  "https://www.longi.com/cn/news/greensketch/",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "D10B601012A",
+                            "title":  "Zhejiang Daily factory visit: LONGi staff train and supervise AI quality inspection",
+                            "url":  "https://zjnews.zjol.com.cn/zjnews/202412/t20241208_30695936.shtml",
+                            "published_on":  "2024-12-08",
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "reporting",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+                            "source_ids":  [
+                                               "D10B601012A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "LONGi OSW GreenSketch Emily AI solar roof independent review",
+                                                  "OSW GreenSketch Emily AI customer demonstration limitations",
+                                                  "隆基 AI 视觉 检测 华为 工厂 记者 实地",
+                                                  "\"张玄玄\" \"隆基\" AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601012A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601058",
+        "company":  "Sailun Group Co.,Ltd.",
+        "symbols":  [
+                        "601058.SS"
+                    ],
+        "sector":  "Tire manufacturing",
+        "industry":  "Tire manufacturing",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Sailun claims AI visual inspection accuracy above 99% and a 50% shorter R\u0026D cycle. December follow-up: Sailun\u0027s Shenyang factory applies AI and machine vision to production checks and equipment-health monitoring.",
+        "searches":  [
+                         "Sailun Group Co.,Ltd. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "赛轮轮胎 AI 质检 灯塔 工厂 世界经济论坛",
+                         "Sailun Qingdao lighthouse AI World Economic Forum inspection",
+                         "赛轮 橡链云 AI 视觉 检测 记者 工厂"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Sailun claims AI visual inspection accuracy above 99% and a 50% shorter R\u0026D cycle.",
+                           "evidence":  "Its corporate value page supplies multiple percentages across R\u0026D, scheduling, quality and service; they concern different tasks rather than a universal accuracy rate.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "Its corporate value page supplies multiple percentages across R\u0026D, scheduling, quality and service; they concern different tasks rather than a universal accuracy rate. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain defect prevalence, false-negative/positive rates, study periods and matched factories; do not combine scheduling accuracy, service resolution and accident reductions."
+                       },
+                       {
+                           "claim":  "Sailun\u0027s Shenyang factory applies AI and machine vision to production checks and equipment-health monitoring.",
+                           "source_ids":  [
+                                              "D10B601058A"
+                                          ],
+                           "evidence":  "Xinhua\u0027s named reporting team visits the factory and describes AI/vision checks at extrusion operations, preventive equipment-health models and the linked industrial platform. The issuer page separately makes \u003e99% inspection and 50% development-cycle claims.",
+                           "evidence_source_ids":  [
+                                                       "D10B601058A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Detailed site reporting supports the limited AI-implementation representation. Factory digitisation and quality-system certificates are not treated as proof of the advertised numerical AI gains.",
+                           "limitations":  "No independent \u003e99% accuracy test, 50% development-cycle comparison or safety-incident reduction dataset was recovered; those earlier claims remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Sailun value-driven development",
+                            "url":  "https://www.sailungroup.com/develop/drive.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "D10B601058A",
+                            "title":  "Xinhua field report: Sailun Shenyang industrial AI applications",
+                            "url":  "https://www.xinhuanet.com/20260908/003ae722c28044db853ce88dbe396a0c/c.html",
+                            "published_on":  "2026-09-08",
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "reporting",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "No independent \u003e99% accuracy test, 50% development-cycle comparison or safety-incident reduction dataset was recovered; those earlier claims remain unscored.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Sailun\u0027s Shenyang factory applies AI and machine vision to production checks and equipment-health monitoring.",
+                            "source_ids":  [
+                                               "D10B601058A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "赛轮轮胎 AI 质检 灯塔 工厂 世界经济论坛",
+                                                  "Sailun Qingdao lighthouse AI World Economic Forum inspection",
+                                                  "赛轮 橡链云 AI 视觉 检测 记者 工厂"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601058A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "No independent \u003e99% accuracy test, 50% development-cycle comparison or safety-incident reduction dataset was recovered; those earlier claims remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601127",
+        "company":  "Seres Group Co., Ltd.",
+        "symbols":  [
+                        "601127.SS"
+                    ],
+        "sector":  "Automotive",
+        "industry":  "Automotive",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Seres claims complete automated quality inspection and factory autonomous vehicle testing. December follow-up: Seres uses an AI visual-inspection system in its Longxing vehicle factory.",
+        "searches":  [
+                         "Seres Group Co., Ltd. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "\"赛力斯\" 601127 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"Aito\" \"M9\" Euro NCAP assisted driving",
+                         "赛力斯 超级工厂 AI 质检 记者 实地",
+                         "Seres AITO factory AI inspection Huawei customer case"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Seres claims complete automated quality inspection and factory autonomous vehicle testing.",
+                           "evidence":  "November 2026 factory announcement identifies more than 3,000 robots and AI vision, with automatic pre-delivery tests for the next-generation M9.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "November 2026 factory announcement identifies more than 3,000 robots and AI vision, with automatic pre-delivery tests for the next-generation M9. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "100% inspection coverage is not 100% defect detection; obtain escape rates, human intervention and operating limits, keeping factory testing distinct from public-road autonomy."
+                       },
+                       {
+                           "claim":  "Seres uses an AI visual-inspection system in its Longxing vehicle factory.",
+                           "source_ids":  [
+                                              "D10B601127A"
+                                          ],
+                           "evidence":  "Reporter Bai Lin describes the factory visit, and the article includes an attributed photograph of a body undergoing AI vision inspection. A site representative explains defect monitoring; photographs also show workers performing final visual checks.",
+                           "evidence_source_ids":  [
+                                                       "D10B601127A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "The documented site observation supports real AI-assisted inspection without implying a fully human-free factory. Precision, predictive-maintenance accuracy and coverage counts were not independently tested.",
+                           "limitations":  "The article\u0027s displayed publication date differs from its URL date; the displayed date is retained. Reported performance figures and universal defect detection remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Seres smart-factory announcement",
+                            "url":  "https://www.seres.cn/company-news/1521.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "[AITO M9 2024 Max extended-range version five-seater, 2024 Ultra extended-range version five-seater, 2024 Max extended-range version six-seater, 2024 Ultra extended-range version six-seater parameter configuration] AITO M9 2024 Max extended-range version five-seater, 2024 Ultra extended-range version five-seater, 2024 Max extended-range version six-seater, 2024 Ultra extended-range version six-seater detailed parameter introduction_Dongchedi",
+                            "url":  "https://www.autotec.com.cn/ueditor/php/upload/file/20250219/1739952266548147.pdf#page=9",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. An AITO M9 specification document was retrieved, but vehicle specifications do not validate the separate Seres factory-inspection and logistics claims. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B601127A",
+                            "title":  "Chongqing Daily firsthand Seres factory visit",
+                            "url":  "https://www.cqrb.cn/disijii/2025-11-10/2473907_pc.html",
+                            "published_on":  "2025-11-17",
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "reporting",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "The article\u0027s displayed publication date differs from its URL date; the displayed date is retained. Reported performance figures and universal defect detection remain unscored.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "100% inspection coverage is not 100% defect detection; obtain escape rates, human intervention and operating limits, keeping factory testing distinct from public-road autonomy.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "An AITO M9 specification document was retrieved, but vehicle specifications do not validate the separate Seres factory-inspection and logistics claims.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain manufacturing inspection denominators, missed-defect tests and actual factory automation records rather than unrelated vehicle feature lists."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"赛力斯\" 601127 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"Aito\" \"M9\" Euro NCAP assisted driving"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "An AITO M9 specification document was retrieved, but vehicle specifications do not validate the separate Seres factory-inspection and logistics claims.",
+                                    "remaining_questions":  [
+                                                                "Obtain manufacturing inspection denominators, missed-defect tests and actual factory automation records rather than unrelated vehicle feature lists."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Seres uses an AI visual-inspection system in its Longxing vehicle factory.",
+                            "source_ids":  [
+                                               "D10B601127A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "赛力斯 超级工厂 AI 质检 记者 实地",
+                                                  "Seres AITO factory AI inspection Huawei customer case"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601127A"
+                                                        ],
+                                  "alternative_strategy":  "Sought actual site or implementation evidence alongside original advertised benefits.",
+                                  "remaining_questions":  [
+                                                              "The article\u0027s displayed publication date differs from its URL date; the displayed date is retained. Reported performance figures and universal defect detection remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601238",
+        "company":  "Guangzhou Automobile Group Co., Ltd.",
+        "symbols":  [
+                        "601238.SS"
+                    ],
+        "sector":  "Automotive",
+        "industry":  "Automotive",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "GAC claims repair recommendations in minutes and service responses within 30 seconds. December follow-up: GAC has implemented Chinasoft AI assistants for test design, diagnostics and cockpit-data reporting.",
+        "searches":  [
+                         "Guangzhou Automobile Group Co., Ltd. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "广汽 维修 AI 大模型 记者 使用 客服",
+                         "GAC AI repair recommendation customer chatbot test case"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "GAC claims repair recommendations in minutes and service responses within 30 seconds.",
+                           "evidence":  "The exhibition account identifies diagnostic expert systems and separate OTA volumes across 19 models; these are company-reported workflow metrics.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "The exhibition account identifies diagnostic expert systems and separate OTA volumes across 19 models; these are company-reported workflow metrics. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain time distributions, unresolved cases, diagnostic accuracy and human signoff; response speed differs from successful repair."
+                       },
+                       {
+                           "claim":  "GAC has implemented Chinasoft AI assistants for test design, diagnostics and cockpit-data reporting.",
+                           "source_ids":  [
+                                              "D10B601238A"
+                                          ],
+                           "evidence":  "The supplier names GAC, identifies five application scenarios and includes a customer testimonial about engineering workflows. This is commercially interested implementation evidence rather than independent measurement of claimed productivity benefits.",
+                           "evidence_source_ids":  [
+                                                       "D10B601238A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "A specific supplier/customer account corroborates the narrow application-delivery claim. Its cost, first-time-fix and user-growth percentages are not accepted as independently established.",
+                           "limitations":  "The testimonial has no named speaker; underlying acceptance records and outcome methodology were not published. GAC\u0027s 30-second service response and hour-to-minute repairs remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "GAC technology exhibition account",
+                            "url":  "https://www.gacgroup.com/cn/tech/detail?baseid=19183",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "D10B601238A",
+                            "title":  "Chinasoft International GAC automotive AI implementation case",
+                            "url":  "https://www.chinasofti.com/en/pages/case/97",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "partner implementation case",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "The testimonial has no named speaker; underlying acceptance records and outcome methodology were not published. GAC\u0027s 30-second service response and hour-to-minute repairs remain unscored.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "GAC has implemented Chinasoft AI assistants for test design, diagnostics and cockpit-data reporting.",
+                            "source_ids":  [
+                                               "D10B601238A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "广汽 维修 AI 大模型 记者 使用 客服",
+                                                  "GAC AI repair recommendation customer chatbot test case"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601238A"
+                                                        ],
+                                  "alternative_strategy":  "Sought actual site or implementation evidence alongside original advertised benefits.",
+                                  "remaining_questions":  [
+                                                              "The testimonial has no named speaker; underlying acceptance records and outcome methodology were not published. GAC\u0027s 30-second service response and hour-to-minute repairs remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601318",
+        "company":  "Ping An Insurance (Group) Company of China Ltd",
+        "symbols":  [
+                        "601318.SS"
+                    ],
+        "sector":  "Insurance and financial services",
+        "industry":  "Insurance and financial services",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Ping An reports 91% end-to-end AI resolution and 25% efficiency gains in pilot positions. December follow-up: Ping An reports AI underwriting, claims handling, service interactions and medical decision-support benefits.",
+        "searches":  [
+                         "Ping An Insurance (Group) Company of China Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "中国平安 AI 客服 91% 25% 记者 测试",
+                         "Ping An AI customer service independently audited claims settlement",
+                         "平安 AI 理赔 图片 定损 测试 麻省理工 MIT",
+                         "\"Ping An\" \"AI\" \"MIT\" claims technology"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ping An reports 91% end-to-end AI resolution and 25% efficiency gains in pilot positions.",
+                           "evidence":  "Q3 disclosures distinguish pilot staff gains, customer service coverage, token-cost reductions and AI doctor usage. Visits and usage are not clinical diagnostic performance.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "Q3 disclosures distinguish pilot staff gains, customer service coverage, token-cost reductions and AI doctor usage. Visits and usage are not clinical diagnostic performance. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain resolution definition, reopened complaints, pilot controls and independent clinical validation; keep subsidiary and medical-service boundaries explicit."
+                       },
+                       {
+                           "claim":  "Ping An reports AI underwriting, claims handling, service interactions and medical decision-support benefits.",
+                           "source_ids":  [
+                                              "D10B601318A",
+                                              "D10B601318B"
+                                          ],
+                           "evidence":  "The company page provides deployment counts, automation percentages and asserted clinical accuracy. An independent AI Incident Database entry records historical criticism of facial-expression/BMI-based customer assessment, but its underlying Bloomberg opinion was inaccessible and it supplies no matched test of the current service metrics.",
+                           "evidence_source_ids":  [
+                                                       "D10B601318A",
+                                                       "D10B601318B"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant evidence reviewed; numerical judgment remains unsupported.",
+                           "conditional":  false,
+                           "confidence":  "limited",
+                           "reasoning":  "Neither issuer metrics alone nor a historical potential-discrimination criticism establishes the current claim-output relationship. The criticism is retained as a conditional research lead, not a finding of misleading AI marketing.",
+                           "limitations":  "Obtain actual service-resolution definitions, human escalation/rework, medical ground truth and relevant historical company response. Do not equate generic AI harms with AI washing."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ping An Q3 2026 report",
+                            "url":  "https://paper.cnstock.com/html/2026-10/29/content_2282889.htm",
+                            "source_type":  "filing mirror",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "D10B601318A",
+                            "title":  "Ping An technology applications and metrics",
+                            "url":  "https://group.pingan.com/about_us/our_businesses/technology.html",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "company",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        },
+                        {
+                            "id":  "D10B601318B",
+                            "title":  "AI Incident Database entry 235: historical facial-analysis criticism",
+                            "url":  "https://incidentdatabase.ai/cite/235/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "research incident index",
+                            "review_basis":  "Opened and read the linked source; the appended claim explains the exact inspected evidence and its limits."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Neither issuer metrics alone nor a historical potential-discrimination criticism establishes the current claim-output relationship. The criticism is retained as a conditional research lead, not a finding of misleading AI marketing.",
+        "limitations":  "Obtain actual service-resolution definitions, human escalation/rework, medical ground truth and relevant historical company response. Do not equate generic AI harms with AI washing.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Ping An reports AI underwriting, claims handling, service interactions and medical decision-support benefits.",
+                            "source_ids":  [
+                                               "D10B601318A",
+                                               "D10B601318B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "中国平安 AI 客服 91% 25% 记者 测试",
+                                                  "Ping An AI customer service independently audited claims settlement",
+                                                  "平安 AI 理赔 图片 定损 测试 麻省理工 MIT",
+                                                  "\"Ping An\" \"AI\" \"MIT\" claims technology"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601318A",
+                                                            "D10B601318B"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Obtain actual service-resolution definitions, human escalation/rework, medical ground truth and relevant historical company response. Do not equate generic AI harms with AI washing."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601360",
+        "company":  "360 Security Technology Inc.",
+        "symbols":  [
+                        "601360.SS"
+                    ],
+        "sector":  "Cybersecurity and software",
+        "industry":  "Cybersecurity and software",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "360 promotes Nano Work as autonomous multi-agent task execution. December follow-up: 360 describes Nano Work as generative-AI-assisted cloud automation that can call third-party software.",
+        "searches":  [
+                         "360 Security Technology Inc. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "\"三六零\" 601360 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"360\" \"Nano\" \"agent\" independent review",
+                         "360 纳米 AI 智能体 实测 测评 缺点",
+                         "360 Nano AI work agent review test browser",
+                         "纳米 Work 实测 360 文件 失败 评测"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "360 promotes Nano Work as autonomous multi-agent task execution.",
+                           "evidence":  "Its interim report describes task decomposition, tool use and correction across office tasks, alongside released PC/Android availability.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "Its interim report describes task decomposition, tool use and correction across office tasks, alongside released PC/Android availability. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "Test task completion, permission boundaries, malicious prompts and human recovery; product launch and agent-tool count do not validate unrestricted autonomy."
+                       },
+                       {
+                           "claim":  "360 describes Nano Work as generative-AI-assisted cloud automation that can call third-party software.",
+                           "source_ids":  [
+                                              "D10B601360A"
+                                          ],
+                           "evidence":  "The agreement identifies the operator and explains intent recognition, task planning and third-party access. Its scope is AI-assisted execution, with limitations around models, compatibility and third-party systems. A separate interview describes company-internal use but does not present independent task tests.",
+                           "evidence_source_ids":  [
+                                                       "D10B601360A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant evidence reviewed; numerical judgment remains unsupported.",
+                           "conditional":  false,
+                           "confidence":  "limited",
+                           "reasoning":  "Terms clarify the offered service and disclosed constraints; neither an interview nor generic app availability proves task success. No demonstrated marketing-versus-output mismatch was established.",
+                           "limitations":  "Need a reproducible task suite, completion/failure rates, human-intervention accounting and security tests. App-store safety promises require assessment against actual safeguards, not assumptions from boilerplate."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "360 2026 interim report",
+                            "url":  "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12506231\u0026stockid=601360",
+                            "source_type":  "filing mirror",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "56-Year-Old Zhou Hongyi’s Rare \"Concession\": Steering Clear of Tech Giants’ Edge to Focus on Tough, Unglamorous AI Business",
+                            "url":  "https://eu.36kr.com/en/p/4042615159887746",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. The opened 36Kr interview reports Zhou Hongyi\u0027s explicit limits on 360\u0027s progress toward autonomous business workflows and its use of other models. Traffic rankings measure use, not task success. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B601360A",
+                            "title":  "Nano Work installation and use agreement",
+                            "url":  "https://work.n.cn/agreement/aprotocol.html",
+                            "published_on":  "2026-06-18",
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "company terms",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Terms clarify the offered service and disclosed constraints; neither an interview nor generic app availability proves task success. No demonstrated marketing-versus-output mismatch was established.",
+        "limitations":  "Need a reproducible task suite, completion/failure rates, human-intervention accounting and security tests. App-store safety promises require assessment against actual safeguards, not assumptions from boilerplate.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Test task completion, permission boundaries, malicious prompts and human recovery; product launch and agent-tool count do not validate unrestricted autonomy.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "The opened 36Kr interview reports Zhou Hongyi\u0027s explicit limits on 360\u0027s progress toward autonomous business workflows and its use of other models. Traffic rankings measure use, not task success.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain Nano Work task-level evaluations and match the autonomy claim; disclosed model integration and weak adoption are not AI washing."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"三六零\" 601360 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"360\" \"Nano\" \"agent\" independent review"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "The opened 36Kr interview reports Zhou Hongyi\u0027s explicit limits on 360\u0027s progress toward autonomous business workflows and its use of other models. Traffic rankings measure use, not task success.",
+                                    "remaining_questions":  [
+                                                                "Obtain Nano Work task-level evaluations and match the autonomy claim; disclosed model integration and weak adoption are not AI washing."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "360 describes Nano Work as generative-AI-assisted cloud automation that can call third-party software.",
+                            "source_ids":  [
+                                               "D10B601360A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "360 纳米 AI 智能体 实测 测评 缺点",
+                                                  "360 Nano AI work agent review test browser",
+                                                  "纳米 Work 实测 360 文件 失败 评测"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601360A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Need a reproducible task suite, completion/failure rates, human-intervention accounting and security tests. App-store safety promises require assessment against actual safeguards, not assumptions from boilerplate."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601633",
+        "company":  "Great Wall Motor Co Ltd",
+        "symbols":  [
+                        "601633.SS"
+                    ],
+        "sector":  "Automotive",
+        "industry":  "Automotive",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Great Wall advertises VLA-based Coffee Pilot 4 assisted driving across multiple models. December follow-up: Great Wall\u0027s Blue Mountain offers urban driving assistance; later Coffee Pilot 4 VLA claims must be assessed against the matching software version.",
+        "searches":  [
+                         "Great Wall Motor Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+                         "\"长城汽车\" 601633 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"WEY\" \"Coffee 01\" Euro NCAP assisted driving",
+                         "长城汽车 Coffee Pilot Ultra VLA 实测 接管",
+                         "Great Wall Coffee Pilot Ultra VLA independent test review",
+                         "魏牌 蓝山 智驾 懂车帝 测试 接管 2025"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Great Wall advertises VLA-based Coffee Pilot 4 assisted driving across multiple models.",
+                           "evidence":  "Its interim report names deployed models and retains the assisted-driving qualifier; full-scenario navigation marketing does not establish unsupervised capability.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company or reported assertions; no independent outcome validation established.",
+                           "conditional":  false,
+                           "reasoning":  "Its interim report names deployed models and retains the assisted-driving qualifier; full-scenario navigation marketing does not establish unsupervised capability. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+                           "confidence":  "limited",
+                           "limitations":  "Request operational-domain limits, driver-monitoring disclosures, intervention and crash data. Promotional language alone does not prove deception."
+                       },
+                       {
+                           "claim":  "Great Wall\u0027s Blue Mountain offers urban driving assistance; later Coffee Pilot 4 VLA claims must be assessed against the matching software version.",
+                           "source_ids":  [
+                                              "D10B601633A"
+                                          ],
+                           "evidence":  "The analyst report tests the Blue Mountain Coffee OS 3.1 internal OTA version, reporting 3.27 average interventions in its broader Beijing sample and zero in a separate 40-minute deep test. It cautions that routes, subjective judgment and driver trust affect results.",
+                           "evidence_source_ids":  [
+                                                       "D10B601633A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant evidence reviewed; numerical judgment remains unsupported.",
+                           "conditional":  false,
+                           "confidence":  "limited",
+                           "reasoning":  "This is useful actual-output evidence for older assistance software, but it is not a matched test of the later VLA system. Required human takeover is not itself evidence that a driver-assistance claim is misleading.",
+                           "limitations":  "Obtain matched Coffee Pilot 4 version, advertised operating limits, scenario-level test results and driver-monitoring safeguards before assigning a score."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Great Wall Motor 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502459.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-26",
+                            "review_basis":  "Search-returned source text reviewed; full document not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Euro NCAP | GWM Wey 05",
+                            "url":  "https://www.euroncap.com/assessments/gwm/wey%2005%20%28coffee%2001%29/0983/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Euro NCAP\u0027s older Wey 05/Coffee 01 assessment was retrieved. Its vehicle/version and test purpose differ from the newer Coffee Pilot 4 VLA claims. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B601633A",
+                            "title":  "Soochow Securities March 2025 urban driving-assistance road tests",
+                            "url":  "https://pdf.dfcfw.com/pdf/H301_AP202503241646707039_1.pdf",
+                            "published_on":  "2025-03-24",
+                            "accessed_on":  "2026-12-10",
+                            "source_type":  "analyst firsthand road tests",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is useful actual-output evidence for older assistance software, but it is not a matched test of the later VLA system. Required human takeover is not itself evidence that a driver-assistance claim is misleading.",
+        "limitations":  "Obtain matched Coffee Pilot 4 version, advertised operating limits, scenario-level test results and driver-monitoring safeguards before assigning a score.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Request operational-domain limits, driver-monitoring disclosures, intervention and crash data. Promotional language alone does not prove deception.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Euro NCAP\u0027s older Wey 05/Coffee 01 assessment was retrieved. Its vehicle/version and test purpose differ from the newer Coffee Pilot 4 VLA claims.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain exact software-version driver-assistance tests; crash or earlier AEB results cannot validate the current VLA system."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"长城汽车\" 601633 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"WEY\" \"Coffee 01\" Euro NCAP assisted driving"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Euro NCAP\u0027s older Wey 05/Coffee 01 assessment was retrieved. Its vehicle/version and test purpose differ from the newer Coffee Pilot 4 VLA claims.",
+                                    "remaining_questions":  [
+                                                                "Obtain exact software-version driver-assistance tests; crash or earlier AEB results cannot validate the current VLA system."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "Great Wall\u0027s Blue Mountain offers urban driving assistance; later Coffee Pilot 4 VLA claims must be assessed against the matching software version.",
+                            "source_ids":  [
+                                               "D10B601633A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "长城汽车 Coffee Pilot Ultra VLA 实测 接管",
+                                                  "Great Wall Coffee Pilot Ultra VLA independent test review",
+                                                  "魏牌 蓝山 智驾 懂车帝 测试 接管 2025"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601633A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Obtain matched Coffee Pilot 4 version, advertised operating limits, scenario-level test results and driver-monitoring safeguards before assigning a score."
+                                                          ]
+                              }
+    }
+]

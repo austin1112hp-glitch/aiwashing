@@ -1,0 +1,525 @@
+[
+  {
+    "id": "TSXENE0020",
+    "company": "Energy Fuels Inc.",
+    "symbols": [
+      "EFR"
+    ],
+    "sector": "Mining",
+    "business_summary": "Uranium, rare-earth and heavy-mineral-sands producer.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "The 2025 Form 10-K discloses integration of AI tools for specific use cases.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Energy Fuels AI artificial intelligence 2026",
+      "https://filecache.investorroom.com/mr5ircnw_energyfuels/1442/download/EFR-2025.12.31_10-K_vFILED.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "The 2025 Form 10-K discloses integration of AI tools for specific use cases.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The AI risk section describes existing use, potential expansion and uncertainty about vendors' embedded AI; it does not quantify productivity benefits.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Disclosed use is more specific than sector exposure to data-centre electricity demand. Neither risk disclosure nor a planned expansion establishes misleading performance claims.",
+        "confidence": "Limited",
+        "limitations": "Obtain a use-case inventory, implementation dates and measured results before scoring any claimed benefit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 filed Form 10-K, AI risk section",
+        "url": "https://filecache.investorroom.com/mr5ircnw_energyfuels/1442/download/EFR-2025.12.31_10-K_vFILED.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Disclosed use is more specific than sector exposure to data-centre electricity demand. Neither risk disclosure nor a planned expansion establishes misleading performance claims.",
+    "limitations": "Obtain a use-case inventory, implementation dates and measured results before scoring any claimed benefit."
+  },
+  {
+    "id": "TSXENG0001",
+    "company": "Enghouse Systems Limited",
+    "symbols": [
+      "ENGH"
+    ],
+    "sector": "Technology",
+    "business_summary": "Enterprise software supplier including contact-centre systems.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Enghouse markets AI summaries, interaction scoring and customer analytics; its page also presents industry-average AI returns.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.enghouseinteractive.com AI ROI accuracy",
+      "https://www.enghouseinteractive.com/ar/your-next-ai-step-contact-center/"
+    ],
+    "claims": [
+      {
+        "claim": "Enghouse markets AI summaries, interaction scoring and customer analytics; its page also presents industry-average AI returns.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The page attributes $3.50 recovered per $1 and a 14-month return period to IDC rather than Enghouse customer testing. It describes evaluating up to 100% of interactions and presents AI scoring as objective.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Coverage is not accuracy or fairness. The objectivity and summary-reliability claims warrant testing; the cited industry returns cannot establish product-specific ROI. No contradictory benchmark was located in this pass.",
+        "confidence": "Limited",
+        "limitations": "Request error rates, demographic/language subgroup tests, human-review procedures and customer ROI baselines. Do not treat 100% coverage as 100% correct."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Your Next AI Step, contact-centre guide",
+        "url": "https://www.enghouseinteractive.com/ar/your-next-ai-step-contact-center/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Coverage is not accuracy or fairness. The objectivity and summary-reliability claims warrant testing; the cited industry returns cannot establish product-specific ROI. No contradictory benchmark was located in this pass.",
+    "limitations": "Request error rates, demographic/language subgroup tests, human-review procedures and customer ROI baselines. Do not treat 100% coverage as 100% correct."
+  },
+  {
+    "id": "TSXENS0003",
+    "company": "Ensign Energy Services Inc.",
+    "symbols": [
+      "ESI"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Contract drilling and oilfield services provider.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "EDGE Autopilot automates drilling tasks while retaining driller direction and crew feedback.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.ensignenergy.com \"Edge Analytics\" \"machine\"",
+      "https://www.ensignenergy.com/what-we-do/edge-autopilot/",
+      "https://www.ensignenergy.com/2017/01/31/ensign-energy-services-inc-investor-conference-thursday-february-2-2017/"
+    ],
+    "claims": [
+      {
+        "claim": "EDGE Autopilot automates drilling tasks while retaining driller direction and crew feedback.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "The product page describes automated drilling modules and claims stick-slip elimination. An indexed issuer-page excerpt separately describes Edge Analytics using machine learning; the latter full page was unavailable.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Automation must not automatically be classified as AI, and neither description establishes autonomous rigs or quantified AI-only gains. Strong operational language needs workload-specific validation.",
+        "confidence": "Limited",
+        "limitations": "Obtain Edge Analytics documentation, module-level failure rates and controlled drilling comparisons; verify the indexed machine-learning description against a retrievable current source."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "EDGE Autopilot product page",
+        "url": "https://www.ensignenergy.com/what-we-do/edge-autopilot/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Indexed Edge Analytics description on issuer page",
+        "url": "https://www.ensignenergy.com/2017/01/31/ensign-energy-services-inc-investor-conference-thursday-february-2-2017/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Search excerpt only; direct retrieval failed. Page date does not establish the date of this potentially shared site text."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Automation must not automatically be classified as AI, and neither description establishes autonomous rigs or quantified AI-only gains. Strong operational language needs workload-specific validation.",
+    "limitations": "Obtain Edge Analytics documentation, module-level failure rates and controlled drilling comparisons; verify the indexed machine-learning description against a retrievable current source."
+  },
+  {
+    "id": "TSXENT0005",
+    "company": "Entree Resources Ltd.",
+    "symbols": [
+      "ETG"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mineral interests company with a carried interest in the Oyu Tolgoi joint venture.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No attributable AI-benefit claim was identified in the reviewed November 2026 investor presentation and targeted searches.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Entree Resources artificial intelligence AI 2026",
+      "https://www.entreeresourcesltd.com/_resources/presentations/presentation.pdf?v=0.008"
+    ],
+    "claims": [
+      {
+        "claim": "No attributable AI-benefit claim was identified in the reviewed November 2026 investor presentation and targeted searches.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The presentation describes the joint-venture interest and project development; the extracted text search found no occurrence of artificial.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "An interest in a mine does not establish that this issuer develops or markets the operator's AI. This scoped non-detection does not prove absence of internal use.",
+        "confidence": "Limited",
+        "limitations": "Review operator agreements and any later issuer AI representations if a specific claim emerges; no numerical clearance is justified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "November 2026 investor presentation",
+        "url": "https://www.entreeresourcesltd.com/_resources/presentations/presentation.pdf?v=0.008",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An interest in a mine does not establish that this issuer develops or markets the operator's AI. This scoped non-detection does not prove absence of internal use.",
+    "limitations": "Review operator agreements and any later issuer AI representations if a specific claim emerges; no numerical clearance is justified."
+  },
+  {
+    "id": "TSXEQU0006",
+    "company": "EQB Inc.",
+    "symbols": [
+      "EQB"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Canadian banking group including Equitable Bank and EQ Bank.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "EQ IQ is presented as an enterprise AI strategy enabling more than 1,000 staff and 100 use cases in twelve months.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "EQB EQ IQ AI 2026",
+      "https://www.qorusglobal.com/innovations/31173-eq-iq"
+    ],
+    "claims": [
+      {
+        "claim": "EQ IQ is presented as an enterprise AI strategy enabling more than 1,000 staff and 100 use cases in twelve months.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "A May 21, 2026 Qorus nomination submitted by Equitable Bank reports those counts and zero regulatory findings; the detailed case study is behind membership access.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Self-reported enablement is not measured usage, customer benefit or model accuracy. Zero regulatory findings in an unspecified review scope is not independent regulatory approval.",
+        "confidence": "Limited",
+        "limitations": "Request active-user and production-use-case definitions, evaluation results and the review scope behind the regulatory statement."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "EQ IQ award nomination submitted by Equitable Bank",
+        "url": "https://www.qorusglobal.com/innovations/31173-eq-iq",
+        "source_type": "Issuer material",
+        "published_on": "2026-05-21",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Self-reported enablement is not measured usage, customer benefit or model accuracy. Zero regulatory findings in an unspecified review scope is not independent regulatory approval.",
+    "limitations": "Request active-user and production-use-case definitions, evaluation results and the review scope behind the regulatory statement."
+  },
+  {
+    "id": "TSXV-02583",
+    "company": "Equinox Gold Corp.",
+    "symbols": [
+      "EQX"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold producer and explorer operating the Valentine mine and other gold assets.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Equinox describes AI-supported identification of the Minotaur exploration target near Valentine.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Equinox Gold Minotaur DORA AI 2026",
+      "https://www.equinoxgold.com/wp-content/uploads/2026/01/20260202-EQX-Valentine-Drill-Results-News-Release-Final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Equinox describes AI-supported identification of the Minotaur exploration target near Valentine.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The February release explains DORA data integration plus geologist prioritization, a prior 2013 gold sample, field sampling and subsequent drilling. It reports 2.68 g/t over 32 m in one interval; true widths were not established.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The disclosed human and historical contributions argue against interpreting this as AI-only discovery. Assay results substantiate sampled mineralization, not comparative AI discovery accuracy or economic reserves.",
+        "confidence": "Limited",
+        "limitations": "Need all tested targets including failures, a human-only baseline and resource validation. Selected grab samples and core lengths cannot represent average deposit grade or true width."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Minotaur drill results and targeting explanation",
+        "url": "https://www.equinoxgold.com/wp-content/uploads/2026/01/20260202-EQX-Valentine-Drill-Results-News-Release-Final.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-02-02",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The disclosed human and historical contributions argue against interpreting this as AI-only discovery. Assay results substantiate sampled mineralization, not comparative AI discovery accuracy or economic reserves.",
+    "limitations": "Need all tested targets including failures, a human-only baseline and resource validation. Selected grab samples and core lengths cannot represent average deposit grade or true width."
+  },
+  {
+    "id": "TSXERD0001",
+    "company": "Erdene Resource Development Corporation",
+    "symbols": [
+      "ERD"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mongolia-focused gold developer and producer through its operating joint venture.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No issuer AI performance claim was identified in the reviewed Q4 2026 presentation and targeted searches.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Erdene Resource AI artificial intelligence 2026",
+      "https://wp-erdeneresourcedevelopment-2024.s3.ca-central-1.amazonaws.com/media/2026/11/Q4-2026.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No issuer AI performance claim was identified in the reviewed Q4 2026 presentation and targeted searches.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The presentation concerns Bayan Khundii operations, drilling and the Mongolian Mining Corporation joint venture; an extracted-text search found no artificial reference.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Mining activity and digital processes alone cannot establish an AI claim. The search result is a limited screen, not proof of no AI involvement.",
+        "confidence": "Limited",
+        "limitations": "Review any later product, exploration-vendor or internal-use disclosures before assigning a claim-level score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q4 2026 investor presentation",
+        "url": "https://wp-erdeneresourcedevelopment-2024.s3.ca-central-1.amazonaws.com/media/2026/11/Q4-2026.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Mining activity and digital processes alone cannot establish an AI claim. The search result is a limited screen, not proof of no AI involvement.",
+    "limitations": "Review any later product, exploration-vendor or internal-use disclosures before assigning a claim-level score."
+  },
+  {
+    "id": "TSXERO0001",
+    "company": "Ero Copper Corp.",
+    "symbols": [
+      "ERO"
+    ],
+    "sector": "Mining",
+    "business_summary": "Brazil-focused copper and gold producer.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Management says AI models at Tucuma guide on-site decisions and contribute operational gains.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Ero Copper AI Tucuma 2026 quantifying",
+      "https://stockanalysis.com/quote/tsx/ERO/transcripts/729036-investor-day-2026/"
+    ],
+    "claims": [
+      {
+        "claim": "Management says AI models at Tucuma guide on-site decisions and contribute operational gains.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Investor Day remarks distinguish drilling automation from AI guidance and say gains are being quantified and incorporated into plans; no isolated AI effect size is supplied in that passage.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A management account supports a deployment claim, not independent proof of savings. Mine-wide productivity changes should not be assigned entirely to AI.",
+        "confidence": "Limited",
+        "limitations": "Obtain baseline periods, recovery/throughput results, operating-condition adjustments and model-versus-operator comparisons. Transcript reproduction was not checked against audio."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Investor Day 2026 transcript, technology Q&A",
+        "url": "https://stockanalysis.com/quote/tsx/ERO/transcripts/729036-investor-day-2026/",
+        "source_type": "Management remarks reproduced by third party",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and read the management Q&A in a third-party transcript reproduction."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A management account supports a deployment claim, not independent proof of savings. Mine-wide productivity changes should not be assigned entirely to AI.",
+    "limitations": "Obtain baseline periods, recovery/throughput results, operating-condition adjustments and model-versus-operator comparisons. Transcript reproduction was not checked against audio."
+  },
+  {
+    "id": "TSXEUP0001",
+    "company": "Eupraxia Pharmaceuticals Inc.",
+    "symbols": [
+      "EPRX"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Clinical-stage pharmaceutical company developing extended-release drug delivery.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No attributable AI claim was identified in the reviewed DiffuSphere description and targeted searches.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Eupraxia Pharmaceuticals artificial intelligence AI 2026",
+      "https://eupraxiapharma.com/our-science-diffusphere-extended-release-technology/",
+      "https://www.sec.gov/Archives/edgar/data/1581178/000119312526455766/d161336dsuppl.htm"
+    ],
+    "claims": [
+      {
+        "claim": "No attributable AI claim was identified in the reviewed DiffuSphere description and targeted searches.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer describes controlled release through a polymer membrane, not an AI platform. The November 10 prospectus extracted text returned no artificial intelligence match.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Drug-delivery technology and clinical efficacy claims are not AI claims. Neither competitor AI profiles nor similarly named projects can be assigned to Eupraxia.",
+        "confidence": "Limited",
+        "limitations": "This is a limited public-source screen, not a clinical assessment or proof that no internal AI tools are used."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "DiffuSphere technology description",
+        "url": "https://eupraxiapharma.com/our-science-diffusphere-extended-release-technology/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "November 10, 2026 prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1581178/000119312526455766/d161336dsuppl.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened issuer filing and searched extracted text for artificial intelligence; no match."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Drug-delivery technology and clinical efficacy claims are not AI claims. Neither competitor AI profiles nor similarly named projects can be assigned to Eupraxia.",
+    "limitations": "This is a limited public-source screen, not a clinical assessment or proof that no internal AI tools are used."
+  },
+  {
+    "id": "TSXEUR0016",
+    "company": "Euro Sun Mining Inc.",
+    "symbols": [
+      "ESM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Developer of the Rovina Valley copper-gold project in Romania.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No AI-specific operational or product claim was located in the reviewed project materials and targeted search.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.eurosunmining.com Rovina 2026 project artificial intelligence",
+      "https://www.eurosunmining.com/operations/"
+    ],
+    "claims": [
+      {
+        "claim": "No AI-specific operational or product claim was located in the reviewed project materials and targeted search.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The operations page discusses conventional open-pit development and feasibility studies. It contains dated project milestones and should not be treated as a fully current status report.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Copper demand or conventional mine planning is not evidence of AI capability. This screen identifies no assessable AI performance promise; it does not certify absence of AI use.",
+        "confidence": "Limited",
+        "limitations": "Recheck current filings and vendor disclosures if an AI claim appears. Do not use old website milestones as evidence of present production."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Rovina Valley operations description",
+        "url": "https://www.eurosunmining.com/operations/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Copper demand or conventional mine planning is not evidence of AI capability. This screen identifies no assessable AI performance promise; it does not certify absence of AI use.",
+    "limitations": "Recheck current filings and vendor disclosures if an AI claim appears. Do not use old website milestones as evidence of present production."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "SP0000702165",
+    "company": "Norfolk Southern",
+    "symbols": [
+      "NSC"
+    ],
+    "sector": "Industrials",
+    "cik": "0000702165",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Initial public-source screening: AI-assisted train inspection. December pass: deployed AI-assisted image triage only.",
+    "searches": [
+      "site.norfolksouthern.com AI inspection portal",
+      "Norfolk Southern digital train inspection portals Georgia Tech independent testing false positive accuracy",
+      "Norfolk Southern AI inspection portals FRA limitations human inspection 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Norfolk Southern says over 75 algorithms analyze train images for mechanical defects.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Company materials describe deployed portals; AP independently reported installation and concerns about replacing human inspection.",
+        "evidence_source_ids": [
+          "S1",
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Deployment is corroborated. Algorithm counts do not establish safety efficacy, and labor concerns alone do not prove a misleading capability claim.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "Norfolk Southern reports deployed AI wheel inspection and defect discoveries.",
+        "source_ids": [
+          "S3"
+        ],
+        "evidence": "Issuer identifies Burns Harbor deployment, a detected casting flaw followed by a recall and seven confirmed defects, and more than 50 problematic wheels removed through the broader DTI program since January 2025. Six cameras capture roughly 55 images per wheel at up to 70 mph.",
+        "evidence_source_ids": [
+          "S3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened source and read relevant passages. Outcome assertions are not independently verified.",
+        "conditional": false,
+        "reasoning": "The two systems and their counts are distinct. Detected defects provide operational examples but cannot establish recall or accident prevention without missed-defect and exposure data.",
+        "confidence": "limited",
+        "limitations": "Obtain recall documentation, inspected-wheel totals, adjudicated false alarms and missed defects, human escalation logs and exposure-adjusted safety comparisons."
+      },
+      {
+        "claim": "Norfolk Southern operates AI-assisted train-image inspection portals that flag possible defects for human experts.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The technical implementation partner describes operating installations, image capture, issuer-developed AI processing and expert escalation. The issuer describes the same workflow and supplies defect examples.",
+        "evidence_source_ids": [
+          "D10RNSC1",
+          "S1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Substantiated implementation within limited scope; partner account, not independent outcome validation.",
+        "conditional": false,
+        "reasoning": "Concrete technical implementation details positively support the bounded AI-assisted inspection claim. No mismatch is established in that scope; earlier performance and safety questions remain unscored.",
+        "confidence": "moderate",
+        "limitations": "Score covers implemented AI-assisted image triage with human review, not algorithm accuracy, accident reduction or the separate wheel-system claims. Partner evidence is not an independent safety audit. AP full-text retrieval failed; search excerpts are not treated as audited evidence."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the newly substantiated implementation claim. It does not resolve the retained safety and performance questions.",
+    "exclusion_note": null,
+    "limitations": "Obtain recall documentation, inspected-wheel totals, adjudicated false alarms and missed defects, human escalation logs and exposure-adjusted safety comparisons. Score covers implemented AI-assisted image triage with human review, not algorithm accuracy, accident reduction or the separate wheel-system claims. Partner evidence is not an independent safety audit. AP full-text retrieval failed; search excerpts are not treated as audited evidence.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Norfolk Southern: Algorithms in Action",
+        "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/algorithms-in-action",
+        "source_type": "company",
+        "published_on": "2025-07-14",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Read article body, including defect examples and human review."
+      },
+      {
+        "id": "S2",
+        "title": "AP: automated train inspection rollout",
+        "url": "https://apnews.com/article/27cb90910e02da182b2a62fa5f40d48d",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S3",
+        "title": "Norfolk Southern Wheel Integrity System rollout",
+        "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/introducing-the-wheel-integrity-system--ns--latest-safety-revolution",
+        "source_type": "company",
+        "published_on": "2026-01-29",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and read relevant passages."
+      },
+      {
+        "id": "D10RNSC1",
+        "title": "Georgia Tech: digital train inspection implementation",
+        "url": "https://news.gatech.edu/news/2024/01/19/digital-inspection-portal-uses-ai-and-machine-vision-examine-moving-trains",
+        "published_on": "2024-01-19",
+        "accessed_on": "2026-12-12",
+        "source_type": "technical implementation partner",
+        "review_basis": "Read article body describing operational portals, imaging architecture, issuer algorithms and human escalation; not an independent safety audit."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Norfolk Southern Wheel Integrity System rollout: Opened source and read relevant passages. The two systems and their counts are distinct. Detected defects provide operational examples but cannot establish recall or accident prevention without missed-defect and exposure data."
+      ],
+      "remaining_questions": [
+        "Obtain recall documentation, inspected-wheel totals, adjudicated false alarms and missed defects, human escalation logs and exposure-adjusted safety comparisons."
+      ],
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Issuer publicly attributes operating inspection-image analysis to AI.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Norfolk Southern digital train inspection portals Georgia Tech independent testing false positive accuracy",
+        "Norfolk Southern AI inspection portals FRA limitations human inspection 2026"
+      ],
+      "opened_source_ids": [
+        "S1",
+        "D10RNSC1"
+      ],
+      "alternative_strategy": "Sought regulatory limitations and independent journalism, then technical implementation-partner detail. AP full text inaccessible; retained prior outcome questions.",
+      "remaining_questions": [
+        "Score covers implemented AI-assisted image triage with human review, not algorithm accuracy, accident reduction or the separate wheel-system claims. Partner evidence is not an independent safety audit. AP full-text retrieval failed; search excerpts are not treated as audited evidence."
+      ]
+    }
+  }
+]

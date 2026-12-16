@@ -1,0 +1,284 @@
+[
+  {
+    "id": "SP0001013871",
+    "company": "NRG Energy",
+    "symbols": [
+      "NRG"
+    ],
+    "sector": "Utilities",
+    "cik": "0001013871",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Customer-care agents. Extended review: NRG's Vivint product family markets AI-supported person detection and deterrence.",
+    "searches": [
+      "\"NRG\" \"AI\" \"customer\" site:nrg.com",
+      "site.nrg.com \"AI\" \"2026\" customer service",
+      "NRG Vivint smart deter camera AI person detection independent review test",
+      "Vivint outdoor camera pro AI false alerts review NRG",
+      "site.nrg.com Vivint subsidiary smart home acquisition March 2023"
+    ],
+    "claims": [
+      {
+        "claim": "NRG describes AI handling routine requests while employees handle complex issues.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Company employee profile identifies the implemented workflow and explicitly emphasizes human judgment. Follow-up: Management said AI agents had not yet shifted consumer behavior and described eastern-market acquisition as an anticipated opportunity. That differs from measured current growth.",
+        "evidence_source_ids": [
+          "S1",
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "The call qualifies a newer AI opportunity rather than proving customer-service outcomes. Neither future acquisition expectations nor the existing human-assisted workflow supports a comprehensive score.",
+        "confidence": "limited",
+        "limitations": "Obtain contact-center quality and time comparisons, escalation rates, realized AI-attributed customer acquisition and separate Vivint product validation."
+      },
+      {
+        "claim": "NRG's Vivint product family markets AI-supported person detection and deterrence.",
+        "source_ids": [
+          "D14RSP0001013871"
+        ],
+        "evidence": "A hands-on GearBrain review observes person alerts but also a furniture-induced false positive. Vivint acknowledged an AI bug to the reviewer. This older model cannot establish the behaviour of the currently marketed third generation.",
+        "evidence_source_ids": [
+          "D14RSP0001013871"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Historical product test; current version mapping unresolved.",
+        "conditional": false,
+        "reasoning": "The review supplies useful evidence but no sufficiently aligned current representation/outcome comparison; neither a penalty nor a clean score follows.",
+        "confidence": "limited",
+        "limitations": "Model/version and timing alignment remain unresolved. Ordinary classification errors do not alone establish AI washing, and older product observations cannot validate or refute a later generation. NRG's separate contact-centre claims remain unscored.",
+        "company_response": "Reviewer reports that Vivint acknowledged the anomaly and offered settings support."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Unscored: product generation and claim timing require reconciliation.",
+    "exclusion_note": null,
+    "limitations": "Obtain contact-center quality and time comparisons, escalation rates, realized AI-attributed customer acquisition and separate Vivint product validation. Model/version and timing alignment remain unresolved. Ordinary classification errors do not alone establish AI washing, and older product observations cannot validate or refute a later generation. NRG's separate contact-centre claims remain unscored.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Customer-care profile",
+        "url": "https://www.nrg.com/en/insights/people-and-community/nrg-people-power-get-to-know-rachel-gallagher",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "NRG Q3 2026 earnings-call transcript",
+        "url": "https://investors.nrg.com/static-files/7053d431-cdfd-4c2a-8255-4a2ba4f9b3cb",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Opened source; relevant text reviewed."
+      },
+      {
+        "id": "D14RSP0001013871",
+        "title": "GearBrain: Vivint Outdoor Camera Pro hands-on review",
+        "url": "https://www.gearbrain.com/vivint-outdoor-camera-pro-review-2638734536.html",
+        "published_on": null,
+        "accessed_on": "2026-12-14",
+        "source_type": "product testing; affiliate links present",
+        "review_basis": "Read relevant test/demo instructions, results and limitations."
+      },
+      {
+        "id": "D14RNRGparent",
+        "title": "NRG completes Vivint acquisition",
+        "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-completes-acquisition-vivint-smart-home-inc-creating-leading",
+        "published_on": "2023-03-10",
+        "accessed_on": "2026-12-14",
+        "source_type": "issuer",
+        "review_basis": "Search-returned issuer text confirms parent attribution; not a product-performance test."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-25",
+      "original_questions": "Vivint and other products not fully reviewed; no all-company clearance.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the November 9, 2026 earnings-call discussion of AI agents and retail customer acquisition."
+      ],
+      "remaining_questions": [
+        "Obtain contact-center quality and time comparisons, escalation rates, realized AI-attributed customer acquisition and separate Vivint product validation."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "NRG's Vivint product family markets AI-supported person detection and deterrence.",
+      "source_ids": [
+        "D14RSP0001013871"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "NRG Vivint smart deter camera AI person detection independent review test",
+        "Vivint outdoor camera pro AI false alerts review NRG",
+        "site.nrg.com Vivint subsidiary smart home acquisition March 2023"
+      ],
+      "opened_source_ids": [
+        "D14RSP0001013871"
+      ],
+      "alternative_strategy": "Searched named product testing and parent-company attribution; old review and new marketing do not resolve version equivalence.",
+      "remaining_questions": [
+        "Model/version and timing alignment remain unresolved. Ordinary classification errors do not alone establish AI washing, and older product observations cannot validate or refute a later generation. NRG's separate contact-centre claims remain unscored."
+      ]
+    }
+  },
+  {
+    "id": "SP0001413447",
+    "company": "NXP Semiconductors",
+    "symbols": [
+      "NXPI"
+    ],
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "eIQ Agentic AI framework and medical concepts Extended review: NXP eIQ supports accelerated neural-network inference on i.MX 8M Plus hardware.",
+    "searches": [
+      "NXP Semiconductors eIQ AI artificial intelligence",
+      "\"NXP Semiconductors\" eIQ AI limitations review failure",
+      "NXP eIQ agentic AI GE HealthCare 2026 security",
+      "NXP i MX 8M Plus neural processor independent benchmark review image recognition",
+      "NXP eIQ machine learning i MX 8M Plus independent tested performance limitations"
+    ],
+    "claims": [
+      {
+        "claim": "NXP describes edge-agent development tools and healthcare concepts demonstrated with GE HealthCare.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The announcement identifies on-device development and explicitly labels anesthesia/infant-monitoring examples as concepts; security features include forward-looking language.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public source review",
+        "conditional": false,
+        "reasoning": "Prototype demonstrations cannot establish clinical readiness, safe autonomous care or comprehensive security.",
+        "confidence": "limited",
+        "limitations": "No clinical or independent prompt-injection evaluation; concept and planned-feature qualifiers retained."
+      },
+      {
+        "claim": "NXP explicitly excludes commercial or regulatory readiness for the displayed healthcare concepts.",
+        "evidence": "Opened footnote says concepts may never become products, are not for sale and have no FDA or other global regulatory commercial approval.",
+        "reasoning": "This qualification narrows the broad autonomy narrative. A development framework or demonstration cannot stand in for a cleared clinical system.",
+        "limitations": "Obtain version-specific timing, adversarial and safety evaluations, actual product availability and any later regulatory records; no blanket security or clinical conclusion.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Scoped evidence with unresolved substantiation",
+        "confidence": "limited"
+      },
+      {
+        "claim": "NXP eIQ supports accelerated neural-network inference on i.MX 8M Plus hardware.",
+        "source_ids": [
+          "D14RSP0001413447"
+        ],
+        "evidence": "Toradex publishes executable MobileNet V1 demo instructions and device-specific results, including 3.08 ms NPU inference and 35.42 ms CPU inference. It discloses an approximately seven-second NPU warm-up.",
+        "evidence_source_ids": [
+          "D14RSP0001413447"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Specific implemented neural-network inference substantiated.",
+        "conditional": false,
+        "reasoning": "Documented runnable model and device-specific measurements substantiate the narrow inference capability. Other retained claims remain unresolved.",
+        "confidence": "moderate",
+        "limitations": "Scope is the documented hardware/model demonstration, not all models, TOPS claims, LLM speed or GE medical-product deployment. Module-vendor testing is commercially interested and was not reproduced locally.",
+        "company_response": "Technical documentation acknowledges warm-up and hardware-dependent support."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 covers only the demonstrated i.MX neural-network inference capability.",
+    "exclusion_note": null,
+    "limitations": "Obtain version-specific timing, adversarial and safety evaluations, actual product availability and any later regulatory records; no blanket security or clinical conclusion. Scope is the documented hardware/model demonstration, not all models, TOPS claims, LLM speed or GE medical-product deployment. Module-vendor testing is commercially interested and was not reproduced locally.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "NXP Advances Edge AI Leadership with New eIQ Agentic AI Framework | NXP Semiconductors",
+        "url": "https://investors.nxp.com/news-releases/news-release-details/nxp-advances-edge-ai-leadership-new-eiq-agentic-ai-framework/",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-22"
+      },
+      {
+        "id": "F1",
+        "title": "NXP eIQ framework launch and healthcare concept footnote",
+        "url": "https://investors.nxp.com/news-releases/news-release-details/nxp-advances-edge-ai-leadership-new-eiq-agentic-ai-framework/",
+        "published_on": "2026-01-06",
+        "accessed_on": "2026-12-06",
+        "source_type": "company",
+        "review_basis": "Opened and inspected relevant passages."
+      },
+      {
+        "id": "D14RSP0001413447",
+        "title": "Toradex: NXP eIQ neural-network demo and measured comparison",
+        "url": "https://developer.toradex.com/linux-bsp/application-development/machine-learning/npu-usage-with-reference-images-for-yocto-project/build-machine-learning-applications-with-nxp-eiq-software/",
+        "published_on": "2026-07-20",
+        "accessed_on": "2026-12-14",
+        "source_type": "module vendor technical documentation",
+        "review_basis": "Read relevant test/demo instructions, results and limitations."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-12-06",
+      "original_questions": "No clinical or independent prompt-injection evaluation; concept and planned-feature qualifiers retained.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the concept disclaimer and separated framework availability from healthcare commercialization."
+      ],
+      "remaining_questions": [
+        "Obtain version-specific timing, adversarial and safety evaluations, actual product availability and any later regulatory records; no blanket security or clinical conclusion."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "NXP eIQ supports accelerated neural-network inference on i.MX 8M Plus hardware.",
+      "source_ids": [
+        "D14RSP0001413447"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "NXP i MX 8M Plus neural processor independent benchmark review image recognition",
+        "NXP eIQ machine learning i MX 8M Plus independent tested performance limitations"
+      ],
+      "opened_source_ids": [
+        "D14RSP0001413447"
+      ],
+      "alternative_strategy": "Searched technical module-vendor tests beyond issuer TOPS marketing.",
+      "remaining_questions": [
+        "Scope is the documented hardware/model demonstration, not all models, TOPS claims, LLM speed or GE medical-product deployment. Module-vendor testing is commercially interested and was not reproduced locally."
+      ]
+    }
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "summary": "The MiTAC release describes electricity supply to AI-server manufacturing, distinguishing an existing San Jose installation from planned Fremont deployment. Supplying fuel-cell power is not itself a claim that fuel cells use AI. A narrower internal-monitoring query located an impact-report lead, but direct access failed. This pass does not resolve efficiency, capacity or contested allegations retained in the record.",
+    "refs": [
+      [
+        "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/",
+        "Bloom MiTAC power partnership",
+        "company",
+        "2026-08-06"
+      ]
+    ],
+    "id": "SP0001664703",
+    "queries": [
+      "\"Bloom Energy\" artificial intelligence AI implementation customer deployment",
+      "\"Bloom Energy\" AI independent review performance limitations claims",
+      "\"Bloom Energy\" artificial intelligence internal predictive maintenance"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/",
+        "title": "Bloom MiTAC power partnership",
+        "source_type": "company",
+        "published_on": "2026-08-06"
+      }
+    ]
+  },
+  {
+    "summary": "Microsoft's account explains Eliza's Azure/Foundry model access, inference monitoring and agent-building architecture; BNY separately describes operational assistants. This affirmatively establishes a model-backed enterprise platform. Training, usage and benefit statistics remain company/partner accounts, and no comparable independent inquiry-time/error study was located.",
+    "claim": "BNY operates Eliza as a model-backed AI platform with agent-building tools and operational assistance.",
+    "score": 100,
+    "reason": "The customer and implementation provider describe the actual model infrastructure, governance interfaces and production functions. This substantiates deployment of AI tools, not the retained 80%-faster benefit claim, universal active use or audited compliance.",
+    "refs": [
+      [
+        "https://www.bny.com/corporate/global/en/insights/unlocking-potential-enterprise-ai-platform-bny.html",
+        "BNY enterprise AI platform",
+        "company",
+        null
+      ],
+      [
+        "https://www.microsoft.com/en/customers/story/27320-bny-microsoft-foundry",
+        "Microsoft: BNY Eliza implementation",
+        "partner",
+        "2026-09-24"
+      ]
+    ],
+    "id": "SP0001390777",
+    "queries": [
+      "\"BNY Mellon\" artificial intelligence AI implementation customer deployment",
+      "\"BNY Mellon\" AI independent review performance limitations claims",
+      "\"BNY\" \"Eliza\" AI Reuters 2026 employees"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bny.com/corporate/global/en/insights/unlocking-potential-enterprise-ai-platform-bny.html",
+        "title": "BNY enterprise AI platform",
+        "source_type": "company",
+        "published_on": null
+      },
+      {
+        "url": "https://www.microsoft.com/en/customers/story/27320-bny-microsoft-foundry",
+        "title": "Microsoft: BNY Eliza implementation",
+        "source_type": "partner",
+        "published_on": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "summary": "Michigan's account concerns a Boeing-funded $200,000 exploratory AI production-research project, not proof of production deployment. The Dataliner search found launch coverage without an outcome test. A further part-tag OCR query located repeated Boeing-reported deployment and timing figures, but no held-out tag-condition accuracy, exceptions or correction-time audit. Prior OCR benefits remain unresolved.",
+    "refs": [
+      [
+        "https://ioe.engin.umich.edu/2026/09/18/jin-explores-new-ai-approaches-for-boeing-production-systems/",
+        "Michigan Boeing production AI research grant",
+        "partner",
+        "2026-09-18"
+      ]
+    ],
+    "id": "SP0000012927",
+    "queries": [
+      "\"Boeing\" artificial intelligence AI implementation customer deployment",
+      "\"Boeing\" AI independent review performance limitations claims",
+      "\"Boeing Dataliner\" independent test AI"
+    ],
+    "sources": [
+      {
+        "url": "https://ioe.engin.umich.edu/2026/09/18/jin-explores-new-ai-approaches-for-boeing-production-systems/",
+        "title": "Michigan Boeing production AI research grant",
+        "source_type": "partner",
+        "published_on": "2026-09-18"
+      }
+    ]
+  },
+  {
+    "summary": "Boston Scientific's BeatLogic page identifies deep-learning architecture and links specific validation publications, unlike a generic AI label. These concern ECG annotation and particular arrhythmia settings, not automatically the retained LUX-Dx configuration. Direct PMC and alternate full-paper retrieval failed; indexed paper results were not treated as full-text validation or mapped to the marketed device version. Retain null until that mapping and study limitations are checked.",
+    "incomplete": true,
+    "refs": [
+      [
+        "https://www.cdx.bostonscientific.com/us/en/healthcare-professionals/actionable-accuracy/beatlogic.html",
+        "BeatLogic architecture and validation references",
+        "company",
+        null
+      ]
+    ],
+    "id": "SP0000885725",
+    "queries": [
+      "\"Boston Scientific\" artificial intelligence AI implementation customer deployment",
+      "\"Boston Scientific\" AI independent review performance limitations claims",
+      "\"Boston Scientific\" \"BeatLogic\" sensitivity validation"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cdx.bostonscientific.com/us/en/healthcare-professionals/actionable-accuracy/beatlogic.html",
+        "title": "BeatLogic architecture and validation references",
+        "source_type": "company",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Microsoft describes BMS's RABIT agent built with Copilot Studio to analyze meeting transcripts, identify risks and surface action items in Microsoft 365. Named BMS staff describe the implemented workflow and human governance. This is affirmative evidence of a specific generative-AI function, not validation of the separately claimed two-month-to-five-minute research comparison or clinical outcomes.",
+    "claim": "BMS implemented a Copilot Studio agent that analyzes meeting transcripts and surfaces risk/action information for employees.",
+    "score": 100,
+    "reason": "The provider account identifies a named built agent, its inputs, output tasks and host workflow, substantiating a narrow AI-assisted workplace implementation. Unverified benefit magnitudes and research/clinical claims remain unscored.",
+    "refs": [
+      [
+        "https://www.microsoft.com/en/customers/story/27424-bristol-myers-squibb-microsoft-365-copilot",
+        "BMS Microsoft Copilot and RABIT implementation",
+        "partner",
+        null
+      ]
+    ],
+    "id": "SP0000014272",
+    "queries": [
+      "\"Bristol Myers Squibb\" artificial intelligence AI implementation customer deployment",
+      "\"Bristol Myers Squibb\" AI independent review performance limitations claims",
+      "\"Bristol Myers Squibb\" Copilot RABIT independent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.microsoft.com/en/customers/story/27424-bristol-myers-squibb-microsoft-365-copilot",
+        "title": "BMS Microsoft Copilot and RABIT implementation",
+        "source_type": "partner",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Dell's lab report describes Scalers.AI fine-tuning Llama models on a three-node Dell cluster with Broadcom networking, versus a single node. It reports 120-to-46-minute and 411-to-148-minute examples, expressly dependent on hardware/model/data. These are partner-demonstration results, not independent proof of 10 GW deployed for OpenAI. The historical technical configuration is substantiated while capacity commitments remain unresolved.",
+    "claim": "A demonstrated Dell/Broadcom networking configuration supported distributed fine-tuning of specified Llama models across three nodes.",
+    "score": 100,
+    "reason": "The technical account supplies actual model, hardware and comparative runs, supporting the limited demonstrated AI-infrastructure capability. It is not a guarantee of general speedup, medical accuracy, current deployment scale or delivery of the separate 10-GW plan.",
+    "refs": [
+      [
+        "https://www.dell.com/en-us/infohub/articles/lab-insight-dell-and-broadcom-deliver-scale-out-ai-platform-for-industry",
+        "Dell/Broadcom scale-out AI laboratory demonstration",
+        "partner",
+        null
+      ]
+    ],
+    "id": "SP0001730168",
+    "queries": [
+      "\"Broadcom\" artificial intelligence AI implementation customer deployment",
+      "\"Broadcom\" AI independent review performance limitations claims",
+      "\"Broadcom\" \"Scalers.AI\" training benchmark independent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.dell.com/en-us/infohub/articles/lab-insight-dell-and-broadcom-deliver-scale-out-ai-platform-for-industry",
+        "title": "Dell/Broadcom scale-out AI laboratory demonstration",
+        "source_type": "partner",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Broadridge's May release asserts production agentic exception-handling and up-to-30% initial cost reduction through managed-service or platform routes. The targeted cost query mainly located copies of that announcement. It does not independently reconcile BondGPT execution logs, trader limits or transaction costs, and managed-service savings cannot be attributed solely to AI without a cost breakdown.",
+    "refs": [
+      [
+        "https://www.broadridge.com/press-release/2026/broadridge-deploys-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block",
+        "Broadridge institutional agentic AI announcement",
+        "company",
+        "2026-05-11"
+      ]
+    ],
+    "id": "SP0001383312",
+    "queries": [
+      "\"Broadridge Financial Solutions\" artificial intelligence AI implementation customer deployment",
+      "\"Broadridge Financial Solutions\" AI independent review performance limitations claims",
+      "\"Broadridge\" \"30%\" \"agentic\" independent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.broadridge.com/press-release/2026/broadridge-deploys-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block",
+        "title": "Broadridge institutional agentic AI announcement",
+        "source_type": "company",
+        "published_on": "2026-05-11"
+      }
+    ]
+  },
+  {
+    "summary": "Brown & Brown's accessible issuer announcement explicitly limits 2–8x productivity and estimated 80–90% troubleshooting reductions to selected pilot teams/use cases. Anthropic's quoted endorsement is an interested provider account. Broader rollout is planned; the external trade page was inaccessible. No representative error-adjusted baseline or sample-size disclosure was verified, so pilot benefits remain unscored.",
+    "refs": [
+      [
+        "https://brownandbrown.gcs-web.com/news-releases/news-release-details/brown-brown-enlists-anthropic-mckinsey-and-accenture-help",
+        "Brown & Brown Claude pilot and rollout announcement",
+        "company",
+        "2026-07-23"
+      ]
+    ],
+    "id": "SP0000079282",
+    "queries": [
+      "\"Brown & Brown\" artificial intelligence AI implementation customer deployment",
+      "\"Brown & Brown\" AI independent review performance limitations claims",
+      "\"Brown & Brown\" \"AI\" pilots productivity Anthropic"
+    ],
+    "sources": [
+      {
+        "url": "https://brownandbrown.gcs-web.com/news-releases/news-release-details/brown-brown-enlists-anthropic-mckinsey-and-accenture-help",
+        "title": "Brown & Brown Claude pilot and rollout announcement",
+        "source_type": "company",
+        "published_on": "2026-07-23"
+      }
+    ]
+  },
+  {
+    "summary": "The NABCA interview separates Brown-Forman's remarks from Pernod Ricard's. Brown-Forman discusses AI-assisted campaign development and the importance of data quality, compliance and human review, but does not validate People Place HR answers. Marketing possibilities and risk awareness do not substantiate a specific employee assistant's effectiveness; the retained HR claim remains unresolved.",
+    "refs": [
+      [
+        "https://www.nabca.org/sites/default/files/assets/files/AI%20and%20Marketing%20Pernod%20and%20B-F%20Responses%20Combined_branded1.rev1.pdf#page=9",
+        "NABCA supplier interviews on AI marketing",
+        "reporting",
+        null
+      ]
+    ],
+    "id": "SP0000014693",
+    "queries": [
+      "\"Brown–Forman\" artificial intelligence AI implementation customer deployment",
+      "\"Brown–Forman\" AI independent review performance limitations claims",
+      "\"Brown-Forman\" AI marketing implemented"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nabca.org/sites/default/files/assets/files/AI%20and%20Marketing%20Pernod%20and%20B-F%20Responses%20Combined_branded1.rev1.pdf#page=9",
+        "title": "NABCA supplier interviews on AI marketing",
+        "source_type": "reporting",
+        "published_on": null
+      }
+    ]
+  },
+  {
+    "summary": "Bunge's investor-day management transcript identifies a lighthouse crushing plant using algorithms and claims a 0.5% extraction-yield improvement, while cautioning that clean data and model development precede scaling. This is a concrete operational lead beyond job advertisements, but no independent plant-level comparator, operating-condition controls or logistics forecast test was found. Do not extrapolate one management-reported example across the network.",
+    "refs": [
+      [
+        "https://stockanalysis.com/stocks/bg/transcripts/545366-investor-day-2026/",
+        "Bunge 2026 investor day operational algorithms",
+        "company",
+        null
+      ]
+    ],
+    "id": "SP0001996862",
+    "queries": [
+      "\"Bunge Global\" artificial intelligence AI implementation customer deployment",
+      "\"Bunge Global\" AI independent review performance limitations claims",
+      "\"Bunge\" AI machine learning plant operations"
+    ],
+    "sources": [
+      {
+        "url": "https://stockanalysis.com/stocks/bg/transcripts/545366-investor-day-2026/",
+        "title": "Bunge 2026 investor day operational algorithms",
+        "source_type": "company",
+        "published_on": null
+      }
+    ]
+  }
+]

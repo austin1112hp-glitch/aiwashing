@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "TSXCIN0006",
+    "company": "Cineplex Inc.",
+    "symbols": [
+      "CGX",
+      "CGX.DB.B"
+    ],
+    "sector": "Comm. & Media",
+    "business_summary": "Cinema, media and location-based entertainment operator.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Vendor case study reports time savings from combined automation and AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Cineplex\" \"AI\" 2026",
+      "https://www.microsoft.com/en/customers/story/1751257654493783966-cineplex-telecommunications-power-automate-en-canada"
+    ],
+    "claims": [
+      {
+        "claim": "Vendor case study reports time savings from combined automation and AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Microsoft's March 2024 account reports over 30,000 annual hours across 400 automation solutions. Refund handling reportedly fell from 5–15 minutes to under one minute with a copilot; a separate email workflow's 1,300-hour saving was still estimated.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Aggregate automation savings cannot be attributed entirely to generative AI. The task-specific report supports use, but is a vendor/customer account rather than an independent comparison.",
+        "confidence": "Limited",
+        "limitations": "Obtain current refund logs, baseline task mix, error/rework rates and AI-versus-RPA contributions. Verify whether the projected email saving materialized."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cineplex Power Platform customer story",
+        "url": "https://www.microsoft.com/en/customers/story/1751257654493783966-cineplex-telecommunications-power-automate-en-canada",
+        "source_type": "Vendor customer story",
+        "published_on": "2024-03-26",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Aggregate automation savings cannot be attributed entirely to generative AI. The task-specific report supports use, but is a vendor/customer account rather than an independent comparison.",
+    "limitations": "Obtain current refund logs, baseline task mix, error/rework rates and AI-versus-RPA contributions. Verify whether the projected email saving materialized."
+  },
+  {
+    "id": "TSXCIP0001",
+    "company": "Cipher Pharmaceuticals Inc.",
+    "symbols": [
+      "CPH"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Specialty pharmaceutical business commercializing products including Epuris and Natroba.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No issuer AI-performance claim identified in the inspected quarterly results passages.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.cipherpharma.com AI artificial intelligence",
+      "https://financialfilings.com/filings/cipher-pharmaceuticals-inc/earnings-release/2026/76171079/"
+    ],
+    "claims": [
+      {
+        "claim": "No issuer AI-performance claim identified in the inspected quarterly results passages.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The November 12 release discusses pharmaceutical sales, reimbursement and commercial initiatives. The issuer homepage returned HTTP 406; the release was inspected through a filing mirror.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Searches also surfaced unrelated Cipher/Cypher AI products. Those name matches cannot establish AI use by this pharmaceutical issuer.",
+        "confidence": "Limited",
+        "limitations": "Review full annual risk disclosures, clinical analytics and commercial vendors. This narrow screen cannot establish that the company has no AI activity."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cipher Q3 2026 results",
+        "url": "https://financialfilings.com/filings/cipher-pharmaceuticals-inc/earnings-release/2026/76171079/",
+        "source_type": "Issuer release mirrored by FinancialFilings",
+        "published_on": "2026-11-12",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Searches also surfaced unrelated Cipher/Cypher AI products. Those name matches cannot establish AI use by this pharmaceutical issuer.",
+    "limitations": "Review full annual risk disclosures, clinical analytics and commercial vendors. This narrow screen cannot establish that the company has no AI activity."
+  },
+  {
+    "id": "TSXCLA0003",
+    "company": "Clairvest Group Inc.",
+    "symbols": [
+      "CVG"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Private-equity investment company with technology-services and other portfolio businesses.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Technology-services investment exposure is not itself an AI performance claim.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.clairvest.com artificial intelligence",
+      "https://www.clairvest.com/technologyservices/"
+    ],
+    "claims": [
+      {
+        "claim": "Technology-services investment exposure is not itself an AI performance claim.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Clairvest's sector page describes managed services, security, cloud and technology-enabled businesses, with historical investment growth figures.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Portfolio growth and capital multiples are not AI-attributable returns; individual portfolio products require separate issuer and ownership matching.",
+        "confidence": "Limited",
+        "limitations": "Map current holdings and dates, then inspect portfolio AI offerings and investor claims. Do not transfer a vendor's AI claims to all Clairvest investments."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Clairvest technology-services investment focus",
+        "url": "https://www.clairvest.com/technologyservices/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Portfolio growth and capital multiples are not AI-attributable returns; individual portfolio products require separate issuer and ownership matching.",
+    "limitations": "Map current holdings and dates, then inspect portfolio AI offerings and investor claims. Do not transfer a vendor's AI claims to all Clairvest investments."
+  },
+  {
+    "id": "TSXCLA0005",
+    "company": "Clarke Inc.",
+    "symbols": [
+      "CKI"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Real-estate owner, developer and manager across hospitality, residential and commercial property.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No AI capability claim identified in the inspected issuer overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.clarkeinc.com artificial intelligence",
+      "https://www.clarkeinc.com/about-us-overview"
+    ],
+    "claims": [
+      {
+        "claim": "No AI capability claim identified in the inspected issuer overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer overview describes property development and active asset management. Search results for a compute-infrastructure platform named Clarke refer to a different business.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A shared company name is insufficient for an AI association. Property optimization language does not establish machine-learning deployment.",
+        "confidence": "Limited",
+        "limitations": "Inspect current filings and property technology suppliers; verify corporate identity before assessing any Clarke-branded AI claim."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Clarke corporate overview",
+        "url": "https://www.clarkeinc.com/about-us-overview",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A shared company name is insufficient for an AI association. Property optimization language does not establish machine-learning deployment.",
+    "limitations": "Inspect current filings and property technology suppliers; verify corporate identity before assessing any Clarke-branded AI claim."
+  },
+  {
+    "id": "TSXX-1471",
+    "company": "Clinch Resources Ltd.",
+    "symbols": [
+      "CLCH"
+    ],
+    "sector": "Mining",
+    "business_summary": "Metallurgical-carbon mining and processing business with West Virginia operations.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Operational analytics and IT language without an identified AI-specific promise.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Clinch Resources\" AI",
+      "https://clinchresources.com/about-us/"
+    ],
+    "claims": [
+      {
+        "claim": "Operational analytics and IT language without an identified AI-specific promise.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The corporate overview emphasizes lean manufacturing, mining operations, operational analytics and information technology.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Generic innovation and analytics are not evidence of AI functionality or exaggerated AI outcomes.",
+        "confidence": "Limited",
+        "limitations": "Review mine automation suppliers and technical disclosures. No-AI exclusion would be premature from this overview alone."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Clinch Resources corporate overview",
+        "url": "https://clinchresources.com/about-us/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Generic innovation and analytics are not evidence of AI functionality or exaggerated AI outcomes.",
+    "limitations": "Review mine automation suppliers and technical disclosures. No-AI exclusion would be premature from this overview alone."
+  },
+  {
+    "id": "TSXCOO0001",
+    "company": "Co-operators General Insurance Company",
+    "symbols": [
+      "CCS.PR.C"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Property-and-casualty insurance issuer within the Co-operators group.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Group report describes deployed generative-AI support tools.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Co-operators\" \"AI\" 2026",
+      "https://www.cooperators.ca/en/integratedreport/business-impact"
+    ],
+    "claims": [
+      {
+        "claim": "Group report describes deployed generative-AI support tools.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 group report identifies software development, contact centres, marketing, underwriting and claims as deployment areas, with an AI council and centre of excellence.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This establishes group-level assertions, not deployment breadth or measured benefits at the listed General Insurance entity. Governance statements are not validation of model outcomes.",
+        "confidence": "Limited",
+        "limitations": "Obtain the General Insurance system inventory, decision authority, underwriting fairness tests and claims-error comparisons. Preserve the group-versus-issuer distinction."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Co-operators 2025 integrated report: business impact",
+        "url": "https://www.cooperators.ca/en/integratedreport/business-impact",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This establishes group-level assertions, not deployment breadth or measured benefits at the listed General Insurance entity. Governance statements are not validation of model outcomes.",
+    "limitations": "Obtain the General Insurance system inventory, decision authority, underwriting fairness tests and claims-error comparisons. Preserve the group-versus-issuer distinction."
+  },
+  {
+    "id": "TSXX-1466",
+    "company": "Coeur Mining, Inc.",
+    "symbols": [
+      "CDE"
+    ],
+    "sector": "Mining",
+    "business_summary": "Precious-metals mining company.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Responsibility-report search passage describes AI in risk analysis.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Coeur Mining\" \"artificial intelligence\"",
+      "https://s201.q4cdn.com/254090064/files/doc_downloads/2025/05/CoeurMining_Responsibility_Report_2024.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Responsibility-report search passage describes AI in risk analysis.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "An indexed passage in the 2024 responsibility report discusses AI for identifying and anticipating risks; direct PDF retrieval failed because of file size.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The indexed passage is a research lead, not a verified model-performance result or proof of company-wide adoption.",
+        "confidence": "Limited",
+        "limitations": "Retrieve the relevant report pages and identify deployed systems, sites, baseline incident rates and human review before scoring."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Coeur Mining 2024 responsibility report",
+        "url": "https://s201.q4cdn.com/254090064/files/doc_downloads/2025/05/CoeurMining_Responsibility_Report_2024.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Inspected indexed search passage only; full PDF retrieval failed because of size."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The indexed passage is a research lead, not a verified model-performance result or proof of company-wide adoption.",
+    "limitations": "Retrieve the relevant report pages and identify deployed systems, sites, baseline incident rates and human review before scoring."
+  },
+  {
+    "id": "TSXCOG0004",
+    "company": "Cogeco Communications Inc.",
+    "symbols": [
+      "CCA"
+    ],
+    "sector": "Comm. & Media",
+    "business_summary": "Canadian and U.S. broadband and telecommunications operator.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "AI and digital initiatives are part of planned transformation benefits.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Cogeco\" \"AI\" 2026",
+      "https://cdn.corpo.cogeco.com/cca/1617/9322/5635/CCA.Q4.2026_-_Press_Release.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "AI and digital initiatives are part of planned transformation benefits.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The October 28, 2026 results release says the third transformation year will focus on revenue and cost efficiencies supported by AI and digital initiatives.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Quarterly revenue and EBITDA changes do not isolate AI effects. Forward-looking transformation benefits are not achieved AI savings.",
+        "confidence": "Limited",
+        "limitations": "Request initiative-level deployment dates, costs, service quality and matched productivity comparisons; distinguish AI from other transformation measures."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cogeco Communications Q4 2026 results",
+        "url": "https://cdn.corpo.cogeco.com/cca/1617/9322/5635/CCA.Q4.2026_-_Press_Release.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-10-28",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Quarterly revenue and EBITDA changes do not isolate AI effects. Forward-looking transformation benefits are not achieved AI savings.",
+    "limitations": "Request initiative-level deployment dates, costs, service quality and matched productivity comparisons; distinguish AI from other transformation measures."
+  },
+  {
+    "id": "TSXCOG0001",
+    "company": "Cogeco Inc.",
+    "symbols": [
+      "CGO"
+    ],
+    "sector": "Comm. & Media",
+    "business_summary": "Parent company with telecommunications and media interests.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Parent reports AI-supported transformation plans.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Cogeco\" \"AI\" 2026",
+      "https://corpo.cogeco.com/cgo/en/press-room/press-releases/2026-10-28-cogeco-announces-q4-2026-financial-results"
+    ],
+    "claims": [
+      {
+        "claim": "Parent reports AI-supported transformation plans.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The October 28 parent release repeats the forward-looking AI and digital transformation statement alongside telecommunications and radio results.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Cogeco Inc. and Cogeco Communications are distinct issuers reporting overlapping operations. Their statements should not be counted as two independent demonstrations of AI benefits.",
+        "confidence": "Limited",
+        "limitations": "Obtain segment-level AI evidence and avoid attributing radio audience reach or consolidated profit changes to AI without causal support."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Cogeco Inc. Q4 2026 results",
+        "url": "https://corpo.cogeco.com/cgo/en/press-room/press-releases/2026-10-28-cogeco-announces-q4-2026-financial-results",
+        "source_type": "Issuer material",
+        "published_on": "2026-10-28",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Cogeco Inc. and Cogeco Communications are distinct issuers reporting overlapping operations. Their statements should not be counted as two independent demonstrations of AI benefits.",
+    "limitations": "Obtain segment-level AI evidence and avoid attributing radio audience reach or consolidated profit changes to AI without causal support."
+  },
+  {
+    "id": "TSXV-04532",
+    "company": "Collective Mining Ltd.",
+    "symbols": [
+      "CNL"
+    ],
+    "sector": "Mining",
+    "business_summary": "Mineral explorer advancing Colombian gold, silver, copper and tungsten projects.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Exploration results require separation from third-party AI labels.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Collective Mining\" artificial intelligence exploration",
+      "https://collectivemining.com/"
+    ],
+    "claims": [
+      {
+        "claim": "Exploration results require separation from third-party AI labels.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Issuer search passages describe drilling and Guayabales/Apollo geology. A third-party directory describes AI exploration tools, but that claim was not corroborated in the inspected issuer material.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A directory description is not an issuer AI claim; assay results are not AI model accuracy.",
+        "confidence": "Limited",
+        "limitations": "Check technical reports and exploration service contracts for actual algorithms, and request prospective targeting validation if AI use is confirmed."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Collective Mining corporate and exploration overview",
+        "url": "https://collectivemining.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Inspected indexed issuer search passages; full technical reports not reviewed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A directory description is not an issuer AI claim; assay results are not AI model accuracy.",
+    "limitations": "Check technical reports and exploration service contracts for actual algorithms, and request prospective targeting validation if AI use is confirmed."
+  },
+  {
+    "id": "TSXFIR0031",
+    "company": "Colliers International Group Inc.",
+    "symbols": [
+      "CIGI"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Commercial real-estate, engineering and investment-management services group.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Investor deck presents in-market AI tools and operating-leverage benefits.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.colliers.com 2026 AI productivity",
+      "https://s202.q4cdn.com/432246625/files/doc_presentations/2026/Aug/07/Colliers-Investor-Presentation-August-2026.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Investor deck presents in-market AI tools and operating-leverage benefits.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "August 2026 slide 15 lists predictive leasing, document extraction, valuation and engineering workflows alongside a Google Cloud partnership. It separately reports $6.5 billion of data-centre assets under management.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Assets under management are not AI revenue or productivity. Named tools support a deployment assertion but do not quantify their incremental service quality or headcount effects.",
+        "confidence": "Limited",
+        "limitations": "Obtain product-level adoption, controlled productivity and quality results, and the basis for the industry-first partnership description."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Colliers August 2026 investor presentation",
+        "url": "https://s202.q4cdn.com/432246625/files/doc_presentations/2026/Aug/07/Colliers-Investor-Presentation-August-2026.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Assets under management are not AI revenue or productivity. Named tools support a deployment assertion but do not quantify their incremental service quality or headcount effects.",
+    "limitations": "Obtain product-level adoption, controlled productivity and quality results, and the basis for the industry-first partnership description."
+  },
+  {
+    "id": "TSXCOM0018",
+    "company": "Computer Modelling Group Ltd.",
+    "symbols": [
+      "CMG"
+    ],
+    "sector": "Technology",
+    "business_summary": "Reservoir simulation and subsurface software provider.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Existing machine learning and human-supervised AI are distinguished from future workflow ambitions.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Computer Modelling Group\" \"AI\" 2026",
+      "https://financialfilings.com/filings/computer-modelling-group-ltd/annual-report/2026/75085952/"
+    ],
+    "claims": [
+      {
+        "claim": "Existing machine learning and human-supervised AI are distinguished from future workflow ambitions.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The May 21 CEO letter describes machine learning in history matching and optimization, Bluware InteractivAI, and exploratory surrogate modelling. It explicitly retains physics and engineers' judgment.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is more specific than a generic AI label and does not promise autonomous engineering. The letter supplies no matched accuracy or time-saving benchmark for the prospective workflow gains.",
+        "confidence": "Limited",
+        "limitations": "Request version-specific benchmarks, physics constraints, expert correction time and client deployment coverage; distinguish existing products from initiatives under development."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CMG 2026 annual report: CEO AI discussion",
+        "url": "https://financialfilings.com/filings/computer-modelling-group-ltd/annual-report/2026/75085952/",
+        "source_type": "Issuer report mirrored by FinancialFilings",
+        "published_on": "2026-05-21",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is more specific than a generic AI label and does not promise autonomous engineering. The letter supplies no matched accuracy or time-saving benchmark for the prospective workflow gains.",
+    "limitations": "Request version-specific benchmarks, physics constraints, expert correction time and client deployment coverage; distinguish existing products from initiatives under development."
+  },
+  {
+    "id": "TSXCON0090",
+    "company": "Condor Energies Inc.",
+    "symbols": [
+      "CDR",
+      "CDR.DB"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "Oil and gas producer and developer with Central Asian gas, LNG and critical-minerals initiatives.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Proven-technology production claims are not explicitly AI claims in the inspected investor overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Condor Energies\" artificial intelligence",
+      "https://condorenergies.ca/investors/"
+    ],
+    "claims": [
+      {
+        "claim": "Proven-technology production claims are not explicitly AI claims in the inspected investor overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The investor page describes production and recovery improvements through Western technologies and identifies natural gas, LNG and critical-minerals opportunities.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The word artificial in artificial lift is not evidence of artificial intelligence. Operational production changes cannot be used as an AI benchmark without a documented model contribution.",
+        "confidence": "Limited",
+        "limitations": "Inspect well-control and subsurface software disclosures and supplier contracts before concluding whether AI is material."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Condor Energies investor overview",
+        "url": "https://condorenergies.ca/investors/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The word artificial in artificial lift is not evidence of artificial intelligence. Operational production changes cannot be used as an AI benchmark without a documented model contribution.",
+    "limitations": "Inspect well-control and subsurface software disclosures and supplier contracts before concluding whether AI is material."
+  },
+  {
+    "id": "TSXCON0092",
+    "company": "Conifex Timber Inc.",
+    "symbols": [
+      "CFF"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Lumber and bioenergy producer pursuing data-centre diversification.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Historical disclosure describes proposed HPC/AI infrastructure and grid-access barriers.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Conifex\" \"artificial intelligence\"",
+      "https://conifex.com/wp-content/uploads/2024/11/Conifex-2024-Q2-MDA-Final-1.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Historical disclosure describes proposed HPC/AI infrastructure and grid-access barriers.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The August 2024 MD&A reports a 2.5 MW HPC trial and two proposed 150 MW sites, while disclosing removal from the interconnection queue, dismissal of a judicial-review petition and an appeal.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A trial and proposed capacity are not commissioned AI capacity. The disclosed barriers limit the claim; they do not independently prove an AI-washing misrepresentation.",
+        "confidence": "Limited",
+        "limitations": "Verify 2026 permits, grid connections, tenant workloads and revenue. Do not infer current litigation status or completed sites from this historical filing."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Conifex Q2 2024 MD&A",
+        "url": "https://conifex.com/wp-content/uploads/2024/11/Conifex-2024-Q2-MDA-Final-1.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2024-08-13",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A trial and proposed capacity are not commissioned AI capacity. The disclosed barriers limit the claim; they do not independently prove an AI-washing misrepresentation.",
+    "limitations": "Verify 2026 permits, grid connections, tenant workloads and revenue. Do not infer current litigation status or completed sites from this historical filing."
+  },
+  {
+    "id": "TSXCON0075",
+    "company": "Constellation Software Inc.",
+    "symbols": [
+      "CSU",
+      "CSU.DB"
+    ],
+    "sector": "Technology",
+    "business_summary": "Acquirer and operator of vertical-market software businesses.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Chief AI Officer mandate covers AI-native investments and product/internal applications.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Constellation Software\" \"AI\" 2026 shareholder",
+      "https://www.csisoftware.com/constellation-software-inc-announces-appointment-of-daan-dijkhuizen-as-chief-ai-officer/"
+    ],
+    "claims": [
+      {
+        "claim": "Chief AI Officer mandate covers AI-native investments and product/internal applications.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The October 21, 2026 appointment announcement assigns AI investment expansion through VMS Ventures and support for business-unit adoption with quality, safety and compliance controls.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "An executive appointment and adoption remit do not demonstrate measured customer benefits across the portfolio or that every acquired product is AI-native.",
+        "confidence": "Limited",
+        "limitations": "Evaluate named subsidiaries and product versions, investment criteria, deployed functionality and validation evidence separately."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Constellation Software Chief AI Officer appointment",
+        "url": "https://www.csisoftware.com/constellation-software-inc-announces-appointment-of-daan-dijkhuizen-as-chief-ai-officer/",
+        "source_type": "Issuer material",
+        "published_on": "2026-10-21",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An executive appointment and adoption remit do not demonstrate measured customer benefits across the portfolio or that every acquired product is AI-native.",
+    "limitations": "Evaluate named subsidiaries and product versions, investment criteria, deployed functionality and validation evidence separately."
+  },
+  {
+    "id": "TSXX-1494",
+    "company": "Contango Silver & Gold Inc.",
+    "symbols": [
+      "CTGO"
+    ],
+    "sector": "Mining",
+    "business_summary": "North American precious-metals producer and project developer.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "No AI-performance claim identified in the inspected November operating update.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Contango Silver\" technology mining 2026",
+      "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/"
+    ],
+    "claims": [
+      {
+        "claim": "No AI-performance claim identified in the inspected November operating update.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The November 13 release describes milling changes, drilling, assays, permits and future resource assessments.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Drilling metres, mineral resources and production guidance do not measure AI performance; the update does not attribute those activities to AI.",
+        "confidence": "Limited",
+        "limitations": "Review technical reports and contractor technology for mine planning or exploration models; this scoped screen is not a company-wide no-AI finding."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Contango Q3 2026 operating and financial update",
+        "url": "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-13",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Drilling metres, mineral resources and production guidance do not measure AI performance; the update does not attribute those activities to AI.",
+    "limitations": "Review technical reports and contractor technology for mine planning or exploration models; this scoped screen is not a company-wide no-AI finding."
+  },
+  {
+    "id": "TSXCOP0013",
+    "company": "Coppernico Metals Inc.",
+    "symbols": [
+      "COPR"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper-gold exploration company focused on major deposits in the Americas, including Sombrero in Peru.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Copper-demand exposure must be separated from claims to operate AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Coppernico\" \"artificial intelligence\"",
+      "https://coppernicometals.com/"
+    ],
+    "claims": [
+      {
+        "claim": "Copper-demand exposure must be separated from claims to operate AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer homepage documents exploration, permits and drill plans. Search results include AI-demand discussion and an uncorroborated third-party directory description of AI exploration services.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Serving a commodity market affected by AI demand does not establish AI capability. Third-party directory wording is not an issuer admission.",
+        "confidence": "Limited",
+        "limitations": "Inspect exploration methods and original demand forecasts; verify vendor relationships and prospective targeting tests if AI use is established."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Coppernico corporate and project overview",
+        "url": "https://coppernicometals.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Serving a commodity market affected by AI demand does not establish AI capability. Third-party directory wording is not an issuer admission.",
+    "limitations": "Inspect exploration methods and original demand forecasts; verify vendor relationships and prospective targeting tests if AI use is established."
+  },
+  {
+    "id": "TSXCOR0003",
+    "company": "Corby Spirit and Wine Limited",
+    "symbols": [
+      "CSW.A",
+      "CSW.B"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Canadian spirits, wine and ready-to-drink beverage manufacturer and distributor.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Internal AI tool is promoted for improving promotional-spend efficiency.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Corby\" \"AI\" spirits",
+      "https://www.corby.ca/wp-content/uploads/Corby-Factsheet-Q1-2026.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Internal AI tool is promoted for improving promotional-spend efficiency.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The Q1 FY2026 fact sheet, dated November 14, 2025, includes an AI-based spend-optimization objective and separately presents market-share and financial performance.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Fiscal 2026 in the filename is not calendar-2026 evidence. Market outperformance is not an isolated AI effect, and no measured incremental ROI is supplied for the tool.",
+        "confidence": "Limited",
+        "limitations": "Obtain 2026 campaign tests, spend and sales baselines, attribution windows, and evidence that optimization improves incremental profit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Corby Q1 FY2026 investor fact sheet",
+        "url": "https://www.corby.ca/wp-content/uploads/Corby-Factsheet-Q1-2026.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2025-11-14",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Fiscal 2026 in the filename is not calendar-2026 evidence. Market outperformance is not an isolated AI effect, and no measured incremental ROI is supplied for the tool.",
+    "limitations": "Obtain 2026 campaign tests, spend and sales baselines, attribution windows, and evidence that optimization improves incremental profit."
+  },
+  {
+    "id": "TSXCOR0021",
+    "company": "Corus Entertainment Holdings Inc.",
+    "symbols": [
+      "CORS"
+    ],
+    "sector": "Comm. & Media",
+    "business_summary": "Canadian media and entertainment group with television, radio and digital advertising operations.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Advertising page offers AI contextual targeting.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Corus\" \"AI\" 2026 advertising",
+      "https://www.corusent.com/advertising/advanced-advertising/"
+    ],
+    "claims": [
+      {
+        "claim": "Advertising page offers AI contextual targeting.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The indexed company page says advertiser keywords are matched to relevant programming moments for linear and digital campaigns. Direct retrieval returned HTTP 403.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is a specific product assertion, but contextual relevance and campaign lift are untested here. Unrelated Corus music and healthcare platforms must not be attributed to this issuer.",
+        "confidence": "Limited",
+        "limitations": "Obtain the current offering and corporate-successor scope for CORS, matching error rates, brand-safety review and controlled campaign outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Corus advanced advertising",
+        "url": "https://www.corusent.com/advertising/advanced-advertising/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Inspected indexed company-page text; direct open returned HTTP 403."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a specific product assertion, but contextual relevance and campaign lift are untested here. Unrelated Corus music and healthcare platforms must not be attributed to this issuer.",
+    "limitations": "Obtain the current offering and corporate-successor scope for CORS, matching error rates, brand-safety review and controlled campaign outcomes."
+  },
+  {
+    "id": "TSXAET0001",
+    "company": "COSCIENS Biopharma Inc.",
+    "symbols": [
+      "CSCI"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Life-science business with active ingredients and oral thin-film drug-delivery technologies.",
+    "reviewed_on": "2026-11-29",
+    "review_status": "limited",
+    "ai_relevance": "Inspected technology page describes manufacturing and delivery platforms rather than AI.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"COSCIENS\" \"artificial intelligence\"",
+      "https://cosciensbio.com/technologies/"
+    ],
+    "claims": [
+      {
+        "claim": "Inspected technology page describes manufacturing and delivery platforms rather than AI.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The page describes Ceapro extraction and processing, and Nualtis oral-film platforms and facilities.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Advanced formulation and manufacturing are not automatically AI. AI-generated stock commentary and adjacent directory entries cannot establish company AI use.",
+        "confidence": "Limited",
+        "limitations": "Inspect R&D, manufacturing analytics and current filings for actual model deployments before any no-AI exclusion or score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "COSCIENS technologies",
+        "url": "https://cosciensbio.com/technologies/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Advanced formulation and manufacturing are not automatically AI. AI-generated stock commentary and adjacent directory entries cannot establish company AI use.",
+    "limitations": "Inspect R&D, manufacturing analytics and current filings for actual model deployments before any no-AI exclusion or score."
+  }
+]

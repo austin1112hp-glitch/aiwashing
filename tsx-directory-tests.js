@@ -9,7 +9,8 @@ test('Multiple instruments remain grouped',()=>T.companies.find(c=>c.symbols.inc
 test('Empty query has no starting suggestions',()=>D.search(T.companies,'').length===0);
 test('All TSX assessments have correct market label',()=>T.companies.every(c=>D.assess(c,C,S).collection==='TSX'));
 test('Pending evidence does not become 100 or zero',()=>T.companies.filter(c=>!c.company_review&&!c.historical_case_ids.length).every(c=>D.assess(c,C,S).score===null));
-test('Saved primary-source-only screens remain unscored',()=>T.companies.filter(c=>c.company_review).every(c=>D.assess(c,C,S).score===null));
+test('Insufficient-evidence screens remain unscored',()=>T.companies.filter(c=>c.company_review&&c.company_review.overall_score===null&&!c.historical_case_ids.length).every(c=>D.assess(c,C,S).score===null));
+test('Supported TSX claim scores survive directory assessment',()=>T.companies.filter(c=>c.company_review&&c.company_review.overall_score!==null&&!c.historical_case_ids.length).every(c=>D.assess(c,C,S).score===c.company_review.overall_score));
 test('Thomson Reuters retains the exact historical score',()=>D.assess(T.companies.find(c=>c.symbols.includes('TRI')),C,S).score===S.assess(C.companies.find(c=>c.id==='AW046')).score);
 test('Roster membership alone never implies reviewed',()=>T.coverage.reviewed===T.companies.filter(c=>c.company_review).length&&T.coverage.review_pending===T.companies.filter(c=>!c.company_review).length);
 test('Every reviewed source has a transparent review basis',()=>T.companies.filter(c=>c.company_review).every(c=>c.company_review.sources.every(s=>s.review_basis&&s.url.startsWith('https://'))));

@@ -1,0 +1,312 @@
+[
+  {
+    "id": "TSXV-03963",
+    "company": "Medexus Pharmaceuticals Inc.",
+    "symbols": [
+      "MDP"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Specialty pharmaceutical company commercializing therapies in North America.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Medexus explicitly states that it has begun integrating AI and machine learning into operations.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Medexus Pharmaceuticals Inc.\" \"artificial intelligence\"",
+      "https://d1io3yog0oux5.cloudfront.net/_79f169475b6f4a6613731ea8d678bb73/medexusinc/db/719/7667/file/Medexus_AIF_FY25_final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Medexus explicitly states that it has begun integrating AI and machine learning into operations.",
+        "evidence": "Its June 25, 2025 AIF frames efficiency and decision-making improvements as potential benefits and acknowledges implementation, privacy and security risks.",
+        "reasoning": "This establishes AI relevance but supplies no named model or measured benefit. A cautious risk disclosure is not evidence of exaggerated efficacy.",
+        "limitations": "Need current deployment inventory, named vendors, use boundaries, validation results and any benefit marketing; the 2025 disclosure does not establish 2026 performance.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Medexus FY2025 AIF",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_79f169475b6f4a6613731ea8d678bb73/medexusinc/db/719/7667/file/Medexus_AIF_FY25_final.pdf",
+        "published_on": "2025-06-25",
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This establishes AI relevance but supplies no named model or measured benefit. A cautious risk disclosure is not evidence of exaggerated efficacy.",
+    "limitations": "Need current deployment inventory, named vendors, use boundaries, validation results and any benefit marketing; the 2025 disclosure does not establish 2026 performance."
+  },
+  {
+    "id": "TSXMED0021",
+    "company": "Medical Facilities Corporation",
+    "symbols": [
+      "DR"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Owner of interests in US specialty surgical hospitals.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Medical Facilities discloses AI/ML privacy and operational risks rather than a specific performance promise.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Medical Facilities Corporation\" \"artificial intelligence\"",
+      "https://www.medicalfacilitiescorp.ca/Assets/MFC/Documents/Financial%20Reports/MFC%20MDA%20YE%202025%20(03-11-2026)%20FINAL.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Medical Facilities discloses AI/ML privacy and operational risks rather than a specific performance promise.",
+        "evidence": "The March 2026 MD&A says industry effects cannot be predicted. The September 2026 facility table identifies Arkansas Surgical Hospital and Sioux Falls Specialty Hospital; neither passage validates an AI outcome.",
+        "reasoning": "A general risk statement is not evidence of deployed clinical AI or misleading benefit claims. Facility-level systems require separate attribution.",
+        "limitations": "Need current hospital/vendor AI inventory, marketing statements, patient-specific validation and confirmation of ownership dates; do not attribute divested hospitals' systems to current operations.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Medical Facilities 2025 MD&A",
+        "url": "https://www.medicalfacilitiescorp.ca/Assets/MFC/Documents/Financial%20Reports/MFC%20MDA%20YE%202025%20(03-11-2026)%20FINAL.pdf",
+        "published_on": "2026-03-11",
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      },
+      {
+        "id": "s2",
+        "title": "Medical Facilities Q3 2026 MD&A",
+        "url": "https://www.medicalfacilitiescorp.ca/Assets/MFC/Documents/Financial%20Reports/MFC%20MDA%20Q3%202026%20(11-11-2026)%20FINAL.pdf",
+        "published_on": "2026-11-11",
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected current facility table; searched extracted text for AI."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A general risk statement is not evidence of deployed clinical AI or misleading benefit claims. Facility-level systems require separate attribution.",
+    "limitations": "Need current hospital/vendor AI inventory, marketing statements, patient-specific validation and confirmation of ownership dates; do not attribute divested hospitals' systems to current operations."
+  },
+  {
+    "id": "TSXMED0027",
+    "company": "Medicenna Therapeutics Corp.",
+    "symbols": [
+      "MDNA"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Clinical-stage immuno-oncology drug developer.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Medicenna and IAG announced AI-assisted imaging methods to distinguish pseudo-progression and assess MDNA55 in recurrent glioblastoma.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Medicenna Therapeutics Corp.\" \"artificial intelligence\"",
+      "https://www.ia-grp.com/resources/medicenna-image-analysis-group-partnership/"
+    ],
+    "claims": [
+      {
+        "claim": "Medicenna and IAG announced AI-assisted imaging methods to distinguish pseudo-progression and assess MDNA55 in recurrent glioblastoma.",
+        "evidence": "The opened March 19, 2019 partner announcement proposes reliable early efficacy readouts; it is a development announcement, not a diagnostic-accuracy report.",
+        "reasoning": "The named collaboration supports historical AI relevance. Drug survival results or external-control comparisons do not by themselves validate the imaging model or establish current deployment.",
+        "limitations": "Need blinded image-level validation, reference standards, cohort and scan protocol, prospective performance and current program status. Distinguish drug efficacy from AI readout accuracy.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "IAG Medicenna imaging alliance",
+        "url": "https://www.ia-grp.com/resources/medicenna-image-analysis-group-partnership/",
+        "published_on": "2019-03-19",
+        "accessed_on": "2026-12-06",
+        "source_type": "Commercial partner",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The named collaboration supports historical AI relevance. Drug survival results or external-control comparisons do not by themselves validate the imaging model or establish current deployment.",
+    "limitations": "Need blinded image-level validation, reference standards, cohort and scan protocol, prospective performance and current program status. Distinguish drug efficacy from AI readout accuracy."
+  },
+  {
+    "id": "TSXV-04411",
+    "company": "MediPharm Labs Corp.",
+    "symbols": [
+      "LABS"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Manufacturer and distributor of pharmaceutical-quality cannabinoid ingredients and products.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "No issuer-attributed AI benefit claim was established in the inspected MediPharm materials.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"MediPharm Labs Corp.\" \"artificial intelligence\"",
+      "https://ceo.ca/api/sedar-document/LABS-2026-03-30-annual-mda-english-b1cf.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No issuer-attributed AI benefit claim was established in the inspected MediPharm materials.",
+        "evidence": "The opened FY2025 MD&A describes cannabinoid processing and production; a text search found no artificial-intelligence mention. Investor pages and targeted searches were also checked; automated third-party stock summaries were excluded.",
+        "reasoning": "A bounded negative search is insufficient to conclude no AI use or award a clean score. Manufacturing technology and product-quality language alone do not assert AI.",
+        "limitations": "Need accessible current AIF/Q3 filings, internal application inventory and any specific AI-related promotions. Direct access to the issuer-hosted AIF and Q3 MD&A failed; the older MD&A was read through a filing mirror.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "MediPharm FY2025 MD&A, filing mirror",
+        "url": "https://ceo.ca/api/sedar-document/LABS-2026-03-30-annual-mda-english-b1cf.pdf",
+        "published_on": "2026-03-29",
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer filing mirror",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A bounded negative search is insufficient to conclude no AI use or award a clean score. Manufacturing technology and product-quality language alone do not assert AI.",
+    "limitations": "Need accessible current AIF/Q3 filings, internal application inventory and any specific AI-related promotions. Direct access to the issuer-hosted AIF and Q3 MD&A failed; the older MD&A was read through a filing mirror."
+  },
+  {
+    "id": "TSXMEG0005",
+    "company": "Mega Uranium Ltd.",
+    "symbols": [
+      "MGA"
+    ],
+    "sector": "Mining",
+    "business_summary": "Uranium investment and exploration company with a portfolio of uranium-company shares.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "No issuer-attributed AI product or performance claim was established for Mega Uranium in this pass.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Mega Uranium Ltd.\" \"artificial intelligence\"",
+      "https://megauranium.com/"
+    ],
+    "claims": [
+      {
+        "claim": "No issuer-attributed AI product or performance claim was established for Mega Uranium in this pass.",
+        "evidence": "The corporate site lists uranium equity holdings, including 19,476,265 NexGen shares as of June 30, 2026. Searches returned AI-generated stock analysis and investee-related energy themes.",
+        "reasoning": "Investment exposure to uranium demand does not establish proprietary AI technology. Claims of a portfolio company cannot automatically be assigned to Mega's own operations.",
+        "limitations": "Need current filings, named operational AI applications and any explicit AI-demand projections with assumptions. This limited search does not prove absence of AI use.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Mega Uranium corporate portfolio overview",
+        "url": "https://megauranium.com/",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Investment exposure to uranium demand does not establish proprietary AI technology. Claims of a portfolio company cannot automatically be assigned to Mega's own operations.",
+    "limitations": "Need current filings, named operational AI applications and any explicit AI-demand projections with assumptions. This limited search does not prove absence of AI use."
+  },
+  {
+    "id": "TSXMEL0002",
+    "company": "Melcor Developments Ltd.",
+    "symbols": [
+      "MRD"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Real estate developer and property owner.",
+    "reviewed_on": "2026-12-06",
+    "review_status": "limited",
+    "ai_relevance": "Melcor's indexed code of conduct includes responsible AI use and an AI in the Workplace policy.",
+    "scope": "Focused review of cited public materials and targeted searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Melcor Developments Ltd.\" \"artificial intelligence\"",
+      "https://www.melcor.ca/wp-content/uploads/2026/03/MRD-2025-Code-of-Conduct.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Melcor's indexed code of conduct includes responsible AI use and an AI in the Workplace policy.",
+        "evidence": "Indexed pages list AI governance alongside information-security expectations. The PDF carries a 2026 v0.9 label despite a 2025 filename; direct opening failed.",
+        "reasoning": "Policy existence is not measured implementation or AI effectiveness. MelcorSoft, melcor.ai and nuclear-simulation MELCOR are different entities and were excluded.",
+        "limitations": "Need an accessible finalized policy, approval/effective date, tool inventory, actual use scope and measured benefits. Indexed draft/version text cannot establish operating compliance.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Melcor code of conduct, indexed passages",
+        "url": "https://www.melcor.ca/wp-content/uploads/2026/03/MRD-2025-Code-of-Conduct.pdf",
+        "published_on": null,
+        "accessed_on": "2026-12-06",
+        "source_type": "Issuer material",
+        "review_basis": "Inspected indexed excerpts; direct PDF open failed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Policy existence is not measured implementation or AI effectiveness. MelcorSoft, melcor.ai and nuclear-simulation MELCOR are different entities and were excluded.",
+    "limitations": "Need an accessible finalized policy, approval/effective date, tool inventory, actual use scope and measured benefits. Indexed draft/version text cannot establish operating compliance."
+  }
+]

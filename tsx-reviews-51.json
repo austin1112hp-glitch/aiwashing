@@ -1,0 +1,1081 @@
+[
+    {
+        "id":  "TSXRUS0001",
+        "company":  "Russel Metals Inc.",
+        "symbols":  [
+                        "RUS"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "North American metals distribution and processing group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "A historical AI/ERP implementation lead needs original-source confirmation.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Russel Metals Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "A historical AI/ERP implementation lead needs original-source confirmation.",
+                           "evidence":  "Current financial passages describe distribution operations; an external 2018 earnings-transcript account describes an abandoned ERP effort associated with AI expectations.",
+                           "reasoning":  "An old unsuccessful implementation, even if confirmed, would not itself establish deceptive claims or current AI performance.",
+                           "limitations":  "Retrieve the original call and project disclosures, identify exactly what was promised and abandoned, and check current systems before using this lead in scoring.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "RUSSEL METALS INC",
+                            "url":  "https://www.russelmetals.com/wp-content/uploads/2026-3rd-quarter-financial-report.pdf#page=24",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Russel Metals Inc. (RUSMF US) Q2 FY2018 Earnings Call Transcript - August 10, 2018 | Roic AI",
+                            "url":  "https://www.roic.ai/quote/RUSMF%3AUS/transcripts/2018-year/2-quarter",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Secondary transcript or earnings account",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "An old unsuccessful implementation, even if confirmed, would not itself establish deceptive claims or current AI performance.",
+        "limitations":  "Retrieve the original call and project disclosures, identify exactly what was promised and abandoned, and check current systems before using this lead in scoring."
+    },
+    {
+        "id":  "TSXGEN0031",
+        "company":  "Sagen MI Canada Inc.",
+        "symbols":  [
+                        "MIC.PR.A"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Canadian residential mortgage insurer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI-related underwriting, claims and customer-interaction risks are acknowledged.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sagen MI Canada Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI-related underwriting, claims and customer-interaction risks are acknowledged.",
+                           "evidence":  "The third-quarter 2026 discussion addresses AI governance, explainability and synthetic information risks.",
+                           "reasoning":  "Recognizing model and fraud risks is different from demonstrating accurate automated underwriting. External AI fraud must not be misclassified as the insurer\u0027s own AI claim.",
+                           "limitations":  "Request deployed-model descriptions, false approvals, claims handling errors, human overrides and borrower-subgroup testing.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Sagen MI Canada Inc.",
+                            "url":  "https://s26.q4cdn.com/919568531/files/content_files/Q3-2026-Sagen-MI-Canada-Inc-MD-A.pdf#page=36",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Recognizing model and fraud risks is different from demonstrating accurate automated underwriting. External AI fraud must not be misclassified as the insurer\u0027s own AI claim.",
+        "limitations":  "Request deployed-model descriptions, false approvals, claims handling errors, human overrides and borrower-subgroup testing."
+    },
+    {
+        "id":  "TSXALI0006",
+        "company":  "Sagicor Financial Company Ltd.",
+        "symbols":  [
+                        "SFC"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Insurance and financial services group.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI appears in technology-risk discussion.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sagicor Financial Company Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI appears in technology-risk discussion.",
+                           "evidence":  "The annual-report management discussion addresses AI within the group\u0027s technology environment.",
+                           "reasoning":  "This establishes a topic for review rather than a quantified policyholder or investment benefit; an AGM question alone is not a management representation.",
+                           "limitations":  "Request insurance-specific deployments, underwriting and service metrics, and evidence that any claimed automation preserves decision quality.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "MANAGEMENT’S DISCUSSION AND ANALYSIS",
+                            "url":  "https://www.sagicor.com/-/media/pdfs/sfc/annual-reports/sfc-annual-report-2025.pdf?ts=20260702T2301539849#page=74",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This establishes a topic for review rather than a quantified policyholder or investment benefit; an AGM question alone is not a management representation.",
+        "limitations":  "Request insurance-specific deployments, underwriting and service metrics, and evidence that any claimed automation preserves decision quality."
+    },
+    {
+        "id":  "TSXFGA0001",
+        "company":  "Saltire Capital Ltd.",
+        "symbols":  [
+                        "SLT",
+                        "SLT.U",
+                        "SLT.WT",
+                        "SLT.WT.U"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Permanent-capital investment company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No own AI product or performance claim established in the sampled overview.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Saltire Capital Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No own AI product or performance claim established in the sampled overview.",
+                           "evidence":  "The issuer describes investments in private and public businesses and a permanent-capital approach.",
+                           "reasoning":  "Portfolio-company technology and the investment company\u0027s own decision systems are separate subjects; investment returns cannot establish model quality.",
+                           "limitations":  "Review portfolio claims and investment-selection methods separately, with ownership dates and the entity responsible for each representation.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Saltire Capital",
+                            "url":  "https://saltirecapitalltd.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Portfolio-company technology and the investment company\u0027s own decision systems are separate subjects; investment returns cannot establish model quality.",
+        "limitations":  "Review portfolio claims and investment-selection methods separately, with ownership dates and the entity responsible for each representation."
+    },
+    {
+        "id":  "TSXV-01742",
+        "company":  "Sangoma Technologies Corporation",
+        "symbols":  [
+                        "STC"
+                    ],
+        "sector":  "Technology",
+        "business_summary":  "Business communications and unified communications provider.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Sonella is marketed as agentic voice AI for business communications.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sangoma Technologies Corporation\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Sonella is marketed as agentic voice AI for business communications.",
+                           "evidence":  "The November 2026 launch describes production availability following pilot use.",
+                           "reasoning":  "A product launch supports availability as represented, but does not establish reliable autonomous task completion or savings across customer environments.",
+                           "limitations":  "Request pilot denominators, call-task completion, incorrect actions, transfers to humans, latency and total operating costs against existing workflows.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Sangoma Launches Sonella: Bringing Agentic Voice AI to Businesses Communications - Sangoma Technologies",
+                            "url":  "https://sangoma.com/company/press-releases/sangoma-launches-sonella/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A product launch supports availability as represented, but does not establish reliable autonomous task completion or savings across customer environments.",
+        "limitations":  "Request pilot denominators, call-task completion, incorrect actions, transfers to humans, latency and total operating costs against existing workflows."
+    },
+    {
+        "id":  "TSXV-03875",
+        "company":  "Santacruz Silver Mining Ltd.",
+        "symbols":  [
+                        "SCZ"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Silver and other metals mining company with Bolivian operations.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No attributable AI performance claim established in the sampled filing.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Santacruz Silver Mining Ltd.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No attributable AI performance claim established in the sampled filing.",
+                           "evidence":  "The financial note describes mining operations and corporate activities; AI stock commentary is not issuer deployment evidence.",
+                           "reasoning":  "Operating results and exchange admission do not identify a machine-learning method or a represented advantage.",
+                           "limitations":  "Request mine-technology and contractor disclosures if AI exploration, sorting or recovery claims are made; keep this initial finding unscored.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Santacruz Silver Mining Ltd. - issuer filing",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1548536/000149315226052795/R6.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Regulatory filing or public record",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Operating results and exchange admission do not identify a machine-learning method or a represented advantage.",
+        "limitations":  "Request mine-technology and contractor disclosures if AI exploration, sorting or recovery claims are made; keep this initial finding unscored."
+    },
+    {
+        "id":  "TSXSAP0001",
+        "company":  "Saputo Inc.",
+        "symbols":  [
+                        "SAP"
+                    ],
+        "sector":  "Consumer Products \u0026 Services",
+        "business_summary":  "Dairy products manufacturer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Responsible AI and organizational productivity ambitions are disclosed.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Saputo Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Responsible AI and organizational productivity ambitions are disclosed.",
+                           "evidence":  "Business-ethics and sustainability material describes AI governance and a digital advisory structure supporting productivity and decisions.",
+                           "reasoning":  "Governance and intent are not measured improvements in dairy yield, logistics or product safety.",
+                           "limitations":  "Request application-level deployment, plant and logistics baselines, quality controls and attribution of savings to AI rather than broader process changes.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Business Ethics | Saputo Promise | Saputo",
+                            "url":  "https://saputo.com/en/our-promise/business-ethics",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Saputo Inc. - Environmental \u0026 Social Information 2026 | FinancialFilings",
+                            "url":  "https://financialfilings.com/filings/saputo-inc/environmental-social-information/2026/74715032/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Governance and intent are not measured improvements in dairy yield, logistics or product safety.",
+        "limitations":  "Request application-level deployment, plant and logistics baselines, quality controls and attribution of savings to AI rather than broader process changes."
+    },
+    {
+        "id":  "TSXV-02400",
+        "company":  "Satellos Bioscience Inc.",
+        "symbols":  [
+                        "MSCL"
+                    ],
+        "sector":  "Life Sciences",
+        "business_summary":  "Biotechnology company developing treatments for muscle degeneration.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI-assisted chemical discovery is described alongside laboratory development.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Satellos Bioscience Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI-assisted chemical discovery is described alongside laboratory development.",
+                           "evidence":  "The 2023 MD\u0026A says AI-generated inputs informed chemical scaffolds, followed by synthesis and testing of hundreds of compounds leading to SAT-3247 and SAT-3153.",
+                           "reasoning":  "This describes AI within a human and laboratory workflow. Candidate generation and preclinical findings do not establish faster discovery versus a control or human clinical efficacy.",
+                           "limitations":  "Request model contribution records, comparative discovery costs and timelines, and current clinical evidence separately from computational performance.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Satellos: 2023 MD\u0026A, AI-assisted compound discovery",
+                            "url":  "https://s203.q4cdn.com/439234936/files/doc_financials/2023/q4/MDA-YE-2023-Final.pdf#page=11",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Opened the issuer PDF and inspected the compound-discovery passage; full filing and underlying experiments not independently audited."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This describes AI within a human and laboratory workflow. Candidate generation and preclinical findings do not establish faster discovery versus a control or human clinical efficacy.",
+        "limitations":  "Request model contribution records, comparative discovery costs and timelines, and current clinical evidence separately from computational performance."
+    },
+    {
+        "id":  "TSXV-01748",
+        "company":  "Saturn Oil \u0026 Gas Inc.",
+        "symbols":  [
+                        "SOIL"
+                    ],
+        "sector":  "Oil \u0026 Gas",
+        "business_summary":  "Oil and gas producer.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is a conditional information-system risk rather than a measured benefit claim in the selected passage.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Saturn Oil \u0026 Gas Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is a conditional information-system risk rather than a measured benefit claim in the selected passage.",
+                           "evidence":  "The 2025 AIF discusses potential incorporation of AI into technology used by the business.",
+                           "reasoning":  "The wording does not demonstrate operational deployment, increased recovery or lower costs.",
+                           "limitations":  "Request the actual application inventory and well-level outcome substantiation for any subsequent optimization claims; retain an unscored result.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "2025 ANNUAL INFORMATION FORM",
+                            "url":  "https://saturnoil.com/wp-content/uploads/2026/03/26-03-11-SOIL-AIF-YE-2025-FINAL.pdf#page=35",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "The wording does not demonstrate operational deployment, increased recovery or lower costs.",
+        "limitations":  "Request the actual application inventory and well-level outcome substantiation for any subsequent optimization claims; retain an unscored result."
+    },
+    {
+        "id":  "TSXSAV0002",
+        "company":  "Savaria Corporation",
+        "symbols":  [
+                        "SIS"
+                    ],
+        "sector":  "Industrial Products \u0026 Services",
+        "business_summary":  "Accessibility equipment manufacturer supplying lifts, elevators and patient-care products.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific benefit established in the sampled company and quarterly material.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Savaria Corporation\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific benefit established in the sampled company and quarterly material.",
+                           "evidence":  "The issuer describes accessibility products and operating performance; reviewed passages do not establish an AI function.",
+                           "reasoning":  "Accessibility automation and improved margins do not by themselves prove AI capability or AI-caused savings.",
+                           "limitations":  "Inspect product specifications and supplier functionality for any AI branding, distinguishing conventional controls from learned models and validating safety claims.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Savaria Corporation | Corporate and Investor Information",
+                            "url":  "https://corp.savaria.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Savaria Corporation MD\u0026A 2026 Q3",
+                            "url":  "https://corp.savaria.com/wp-content/uploads/2026/11/Savaria-Corporation-Quarterly-Report-2026-Q3.pdf#page=6",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Accessibility automation and improved margins do not by themselves prove AI capability or AI-caused savings.",
+        "limitations":  "Inspect product specifications and supplier functionality for any AI branding, distinguishing conventional controls from learned models and validating safety claims."
+    },
+    {
+        "id":  "TSXSEA0011",
+        "company":  "Seabridge Gold Inc.",
+        "symbols":  [
+                        "SEA"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Gold exploration and development company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI-assisted exploration targeting is described in project reporting.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Seabridge Gold Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI-assisted exploration targeting is described in project reporting.",
+                           "evidence":  "The Q2 2026 discussion describes structural modelling and AI-assisted targeting at Snowstorm, followed by sampling to address data gaps. Courageous Lake is discussed separately as the project transferred to Valor.",
+                           "reasoning":  "A targeting workflow is not a demonstrated mineral discovery rate. The project and ownership boundary must be preserved when assessing the Valor spinout.",
+                           "limitations":  "Request project-specific target rankings, contemporaneous model versions, held-out drilling results and false targets; resource totals cannot substitute for AI validation.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "2025 Seabridge Gold Sustainability Report",
+                            "url":  "https://docs.publicnow.com/viewDoc?filename=66257%5CEXT%5C2782366522A3F08FA12665BF022316D20A844B24_903DF83EF9473926E315C28CB0B3B0AEC73332A4.PDF#page=14",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Seabridge Gold: Q2 2026 MD\u0026A, Snowstorm and Courageous Lake",
+                            "url":  "https://app.boardroomalpha.com/sec_feed/2026/QTR3/0001231346-26-000009/sgimda2026q2.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Opened the filing mirror and inspected the project passages distinguishing Snowstorm AI targeting from the Courageous Lake spinout; underlying model data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "A targeting workflow is not a demonstrated mineral discovery rate. The project and ownership boundary must be preserved when assessing the Valor spinout.",
+        "limitations":  "Request project-specific target rankings, contemporaneous model versions, held-out drilling results and false targets; resource totals cannot substitute for AI validation."
+    },
+    {
+        "id":  "TSXSEN0003",
+        "company":  "Senvest Capital Inc.",
+        "symbols":  [
+                        "SEC"
+                    ],
+        "sector":  "Financial Services",
+        "business_summary":  "Investment company with investment-management interests.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is discussed as an investment theme.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Senvest Capital Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is discussed as an investment theme.",
+                           "evidence":  "The annual report discusses AI-related developments in technology investments.",
+                           "reasoning":  "Owning companies exposed to AI is not evidence that Senvest\u0027s portfolio selection is AI-driven or that returns validate a proprietary model.",
+                           "limitations":  "Identify any actual algorithmic investment claims and distinguish portfolio exposure from manager technology before requesting backtests and live performance.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "RF-Senvest Capital Inc-FS095234",
+                            "url":  "https://www.senvest.com/documents/FG/senvest/reports/646908_2024_Annual_Report_FINAL_ENGLISH.pdf#page=36",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Owning companies exposed to AI is not evidence that Senvest\u0027s portfolio selection is AI-driven or that returns validate a proprietary model.",
+        "limitations":  "Identify any actual algorithmic investment claims and distinguish portfolio exposure from manager technology before requesting backtests and live performance."
+    },
+    {
+        "id":  "TSXSER0009",
+        "company":  "Serabi Gold plc",
+        "symbols":  [
+                        "SBI"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Brazil-focused gold mining company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No issuer-specific AI capability established in the selected corporate overview.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Serabi Gold plc\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No issuer-specific AI capability established in the selected corporate overview.",
+                           "evidence":  "The issuer describes gold operations and growth strategy.",
+                           "reasoning":  "Mining technology, exploration and operating production do not automatically imply AI; third-party market analysis is not issuer advertising.",
+                           "limitations":  "Review mine and exploration supplier materials for any explicit AI claim and obtain comparative operating evidence if one is identified.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Home - Serabi Gold Plc",
+                            "url":  "https://www.serabigold.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Mining technology, exploration and operating production do not automatically imply AI; third-party market analysis is not issuer advertising.",
+        "limitations":  "Review mine and exploration supplier materials for any explicit AI claim and obtain comparative operating evidence if one is identified."
+    },
+    {
+        "id":  "TSXV-01544",
+        "company":  "Sernova Biotherapeutics Inc.",
+        "symbols":  [
+                        "SVA"
+                    ],
+        "sector":  "Life Sciences",
+        "business_summary":  "Biotherapeutics developer working on cell-based treatments including Cell Pouch.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-performance representation established in the sampled financial material.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sernova Biotherapeutics Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-performance representation established in the sampled financial material.",
+                           "evidence":  "The 2026 financial statements describe therapeutic development rather than a validated AI product.",
+                           "reasoning":  "Biological innovation and therapeutic outcomes must not be relabelled as AI results without an explicit computational claim.",
+                           "limitations":  "Review discovery partnerships and clinical software representations separately; absence of a claim in this sample does not establish company-wide non-use.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Q3 2026 Financial Statements",
+                            "url":  "https://sernova.com/wp-content/uploads/2026/09/Q3_2026_Financial_Statements-1.pdf#page=6",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Biological innovation and therapeutic outcomes must not be relabelled as AI results without an explicit computational claim.",
+        "limitations":  "Review discovery partnerships and clinical software representations separately; absence of a claim in this sample does not establish company-wide non-use."
+    },
+    {
+        "id":  "TSXSHE0006",
+        "company":  "Sherritt International Corporation",
+        "symbols":  [
+                        "S"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Nickel and cobalt mining, processing and technology business.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI and automation are discussed as competitive technology risks.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sherritt International Corporation\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI and automation are discussed as competitive technology risks.",
+                           "evidence":  "The 2025 financial disclosure refers to adapting to AI, robotics, automation and analytics.",
+                           "reasoning":  "Competitive-risk language does not identify a deployed model or establish metallurgical recovery improvements.",
+                           "limitations":  "Obtain plant-specific applications, implementation dates and normalized recovery, energy and maintenance results before comparing claimed and actual benefits.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "2025 FINANCIAL RESULTS Sherritt Inter",
+                            "url":  "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260314/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2343304.pdf#page=39",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer disclosure mirror",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Competitive-risk language does not identify a deployed model or establish metallurgical recovery improvements.",
+        "limitations":  "Obtain plant-specific applications, implementation dates and normalized recovery, energy and maintenance results before comparing claimed and actual benefits."
+    },
+    {
+        "id":  "TSXLEI0007",
+        "company":  "Sienna Senior Living Inc.",
+        "symbols":  [
+                        "SIA"
+                    ],
+        "sector":  "Real Estate",
+        "business_summary":  "Senior living and care operator.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "AI is discussed conditionally within information-system risks.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Sienna Senior Living Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AI is discussed conditionally within information-system risks.",
+                           "evidence":  "The annual report notes potential AI incorporation and technology-related competitive concerns.",
+                           "reasoning":  "This is not a demonstrated resident-care, staffing or clinical-decision benefit.",
+                           "limitations":  "Request any resident-facing and staff-facing AI deployments, consent arrangements, incident rates and independently reviewed care-quality outcomes.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Report to Shareholders 2025 Sienna Senior Living I",
+                            "url":  "https://siennaliving.ca/wp-content/uploads/2026/02/Combined-Letter-to-shareholders-MD-A-and-FS-Q4-2025.pdf#page=69",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "This is not a demonstrated resident-care, staffing or clinical-decision benefit.",
+        "limitations":  "Request any resident-facing and staff-facing AI deployments, consent arrangements, incident rates and independently reviewed care-quality outcomes."
+    },
+    {
+        "id":  "TSXMET0019",
+        "company":  "Silver Bull Resources, Inc.",
+        "symbols":  [
+                        "SVB"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Mineral exploration company associated with Sierra Mojada.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI capability claim established in the selected corporate material.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Silver Bull Resources, Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI capability claim established in the selected corporate material.",
+                           "evidence":  "The overview describes mineral exploration and project interests.",
+                           "reasoning":  "Mineral potential and litigation or project developments do not establish an AI representation gap.",
+                           "limitations":  "Review exploration methodology and contractors for explicit AI claims; neither legal disputes nor absence of AI detail warrants an AI-washing score.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Home | Silver Bull Resources, Inc.",
+                            "url":  "https://silverbullresources.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Mineral potential and litigation or project developments do not establish an AI representation gap.",
+        "limitations":  "Review exploration methodology and contractors for explicit AI claims; neither legal disputes nor absence of AI detail warrants an AI-washing score."
+    },
+    {
+        "id":  "TSXPRO0047",
+        "company":  "Silver Elephant Mining Corp.",
+        "symbols":  [
+                        "ELEF"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Mineral exploration and development company marketing silver and critical-mineral exposure.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "Issuer material connects germanium to AI infrastructure demand.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Silver Elephant Mining Corp.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Issuer material connects germanium to AI infrastructure demand.",
+                           "evidence":  "The germanium articles discuss its role in optical infrastructure supporting AI.",
+                           "reasoning":  "An end-market narrative is distinct from the issuer operating AI or delivering AI-enabled products. Market demand does not demonstrate saleable production or contracted exposure.",
+                           "limitations":  "Request reserves/resources, production readiness, customer contracts and revenue attributable to the described market; avoid treating AI thematic marketing alone as established deception.",
+                           "source_ids":  [
+                                              "s1",
+                                              "s2"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1",
+                                                       "s2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Silver Elephant Mining Corp. - Emerging Silver Miner",
+                            "url":  "https://silverelef.com/germanium-and-ai-the-critical-mineral-behind-the-optical-infrastructure-of-artificial-intelligence/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        },
+                        {
+                            "id":  "s2",
+                            "title":  "Silver Elephant Mining Corp. - Emerging Silver Miner",
+                            "url":  "https://silverelef.com/germanium-whitepaper/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "An end-market narrative is distinct from the issuer operating AI or delivering AI-enabled products. Market demand does not demonstrate saleable production or contracted exposure.",
+        "limitations":  "Request reserves/resources, production readiness, customer contracts and revenue attributable to the described market; avoid treating AI thematic marketing alone as established deception."
+    },
+    {
+        "id":  "TSXV-04853",
+        "company":  "Silver Mountain Resources Inc.",
+        "symbols":  [
+                        "AGMR",
+                        "AGMR.WT.B"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Peruvian mining company.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "The issuer publishes general commentary on technology in mining.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Silver Mountain Resources Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "The issuer publishes general commentary on technology in mining.",
+                           "evidence":  "The mining-technology article describes industry applications of AI and other technologies.",
+                           "reasoning":  "An industry overview does not establish that this company has deployed those systems or achieved the stated sector benefits.",
+                           "limitations":  "Request site-specific implementation and supplier evidence before attributing industry examples to the issuer or calculating outcomes.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "How Technology is Shaping the Mining Industry - AgMR | Silver Mountain Resources Inc.",
+                            "url":  "https://agmr.ca/mining-technology-2022/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "An industry overview does not establish that this company has deployed those systems or achieved the stated sector benefits.",
+        "limitations":  "Request site-specific implementation and supplier evidence before attributing industry examples to the issuer or calculating outcomes."
+    },
+    {
+        "id":  "TSXV-03695",
+        "company":  "Silver Tiger Metals Inc.",
+        "symbols":  [
+                        "SLVR"
+                    ],
+        "sector":  "Mining",
+        "business_summary":  "Mexican precious-metals project developer associated with El Tigre.",
+        "reviewed_on":  "2026-12-08",
+        "review_status":  "limited",
+        "ai_relevance":  "No AI-specific operational claim established in the selected project overview.",
+        "scope":  "Initial public-source screen of the cited passages and targeted company-name searches. This is not an exhaustive audit, independent product test or finding of misconduct.",
+        "searches":  [
+                         "\"Silver Tiger Metals Inc.\" (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "No AI-specific operational claim established in the selected project overview.",
+                           "evidence":  "The issuer describes development, construction and project economics.",
+                           "reasoning":  "Planned mine output and feasibility economics are not AI validation; future production should not be counted as a realized benefit.",
+                           "limitations":  "Review technical reports and contractor systems for explicit model claims, separating feasibility projections from operational measurements.",
+                           "source_ids":  [
+                                              "s1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "s1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Insufficient evidence for a numerical claim/outcome assessment",
+                           "confidence":  "Limited"
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "s1",
+                            "title":  "Silver Tiger Metals Inc.",
+                            "url":  "https://silvertigermetals.com/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-08",
+                            "source_type":  "Issuer or attributed public material",
+                            "review_basis":  "Inspected indexed passages returned in web search; full document and underlying performance data not reviewed."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Planned mine output and feasibility economics are not AI validation; future production should not be counted as a realized benefit.",
+        "limitations":  "Review technical reports and contractor systems for explicit model claims, separating feasibility projections from operational measurements."
+    }
+]

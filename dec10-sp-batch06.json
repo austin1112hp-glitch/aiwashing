@@ -1,0 +1,1427 @@
+﻿[
+    {
+        "id":  "SP0001037540",
+        "company":  "BXP, Inc.",
+        "symbols":  [
+                        "BXP"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0001037540",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI-use annual disclosure.",
+        "searches":  [
+                         "\"BXP\" \"artificial intelligence\" operations",
+                         "site.measurabl.com BXP 7.5 million Optimize",
+                         "\"BXP, Inc.\" artificial intelligence AI implementation customer deployment",
+                         "\"BXP, Inc.\" AI independent review performance limitations claims",
+                         "\"BXP\" AI BrainBox predictive building energy results",
+                         "\"BXP\" \"AI\" \"efficiencies\" 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "BXP says it uses AI to pursue efficiency.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2025 annual report says deployment is ongoing and identifies operational risks. Follow-up: The vendor separates $2.2m avoided energy costs from $5.3m demand-response payments, with differing measurement periods. AI integration is discussed as a future focus; human teams implement operational changes.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "This energy-management example does not substantiate a $7.5m AI-only saving. The source describes a mixed monitoring and operations program, leaving the company\u0027s broader AI efficiency claim unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain model-specific AI roles, metered counterfactuals, expense/payment reconciliation and independent verification of claimed savings."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain model-specific AI roles, metered counterfactuals, expense/payment reconciliation and independent verification of claimed savings.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 10-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1043121/000103754026000006/bxp-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Measurabl BXP energy management case study",
+                            "url":  "https://www.measurabl.com/resources/bxp-leverages-measurabl-optimize-to-drive-millions-in-energy-cost-savings/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "BXP accounting-bot experiment discussion",
+                            "url":  "https://www.investing.com/news/transcripts/bxp-at-citis-miami-global-property-ceo-conference-strategic-growth-focus-93CH-4536622",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No product-level benchmark; cannot conclude no AI.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the Measurabl BXP case study and separated avoided energy costs, demand-response payments and future AI integration."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain model-specific AI roles, metered counterfactuals, expense/payment reconciliation and independent verification of claimed savings."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"BXP, Inc.\" artificial intelligence AI implementation customer deployment",
+                                                  "\"BXP, Inc.\" AI independent review performance limitations claims",
+                                                  "\"BXP\" AI BrainBox predictive building energy results",
+                                                  "\"BXP\" \"AI\" \"efficiencies\" 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain model-specific AI roles, metered counterfactuals, expense/payment reconciliation and independent verification of claimed savings."
+                                                          ]
+                              },
+        "deep_review_notes":  "The additional accounting-bot search located BXP\u0027s management discussion distinguishing an end-of-first-quarter experiment from established cost reduction, with outsourced accounting tasks as the target. The sustainability report describes energy measurement, not isolation of an AI contribution. The new operational lead does not establish realized savings, deployed model quality or a metered counterfactual."
+    },
+    {
+        "id":  "SP0001043277",
+        "company":  "C.H. Robinson",
+        "symbols":  [
+                        "CHRW"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001043277",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "C.H. Robinson Lean AI shipment workflows and 2026 benefit analysis.",
+        "searches":  [
+                         "\"C.H. Robinson\" \"AI\" agents official 2026",
+                         "\"C.H. Robinson\" AI claims independent evaluation",
+                         "https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/lean-ai-growing-shipper-impact/",
+                         "\"C.H. Robinson\" artificial intelligence AI implementation customer deployment",
+                         "\"C.H. Robinson\" AI independent review performance limitations claims",
+                         "\"C.H. Robinson\" \"32 seconds\" AI independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Robinson reports AI-enabled orders and appointments are associated with 11% faster speed to market and 7% better on-time pickups on average.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company labels results as relationships from its January 2024–January 2026 analysis. A later company-hosted interview describes task-specific agents, boundaries and human strategic oversight; it repeats management metrics rather than independently testing them.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Observational company analysis does not isolate causation. No relevant independent outcome study located; unrelated broker-liability litigation is excluded."
+                       },
+                       {
+                           "claim":  "Robinson additionally reports 32-second quotes, 90-second orders and a 42% reduction in unnecessary return trips for missed pickups.",
+                           "evidence":  "The March release separates these operational measures from the January 2024-January 2026 observational analysis of two mature agents; 11% and 7% are averages, while 23% and 35% are upper reported outcomes.",
+                           "reasoning":  "These measures have different units and cohorts and cannot be summed into an AI effectiveness percentage. The inspected release does not isolate AI from process redesign or disclose enough study detail to reproduce the result.",
+                           "limitations":  "Need sample sizes, lane/customer selection, baseline periods, statistical tests, absolute pickup rates and costs. Clarify whether the 7% is relative change or percentage points before charting a gap.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need sample sizes, lane/customer selection, baseline periods, statistical tests, absolute pickup rates and costs. Clarify whether the 7% is relative change or percentage points before charting a gap.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Lean AI shipper impact",
+                            "url":  "https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/lean-ai-growing-shipper-impact/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AI at enterprise scale",
+                            "url":  "https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/ai-at-scale-across-enterprise/",
+                            "source_type":  "company",
+                            "published_on":  "2026-11-11",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Robinson Lean AI shipper-impact analysis",
+                            "url":  "https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/lean-ai-growing-shipper-impact/",
+                            "published_on":  "2026-03-12",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Robinson Lean AI shipment analysis",
+                            "url":  "https://www.chrobinson.com/about-us/newsroom/news/2026/lean-ai-growing-shipper-impact/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Observational company analysis does not isolate causation. No relevant independent outcome study located; unrelated broker-liability litigation is excluded.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the metric definitions and compared averages, maxima and separate operational claims; searched for independent evaluation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need sample sizes, lane/customer selection, baseline periods, statistical tests, absolute pickup rates and costs. Clarify whether the 7% is relative change or percentage points before charting a gap."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"C.H. Robinson\" artificial intelligence AI implementation customer deployment",
+                                                  "\"C.H. Robinson\" AI independent review performance limitations claims",
+                                                  "\"C.H. Robinson\" \"32 seconds\" AI independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need sample sizes, lane/customer selection, baseline periods, statistical tests, absolute pickup rates and costs. Clarify whether the 7% is relative change or percentage points before charting a gap."
+                                                          ]
+                              },
+        "deep_review_notes":  "Robinson\u0027s release labels 11% faster speed to market and 7% better on-time pickups as relationships observed in January 2024–January 2026 shipments. It also asserts 32-second quotes and 90-second orders. The targeted query mainly returned issuer-derived summaries, not independent matched-lane testing. Correlation, relative-versus-percentage-point ambiguity and missing denominators remain material assessment limits."
+    },
+    {
+        "id":  "SP0000813672",
+        "company":  "Cadence Design Systems",
+        "symbols":  [
+                        "CDNS"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Cerebrus AI Studio workflow performance",
+        "searches":  [
+                         "Cadence Design Systems Cerebrus AI artificial intelligence",
+                         "\"Cadence Design Systems\" Cerebrus AI limitations review failure",
+                         "site.cadence.com Cerebrus \"5x\" \"2026\"",
+                         "\"Cadence\" Cerebrus independent chip design evaluation Samsung",
+                         "\"Cerebrus\" \"Offenburg\" evaluation",
+                         "\"Cadence Cerebrus\" evaluation \"university\"",
+                         "\"Cadence Design Systems\" artificial intelligence AI implementation customer deployment",
+                         "\"Cadence Design Systems\" AI independent review performance limitations claims",
+                         "\"Cadence Cerebrus\" customer independent benchmark"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cadence says its agentic multi-block chip-design workflow accelerates time to market by 5×.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The white paper details partition and integration agents and reuse of learned models, but the reviewed material does not independently validate the broad 5× benefit.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Architecture detail supports plausibility, not the magnitude or generality of the advertised gain.",
+                           "confidence":  "limited",
+                           "limitations":  "No matched-design benchmark or customer replication reviewed; lack of access is not a penalty."
+                       },
+                       {
+                           "claim":  "Cadence now advertises 5–10x faster delivery; a displayed Samsung testimonial reports 4x productivity and another reports 8–11% subsystem PPA improvement.",
+                           "evidence":  "The same page distinguishes AI Studio from Explorer, whose thousand-plus production-design history began in 2021. Testimonials do not disclose matched compute budgets or project datasets.",
+                           "reasoning":  "Different productivity, delivery and PPA measures cannot be treated as one benchmark or a direct contradiction. Explorer history does not itself validate newer Studio gains.",
+                           "limitations":  "Need comparable design stages, node/complexity, compute and staff budgets, signoff quality and elapsed-time definitions; obtain customer results independently of vendor-selected testimonials.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need comparable design stages, node/complexity, compute and staff budgets, signoff quality and elapsed-time definitions; obtain customer results independently of vendor-selected testimonials. Additional evidence request: Retrieve the actual matched Cadence run data, design constraints and manual baseline before assessing advertised design-cycle gains.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cadence Cerebrus AI Studio White Paper",
+                            "url":  "https://www.cadence.com/en_US/home/resources/white-papers/cadence-cerebrus-ai-studio-agentic-ai-multi-block-multi-user-soc-wp.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cadence Cerebrus AI Studio: current claims and customer testimonials",
+                            "url":  "https://www.cadence.com/en_US/home/tools/digital-design-and-signoff/soc-implementation-and-floorplanning/cadence-cerebrus-ai-studio.html",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cadence Cerebrus AI Studio claims and customer accounts",
+                            "url":  "https://www.cadence.com/en_US/home/tools/digital-design-and-signoff/soc-implementation-and-floorplanning/cadence-cerebrus-ai-studio.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Need comparable design stages, node/complexity, compute and staff budgets, signoff quality and elapsed-time definitions; obtain customer results independently of vendor-selected testimonials.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Located an Offenburg academic PDF and customer design-optimization presentations; the selected academic PDF could not be opened.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Retrieve the actual matched Cadence run data, design constraints and manual baseline before assessing advertised design-cycle gains."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-12-06",
+                                     "original_questions":  "No matched-design benchmark or customer replication reviewed; lack of access is not a penalty.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Inspected the linked Studio product page and distinguished customer measures from the broader headline and predecessor adoption count."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Need comparable design stages, node/complexity, compute and staff budgets, signoff quality and elapsed-time definitions; obtain customer results independently of vendor-selected testimonials."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Cadence\" Cerebrus independent chip design evaluation Samsung",
+                                                    "\"Cerebrus\" \"Offenburg\" evaluation",
+                                                    "\"Cadence Cerebrus\" evaluation \"university\""
+                                                ],
+                                    "source_ids":  [
+
+                                                   ],
+                                    "inaccessible_sources":  [
+                                                                 {
+                                                                     "url":  "https://opus.hs-offenburg.de/frontdoor/deliver/index/docId/11025/file/MPC_067_068.pdf#page=52",
+                                                                     "limitation":  "Open returned an error, no readable article text, or insufficient text for assessment. Not used as numerical evidence."
+                                                                 }
+                                                             ],
+                                    "decision":  "Located an Offenburg academic PDF and customer design-optimization presentations; the selected academic PDF could not be opened.",
+                                    "remaining_questions":  [
+                                                                "Retrieve the actual matched Cadence run data, design constraints and manual baseline before assessing advertised design-cycle gains."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Cadence Design Systems\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cadence Design Systems\" AI independent review performance limitations claims",
+                                                  "\"Cadence Cerebrus\" customer independent benchmark"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need comparable design stages, node/complexity, compute and staff budgets, signoff quality and elapsed-time definitions; obtain customer results independently of vendor-selected testimonials. Additional evidence request: Retrieve the actual matched Cadence run data, design constraints and manual baseline before assessing advertised design-cycle gains."
+                                                          ]
+                              },
+        "deep_review_notes":  "The current Cerebrus page distinguishes a 5–10x vendor claim from displayed Samsung 4x productivity and 8–11% PPA testimonials. A workshop paper evaluating Cerebrus was located but could not be retrieved. Vendor-selected customer statements cannot be combined into one universal speedup; independent task/stage/compute comparisons remain unresolved."
+    },
+    {
+        "id":  "SP0000906345",
+        "company":  "Camden Property Trust",
+        "symbols":  [
+                        "CPT"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0000906345",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Birdie leasing assistant.",
+        "searches":  [
+                         "\"Camden\" \"AI\" leasing assistant",
+                         "\"Camden\" \"Funnel\" \"AI\" 2026",
+                         "\"Camden Property Trust\" artificial intelligence AI implementation customer deployment",
+                         "\"Camden Property Trust\" AI independent review performance limitations claims",
+                         "\"Camden\" \"Funnel\" \"AI\" renter review"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Camden describes AI answering routine questions and scheduling tours through Funnel.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2025 report identifies the tool, resident information and communication channels. Follow-up: The $4–5m annual savings concern Work Reimagined, combining centralized teams, CRM, contact-center technology and AI. Turnover reductions also span that broader operating change.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The vendor describes a multi-part transformation, so its financial and staffing results cannot be used as isolated AI accuracy or savings evidence. Rental-pricing practices remain outside this review.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain AI-only contribution estimates, stabilized versus realized savings, comparable properties and customer-service accuracy/escalation results."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain AI-only contribution estimates, stabilized versus realized savings, comparable properties and customer-service accuracy/escalation results.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2025 report mirror",
+                            "url":  "https://financialfilings.com/filings/camden-property-trust/environmental-social-information/2026/74183893/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Camden operating-model case study",
+                            "url":  "https://funnelleasing.com/case-study/camden-new-operating-model",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Funnel Camden Voice AI implementation account",
+                            "url":  "https://funnelleasing.com/case-study/camden-voice-ai",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "This review does not evaluate rental-pricing practices.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read Funnel\u0027s Camden case study and checked its savings and employee-turnover attribution."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain AI-only contribution estimates, stabilized versus realized savings, comparable properties and customer-service accuracy/escalation results."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Camden Property Trust\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Camden Property Trust\" AI independent review performance limitations claims",
+                                                  "\"Camden\" \"Funnel\" \"AI\" renter review"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain AI-only contribution estimates, stabilized versus realized savings, comparable properties and customer-service accuracy/escalation results."
+                                                          ]
+                              },
+        "deep_review_notes":  "Funnel\u0027s Camden case describes voice question-answering with explicit handoff to contact-center or property staff, reporting a 52% hold-time reduction and sub-minute answering. These are provider-selected customer metrics within a broader centralization program. The renter-review query did not isolate AI accuracy or a comparable-property causal contribution, so improved service and savings claims remain unscored."
+    },
+    {
+        "id":  "SP0000721371",
+        "company":  "Cardinal Health",
+        "symbols":  [
+                        "CAH"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Jvion/Navista clinical decision support and oncology benefit claims.",
+        "searches":  [
+                         "site.cardinalhealth.com artificial intelligence 2026",
+                         "Cardinal Health AI decision paths validation limitations",
+                         "Cardinal Health AI Decision Path Navista clinical evidence",
+                         "Cardinal Health Jvion clinical AI study outcomes oncology",
+                         "https://pubmed.ncbi.nlm.nih.gov/34189965/",
+                         "\"Cardinal Health\" artificial intelligence AI implementation customer deployment",
+                         "\"Cardinal Health\" AI independent review performance limitations claims",
+                         "\"Cardinal Health\" \"Jvion\" mortality 30 day validation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cardinal Health says AI insights identify oncology risks and help improve care outcomes.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company-associated research describes mortality prediction and palliative-care workflows. Published study limitations leave downstream utilization and clinical-outcome effects uncertain.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Clinical research exists; broad outcome attribution not established.",
+                           "conditional":  false,
+                           "reasoning":  "A predictive model or increased referrals does not alone validate all claimed reductions in negative outcomes; record insufficient for a score.",
+                           "confidence":  "limited",
+                           "limitations":  "Some journal full text was blocked. Research includes vendor/company authors, and care coordinators contribute to the intervention."
+                       },
+                       {
+                           "claim":  "A Cardinal/Jvion-associated model stratifies 30-day mortality risk.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The abstract reports 4.9% mortality among highest-risk patients versus 0.7% among low-risk patients, using weekly scoring and EHR death dates in a community oncology practice. Authors include Cardinal and Jvion personnel.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Risk stratification is evidence of predictive relevance, not a randomized demonstration that AI improves survival or that care coordinators are unnecessary.",
+                           "confidence":  "limited",
+                           "limitations":  "Need external calibration, sensitivity, intervention effects and contemporary deployment validation; full journal text remained inaccessible."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need external calibration, sensitivity, intervention effects and contemporary deployment validation; full journal text remained inaccessible.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cardinal AI oncology explanation",
+                            "url":  "https://newsroom.cardinalhealth.com/2022-06-22-How-artificial-intelligence-helps-patients-get-the-right-care",
+                            "source_type":  "company",
+                            "published_on":  "2022-06-22",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Mortality-prediction research",
+                            "url":  "https://www.tandfonline.com/doi/abs/10.2217/fon-2021-0302",
+                            "source_type":  "Primary research with company/vendor-affiliated authors",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Cardinal AI implementation overview",
+                            "url":  "https://newsroom.cardinalhealth.com/2024-05-22-Balancing-the-promise-and-pragmatism-of-AI",
+                            "source_type":  "company",
+                            "published_on":  "2024-05-22",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Mortality prediction study abstract and affiliations",
+                            "url":  "https://pubmed.ncbi.nlm.nih.gov/34189965/",
+                            "source_type":  "Primary research",
+                            "published_on":  "2021-06-30",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Augmented intelligence to predict 30-day mortality",
+                            "url":  "https://pubmed.ncbi.nlm.nih.gov/34189965/",
+                            "source_type":  "research",
+                            "published_on":  "2021-06-30",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Some journal full text was blocked. Research includes vendor/company authors, and care coordinators contribute to the intervention.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Retried the journal, located the PubMed abstract, checked affiliations and separated prediction from treatment benefit."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need external calibration, sensitivity, intervention effects and contemporary deployment validation; full journal text remained inaccessible."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Cardinal Health\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cardinal Health\" AI independent review performance limitations claims",
+                                                  "\"Cardinal Health\" \"Jvion\" mortality 30 day validation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need external calibration, sensitivity, intervention effects and contemporary deployment validation; full journal text remained inaccessible."
+                                                          ]
+                              },
+        "deep_review_notes":  "The PubMed abstract identifies a single-community-practice mortality model using socioeconomic and clinical data and weekly scoring, with 4.9% mortality in the highest-risk group versus 0.7% in the low-risk group. Authors include Cardinal and Jvion staff. That is risk stratification, not proof of better clinical outcomes or external calibration; full-method and contemporary deployment gaps remain."
+    },
+    {
+        "id":  "SP0001783180",
+        "company":  "Carrier Global",
+        "symbols":  [
+                        "CARR"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001783180",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Carrier Abound Tell Me More feature, February 2026.",
+        "searches":  [
+                         "\"Carrier\" \"Abound\" AI official",
+                         "\"Carrier\" \"Abound\" AI performance independent evaluation",
+                         "https://www.carrier.com/us/en/news/Commercial/2026/carrier-abound-generative-ai-building-operations/",
+                         "\"Carrier Global\" artificial intelligence AI implementation customer deployment",
+                         "\"Carrier Global\" AI independent review performance limitations claims",
+                         "\"Carrier\" \"Tell Me More\" Abound generative AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Carrier says its generative AI feature explains predictive building insights and assists technician decisions using manuals and data.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The launch expressly cautions that generated responses may be inaccurate and important information should be independently checked. Search found vendor case studies, not an independent accuracy test of this feature.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Clearly described assistance and error limits; benefit magnitude is not independently assessed."
+                       },
+                       {
+                           "claim":  "Carrier says Abound is connected to over 150,000 pieces of equipment alongside the Tell Me More feature launch.",
+                           "evidence":  "The February release describes conversational explanation of predictive insights using technical manuals and data. The equipment count refers to the broader platform.",
+                           "reasoning":  "Installed platform reach does not establish that every device uses the new generative feature or that recommendations improve uptime and energy use. No matched feature-specific outcome test was established in this pass.",
+                           "limitations":  "Need feature activation counts, technician task comparisons, unsafe-advice and hallucination rates, verification time and measured energy/uptime outcomes with weather and occupancy controls.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need feature activation counts, technician task comparisons, unsafe-advice and hallucination rates, verification time and measured energy/uptime outcomes with weather and occupancy controls.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Carrier Tell Me More launch",
+                            "url":  "https://abound.carrier.com/en/worldwide/media-resources/news/news-articles/tell-me-more/",
+                            "source_type":  "company",
+                            "published_on":  "2026-02-02",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Carrier Abound generative feature release",
+                            "url":  "https://www.carrier.com/us/en/news/Commercial/2026/carrier-abound-generative-ai-building-operations/",
+                            "published_on":  "2026-02-02",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened source and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Carrier Tell Me More launch and limitations",
+                            "url":  "https://www.carrier.com/us/en/news/Commercial/2026/carrier-abound-generative-ai-building-operations/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Clearly described assistance and error limits; benefit magnitude is not independently assessed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Inspected the release and distinguished platform equipment coverage from feature-specific adoption and effectiveness."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need feature activation counts, technician task comparisons, unsafe-advice and hallucination rates, verification time and measured energy/uptime outcomes with weather and occupancy controls."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Carrier Global\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Carrier Global\" AI independent review performance limitations claims",
+                                                  "\"Carrier\" \"Tell Me More\" Abound generative AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need feature activation counts, technician task comparisons, unsafe-advice and hallucination rates, verification time and measured energy/uptime outcomes with weather and occupancy controls."
+                                                          ]
+                              },
+        "deep_review_notes":  "Carrier\u0027s accessible launch describes generative guidance grounded in manuals and equipment data, explicitly warning that responses may be inaccurate and require verification. This gives functional scope but no feature-activation count, unsafe-advice rate or technician-time comparison. Platform-wide connected equipment is not evidence that every asset uses this new feature; retain the benefit questions."
+    },
+    {
+        "id":  "SP0000726958",
+        "company":  "Casey\u0027s",
+        "symbols":  [
+                        "CASY"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000726958",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI replenishment outcomes and deployment boundaries",
+        "searches":  [
+                         "\"Caseys\" artificial intelligence inventory",
+                         "\"Casey\u0027s\" \"AI\" 2026 demand forecasting",
+                         "\"Casey\u0027s\" artificial intelligence AI implementation customer deployment",
+                         "\"Casey\u0027s\" AI independent review performance limitations claims",
+                         "\"Caseys\" SoundHound AI ordering independent accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Casey\u0027s reports AI-enabled planning improvements.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "June 2026 investor material lists inventory, availability and manual-order-adjustment outcomes.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Company-reported before/after results do not isolate AI from process changes.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "Investor-day slide 99 reports replenishment improvements.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "It reports 550 bps better availability, 94% fewer manually adjusted order lines, 33% lower warehouse inventory dollars and capacity for about 300 additional stores. Food-ingredient and external-partner replenishment remain next steps.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "These are distinct measures from an integrated process change, not AI forecast accuracy or a controlled causal estimate.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain baseline values, per-metric periods, comparable-store cohorts, algorithm changes and net costs; avoid treating planned scopes as completed."
+                       },
+                       {
+                           "claim":  "Casey\u0027s deployed menu-trained conversational voice AI to take phone food orders and answer store/menu questions.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "SoundHound\u0027s April announcement describes Casey\u0027s live conversational phone ordering: speech trained on the menu, order delivery to kitchens and answers to menu questions. Casey\u0027s CIO confirms renewal/expansion. This supports actual speech-AI functionality, while 21-million-interaction scale, speed and accuracy remain partner-reported and do not validate separate replenishment-planning claims.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The named provider and customer executive describe a concrete speech-processing workflow in use, not a future general automation plan. No mismatch is established for the bounded ordering function; accuracy, labor savings and the original planning metrics remain unscored.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain baseline values, per-metric periods, comparable-store cohorts, algorithm changes and net costs; avoid treating planned scopes as completed.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "June 2026 investor filing",
+                            "url":  "https://investor.caseys.com/static-files/e9dbbc12-ced5-441e-86d7-d351616933e8",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-24",
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Reopened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "SoundHound Casey\u0027s ordering deployment",
+                            "url":  "https://investors.soundhound.com/node/10871/pdf",
+                            "source_type":  "partner",
+                            "published_on":  "2026-04-23",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened the primary investor filing and extracted outcome denominators and completed-versus-next-step implementation boundaries."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain baseline values, per-metric periods, comparable-store cohorts, algorithm changes and net costs; avoid treating planned scopes as completed."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Casey\u0027s\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Casey\u0027s\" AI independent review performance limitations claims",
+                                                  "\"Caseys\" SoundHound AI ordering independent accuracy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain baseline values, per-metric periods, comparable-store cohorts, algorithm changes and net costs; avoid treating planned scopes as completed."
+                                                          ]
+                              },
+        "deep_review_notes":  "SoundHound\u0027s April announcement describes Casey\u0027s live conversational phone ordering: speech trained on the menu, order delivery to kitchens and answers to menu questions. Casey\u0027s CIO confirms renewal/expansion. This supports actual speech-AI functionality, while 21-million-interaction scale, speed and accuracy remain partner-reported and do not validate separate replenishment-planning claims."
+    },
+    {
+        "id":  "SP0001374310",
+        "company":  "Cboe Global Markets",
+        "symbols":  [
+                        "CBOE"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Internal code-development/documentation AI in 2025 Form 10-K.",
+        "searches":  [
+                         "site.cboe.com artificial intelligence 2026",
+                         "Cboe AI surveillance validation limitations",
+                         "Cboe artificial intelligence surveillance internal Copilot 2026 company",
+                         "https://cdn.cboe.com/resources/membership/Market_Data_Policies_july2026.pdf",
+                         "\"Cboe Global Markets\" artificial intelligence AI implementation customer deployment",
+                         "\"Cboe Global Markets\" AI independent review performance limitations claims",
+                         "\"Cboe\" internal AI coding tools implementation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cboe reports limited AI use for code development, documentation and operational efficiency while exploring other uses.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The filing separates current limited uses from prospective products and oversight automation. Search found no independently evaluated productivity result.",
+                           "evidence_source_ids":  [
+
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Qualified issuer disclosure; performance unverified.",
+                           "conditional":  false,
+                           "reasoning":  "No claim-output contradiction identified, but self-reported internal use does not justify a broad score.",
+                           "confidence":  "limited",
+                           "limitations":  "Data-licensing policies concern customers\u0027 AI use and do not prove Cboe operates AI trading or surveillance."
+                       },
+                       {
+                           "claim":  "Cboe defines customer AI uses of licensed data separately from its own limited internal AI use.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "Category 4 covers recipients building commercial AI/ML outputs from Cboe data; surveillance and LLM examples describe recipient usage categories, not measured Cboe system performance.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Licensing language cannot substantiate an issuer claim of AI trading or autonomous surveillance. The 10-K identifies limited internal workflows without quantified outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Need direct deployment and quality metrics for Cboe\u0027s own tools; customer licensing rules and recruitment leads are not performance evidence."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 12 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need direct deployment and quality metrics for Cboe\u0027s own tools; customer licensing rules and recruitment leads are not performance evidence.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cboe 2025 Form 10-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/1374310/000162828026010013/cboe-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cboe North American data policies July 2026",
+                            "url":  "https://cdn.cboe.com/resources/membership/Market_Data_Policies_july2026.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-07-01",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cboe CFTC AI comment letter",
+                            "url":  "https://cdn.cboe.com/resources/government_relations/Cboe-Response-to-CFTC-RFC-on-the-Use-of-AI-4-24-24.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  "2024-04-24",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Data-licensing policies concern customers\u0027 AI use and do not prove Cboe operates AI trading or surveillance.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Re-read the 10-K AI passage and the policy\u0027s recipient definitions after searching for newer surveillance disclosures."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need direct deployment and quality metrics for Cboe\u0027s own tools; customer licensing rules and recruitment leads are not performance evidence."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Cboe Global Markets\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cboe Global Markets\" AI independent review performance limitations claims",
+                                                  "\"Cboe\" internal AI coding tools implementation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need direct deployment and quality metrics for Cboe\u0027s own tools; customer licensing rules and recruitment leads are not performance evidence."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cboe\u0027s CFTC letter describes internal AI exploration/governance and supports a principles-based regulatory approach. The follow-up coding search found job descriptions and annual-report language, not an evaluated deployed coding workflow. Aspirational roles, customer-data licences and regulatory positions are not performance validation. Retain limited internal-use relevance without a default score."
+    },
+    {
+        "id":  "SP0001138118",
+        "company":  "CBRE Group",
+        "symbols":  [
+                        "CBRE"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0001138118",
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Ellis AI marketing.",
+        "searches":  [
+                         "\"CBRE\" \"AI\" Ellis results",
+                         "site.cbre.com Ellis AI \"human\" review",
+                         "\"CBRE Group\" artificial intelligence AI implementation customer deployment",
+                         "\"CBRE Group\" AI independent review performance limitations claims",
+                         "\"CBRE\" \"Ellis\" AI lease extraction accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CBRE markets Ellis as a highly advanced real-estate AI platform improving decisions and efficiency.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Product page describes analytics/workflows and proprietary data but offers no reviewed controlled comparison for superiority. Follow-up: The page identifies lease extraction, contract retrieval, report review and tailored assistants, alongside broad platform leadership language. No head-to-head benchmark is provided in those descriptions.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Named workflows support relevance but do not validate superiority. Data scale and solution counts are not substitutes for comparative output quality; the broad claims require substantiation.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain task-specific lease-extraction and valuation tests, competitor comparison criteria, error severity, human review controls and client outcome measurements."
+                       },
+                       {
+                           "claim":  "CBRE implemented model-backed agents to parse bank activity and support cash-application workflows using Google\u0027s agent development infrastructure.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Google Cloud\u0027s case explains CBRE\u0027s Gemini Agent Development Kit workflows with state management, LLM reasoning and bank-data/cash-application processing. This is a specific model-backed implementation, distinct from broad claims that Ellis is the industry\u0027s most advanced platform. Automation/speed claims remain provider/customer reports rather than independent comparisons.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The implementation account identifies the LLM orchestration architecture and concrete processing functions, affirmatively supporting deployed AI assistance. The score excludes superiority claims, percentage automation, lease-extraction accuracy and valuation outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain task-specific lease-extraction and valuation tests, competitor comparison criteria, error severity, human review controls and client outcome measurements.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ellis AI overview",
+                            "url":  "https://www.cbre.com/about-us/technology/artificial-intelligence?linkId=733150176",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "CBRE Ellis AI workflows",
+                            "url":  "https://www.cbre.com/about-us/technology/artificial-intelligence",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CBRE Gemini agentic workflow implementation",
+                            "url":  "https://cloud.google.com/customers/cbre?e=48754805\u0026hl=en",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "CBRE Ellis capability claims",
+                            "url":  "https://www.cbre.com/about-us/technology/artificial-intelligence?linkId=709915320",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No independent performance test completed; awards/adoption are not accuracy metrics.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the current Ellis AI use-case descriptions and checked the basis for platform-superiority and accuracy statements."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain task-specific lease-extraction and valuation tests, competitor comparison criteria, error severity, human review controls and client outcome measurements."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"CBRE Group\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CBRE Group\" AI independent review performance limitations claims",
+                                                  "\"CBRE\" \"Ellis\" AI lease extraction accuracy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain task-specific lease-extraction and valuation tests, competitor comparison criteria, error severity, human review controls and client outcome measurements."
+                                                          ]
+                              },
+        "deep_review_notes":  "Google Cloud\u0027s case explains CBRE\u0027s Gemini Agent Development Kit workflows with state management, LLM reasoning and bank-data/cash-application processing. This is a specific model-backed implementation, distinct from broad claims that Ellis is the industry\u0027s most advanced platform. Automation/speed claims remain provider/customer reports rather than independent comparisons."
+    },
+    {
+        "id":  "SP0001140859",
+        "company":  "Cencora",
+        "symbols":  [
+                        "COR"
+                    ],
+        "reviewed_on":  "2026-12-12",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Cencora pharmaceutical supply-chain AI discussion, November 2026.",
+        "searches":  [
+                         "site.cencora.com artificial intelligence 2026",
+                         "Cencora AI claims automation validation limitations",
+                         "Cencora Nucleus AI 2026 pilot inventory",
+                         "Cencora Nucleus \"AI\" \"predictive\"",
+                         "https://www.cencora.com/resources/pharma/htaq-newsletter/htaq-summer-2026-issue/ai-assisted-quality-assessment-in-heor",
+                         "\"Cencora\" artificial intelligence AI implementation customer deployment",
+                         "\"Cencora\" AI independent review performance limitations claims",
+                         "\"Cencora\" \"HEOR\" AI checklist agreement"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cencora presents AI as supporting more resilient pharmaceutical supply-chain decisions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The leadership article discusses AI\u0027s operational role. The separately reviewed Nucleus pilot announcement describes workflow technology but does not establish an AI model or validated AI benefit.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company AI positioning; measurable performance evidence limited.",
+                           "conditional":  false,
+                           "reasoning":  "The scope lacks a matched independent benefit evaluation; no numerical score assigned.",
+                           "confidence":  "limited",
+                           "limitations":  "The HEOR article was accessed in the follow-up and its limited internal-study results are recorded separately; those results do not validate supply-chain claims."
+                       },
+                       {
+                           "claim":  "Cencora reports bounded agreement with human reviewers on HEOR checklists.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "Three internal evaluations report 93% agreement for six reviews, 81–83% across 28 studies and a median 94.3% across eight economic evaluations. The article discloses optimistic judgments and difficulty with incomplete reporting.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; outcome attribution or independent validation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "The accessible article supplies task-specific evidence and explicit human oversight; agreement is not universal correctness, and these studies do not validate supply-chain outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Need raw adjudications, independent replication and error severity; inventory pilot outcomes remain separate from HEOR and AI-specific benefits."
+                       },
+                       {
+                           "claim":  "Cencora\u0027s constrained GenAI checklist assistant can support human HEOR review within the disclosed internal evaluation conditions, with human interpretation retained.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Cencora describes three constrained internal GenAI evaluations with source-text support and second-validated human references. Reported agreement is 93% for six PRISMA reviews, 81–83% across 28 mixed-design studies and 65.7–100% for eight economic studies. It explicitly describes optimistic judgments and worse performance on incomplete reporting. The modest scope and disclosed errors support its assistance claim, not independent replication or general supply-chain benefits.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The account provides sample/task boundaries, reference-review method and specific failure patterns, matching a bounded assistance claim rather than replacement of experts. This supports a limited-confidence assessment of the represented internal evaluation scope; exact agreement estimates and broader outcomes lack independent replication.",
+                           "confidence":  "limited",
+                           "limitations":  "Internal constrained checklist evaluation, not independent replication, clinical effectiveness, or a supply-chain performance test. Published failure patterns and human review remain part of scope.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need raw adjudications, independent replication and error severity; inventory pilot outcomes remain separate from HEOR and AI-specific benefits.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cencora supply-chain AI perspective",
+                            "url":  "https://www.cencora.com/newsroom/from-uncertainty-to-resilience",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Cencora Nucleus pilot scope",
+                            "url":  "https://www.cencora.com/newsroom/cencora-launches-next-generation-nucleus-solution",
+                            "source_type":  "company",
+                            "published_on":  "2026-06-17",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cencora internal HEOR quality-assessment studies",
+                            "url":  "https://www.cencora.com/resources/pharma/htaq-newsletter/htaq-summer-2026-issue/ai-assisted-quality-assessment-in-heor",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant extracted passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cencora internal HEOR GenAI evaluations and limitations",
+                            "url":  "https://www.cencora.com/resources/pharma/htaq-newsletter/htaq-summer-2026-issue/ai-assisted-quality-assessment-in-heor",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Inventory automation was not automatically classified as AI. A HEOR article could not be opened and was not used to substantiate its search-snippet accuracy figure.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the redirected HEOR article, read denominators and error discussion, and rechecked Nucleus pilot scope."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need raw adjudications, independent replication and error severity; inventory pilot outcomes remain separate from HEOR and AI-specific benefits."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-12",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-12",
+                                  "queries":  [
+                                                  "\"Cencora\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cencora\" AI independent review performance limitations claims",
+                                                  "\"Cencora\" \"HEOR\" AI checklist agreement"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need raw adjudications, independent replication and error severity; inventory pilot outcomes remain separate from HEOR and AI-specific benefits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cencora describes three constrained internal GenAI evaluations with source-text support and second-validated human references. Reported agreement is 93% for six PRISMA reviews, 81–83% across 28 mixed-design studies and 65.7–100% for eight economic studies. It explicitly describes optimistic judgments and worse performance on incomplete reporting. The modest scope and disclosed errors support its assistance claim, not independent replication or general supply-chain benefits."
+    }
+]

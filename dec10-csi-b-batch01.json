@@ -1,0 +1,1128 @@
+[
+    {
+        "id":  "CSI600406",
+        "company":  "NARI Technology Co., Ltd.",
+        "symbols":  [
+                        "600406.SS"
+                    ],
+        "sector":  "Power-grid automation",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "NARI describes grid-dispatch agents, an enterprise-agent platform and an AI feeder-terminal installation. December 10 follow-up: NARI\u0027s Xiongan grid-dispatch agent can analyze a simulated network fault and generate alternative load-transfer plans during its trial deployment.",
+        "searches":  [
+                         "国电南瑞 AI 2026 问询 夸大; 国电南瑞 2026年半年度报告 人工智能",
+                         "国电南瑞 600406 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "国电南瑞 XiongAnSD 电网调度 智能体 运行 实测 中国电力报",
+                         "国电南瑞 雄安 调度 智能体 5月7日 2026 新华社"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "NARI describes grid-dispatch agents, an enterprise-agent platform and an AI feeder-terminal installation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2026 interim report names XiongAnSD and Ruiyuan and distinguishes a first installation from wider deployment; it also reports platform certification.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "Named products and a scoped installation support activity, but certification level is not equivalent to error-free grid decisions.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain certification scope, operational constraints, dispatch override rates and comparative reliability. Preserve first-installation status and human control of critical grid actions."
+                       },
+                       {
+                           "claim":  "NARI\u0027s Xiongan grid-dispatch agent can analyze a simulated network fault and generate alternative load-transfer plans during its trial deployment.",
+                           "source_ids":  [
+                                              "D10B600406A"
+                                          ],
+                           "evidence":  "Hebei Daily reporter Li Chang visited the dispatch centre and operated a simulated-fault example: the system identified affected lines and generated two transfer plans. The customer identifies NARI Nanjing Control Systems as co-developer and describes a language-model/mechanistic-model architecture.",
+                           "evidence_source_ids":  [
+                                                       "D10B600406A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "Firsthand interaction and the named utility\u0027s technical explanation substantiate the narrow deployed planning-assistance function. This does not certify real-world fault-response reliability or autonomous control safety.",
+                           "confidence":  "moderate",
+                           "limitations":  "Trial began in February 2026. Claimed event counts and fault-free dispatch were not independently audited; operators continue reviewing and refining the system."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "NARI Technology 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-27/1225508099.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-26",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600406A",
+                            "title":  "Hebei Daily: on-site demonstration of Xiongan grid-dispatch agent",
+                            "url":  "https://www.xiongan.gov.cn/20260528/c2999e079da74467b2e84a679a23215d/c.html",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-05-28",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of numerically assessed claims. The new score is confined to the supported implementation/function; earlier unscored performance, provenance and safety questions remain unresolved.",
+        "limitations":  "Trial began in February 2026. Claimed event counts and fault-free dispatch were not independently audited; operators continue reviewing and refining the system. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "NARI\u0027s Xiongan grid-dispatch agent can analyze a simulated network fault and generate alternative load-transfer plans during its trial deployment.",
+                            "source_ids":  [
+                                               "D10B600406A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "国电南瑞 600406 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "国电南瑞 XiongAnSD 电网调度 智能体 运行 实测 中国电力报",
+                                                  "国电南瑞 雄安 调度 智能体 5月7日 2026 新华社"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600406A"
+                                                        ],
+                                  "alternative_strategy":  "Searched named technical application and alternative publisher/issuer locations after the initial sources were insufficient or inaccessible.",
+                                  "remaining_questions":  [
+                                                              "Trial began in February 2026. Claimed event counts and fault-free dispatch were not independently audited; operators continue reviewing and refining the system."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600415",
+        "company":  "Zhejiang China Commodities City Group Co Ltd",
+        "symbols":  [
+                        "600415.SS"
+                    ],
+        "sector":  "Wholesale markets and digital trade",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "China Commodities City claims nearly 70% higher shop-finding efficiency from AI navigation. December 10 follow-up: Chinagoods provides merchants with an operating AI-assisted multilingual digital-presenter video-generation tool.",
+        "searches":  [
+                         "小商品城 AI 2026 监管 问询; 小商品城 2026年半年度报告 AI",
+                         "小商品城 600415 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "义乌 Chinagoods AI 商户 采访 外语 视频 路透 Reuters"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "China Commodities City claims nearly 70% higher shop-finding efficiency from AI navigation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2026 interim report describes cross-building and cross-floor navigation and reports AI product-user counts.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "The filing supplies an explicit benefit worth testing, but no comparable independent navigation study was established in this screen.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the efficiency definition, timed baseline, sample, accessibility performance and failed-route rate; user counts do not validate the percentage improvement."
+                       },
+                       {
+                           "claim":  "Chinagoods provides merchants with an operating AI-assisted multilingual digital-presenter video-generation tool.",
+                           "source_ids":  [
+                                              "D10B600415A"
+                                          ],
+                           "evidence":  "Reporter Jin Chunhua observed merchant Fu Jiangyan select language and product inputs, generate a presenter video, review it and share it. The article identifies Chinagoods as Yiwu Commodity City\u0027s digital-trade platform.",
+                           "evidence_source_ids":  [
+                                                       "D10B600415A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "A named user\u0027s observed workflow supports actual delivery of the narrow video-generation service. It does not validate every advertised language, sales uplift or navigation-efficiency claim.",
+                           "confidence":  "moderate",
+                           "limitations":  "The merchant reviewed the output. Language accuracy and aggregate commercial benefits were not independently tested; the earlier 70% navigation benefit remains unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "China Commodities City 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502903.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-26",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600415A",
+                            "title":  "Zhejiang Daily: merchant demonstrates Chinagoods AI video generation",
+                            "url":  "https://zjnews.zjol.com.cn/zjnews/202506/t20250617_31057995.shtml",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-06-17",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of numerically assessed claims. The new score is confined to the supported implementation/function; earlier unscored performance, provenance and safety questions remain unresolved.",
+        "limitations":  "The merchant reviewed the output. Language accuracy and aggregate commercial benefits were not independently tested; the earlier 70% navigation benefit remains unscored. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Chinagoods provides merchants with an operating AI-assisted multilingual digital-presenter video-generation tool.",
+                            "source_ids":  [
+                                               "D10B600415A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "小商品城 600415 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "义乌 Chinagoods AI 商户 采访 外语 视频 路透 Reuters"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600415A"
+                                                        ],
+                                  "alternative_strategy":  "Sought named user/site or firsthand product evidence in addition to the issuer claim.",
+                                  "remaining_questions":  [
+                                                              "The merchant reviewed the output. Language accuracy and aggregate commercial benefits were not independently tested; the earlier 70% navigation benefit remains unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600438",
+        "company":  "Tongwei Co Ltd",
+        "symbols":  [
+                        "600438.SS"
+                    ],
+        "sector":  "Solar manufacturing and agriculture",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Tongwei describes a solar-module AI visual inspection platform. December 10 follow-up: Tongwei\u0027s Jintang solar-cell facility uses AI visual algorithms in product-quality inspection.",
+        "searches":  [
+                         "通威股份 600438 人工智能 AI 2026",
+                         "通威股份 600438 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "通威 太阳能 AI 视觉 检测 工厂 华为 案例 误检"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Tongwei describes a solar-module AI visual inspection platform.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "A November 2026 issuer article identifies welding-residue inspection at its Nantong base and an award for that application.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "A named production use supports relevance, but an award does not supply sensitivity, false-reject rates or independent cost validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Request labeled inspection tests, missed-defect rates and deployment coverage; distinguish AI inspection gains from cloud migration and general process upgrades."
+                       },
+                       {
+                           "claim":  "Tongwei\u0027s Jintang solar-cell facility uses AI visual algorithms in product-quality inspection.",
+                           "source_ids":  [
+                                              "D10B600438A"
+                                          ],
+                           "evidence":  "A Times Finance account of visiting Jintang describes the production line and AI visual grading, with a named facility information manager explaining digital production records and cell traceability. This is a site-report account republished by Tongwei, not an independent accuracy trial.",
+                           "evidence_source_ids":  [
+                                                       "D10B600438A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "Detailed on-site reporting supports the limited implementation claim. No penalty is inferred from unavailable testing, and no numerical quality or efficiency gain is adopted as independently established.",
+                           "confidence":  "moderate",
+                           "limitations":  "Moderate-to-limited corroboration: issuer hosts the report, and no original independent technical audit was recovered. Later EL error-reduction percentages and whole-factory efficiency claims remain outside the score."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Tongwei solar-module AI inspection award announcement",
+                            "url":  "https://www.tongwei.cn/news/12058.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-26",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600438A",
+                            "title":  "Times Finance factory visit: Tongwei Jintang solar-cell manufacturing (company-hosted reprint)",
+                            "url":  "https://www.tongwei.com/index.php/news/detail/167285.html",
+                            "source_type":  "reporting (issuer-hosted reprint)",
+                            "published_on":  "2024-12-25",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of numerically assessed claims. The new score is confined to the supported implementation/function; earlier unscored performance, provenance and safety questions remain unresolved.",
+        "limitations":  "Moderate-to-limited corroboration: issuer hosts the report, and no original independent technical audit was recovered. Later EL error-reduction percentages and whole-factory efficiency claims remain outside the score. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Tongwei\u0027s Jintang solar-cell facility uses AI visual algorithms in product-quality inspection.",
+                            "source_ids":  [
+                                               "D10B600438A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "通威股份 600438 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "通威 太阳能 AI 视觉 检测 工厂 华为 案例 误检"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600438A"
+                                                        ],
+                                  "alternative_strategy":  "Sought named user/site or firsthand product evidence in addition to the issuer claim.",
+                                  "remaining_questions":  [
+                                                              "Moderate-to-limited corroboration: issuer hosts the report, and no original independent technical audit was recovered. Later EL error-reduction percentages and whole-factory efficiency claims remain outside the score."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600522",
+        "company":  "Jiangsu Zhongtian Technologies Co Ltd",
+        "symbols":  [
+                        "600522.SS"
+                    ],
+        "sector":  "Communications and industrial technology",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "ZTT reports industrial AI recognition accuracy above 90%. December 10 follow-up: ZTT says industrial vision inspection and predictive equipment monitoring have entered production, with a wider 2026–2028 rollout planned.",
+        "searches":  [
+                         "中天科技 AI 2026 监管 问询; 中天科技 2026年半年度报告 AI",
+                         "中天科技 600522 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "中天科技 工业 AI 识别 准确率 90 评测",
+                         "中天科技 AI 大模型 2026 视觉 客户 测试"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "ZTT reports industrial AI recognition accuracy above 90%.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2026 interim report names an industrial model and integrated hardware, states 70% dataset reuse and over 90% recognition accuracy, and describes routine robot deployments.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "The accuracy claim is testable, but the returned filing provides no independent benchmark, class distribution or failure costs. Reuse is not accuracy.",
+                           "confidence":  "limited",
+                           "limitations":  "Request dataset composition, held-out testing, per-defect recall, deployment coverage and human override data. Regulatory-keyword results included historical non-AI warnings, not an AI conclusion."
+                       },
+                       {
+                           "claim":  "ZTT says industrial vision inspection and predictive equipment monitoring have entered production, with a wider 2026–2028 rollout planned.",
+                           "source_ids":  [
+                                              "D10B600522A"
+                                          ],
+                           "evidence":  "Reporter Qi Xu explicitly attributes the information to ZTT. The article lists aluminium-strip visual inspection, preform imaging and equipment-monitoring applications, and distinguishes 2026 platform validation from 2027 replication and a 2028 agent ecosystem.",
+                           "evidence_source_ids":  [
+                                                       "D10B600522A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant claims identified; outcome validation insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "The accessible follow-up clarifies delivered versus planned scope, but it does not supply observed tests or customer/technical corroboration of the claimed recognition performance. Repetition of issuer statements is not independent validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the \u003e90% recognition test set, false-negative rates, factory acceptance records and independent implementation evidence."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "ZTT 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518230.PDF",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600522A",
+                            "title":  "China Electronics News: ZTT AI manufacturing programme",
+                            "url":  "https://epaper.cena.com.cn/pc/content/202605/22/content_17192.html",
+                            "source_type":  "reporting (company statements)",
+                            "published_on":  "2026-05-22",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "The reviewed claims establish AI relevance but do not yet support a numerical discrepancy or substantiation judgment.",
+        "limitations":  "Obtain the \u003e90% recognition test set, false-negative rates, factory acceptance records and independent implementation evidence. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "ZTT says industrial vision inspection and predictive equipment monitoring have entered production, with a wider 2026–2028 rollout planned.",
+                            "source_ids":  [
+                                               "D10B600522A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "中天科技 600522 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "中天科技 工业 AI 识别 准确率 90 评测",
+                                                  "中天科技 AI 大模型 2026 视觉 客户 测试"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600522A"
+                                                        ],
+                                  "alternative_strategy":  "Searched named technical application and alternative publisher/issuer locations after the initial sources were insufficient or inaccessible.",
+                                  "remaining_questions":  [
+                                                              "Obtain the \u003e90% recognition test set, false-negative rates, factory acceptance records and independent implementation evidence."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600585",
+        "company":  "Anhui Conch Cement Co Ltd",
+        "symbols":  [
+                        "600585.SS"
+                    ],
+        "sector":  "Cement",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Conch describes AI-assisted cement-quality forecasting and process optimization. December 10 follow-up: Conch Cement has implemented an AI-assisted production-control platform with clinker-strength forecasting functionality.",
+        "searches":  [
+                         "海螺水泥 600585 人工智能 AI 2026",
+                         "海螺水泥 600585 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "海螺 水泥 人工智能 大模型 工厂 记者 实地 质检"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Conch describes AI-assisted cement-quality forecasting and process optimization.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its technology supplier describes strength predictions within a 1 MPa deviation and accuracy above 85%, based on the Conch group deployment.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "These are specific vendor-reported metrics, not independent validation or evidence of a contradiction; group/site scope must be preserved.",
+                           "confidence":  "limited",
+                           "limitations":  "Request the accuracy definition, test population, production sites, out-of-distribution errors and normalized fuel-saving baselines; supplier case studies are interested-party evidence."
+                       },
+                       {
+                           "claim":  "Conch Cement has implemented an AI-assisted production-control platform with clinker-strength forecasting functionality.",
+                           "source_ids":  [
+                                              "D10B600585A"
+                                          ],
+                           "evidence":  "Anhui TV reporter Hu Jun reports from Conch Cement\u0027s control centre and describes the operating analytical display. An implementation engineer explains predicting strength from clinker chemistry; Huawei\u0027s representative confirms those scenarios are running, and a listed-company executive identifies the deployment programme.",
+                           "evidence_source_ids":  [
+                                                       "D10B600585A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "The on-site account and named technical partner support implemented forecasting assistance. This scoped implementation assessment does not endorse predicted strength accuracy, avoided emissions or economic uplift.",
+                           "confidence":  "moderate",
+                           "limitations":  "The transcript is hosted by Conch\u0027s parent; the partner has a commercial interest. Raw forecasts, measured strength comparisons and production-wide benefit attribution remain unavailable."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Huawei Cloud Conch AI case study",
+                            "url":  "https://www.huaweicloud.com/cases/conch.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600585A",
+                            "title":  "Anhui TV on-site Conch AI control-centre report (company-hosted transcript)",
+                            "url":  "https://www.chinaconch.com/wxzx/mtjj/202512/t20251224_46091.html",
+                            "source_type":  "reporting (issuer-hosted transcript)",
+                            "published_on":  "2025-05-19",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of numerically assessed claims. The new score is confined to the supported implementation/function; earlier unscored performance, provenance and safety questions remain unresolved.",
+        "limitations":  "The transcript is hosted by Conch\u0027s parent; the partner has a commercial interest. Raw forecasts, measured strength comparisons and production-wide benefit attribution remain unavailable. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Conch Cement has implemented an AI-assisted production-control platform with clinker-strength forecasting functionality.",
+                            "source_ids":  [
+                                               "D10B600585A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "海螺水泥 600585 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "海螺 水泥 人工智能 大模型 工厂 记者 实地 质检"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600585A"
+                                                        ],
+                                  "alternative_strategy":  "Sought named user/site or firsthand product evidence in addition to the issuer claim.",
+                                  "remaining_questions":  [
+                                                              "The transcript is hosted by Conch\u0027s parent; the partner has a commercial interest. Raw forecasts, measured strength comparisons and production-wide benefit attribution remain unavailable."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600690",
+        "company":  "Haier Smart Home Co., Ltd.",
+        "symbols":  [
+                        "600690.SS"
+                    ],
+        "sector":  "Home appliances",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Haier Smart Home markets AI-enabled defrosting and washing appliances. December 10 follow-up: The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
+        "searches":  [
+                         "海尔智家 AI 2026 监管 问询",
+                         "\"海尔智家\" 600690 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"Haier\" \"AI\" \"washing machine\" \"tested\" review",
+                         "海尔智家 600690 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "Haier F11 washer AI one touch review load sensing HWD120"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Haier Smart Home markets AI-enabled defrosting and washing appliances.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its third-quarter report names AI cell-level defrosting refrigerators and four-drum AI washing machines.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "Specific product claims warrant testing, but the disclosure does not establish comparative food quality, cleaning or energy outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Verify the AI function versus conventional sensors/rules, laboratory protocols, real-home performance and user controls; standards participation is not independent validation of each model."
+                       },
+                       {
+                           "claim":  "The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
+                           "source_ids":  [
+                                              "D10B600690A"
+                                          ],
+                           "evidence":  "Reviewer Deepak Singh Rajawat used a supplied machine for four weeks and describes lighter and heavier loads receiving different cycle length/temperature choices with clean results. The reviewer discloses the sample and states there was no commercial arrangement or manufacturer control.",
+                           "evidence_source_ids":  [
+                                                       "D10B600690A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "Firsthand testing verifies load-dependent wash settings but does not distinguish a learned AI model from conventional control logic. The AI implementation claim therefore remains unscored.",
+                           "confidence":  "moderate",
+                           "limitations":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Haier Smart Home 2026 third-quarter report",
+                            "url":  "https://smart-home.haier.com/media/jlifm5ik/600690_20261030_u42k.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Haier F11 Washer-Dryer Review: A Brilliant 12kg Machine Where the AI Actually Works - Smartprix",
+                            "url":  "https://www.smartprix.com/bytes/haier-f11-washer-dryer-review-hwd120-dm14f11bku1/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Smartprix reports hands-on F11 laundry tests and discloses a manufacturer-supplied sample with no commercial arrangement. Observed dosing/load-sensing operation does not by itself distinguish learned AI from conventional control logic. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B600690A",
+                            "title":  "Smartprix four-week hands-on review of Haier F11 HWD120-DM14F11BKU1",
+                            "url":  "https://www.smartprix.com/bytes/haier-f11-washer-dryer-review-hwd120-dm14f11bku1/",
+                            "source_type":  "independent review (manufacturer-supplied sample)",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "Observed automatic wash control does not establish AI provenance; the available evidence does not support a numerical AI-washing assessment.",
+        "limitations":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Verify the AI function versus conventional sensors/rules, laboratory protocols, real-home performance and user controls; standards participation is not independent validation of each model.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Smartprix reports hands-on F11 laundry tests and discloses a manufacturer-supplied sample with no commercial arrangement. Observed dosing/load-sensing operation does not by itself distinguish learned AI from conventional control logic.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain technical implementation evidence and matched AI-specific tests before treating ordinary automation as either substantiated AI or washing."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"海尔智家\" 600690 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"Haier\" \"AI\" \"washing machine\" \"tested\" review"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Smartprix reports hands-on F11 laundry tests and discloses a manufacturer-supplied sample with no commercial arrangement. Observed dosing/load-sensing operation does not by itself distinguish learned AI from conventional control logic.",
+                                    "remaining_questions":  [
+                                                                "Obtain technical implementation evidence and matched AI-specific tests before treating ordinary automation as either substantiated AI or washing."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
+                            "source_ids":  [
+                                               "D10B600690A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "海尔智家 600690 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "Haier F11 washer AI one touch review load sensing HWD120"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600690A"
+                                                        ],
+                                  "alternative_strategy":  "Sought named user/site or firsthand product evidence in addition to the issuer claim.",
+                                  "remaining_questions":  [
+                                                              "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600845",
+        "company":  "Shanghai Baosight Software Co Ltd",
+        "symbols":  [
+                        "600845.SS"
+                    ],
+        "sector":  "Industrial software",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Baosight describes its steel-industry large model and external maturity assessment. December 10 follow-up: Baosight says its steel model passed CAICT industrial-model maturity assessment and its platform hosts 2,500 agents.",
+        "searches":  [
+                         "宝信软件 600845 人工智能 AI 2026",
+                         "宝信软件 600845 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "宝信 软件 宝联登 钢铁 大模型 信通院 评测",
+                         "宝信 宝联登 信通院 大模型 测评 钢铁 评估"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Baosight describes its steel-industry large model and external maturity assessment.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 2026 interim filing says the Baowu steel model passed a CAICT industrial-model maturity assessment.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "A named assessment corroborates a reviewable program, but maturity evaluation does not independently establish every steelmaking accuracy or cost claim.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the assessment certificate, test scope, plant baselines and deployed customer results; separate computing infrastructure and conventional software revenue from AI sales."
+                       },
+                       {
+                           "claim":  "Baosight says its steel model passed CAICT industrial-model maturity assessment and its platform hosts 2,500 agents.",
+                           "source_ids":  [
+                                              "D10B600845A"
+                                          ],
+                           "evidence":  "The issuer filing reports the assessment and agent count and describes converter-furnace pilots and industrial-vision software. A separately located CNKI benchmark-paper landing page failed to expose the paper; a standards-project listing is not a certificate or a benchmark result.",
+                           "evidence_source_ids":  [
+                                                       "D10B600845A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant claims identified; outcome validation insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "The expanded search distinguishes claimed assessment from actual independent test records. No accessible assessor report or measured deployment outcome was recovered, so neither assurance nor an adverse mismatch can be scored.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain CAICT assessment identifier, criteria and full results, plus furnace/vision acceptance tests and agent-use definitions."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Baosight Software 2026 interim report, reproduced filing",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12505425\u0026stockid=600845",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600845A",
+                            "title":  "Baosight 2026 interim report, pp. 8–9",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482447.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  "2026-08-20",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "The reviewed claims establish AI relevance but do not yet support a numerical discrepancy or substantiation judgment.",
+        "limitations":  "Obtain CAICT assessment identifier, criteria and full results, plus furnace/vision acceptance tests and agent-use definitions. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Baosight says its steel model passed CAICT industrial-model maturity assessment and its platform hosts 2,500 agents.",
+                            "source_ids":  [
+                                               "D10B600845A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "宝信软件 600845 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "宝信 软件 宝联登 钢铁 大模型 信通院 评测",
+                                                  "宝信 宝联登 信通院 大模型 测评 钢铁 评估"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600845A"
+                                                        ],
+                                  "alternative_strategy":  "Searched named technical application and alternative publisher/issuer locations after the initial sources were insufficient or inaccessible.",
+                                  "remaining_questions":  [
+                                                              "Obtain CAICT assessment identifier, criteria and full results, plus furnace/vision acceptance tests and agent-use definitions."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600887",
+        "company":  "Inner Mongolia Yili Industrial Group Co Ltd",
+        "symbols":  [
+                        "600887.SS"
+                    ],
+        "sector":  "Dairy products",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Yili describes AI-supported breast-milk research and formula development. December 10 follow-up: Yili\u0027s stated DeepMAMP research involves a real machine-learning workflow for screening potential human-milk antimicrobial peptides.",
+        "searches":  [
+                         "伊利股份 600887 人工智能 AI 2026",
+                         "伊利股份 600887 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "伊利 人工智能 母乳 研究 论文 AI milk study",
+                         "DeepMAMP Yili human milk antimicrobial peptide paper"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Yili describes AI-supported breast-milk research and formula development.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its published report says an AI application platform was launched to improve data processing and formulation efficiency.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "The platform is a concrete research use, but no clinical nutrition superiority or measured development-time advantage was independently established.",
+                           "confidence":  "limited",
+                           "limitations":  "Seek validation datasets, experimental confirmation and formula-safety oversight; AI-assisted concept images and AI-generated advertising are different from validated nutritional benefits."
+                       },
+                       {
+                           "claim":  "Yili\u0027s stated DeepMAMP research involves a real machine-learning workflow for screening potential human-milk antimicrobial peptides.",
+                           "source_ids":  [
+                                              "D10B600887A",
+                                              "D10B600887B"
+                                          ],
+                           "evidence":  "Yili\u0027s shareholder materials name DeepMAMP. The collaborating research institute describes LightGBM, LSTM and attention, a held-out test, screening of 45 donors\u0027 samples and laboratory testing of six candidate peptides, five with observed antimicrobial activity. It identifies the Food Chemistry paper and collaborators.",
+                           "evidence_source_ids":  [
+                                                       "D10B600887A",
+                                                       "D10B600887B"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation/function corroborated; broader performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "Matching named research and a technical account with experimental verification substantiate the limited research-use claim. This is positive methodological evidence, not absence of complaints or proof of infant-health benefits.",
+                           "confidence":  "moderate",
+                           "limitations":  "Study-participant evidence is not external replication; full journal text was inaccessible. No score is assigned to formula equivalence to breast milk, clinical infant outcomes, or sole ownership of the model. Published date is not visible in the opened institute text."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Yili digital-transformation reporting",
+                            "url":  "https://www.yili.com/uploads/2025-04-29/ae6874e4-4b8f-445a-bf5c-d875ae5b86651745927180569.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600887A",
+                            "title":  "Dalian Institute of Chemical Physics: DeepMAMP research method",
+                            "url":  "https://www.dicp.ac.cn/xwdt/kyjz/202507/t20250701_7877510.html",
+                            "source_type":  "research institution (study participant)",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        },
+                        {
+                            "id":  "D10B600887B",
+                            "title":  "Yili 2025 annual shareholder-meeting materials, p. 4",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-05-13/1225300468.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  "2026-05-13",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened the CNINFO PDF and read printed page 4, which names DeepMAMP and describes machine-learning research on human-milk nutrients."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of numerically assessed claims. The new score is confined to the supported implementation/function; earlier unscored performance, provenance and safety questions remain unresolved.",
+        "limitations":  "Study-participant evidence is not external replication; full journal text was inaccessible. No score is assigned to formula equivalence to breast milk, clinical infant outcomes, or sole ownership of the model. Published date is not visible in the opened institute text. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Yili\u0027s stated DeepMAMP research involves a real machine-learning workflow for screening potential human-milk antimicrobial peptides.",
+                            "source_ids":  [
+                                               "D10B600887A",
+                                               "D10B600887B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "伊利股份 600887 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "伊利 人工智能 母乳 研究 论文 AI milk study",
+                                                  "DeepMAMP Yili human milk antimicrobial peptide paper"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600887A",
+                                                            "D10B600887B"
+                                                        ],
+                                  "alternative_strategy":  "Changed to the exact DeepMAMP research-model name; read the collaborating institute method after journal and PubMed access failed.",
+                                  "remaining_questions":  [
+                                                              "Study-participant evidence is not external replication; full journal text was inaccessible. No score is assigned to formula equivalence to breast milk, clinical infant outcomes, or sole ownership of the model. Published date is not visible in the opened institute text."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600930",
+        "company":  "Huadian New Energy Group Corporation Limited",
+        "symbols":  [
+                        "600930.SS"
+                    ],
+        "sector":  "Renewable power",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Huadian New Energy\u0027s Yanyuan operation uses AI-assisted turbine-blade inspection. December 10 follow-up: Huadian New Energy\u0027s Yanyuan business says it uses AI analysis of drone imagery for inspection of rotating wind-turbine blades.",
+        "searches":  [
+                         "华电新能 600930 人工智能 AI 2026",
+                         "华电新能 600930 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "华电 盐源 风机 叶片 无人机 AI 巡检 记者",
+                         "盐源 风机 叶片 动态 AI 巡检 四川 2026 应用 场景 华电"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Huadian New Energy\u0027s Yanyuan operation uses AI-assisted turbine-blade inspection.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "A parent-group article describes drone imagery, cloud analysis and defect diagnosis while turbines continue operating.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "This named subsidiary workflow supports a specific deployment, but returned evidence does not establish defect sensitivity or safe operating limits.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain missed-defect rates, drone safety conditions, maintenance verification and site coverage; group-wide platform capabilities are not automatically deployed at every listed-company asset."
+                       },
+                       {
+                           "claim":  "Huadian New Energy\u0027s Yanyuan business says it uses AI analysis of drone imagery for inspection of rotating wind-turbine blades.",
+                           "source_ids":  [
+                                              "D10B600930A"
+                                          ],
+                           "evidence":  "The parent company\u0027s brand-centre article identifies the listed company\u0027s Yanyuan operation, describes image capture and cloud analysis and claims 70% inspection-efficiency improvement and 95% fault-recognition accuracy. It is promotional company reporting, not an external measurement.",
+                           "evidence_source_ids":  [
+                                                       "D10B600930A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant claims identified; outcome validation insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "Alternative mobile access recovered the operational description after regional pages failed. Neither an independent field test nor evaluation data supporting the numerical benefits was recovered, so a numerical assessment remains unsupported.",
+                           "confidence":  "limited",
+                           "limitations":  "Seek turbine/sample counts, fault ground truth, missed defects, operating limits, safety approvals and an independently verified provincial demonstration record."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "China Huadian report on Yanyuan AI turbine inspection",
+                            "url":  "https://www.chd.com.cn/site/2/2026-08-07/b8b8b8ad441d4b63b40a6e18e56e1a64.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600930A",
+                            "title":  "Huadian brand centre: AI deployment at Yanyuan wind operations",
+                            "url":  "https://m.chd.com.cn/site/2mobile/2026-07-31/9e46ebc4e07240ba85a540479f83f4dd.html",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-31",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "The reviewed claims establish AI relevance but do not yet support a numerical discrepancy or substantiation judgment.",
+        "limitations":  "Seek turbine/sample counts, fault ground truth, missed defects, operating limits, safety approvals and an independently verified provincial demonstration record. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Huadian New Energy\u0027s Yanyuan business says it uses AI analysis of drone imagery for inspection of rotating wind-turbine blades.",
+                            "source_ids":  [
+                                               "D10B600930A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "华电新能 600930 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "华电 盐源 风机 叶片 无人机 AI 巡检 记者",
+                                                  "盐源 风机 叶片 动态 AI 巡检 四川 2026 应用 场景 华电"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600930A"
+                                                        ],
+                                  "alternative_strategy":  "Searched named technical application and alternative publisher/issuer locations after the initial sources were insufficient or inaccessible.",
+                                  "remaining_questions":  [
+                                                              "Seek turbine/sample counts, fault ground truth, missed defects, operating limits, safety approvals and an independently verified provincial demonstration record."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600938",
+        "company":  "CNOOC Limited",
+        "symbols":  [
+                        "600938.SS"
+                    ],
+        "sector":  "Oil and gas exploration",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "CNOOC Limited describes AI-linked offshore production and injection coordination. December 10 follow-up: CNOOC\u0027s Haineng programme describes AI-assisted injection/production decisions and offshore safety monitoring.",
+        "searches":  [
+                         "中国海油 600938 人工智能 AI 2026",
+                         "中国海油 600938 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                         "中国海油 AI 海上 油田 智能 记者 注水 决策",
+                         "中国海油 天津 注采 智能 AI 实地 记者"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CNOOC Limited describes AI-linked offshore production and injection coordination.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its interim summary identifies intelligent oilfield development and an offshore injection-production scenario selected for a 2026 AI event.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped public-source screen; company statements are not independent performance validation.",
+                           "conditional":  false,
+                           "reasoning":  "A named operating scenario establishes relevance but does not independently isolate recovery gains or validate parent-group economic-benefit totals.",
+                           "confidence":  "limited",
+                           "limitations":  "Request field-level controls, reservoir-adjusted production comparisons and operator authority; separate CNOOC Limited from CNOOC Energy Technology and the parent group."
+                       },
+                       {
+                           "claim":  "CNOOC\u0027s Haineng programme describes AI-assisted injection/production decisions and offshore safety monitoring.",
+                           "source_ids":  [
+                                              "D10B600938A",
+                                              "D10B600938B"
+                                          ],
+                           "evidence":  "The launch report describes a data-driven injection/production loop and numerical safety and maintenance benefits attributed to the programme. An older Energy News article confirms a Tianjin-branch smart-injection tool, but only describes electronic control and testing, not AI.",
+                           "evidence_source_ids":  [
+                                                       "D10B600938A",
+                                                       "D10B600938B"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant claims identified; outcome validation insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "The alternative search separated CNOOC Ltd from separately listed Offshore Oil Engineering and CNOOC Energy Technology. Neither group launch claims nor conventional electronic control verify this listed issuer\u0027s AI benefits.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain a CNOOC Ltd field-specific implementation record, model validation and matched outcome baseline; do not import sister-company factory observations."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CNOOC Limited 2026 interim summary, reproduced filing",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12551594\u0026stockid=600938",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full source not independently audited."
+                        },
+                        {
+                            "id":  "D10B600938A",
+                            "title":  "Science and Technology Daily: CNOOC Haineng model launch",
+                            "url":  "https://www.digitalchina.gov.cn/2024/xwzx/szkx/202410/t20241015_4908059.htm",
+                            "source_type":  "reporting (launch statements)",
+                            "published_on":  "2024-10-15",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                        },
+                        {
+                            "id":  "D10B600938B",
+                            "title":  "Energy News: CNOOC Tianjin smart-injection tool trial",
+                            "url":  "https://paper.people.com.cn/zgnybwap/html/2023-01/02/content_25958398.htm",
+                            "source_type":  "reporting",
+                            "published_on":  "2023-01-02",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened and read the January 2, 2023 Energy News report; it describes electronic injection-tool control and tests, without demonstrating an AI model."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "The reviewed claims establish AI relevance but do not yet support a numerical discrepancy or substantiation judgment.",
+        "limitations":  "Obtain a CNOOC Ltd field-specific implementation record, model validation and matched outcome baseline; do not import sister-company factory observations. Prior unresolved claim limitations remain applicable.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "CNOOC\u0027s Haineng programme describes AI-assisted injection/production decisions and offshore safety monitoring.",
+                            "source_ids":  [
+                                               "D10B600938A",
+                                               "D10B600938B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "中国海油 600938 人工智能 AI 落地 应用 客户 实测 独立 评测",
+                                                  "中国海油 AI 海上 油田 智能 记者 注水 决策",
+                                                  "中国海油 天津 注采 智能 AI 实地 记者"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600938A",
+                                                            "D10B600938B"
+                                                        ],
+                                  "alternative_strategy":  "Sought field-level deployment and historical injection-tool records; rejected sister-company equipment-factory coverage as an issuer mismatch.",
+                                  "remaining_questions":  [
+                                                              "Obtain a CNOOC Ltd field-specific implementation record, model validation and matched outcome baseline; do not import sister-company factory observations."
+                                                          ]
+                              }
+    }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "TSXV-01553",
+    "company": "HIVE Digital Technologies Ltd.",
+    "symbols": [
+      "HIVE"
+    ],
+    "sector": "Technology",
+    "business_summary": "Bitcoin mining and data-centre operator expanding GPU cloud services through BUZZ HPC.",
+    "reviewed_on": "2026-12-02",
+    "review_status": "limited",
+    "ai_relevance": "Promotes AI infrastructure growth and recurring revenue from GPU cloud contracts.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "HIVE BUZZ 2026 AI revenue contracted ARR Bell Cohere",
+      "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/IVE%20REPORTS%20Q2%20REVENUE%20OF%20%2484.9%20MILLION.pdf",
+      "https://www.bce.ca/news-and-media/newsroom?article=Bell-AI-Fabric-Cohere-Hypertec-and-BUZZ-HPC-announce-landmark-deal-to-advance-sovereign-AI-in-Canada"
+    ],
+    "claims": [
+      {
+        "claim": "Promotes AI infrastructure growth and recurring revenue from GPU cloud contracts.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "November results distinguish $8.8m quarterly BUZZ HPC revenue, approximately $40m live ARR and $185m contracted ARR. Bell separately confirms the infrastructure agreement involving BUZZ, Hypertec and Cohere.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "These figures describe different time periods and deployment states and cannot be added or treated as current quarterly AI sales. Partner confirmation supports a concrete commercial relationship, not completion of every announced GPU deployment.",
+        "confidence": "Limited",
+        "limitations": "Reconcile contracted ARR with commissioning milestones, customer acceptance and future recognised revenue; obtain utilisation and service-level evidence. Current reporting does not establish misrepresentation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "November 9 fiscal Q2 2027 results",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/IVE%20REPORTS%20Q2%20REVENUE%20OF%20%2484.9%20MILLION.pdf",
+        "source_type": "Issuer material",
+        "published_on": "2026-11-09",
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Bell AI Fabric, Cohere, Hypertec and BUZZ infrastructure agreement",
+        "url": "https://www.bce.ca/news-and-media/newsroom?article=Bell-AI-Fabric-Cohere-Hypertec-and-BUZZ-HPC-announce-landmark-deal-to-advance-sovereign-AI-in-Canada",
+        "source_type": "Commercial partner announcement",
+        "published_on": "2026-06-18",
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened and inspected relevant source passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "These figures describe different time periods and deployment states and cannot be added or treated as current quarterly AI sales. Partner confirmation supports a concrete commercial relationship, not completion of every announced GPU deployment.",
+    "limitations": "Reconcile contracted ARR with commissioning milestones, customer acceptance and future recognised revenue; obtain utilisation and service-level evidence. Current reporting does not establish misrepresentation."
+  },
+  {
+    "id": "TSXHUD0003",
+    "company": "Hudbay Minerals Inc.",
+    "symbols": [
+      "HBM"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper and gold miner with operating mines and development projects.",
+    "reviewed_on": "2026-12-02",
+    "review_status": "limited",
+    "ai_relevance": "Uses random-forest models to forecast mineral properties and recovery in the Copper World feasibility study.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Hudbay artificial intelligence machine learning random forest 2026",
+      "https://www.sec.gov/Archives/edgar/data/1322422/000106299326005519/exhibit99-1.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Uses random-forest models to forecast mineral properties and recovery in the Copper World feasibility study.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The October technical report discloses development-stage R-squared values varying by target: 0.79 for copper sulfides, 0.08 for carbonates and -0.37 for oxides. It distinguishes model selection from final retraining and acknowledges weak target performance.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Detailed model and limitation disclosures support real ML work. R-squared is not percent accuracy; poor performance on one target does not prove the entire workflow is fictitious. Development validation is not realised mine productivity.",
+        "confidence": "Limited",
+        "limitations": "Obtain held-out spatial/temporal validation and operating reconciliation when production begins; assess whether broader investor summaries preserve these target-specific limitations."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Copper World definitive feasibility study technical report, sections 14 and 26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1322422/000106299326005519/exhibit99-1.htm",
+        "source_type": "Issuer-filed technical report",
+        "published_on": null,
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Detailed model and limitation disclosures support real ML work. R-squared is not percent accuracy; poor performance on one target does not prove the entire workflow is fictitious. Development validation is not realised mine productivity.",
+    "limitations": "Obtain held-out spatial/temporal validation and operating reconciliation when production begins; assess whether broader investor summaries preserve these target-specific limitations."
+  },
+  {
+    "id": "TSXV-04063",
+    "company": "Hut 8 Corp.",
+    "symbols": [
+      "HUT"
+    ],
+    "sector": "Technology",
+    "business_summary": "Energy and digital infrastructure developer serving compute-intensive workloads.",
+    "reviewed_on": "2026-12-02",
+    "review_status": "limited",
+    "ai_relevance": "Announces an 18-year $7.2bn AI infrastructure lease and targeted Q2 2027 build-out completion.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Hut 8 December 2026 AI lease build out River Bend",
+      "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Announces an 18-year $7.2bn AI infrastructure lease and targeted Q2 2027 build-out completion.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The December 1 filing identifies approximately 200 MW of existing energized utility capacity supporting the agreement, while the AI build-out remains prospective.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A signed lease and energized power are distinct from a commissioned AI facility. Contract value spans 18 years and includes rent escalation; it is not present annual revenue. The announcement itself provides timing qualifications.",
+        "confidence": "Limited",
+        "limitations": "Verify tenant identity where disclosed, contract conditions, financing, commissioning and delivered capacity. No operating outcome can yet validate a Q2 2027 delivery target."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "December 1 AI lease announcement filed with SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "source_type": "Issuer material",
+        "published_on": "2026-12-01",
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A signed lease and energized power are distinct from a commissioned AI facility. Contract value spans 18 years and includes rent escalation; it is not present annual revenue. The announcement itself provides timing qualifications.",
+    "limitations": "Verify tenant identity where disclosed, contract conditions, financing, commissioning and delivered capacity. No operating outcome can yet validate a Q2 2027 delivery target."
+  },
+  {
+    "id": "TSXHYD0008",
+    "company": "Hydro One Limited",
+    "symbols": [
+      "H"
+    ],
+    "sector": "Utilities & Pipelines",
+    "business_summary": "Ontario electricity transmission and distribution utility.",
+    "reviewed_on": "2026-12-02",
+    "review_status": "limited",
+    "ai_relevance": "Says adopted AI and an internal chatbot improve productivity, support accuracy and first-call resolution.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Hydro One artificial intelligence chatbot first call resolution 2026",
+      "https://www.hydroone.com/abouthydroone/CorporateInformation/Documents/AGM-2026-MIC.pdf",
+      "https://chartwellinc.com/conferences/hydro-ones-use-of-ai-and-analytics-strengthens-customer-journey-blueprint/"
+    ],
+    "claims": [
+      {
+        "claim": "Says adopted AI and an internal chatbot improve productivity, support accuracy and first-call resolution.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2026 circular explicitly distinguishes using AI from developing it and describes an employee-facing chatbot. A Chartwell conference account also describes analytics and around 200 identified improvement opportunities.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is an operational AI user and should not be excluded merely because it does not sell models. Identified opportunities and an award do not quantify realised savings or prove chatbot accuracy.",
+        "confidence": "Limited",
+        "limitations": "Need baseline and post-deployment first-call resolution, measured answer errors, workforce time savings and independent attribution. The Chartwell page links to a 2024 agenda and must not be treated as a new 2026 evaluation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2026 management information circular, AI section",
+        "url": "https://www.hydroone.com/abouthydroone/CorporateInformation/Documents/AGM-2026-MIC.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Hydro One customer journey conference session",
+        "url": "https://chartwellinc.com/conferences/hydro-ones-use-of-ai-and-analytics-strengthens-customer-journey-blueprint/",
+        "source_type": "Conference organiser account; company speaker",
+        "published_on": null,
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened and inspected relevant source passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is an operational AI user and should not be excluded merely because it does not sell models. Identified opportunities and an award do not quantify realised savings or prove chatbot accuracy.",
+    "limitations": "Need baseline and post-deployment first-call resolution, measured answer errors, workforce time savings and independent attribution. The Chartwell page links to a 2024 agenda and must not be treated as a new 2026 evaluation."
+  }
+]

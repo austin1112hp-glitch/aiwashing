@@ -1,0 +1,1312 @@
+﻿[
+    {
+        "id":  "SP0000899051",
+        "company":  "Allstate",
+        "symbols":  [
+                        "ALL"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 ALLIE claims-email creation/review and customer-service metrics.",
+        "searches":  [
+                         "Allstate artificial intelligence claims communications 2026 evaluation errors",
+                         "site.allstate.com artificial intelligence 2026 claims",
+                         "site.allstate.com \"AI\" \"emails\"",
+                         "Allstate 2026 ALLIE claims-email creation review and customer-service metrics  independent evaluation accuracy limitations 2026",
+                         "\"Allstate\" artificial intelligence AI implementation customer deployment",
+                         "\"Allstate\" AI independent review performance limitations claims",
+                         "\"Allstate\" AI claims emails human review independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Allstate reports AI creates or reviews ten million outbound claims emails annually and reports customer-service satisfaction metrics.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Earlier executive reporting describes GPT drafting with adjuster checks; it is not an independent audit of the newer volume or satisfaction denominator. Current investor language distinguishes creation from review. Follow-up: The investor slide separates 10 million created-or-reviewed emails from an 88% needs-met response measure for the ASC assistant.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company metrics and executive accounts; independent benefit validation unavailable.",
+                           "conditional":  false,
+                           "reasoning":  "The evidence supports AI involvement but cannot quantify communication-quality improvement or substantiate all reported 2026 outcomes. No deduction is justified solely by that gap.",
+                           "confidence":  "limited",
+                           "limitations":  "Need survey denominator, sampling method and independent claims-email error analysis."
+                       },
+                       {
+                           "claim":  "Allstate and BCG implemented a predictive customer-service model using generative-AI-derived signals to alert human representatives.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "BCG\u0027s implementation account describes transcript-derived signals added to existing customer features and alerts routed to service representatives. This supports a working human-supported prediction workflow, but its 3x/71% outcomes are partner-reported and do not independently validate claims-email accuracy or satisfaction.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "A named implementation partner explains the actual data inputs, existing-system integration and human action pathway. The scope is implementation, not the magnitude or causal validity of benefits; the existing email-performance question remains open.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need survey denominator, sampling method and independent claims-email error analysis.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Allstate 2026 investor presentation, ALLIE",
+                            "url":  "https://allstateinvestors.gcs-web.com/static-files/1d644d1f-64ae-427f-88f8-943c108a7d96",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Allstate executive on AI communications",
+                            "url":  "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/our-insurance-ai-is-nicer-than-our-agents--allstate-525919.aspx",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Improving Customer Experiences with Gen AI Tools | BCG",
+                            "url":  "https://www.bcg.com/about/client-impact/improving-customer-experiences-with-gen-ai-tools",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Email assistance is not evidence that AI independently denies claims. Earlier disputed publicity wording and current metrics have different scopes.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the actual metrics and rollout qualifiers rather than treating usage volumes as accuracy.",
+                                         "Searched separately for corroborating or contrary evaluations; The investor slide separates 10 million created-or-reviewed emails from an 88% needs-met response measure for the ASC assistant."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need survey denominator, sampling method and independent claims-email error analysis."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Allstate\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Allstate\" AI independent review performance limitations claims",
+                                                  "\"Allstate\" AI claims emails human review independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need survey denominator, sampling method and independent claims-email error analysis."
+                                                          ]
+                              },
+        "deep_review_notes":  "BCG\u0027s implementation account describes transcript-derived signals added to existing customer features and alerts routed to service representatives. This supports a working human-supported prediction workflow, but its 3x/71% outcomes are partner-reported and do not independently validate claims-email accuracy or satisfaction."
+    },
+    {
+        "id":  "SP0000764180",
+        "company":  "Altria",
+        "symbols":  [
+                        "MO"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000764180",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AltriaGPT internal assistant.",
+        "searches":  [
+                         "Altria artificial intelligence machine learning operations",
+                         "Altria AltriaGPT AI results misleading",
+                         "Altria AltriaGPT internal assistant  independent evaluation accuracy limitations 2026",
+                         "\"Altria\" artificial intelligence AI implementation customer deployment",
+                         "\"Altria\" AI independent review performance limitations claims",
+                         "\"AltriaGPT\" independent implementation productivity"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Altria says it introduced AltriaGPT and believes technology will improve efficiency.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "May 2024 disclosure identifies an internal AI resource but does not isolate realized AI benefits. Follow-up: The AltriaGPT statement remains conditional about productivity and describes consumer insights without an effect-size study.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "A use statement and expected improvements do not establish tested benefits or a misleading comparison.",
+                           "confidence":  "limited",
+                           "limitations":  "Need 2026 use coverage, comparative task performance and measured business contribution."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need 2026 use coverage, comparative task performance and measured business contribution.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Technology progress",
+                            "url":  "https://www.altria.com/en/about-altria/our-voice-and-actions/unlocking-the-power-of-technology-to-advance-our-progress",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Unlocking the Power of Technology to Advance Our Progress - Altria",
+                            "url":  "https://www.altria.com/en/about-altria/our-voice-and-actions/unlocking-the-power-of-technology-to-advance-our-progress",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Older company statement; incomplete 2026 coverage.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the internal-tool discussion and searched specifically for AltriaGPT outcome measurements.",
+                                         "Searched separately for corroborating or contrary evaluations; The AltriaGPT statement remains conditional about productivity and describes consumer insights without an effect-size study."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need 2026 use coverage, comparative task performance and measured business contribution."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Altria\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Altria\" AI independent review performance limitations claims",
+                                                  "\"AltriaGPT\" independent implementation productivity"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need 2026 use coverage, comparative task performance and measured business contribution."
+                                                          ]
+                              },
+        "deep_review_notes":  "Altria\u0027s May 2024 account says AltriaGPT was introduced internally and describes potential efficiency benefits using conditional language. Alternative AltriaGPT-specific research found issuer material and derivative case summaries, not task-level evaluation or corroborated productivity results. The initiative is eligible, but its effectiveness remains unscored."
+    },
+    {
+        "id":  "SP0001018724",
+        "company":  "Amazon",
+        "symbols":  [
+                        "AMZN"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Just Walk Out automation and human involvement",
+        "searches":  [
+                         "Amazon Just Walk Out human AI artificial intelligence",
+                         "Amazon Just Walk Out human AI claims misleading independent evaluation limitations",
+                         "Amazon Just Walk Out automation and human involvement independent evaluation accuracy limitations 2026",
+                         "\"Amazon\" \"Just Walk Out\" humans 1000 response 2024",
+                         "site.aboutamazon.com \"Just Walk Out\" \"700\"",
+                         "\"Amazon\" artificial intelligence AI implementation customer deployment",
+                         "\"Amazon\" AI independent review performance limitations claims"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Amazon describes computer vision/sensor fusion identifying items without checkout scanning.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Technical account describes models and synthetic training; company\u0027s subsequent correction says humans label training data and review some purchases, while denying live human surveillance operates the service. Follow-up: Amazon\u0027s update describes human annotation and review while rejecting continuous remote human checkout; it also updates physical-store closures separately from third-party technology use.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Human involvement alone does not establish fake AI; its frequency and marketing materiality are not independently resolved.",
+                           "confidence":  "limited",
+                           "limitations":  "Need independent intervention rates, transaction-level accuracy and audit of disputed human-work descriptions."
+                       },
+                       {
+                           "claim":  "Amazon describes internal model-safety evaluation methods and risk-category coverage consistent with the prompt sample examined by AVERI.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "AVERI manually examined 800 internal safety-evaluation prompts and found Amazon\u0027s descriptions of methods and covered safety categories consistent with the sample. It also identified weak attack sophistication, superficial refusal cues and language gaps; Amazon reports revisions. AVERI relied on Amazon\u0027s sampling assurance, received prior API donations, and granted Amazon publication approval. This evaluates test descriptions, not model safety or Just Walk Out accuracy.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "A documented external metaevaluation affirmatively checked the specific description against internal artifacts. Its disclosed sampling, conflict and publication limits restrict confidence; it does not clear model outputs or retained checkout/human-intervention claims.",
+                           "confidence":  "limited",
+                           "limitations":  "Assessment covers the fidelity of public evaluation-method descriptions to a sampled prompt set. It does not establish model safety, company-wide absence of AI washing, or resolution of retained checkout claims.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need independent intervention rates, transaction-level accuracy and audit of disputed human-work descriptions. Additional evidence request: Obtain matched original automation wording, dated human-review rates and their operational definition; contested human involvement alone is not a finding of fictitious AI.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "An inside look at the AI tech behind Just Walk Out",
+                            "url":  "https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work?linkId=235230448",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Amazon checkout-technology update",
+                            "url":  "https://www.aboutamazon.com/news/retail/amazon-just-walk-out-dash-cart-grocery-shopping-checkout-stores",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "Amazon pushes back on perception of Just Walk Out, announces expansion in third-party stores",
+                            "url":  "https://www.axios.com/2024/04/17/amazon-walk-out-store-technology-grocery-expansion",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Reviewed Amazon\u0027s rebuttal to reporting about human involvement in Just Walk Out. Annotation and exception handling do not by themselves contradict computer-vision operation. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "AVERI Pilot Report: Internal Safety Evaluation Quality at Amazon — AVERI",
+                            "url":  "https://www.averi.org/ourwork/averi-pilot-report-internal-safety-evaluation-quality-at-amazon",
+                            "source_type":  "independent",
+                            "published_on":  "2026-10-09",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Strengthening AI safety evaluation through independent third-party review",
+                            "url":  "https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-20",
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Need independent intervention rates, transaction-level accuracy and audit of disputed human-work descriptions.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reviewed Amazon\u0027s rebuttal to reporting about human involvement in Just Walk Out. Annotation and exception handling do not by themselves contradict computer-vision operation.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain matched original automation wording, dated human-review rates and their operational definition; contested human involvement alone is not a finding of fictitious AI."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "No conclusion that the checkout system lacks AI; no assessed accuracy benchmark.",
+                                     "status":  "addressed",
+                                     "disposition":  "monitoring_contested_record",
+                                     "checks":  [
+                                                    "Opened Amazon\u0027s detailed correction and January 2026 update, separating store strategy from whether computer vision operates.",
+                                                    "Searched separately for corroborating or contrary evaluations; Amazon\u0027s update describes human annotation and review while rejecting continuous remote human checkout; it also updates physical-store closures separately from third-party technology use."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "Need independent intervention rates, transaction-level accuracy and audit of disputed human-work descriptions."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Amazon\" \"Just Walk Out\" humans 1000 response 2024",
+                                                    "site.aboutamazon.com \"Just Walk Out\" \"700\""
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Reviewed Amazon\u0027s rebuttal to reporting about human involvement in Just Walk Out. Annotation and exception handling do not by themselves contradict computer-vision operation.",
+                                    "remaining_questions":  [
+                                                                "Obtain matched original automation wording, dated human-review rates and their operational definition; contested human involvement alone is not a finding of fictitious AI."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Amazon\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Amazon\" AI independent review performance limitations claims"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need independent intervention rates, transaction-level accuracy and audit of disputed human-work descriptions. Additional evidence request: Obtain matched original automation wording, dated human-review rates and their operational definition; contested human involvement alone is not a finding of fictitious AI."
+                                                          ]
+                              },
+        "deep_review_notes":  "AVERI manually examined 800 internal safety-evaluation prompts and found Amazon\u0027s descriptions of methods and covered safety categories consistent with the sample. It also identified weak attack sophistication, superficial refusal cues and language gaps; Amazon reports revisions. AVERI relied on Amazon\u0027s sampling assurance, received prior API donations, and granted Amazon publication approval. This evaluates test descriptions, not model safety or Just Walk Out accuracy."
+    },
+    {
+        "id":  "SP0001002910",
+        "company":  "Ameren",
+        "symbols":  [
+                        "AEE"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0001002910",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Athena and 2028â€“2031 grid plan.",
+        "searches":  [
+                         "\"Ameren\" \"artificial intelligence\" operations",
+                         "\"Ameren\" \"Athena\" AI results",
+                         "Ameren Athena AI 2026 benefits grid plan",
+                         "\"Ameren\" artificial intelligence AI implementation customer deployment",
+                         "\"Ameren\" AI independent review performance limitations claims"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ameren distinguishes current tactical/operational AI from possible transformational future use.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The 2026 filing describes retrieval-augmented Athena, data sources, safeguards and stages. Follow-up: ICC staff questioned governance readiness and noted that Athena appeared in the grid plan but not similarly in a data-request response. Staff recommended lifecycle review and oversight.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The staff testimony supplies a concrete governance concern, not a Commission finding of deceptive performance claims. Company safeguards remain assertions requiring implementation evidence.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the company rebuttal, final oversight requirements, complete AI inventory and application-specific outcome validation."
+                       },
+                       {
+                           "claim":  "Ameren uses AI-assisted drone-image inspection to flag potential equipment problems for human teams; wider workflow integration is still developing.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Uncrewed Systems interviews both Buzz Solutions and Ameren\u0027s James Pierce. PowerAI flags solar-panel anomalies with geolocation for crews; broader GIS integration remains in development and engineers decide what to do. Vendor savings estimates are not an independent benchmark. This supports the limited existing inspection-assistance functionality while preserving unresolved regulatory oversight and wider benefit questions.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The trade account provides customer and supplier descriptions, concrete output fields and explicit human validation/future-integration boundaries. No mismatch was found in this bounded assistance claim; cost savings and complete autonomous operation are not validated.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain the company rebuttal, final oversight requirements, complete AI inventory and application-specific outcome validation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Grid plan AI section",
+                            "url":  "https://www.icc.illinois.gov/docket/P2026-0051/documents/375149/files/657593.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "ICC staff AI oversight testimony, docket 26-0051",
+                            "url":  "https://icc.illinois.gov/docket/P2026-0051/documents/380460/files/667930.pdf",
+                            "source_type":  "regulator",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Buzz Solutions PowerAI - Uncrewed Systems",
+                            "url":  "https://www.uncrewed-systems.com/buzz-solutions-powerai/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Regulator hosting does not endorse company-submitted claims.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read ICC Staff Exhibit 13.0 and compared its AI oversight concerns with Ameren\u0027s grid-plan account."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain the company rebuttal, final oversight requirements, complete AI inventory and application-specific outcome validation."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Ameren\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ameren\" AI independent review performance limitations claims"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain the company rebuttal, final oversight requirements, complete AI inventory and application-specific outcome validation."
+                                                          ]
+                              },
+        "deep_review_notes":  "Uncrewed Systems interviews both Buzz Solutions and Ameren\u0027s James Pierce. PowerAI flags solar-panel anomalies with geolocation for crews; broader GIS integration remains in development and engineers decide what to do. Vendor savings estimates are not an independent benchmark. This supports the limited existing inspection-assistance functionality while preserving unresolved regulatory oversight and wider benefit questions."
+    },
+    {
+        "id":  "SP0000004962",
+        "company":  "American Express",
+        "symbols":  [
+                        "AXP"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI fraud prevention and 2026 operational benefits.",
+        "searches":  [
+                         "American Express AI 2026 official fraud model evaluation",
+                         "American Express machine learning fraud 30 percent Nilson 2026 evaluation",
+                         "American Express AI fraud prevention and 2026 operational benefits  independent evaluation accuracy limitations 2026",
+                         "\"American Express\" artificial intelligence AI implementation customer deployment",
+                         "\"American Express\" AI independent review performance limitations claims",
+                         "\"American Express\" \"AI\" \"coding\" measured 30% independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Amex attributes fraud prevention to AI alongside its closed-loop network and reports AI-assisted engineering time reductions.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Payments Dive corroborates the Nilson ranking but experts explain that issuer/acquirer structure makes network comparisons imperfect. The ranking does not isolate AI\u0027s contribution; no controlled engineering evaluation was reviewed. Follow-up: The annual report distinguishes deployed engineer/travel tools from pilots, and explicitly acknowledges hallucination and model bias risks.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Reported fraud ranking with attribution limitations.",
+                           "conditional":  false,
+                           "reasoning":  "Evidence neither establishes causal AI benefit nor documents a materially misleading AI claim; score remains unknown.",
+                           "confidence":  "limited",
+                           "limitations":  "Need controlled engineering-cycle and fraud-detection comparisons separating AI from network advantages."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need controlled engineering-cycle and fraud-detection comparisons separating AI from network advantages.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "American Express 2025 annual report",
+                            "url":  "https://materials.proxyvote.com/Approved/025816/20260306/AR_627769/images/American_Express-AR2025.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Amex fraud rate and structural comparison",
+                            "url":  "https://www.paymentsdive.com/news/amexs-low-fraud-rate-turns-on-its-closed-system/828716/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-08-25",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "How Amex exploits new AI tools",
+                            "url":  "https://www.paymentsdive.com/news/how-amex-exploits-new-ai-tools/816000/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Company news pages failed to open; its accessible annual-report PDF supplies the claim. Fraud ranking is not an AI accuracy benchmark.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the report\u0027s AI operations and risk sections; searched for independent validation rather than using fraud rank as model accuracy.",
+                                         "Searched separately for corroborating or contrary evaluations; The annual report distinguishes deployed engineer/travel tools from pilots, and explicitly acknowledges hallucination and model bias risks."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need controlled engineering-cycle and fraud-detection comparisons separating AI from network advantages."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"American Express\" artificial intelligence AI implementation customer deployment",
+                                                  "\"American Express\" AI independent review performance limitations claims",
+                                                  "\"American Express\" \"AI\" \"coding\" measured 30% independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need controlled engineering-cycle and fraud-detection comparisons separating AI from network advantages."
+                                                          ]
+                              },
+        "deep_review_notes":  "Payments Dive attributes the 11,000-engineer and over-30% coding-time figures to the chairman\u0027s letter. It adds an earlier executive interview about gradual customer-service adoption but no controlled coding-quality or fraud benchmark. The targeted coding query likewise located issuer claims rather than independent measurement. Benefits remain unscored."
+    },
+    {
+        "id":  "SP0000005272",
+        "company":  "American International Group",
+        "symbols":  [
+                        "AIG"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Underwriting by AIG Assist and Claims by AIG Assist in 2025 report published 2026.",
+        "searches":  [
+                         "AIG AI 2026 underwriting accuracy limitations",
+                         "site.aig.com 2026 artificial intelligence underwriting",
+                         "\"American International Group\" AI accuracy evaluation limitations 2026",
+                         "\"American International Group\" artificial intelligence AI implementation customer deployment",
+                         "\"American International Group\" AI independent review performance limitations claims",
+                         "\"AIG Assist\" Palantir underwriting independent implementation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AIG says deployed AI helped underwriting submissions and shortened some claims review work from hours to minutes.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its 10-K confirms limited-line GenAI underwriting and claims use and discloses model/data risks. Neither source isolates the causal contribution of AI to operational improvements. Follow-up: The report gives Lexington submission growth and a submit-to-bind comparison, while claims-review improvements remain explicitly limited to deployed cases.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Deployment and gains reported by management; same-issuer risk disclosure.",
+                           "conditional":  false,
+                           "reasoning":  "Actual workflows are specified, but benefit attribution cannot be independently assessed from these records; a generic model-risk disclosure is not counterproof.",
+                           "confidence":  "limited",
+                           "limitations":  "Need case selection, baseline handling time, accuracy and causal controls."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need case selection, baseline handling time, accuracy and causal controls.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AIG 2025 annual report",
+                            "url":  "https://www.aig.com/home/investor-relations/aig-2025-annual-report",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AIG 2025 Form 10-K",
+                            "url":  "https://aig.gcs-web.com/static-files/8e44dc9a-5889-460a-8cfd-896cb9118afc",
+                            "source_type":  "company",
+                            "published_on":  "2026-02-12",
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "AIG’s Zaffino: Outcomes From AI Use Went From ‘Aspirational’ to ‘Beyond Expectations’",
+                            "url":  "https://www.insurancejournal.com/news/national/2026/02/13/858033.htm",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "AIG 2025 Annual Report",
+                            "url":  "https://www.aig.com/home/investor-relations/aig-2025-annual-report",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Some-case reductions are not average all-claims reductions. No assurance about every AIG business or underwriting decision.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the AIG Assist passages and separated business-volume changes from measured review time.",
+                                         "Searched separately for corroborating or contrary evaluations; The report gives Lexington submission growth and a submit-to-bind comparison, while claims-review improvements remain explicitly limited to deployed cases."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need case selection, baseline handling time, accuracy and causal controls."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"American International Group\" artificial intelligence AI implementation customer deployment",
+                                                  "\"American International Group\" AI independent review performance limitations claims",
+                                                  "\"AIG Assist\" Palantir underwriting independent implementation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need case selection, baseline handling time, accuracy and causal controls."
+                                                          ]
+                              },
+        "deep_review_notes":  "Insurance Journal reports AIG\u0027s CEO describing AIG Assist as a companion to underwriters and portfolio matching using Palantir. The annual report confirms strategy and deployments, but these remain management accounts. Claims that submissions scaled without extra staff, work dropped to minutes, and information is unbiased require denominator, accuracy and workflow evidence beyond the reviewed accounts."
+    },
+    {
+        "id":  "SP0001053507",
+        "company":  "American Tower",
+        "symbols":  [
+                        "AMT"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0001053507",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Network-operations AI roadmap.",
+        "searches":  [
+                         "\"American Tower\" \"AI\" operations claims",
+                         "\"American Tower\" AI accuracy evaluation limitations 2026",
+                         "\"American Tower\" artificial intelligence AI implementation customer deployment",
+                         "\"American Tower\" AI independent review performance limitations claims",
+                         "\"American Tower\" \"AI\" \"dispatch\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "American Tower outlines three adoption phases.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company executive describes data ingestion/trends as current work and AI-driven decisions as later stages. Follow-up: The author says phase one is current while AI decision-making and external intelligence are later phases.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Clear staging avoids conflating roadmap with output, but benefits lack reviewed validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need verified transition dates and field-dispatch outcome data; no current autonomous-network inference."
+                       },
+                       {
+                           "claim":  "American Tower uses operational data analytics to support dispatch and maintenance while describing advanced AI decision-making as a later phase.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Wireless Infrastructure Association describes data-driven dispatch and anomaly checks while explicitly calling invoice flags rules-based and distinguishing present data analysis from future AI decision-making. It identifies operational inputs and equipment normalization. This supports bounded analytics assistance, not completed phase-two autonomous decisions or a verified savings magnitude.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The account distinguishes current analytics from later AI decision-making, but it does not isolate a substantively deployed AI component sufficiently to score. Appropriate qualification is not affirmative validation of an AI implementation.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "Evidence remains insufficient for a numerical AI assessment; rules-based automation is not taken as proof of deployed AI.",
+        "exclusion_note":  null,
+        "limitations":  "Need verified transition dates and field-dispatch outcome data; no current autonomous-network inference.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Executive AI roadmap",
+                            "url":  "https://wia.org/ai-and-analytics-at-the-core-how-american-tower-is-reimagining-network-operations/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "American Tower (AMT) Q3 2026 Earnings Call Transcript | The Motley Fool",
+                            "url":  "https://www.fool.com/earnings/call-transcripts/2026/10/27/american-tower-amt-q3-2026-earnings-call-transcript/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "AI and Analytics at the Core: How American Tower is Reimagining Network Operations | Wireless Infrastructure Association",
+                            "url":  "https://wia.org/ai-and-analytics-at-the-core-how-american-tower-is-reimagining-network-operations/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Trade-association interview, not independent test.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Rechecked the company executive\u0027s roadmap in its published industry-association article.",
+                                         "Searched separately for corroborating or contrary evaluations; The author says phase one is current while AI decision-making and external intelligence are later phases."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need verified transition dates and field-dispatch outcome data; no current autonomous-network inference."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"American Tower\" artificial intelligence AI implementation customer deployment",
+                                                  "\"American Tower\" AI independent review performance limitations claims",
+                                                  "\"American Tower\" \"AI\" \"dispatch\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need verified transition dates and field-dispatch outcome data; no current autonomous-network inference."
+                                                          ]
+                              },
+        "deep_review_notes":  "Wireless Infrastructure Association describes data-driven dispatch and anomaly checks while explicitly calling invoice flags rules-based and distinguishing present data analysis from future AI decision-making. It identifies operational inputs and equipment normalization. This supports bounded analytics assistance, not completed phase-two autonomous decisions or a verified savings magnitude."
+    },
+    {
+        "id":  "SP0001410636",
+        "company":  "American Water Works",
+        "symbols":  [
+                        "AWK"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0001410636",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 NARUC AI statements.",
+        "searches":  [
+                         "\"American Water\" \"artificial intelligence\" leak",
+                         "\"American Water\" AI leak detection official technology",
+                         "\"American Water Works\" AI accuracy evaluation limitations 2026",
+                         "\"American Water Works\" artificial intelligence AI implementation customer deployment",
+                         "\"American Water Works\" AI independent review performance limitations claims",
+                         "\"American Water\" \"artificial intelligence\" operations technology"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "American Water describes AI applications in treatment, monitoring and engagement.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Company summit release announces AI discussion and a separate leak-detection presentation. Follow-up: The underlying release announces a panel exploring applications; StockTitan\u0027s AI-written analysis is not evidence of deployed treatment improvements.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "Conference participation does not validate AI accuracy or savings.",
+                           "confidence":  "limited",
+                           "limitations":  "Need named operational models and plant-level tests, rather than conference topics."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need named operational models and plant-level tests, rather than conference topics.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Company summit release",
+                            "url":  "https://www.stocktitan.net/news/AWK/american-water-joins-dialogue-on-resilience-affordability-innovation-34qjjzyydli8.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "‘Rocket fuel’ for employees: Inside a utility’s AI journey - American Water Works Association",
+                            "url":  "https://www.awwa.org/AWWA-Articles/rocket-fuel-for-employees-inside-a-utilitys-ai-journey/",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "American Water Joins Dialogue on Resilience, Affordability, Innovation and Reliability at 2026 NARUC Winter Policy Summit",
+                            "url":  "https://www.prnewswire.com/news-releases/american-water-joins-dialogue-on-resilience-affordability-innovation-and-reliability-at-2026-naruc-winter-policy-summit-302682634.html",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Do not assume every acoustic leak system uses AI; not an exhaustive review.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Separated company release text from the host\u0027s AI summary and searched for independent water-treatment evaluation.",
+                                         "Searched separately for corroborating or contrary evaluations; The underlying release announces a panel exploring applications; StockTitan\u0027s AI-written analysis is not evidence of deployed treatment improvements."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need named operational models and plant-level tests, rather than conference topics."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "pending",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "Company AI conference participation is confirmed, but a company-specific operational claim was not established; the SJWD article concerns a different entity.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"American Water Works\" artificial intelligence AI implementation customer deployment",
+                                                  "\"American Water Works\" AI independent review performance limitations claims",
+                                                  "\"American Water\" \"artificial intelligence\" operations technology"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need named operational models and plant-level tests, rather than conference topics."
+                                                          ]
+                              },
+        "deep_review_notes":  "The first trade result concerns Spartanburg\u0027s SJWD utility, not listed American Water, and was excluded as entity-mismatched. American Water\u0027s own February 2026 conference release describes an AI panel on sector applications, not measured company deployment. A narrower company query did not resolve a named operational model; eligibility remains pending rather than assuming no AI use."
+    },
+    {
+        "id":  "SP0000820027",
+        "company":  "Ameriprise Financial",
+        "symbols":  [
+                        "AMP"
+                    ],
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "July 2026 advisor AI and net-flow claim.",
+        "searches":  [
+                         "site.ameriprise.com AI artificial intelligence 2026 assistant",
+                         "Ameriprise AI assistant evaluation limitations",
+                         "Ameriprise AI innovation 2026 advisor meeting notes review limitations",
+                         "\"Ameriprise Financial\" AI accuracy evaluation limitations 2026",
+                         "\"Ameriprise Financial\" artificial intelligence AI implementation customer deployment",
+                         "\"Ameriprise Financial\" AI independent review performance limitations claims",
+                         "\"Ameriprise\" \"AI\" \"insights\" advisors independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ameriprise says advisors using its insights tools experienced significantly higher net flows, citing internal 2024 user/non-user benchmarking.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement discloses the comparison source and retains human advisors. Search did not identify an independent analysis controlling for selection effects. Follow-up: The company identifies an internal 2024 user/non-user comparison and human advisor judgment; it does not establish causal net-flow effects.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Internally benchmarked correlation; causal benefit not verified.",
+                           "conditional":  false,
+                           "reasoning":  "Unknown confounders prevent a scored benefit assessment; internal data alone is not proof of deception.",
+                           "confidence":  "limited",
+                           "limitations":  "Need advisor-selection controls, client outcomes and an independently reviewed comparison."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need advisor-selection controls, client outcomes and an independently reviewed comparison.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ameriprise AI innovation announcement",
+                            "url":  "https://ir.ameriprise.com/news/news-details/2026/Ameriprise-Advances-AI-Innovation-Across-the-Advisor-and-Client-Experience-with-1B-Annual-Spend-on-Technology-and-AI-Capabilities/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-27",
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant passage reviewed during follow-up."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Ameriprise Financial, Inc. - Ameriprise Advances AI Innovation Across the Advisor and Client Experience with $1B Annual Spend on Technology and AI Capabilities",
+                            "url":  "https://ir.ameriprise.com/news/news-details/2026/Ameriprise-Advances-AI-Innovation-Across-the-Advisor-and-Client-Experience-with-1B-Annual-Spend-on-Technology-and-AI-Capabilities/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "The approximately $1 billion spend covers technology including AI, not AI alone. No inference about investment-return improvement.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the release\u0027s benchmarking attribution and spending denominator.",
+                                         "Searched separately for corroborating or contrary evaluations; The company identifies an internal 2024 user/non-user comparison and human advisor judgment; it does not establish causal net-flow effects."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need advisor-selection controls, client outcomes and an independently reviewed comparison."
+                                                  ],
+                          "source_ids":  [
+                                             "S1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Ameriprise Financial\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ameriprise Financial\" AI independent review performance limitations claims",
+                                                  "\"Ameriprise\" \"AI\" \"insights\" advisors independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need advisor-selection controls, client outcomes and an independently reviewed comparison."
+                                                          ]
+                              },
+        "deep_review_notes":  "Ameriprise\u0027s release says the $1 billion annual spend includes technology, platform and infrastructure alongside AI; it is not $1 billion of AI-only spending. Its higher-net-flow comparison remains an internal advisor user/non-user benchmark. Targeted searches found earnings descriptions but not controls for advisor selection or a causal client-outcome test."
+    },
+    {
+        "id":  "SP0001037868",
+        "company":  "Ametek",
+        "symbols":  [
+                        "AME"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0001037868",
+        "reviewed_on":  "2026-12-10",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Micro-Poise CTXS Plus tire X-ray inspection brochure.",
+        "searches":  [
+                         "AMETEK artificial intelligence inspection official",
+                         "AMETEK AI inspection independent accuracy evaluation",
+                         "\"AMETEK\" \"deep learning\" inspection",
+                         "\"Ametek\" AI accuracy evaluation limitations 2026",
+                         "\"Ametek\" artificial intelligence AI implementation customer deployment",
+                         "\"Ametek\" AI independent review performance limitations claims",
+                         "\"Micro-Poise\" \"deep learning\" \"defect\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "AMETEK\u0027s Micro-Poise markets automatic defect recognition using deep learning alongside classical algorithms, including autonomous operation.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The technical brochure describes tire dimensions, robot handling and operator-set warning limits; it explicitly identifies hybrid algorithms. No independent detection-rate or fastest-product benchmark located. Follow-up: Micro-Poise\u0027s product account describes operator-configured warning limits and optional defect-recognition software, narrowing any interpretation of unconditional autonomy.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Need defect-class sensitivity, false-alarm rates and current software-version testing."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 10 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need defect-class sensitivity, false-alarm rates and current software-version testing.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Micro-Poise CTXS Plus brochure",
+                            "url":  "https://www.micropoise.com/-/media/ametekmicropoise/documents/tire_industry/x_ray/ctxs-plus/brochure-ctxs-plus.pdf?la=en\u0026revision=dbeb916a-3092-4ba4-9850-e74a60d18005",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Micro-Poise CTXS Plus product listing",
+                            "url":  "https://www.linkedin.com/products/micropoise-ctxs-plus/",
+                            "source_type":  "company product account",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "AMETEK (AME) Q2 2026 Earnings Call Transcript | The Motley Fool",
+                            "url":  "https://www.fool.com/earnings/call-transcripts/2026/08/11/ametek-ame-q2-2026-earnings-call-transcript/?referring_guid=12024077-4b80-46fc-8c85-18d951990806\u0026source=financialcontent",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Lowering Costs And Changing Testing Parameters With Advanced Systems",
+                            "url":  "https://tyre-trends.com/spotlight/lowering-costs-and-changing-testing-parameters-with-advanced-systems",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-10",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "December 2023 brochure; manufacturer specifications are not independent proof of inspection accuracy or universal autonomy.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the manufacturer\u0027s product listing after its brochure returned 403.",
+                                         "Searched separately for corroborating or contrary evaluations; Micro-Poise\u0027s product account describes operator-configured warning limits and optional defect-recognition software, narrowing any interpretation of unconditional autonomy."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need defect-class sensitivity, false-alarm rates and current software-version testing."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-10",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-10",
+                                  "queries":  [
+                                                  "\"Ametek\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ametek\" AI independent review performance limitations claims",
+                                                  "\"Micro-Poise\" \"deep learning\" \"defect\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need defect-class sensitivity, false-alarm rates and current software-version testing."
+                                                          ]
+                              },
+        "deep_review_notes":  "Tyre Trends interviews Micro-Poise\u0027s Shaun Immel about deep learning added to Coll-Tech ADR and asserts inspector-free operation at multiple unnamed factories. This is attributed supplier testimony, not a customer inspection test. Defect sensitivity, false rejects, deployed software versions and representative independent plant outcomes remain unavailable, so the autonomous inspection assurance remains unscored."
+    }
+]

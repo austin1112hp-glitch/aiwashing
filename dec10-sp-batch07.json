@@ -1,0 +1,1441 @@
+﻿[
+    {
+        "id":  "SP0001071739",
+        "company":  "Centene Corporation",
+        "symbols":  [
+                        "CNC"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Centene AI efficiency and no-AI-prior-authorization-denial statement; related reimbursement complaint.",
+        "searches":  [
+                         "site.centene.com artificial intelligence 2026",
+                         "Centene AI coverage denials algorithm lawsuit 2026",
+                         "Centene Pinnacle algorithm lawsuit response artificial intelligence",
+                         "https://www.centene.com/content/dam/centenedotcom/documents/Centene-Corporate-Responsibility-2025.pdf",
+                         "\"Centene Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"Centene Corporation\" AI independent review performance limitations claims",
+                         "\"Centene\" \"AI\" \"prior authorization\" deny policy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Centene says AI improves operations and explicitly states it does not use AI to deny prior-authorization requests.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Pinnacle\u0027s complaint speculates on software-driven reimbursement denials with minimal human intervention. It does not establish the software type or directly test the distinct prior-authorization statement.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Issuer assurance with related, unproven allegations of different scope.",
+                           "conditional":  false,
+                           "reasoning":  "A reimbursement dispute cannot be treated as proof that the narrower prior-authorization assurance is false.",
+                           "confidence":  "limited",
+                           "limitations":  "Complaint allegations are not findings; software-based prediction is not necessarily ML. Operational benefit remains unverified."
+                       },
+                       {
+                           "claim":  "Centene says AI supports prior-authorization approvals but not denial, delay or modification of care.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The report describes human judgment, use-case review and delegated-vendor monitoring. These are company assertions about controls, not transaction-level audit results.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "The explicit scope is stronger than generic efficiency language but cannot establish compliance in practice or resolve complaint allegations.",
+                           "confidence":  "limited",
+                           "limitations":  "Need decision logs, vendor routing rules and independent audit samples; denial statistics alone do not establish AI causation."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need decision logs, vendor routing rules and independent audit samples; denial statistics alone do not establish AI causation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Centene 2025 Form 10-K",
+                            "url":  "https://filecache.investorroom.com/mr5ir_centene/840/CNC_10-K_2026-02-17.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2026-02-17",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Pinnacle amended complaint",
+                            "url":  "https://www.law360.com/healthcare-authority/articles/2298634/attachments/0",
+                            "source_type":  "court",
+                            "published_on":  "2024-06-07",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Centene 2025 responsibility report",
+                            "url":  "https://www.centene.com/content/dam/centenedotcom/documents/Centene-Corporate-Responsibility-2025.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Centene Corporation 2026 Proxy Statement and 2025 Annual Report",
+                            "url":  "https://www.centene.com/content/dam/centenedotcom/investor_docs/CNC-2026-Proxy-2025-Annual-Report.pdf#page=150",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Complaint allegations are not findings; software-based prediction is not necessarily ML. Operational benefit remains unverified.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the AI safeguards section and searched newer prior-authorization statements; kept litigation allegations separate."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need decision logs, vendor routing rules and independent audit samples; denial statistics alone do not establish AI causation."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Centene Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Centene Corporation\" AI independent review performance limitations claims",
+                                                  "\"Centene\" \"AI\" \"prior authorization\" deny policy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need decision logs, vendor routing rules and independent audit samples; denial statistics alone do not establish AI causation."
+                                                          ]
+                              },
+        "deep_review_notes":  "Centene\u0027s annual report attributes cost and access improvements to AI/ML, describes layered clinician oversight, and expressly excludes AI denial of prior authorization. This is a management assurance, not decision-log validation. The follow-up found no independent audit establishing either a contradiction or consistent compliance; prior-authorization benefit and safeguard claims remain unscored."
+    },
+    {
+        "id":  "SP0001130310",
+        "company":  "CenterPoint Energy",
+        "symbols":  [
+                        "CNP"
+                    ],
+        "sector":  "Utilities",
+        "cik":  "0001130310",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Neara infrastructure models and vegetation management.",
+        "searches":  [
+                         "\"CenterPoint Energy\" AI inspection official",
+                         "\"CenterPoint\" \"AI\" vegetation model results",
+                         "CenterPoint Neara AI 2026 validation vegetation results",
+                         "\"CenterPoint Energy\" artificial intelligence AI implementation customer deployment",
+                         "\"CenterPoint Energy\" AI independent review performance limitations claims",
+                         "\"CenterPoint\" \"Neara\" results AI independent"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CenterPoint says AI modeling will prioritize vegetation and grid hardening.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "2024 Neara agreement and 2025 sustainability disclosure describe modeling and drone inspection; cleared mileage is not an isolated AI impact. Follow-up: CenterPoint describes faster simulations and prioritization using condition data and digital twins. The interview also says it is developing post-mitigation QA/QC; physical work must still be executed correctly.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The interview adds evidence of use beyond an agreement. Comparing years of field inspection with minutes of simulation does not establish equivalent accuracy or causal outage savings.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain measured risk-ranking accuracy, field verification, weather-normalized outage comparisons and post-mitigation quality checks."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain measured risk-ranking accuracy, field verification, weather-normalized outage comparisons and post-mitigation quality checks.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Neara agreement",
+                            "url":  "https://investors.centerpointenergy.com/node/31476",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Sustainability report mirror",
+                            "url":  "https://financialfilings.com/filings/centerpoint-energy-inc/environmental-social-information/2026/74209650/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "2026 CenterPoint/Neara/Osmose interview",
+                            "url":  "https://www.powersystems.technology/grid-modernization-technology/technical-articles/distributech-2026-osmose-ceo-mike-adams-interviews-robert-brook-of-neara-and-eric-easton-of-centerpoint-energy/",
+                            "source_type":  "interview",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CenterPoint Energy and Neara Announce Post-Hurricane Beryl Collaboration to Advance Electric Resiliency Across Greater Houston Region | CenterPoint Energy, Inc.,",
+                            "url":  "https://investors.centerpointenergy.com/news-releases/news-release-details/centerpoint-energy-and-neara-announce-post-hurricane-beryl",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Other hardening work and weather affect outages; deployment announcements do not establish causal benefit.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the 2026 interview with CenterPoint, Neara and Osmose and checked what simulation speed and operational benefits measure."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain measured risk-ranking accuracy, field verification, weather-normalized outage comparisons and post-mitigation quality checks."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"CenterPoint Energy\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CenterPoint Energy\" AI independent review performance limitations claims",
+                                                  "\"CenterPoint\" \"Neara\" results AI independent"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain measured risk-ranking accuracy, field verification, weather-normalized outage comparisons and post-mitigation quality checks."
+                                                          ]
+                              },
+        "deep_review_notes":  "CenterPoint\u0027s Neara agreement describes modeling its Houston network to prioritize vegetation and infrastructure work. The page is a deployment agreement with expected resilience benefits; Neara\u0027s broader restoration and assessment figures cannot be treated as measured CenterPoint results. Targeted corroboration returned issuer/vendor-derived material, leaving site-specific field validation and weather-adjusted outages unresolved."
+    },
+    {
+        "id":  "SP0001324404",
+        "company":  "CF Industries",
+        "symbols":  [
+                        "CF"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0001324404",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "CF Industries recruitment AI disclosure.",
+        "searches":  [
+                         "\"CF Industries\" artificial intelligence official",
+                         "\"CF Industries\" AI claims performance evaluation",
+                         "\"CF Industries\" \"AI\" \"human\" recruitment",
+                         "\"CF Industries\" \"artificial intelligence\" manufacturing",
+                         "site.cfindustries.com artificial intelligence 2026 operations",
+                         "\"CF Industries\" \"AI\" \"predictive\"",
+                         "\"CF Industries\" artificial intelligence AI implementation customer deployment",
+                         "\"CF Industries\" AI independent review performance limitations claims",
+                         "\"CF Industries\" AI machine learning recruitment tools"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CF Industries says it may use AI/ML to identify and prioritize candidates, with final decisions made by people.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The opened careers page explicitly limits AI to support and preserves recruiter/hiring-manager judgment. No claim-specific independent assessment of actual deployment, accuracy or hiring effects located.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Potential-use notice, not proof of deployment on every vacancy or an accuracy promise. No inference that CF has no other AI uses."
+                       },
+                       {
+                           "claim":  "CF\u0027s recruitment notice describes possible AI-assisted candidate prioritization; its internal-audit role separately describes analytics and prototypes.",
+                           "evidence":  "The opened job posting lists audit data preparation, programming and monitoring responsibilities, followed by a conditional recruitment-AI notice.",
+                           "reasoning":  "Analytics job duties and possible screening use do not prove deployed AI in manufacturing or quantified hiring benefits. The notice is a disclosure, not a promise of unbiased or fully automated hiring.",
+                           "limitations":  "Need vendor/tool identification, active deployment dates, selection and override logs, validated job-related criteria and subgroup outcomes. Current public evidence does not establish a misleading benefit claim or company-wide clearance.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need vendor/tool identification, active deployment dates, selection and override logs, validated job-related criteria and subgroup outcomes. Current public evidence does not establish a misleading benefit claim or company-wide clearance.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CF Industries recruitment AI notice",
+                            "url":  "https://careers.cfindustries.com/job-posting?id=R0008360",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "CF Industries internal audit analyst and recruitment notice",
+                            "url":  "https://careers.cfindustries.com/job-posting?id=R0008360",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Job Posting | Careers",
+                            "url":  "https://careers.cfindustries.com/job-posting?id=R0008344",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Potential-use notice, not proof of deployment on every vacancy or an accuracy promise. No inference that CF has no other AI uses.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Re-read the live notice and expanded searches to operational/predictive uses; distinguished job duties from recruitment boilerplate."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need vendor/tool identification, active deployment dates, selection and override logs, validated job-related criteria and subgroup outcomes. Current public evidence does not establish a misleading benefit claim or company-wide clearance."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"CF Industries\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CF Industries\" AI independent review performance limitations claims",
+                                                  "\"CF Industries\" AI machine learning recruitment tools"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need vendor/tool identification, active deployment dates, selection and override logs, validated job-related criteria and subgroup outcomes. Current public evidence does not establish a misleading benefit claim or company-wide clearance."
+                                                          ]
+                              },
+        "deep_review_notes":  "CF\u0027s active recruitment notice is conditional: automated AI/ML tools may prioritize applicants while people make employment decisions. The notice identifies inputs but not the model, actual activation, selection outcomes or validation. It establishes relevant disclosure, not substantiated deployed functionality or evidence of misleading performance. No score is assigned."
+    },
+    {
+        "id":  "SP0001091667",
+        "company":  "Charter Communications",
+        "symbols":  [
+                        "CHTR"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Intelligence Ventures announcement",
+        "searches":  [
+                         "Charter Communications AI AI artificial intelligence",
+                         "\"Charter Communications\" AI AI limitations review failure",
+                         "site.corporate.charter.com \"AI\" \"2026\" \"Intelligence\"",
+                         "site.corporate.charter.com \"Latis\"",
+                         "\"Charter Communications\" artificial intelligence AI implementation customer deployment",
+                         "\"Charter Communications\" AI independent review performance limitations claims",
+                         "\"Charter\" \"SpectrumGPT\" AWS implementation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Charter plans AI/data-driven products and partnerships intended to create new revenue streams.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The March 2026 leadership announcement describes a newly tasked team and prospective development, not measured product outcomes.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A strategy announcement cannot establish realized revenue or privacy performance.",
+                           "confidence":  "limited",
+                           "limitations":  "No specific deployed product evaluation or privacy audit reviewed."
+                       },
+                       {
+                           "claim":  "Charter\u0027s current leadership page identifies Latis as a household intelligence platform within Spectrum\u0027s AI business unit.",
+                           "evidence":  "This supplies a named offering beyond the March team-formation announcement, but no measured targeting lift or privacy audit.",
+                           "reasoning":  "A product identity narrows the investigative scope without establishing the earlier privacy-safe or revenue-growth promises.",
+                           "limitations":  "Need product release/access terms, household-signal provenance, consent/opt-out enforcement, reidentification testing and incremental advertising outcomes.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "Charter adopted a generative-AI coding assistant through GitLab Duo with Amazon Q Developer.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Charter and AWS identify an adopted GitLab Duo/Amazon Q Developer software-development workflow and Claude Sonnet 4.5 access, with separate future plans for wider operational agents. Customer and supplier statements substantiate a narrow coding-assistant implementation; they are interested-party accounts, not independent productivity tests. Latis household-data privacy and monetization claims remain unresolved.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI component and specific operating workflow support this narrowly defined use claim; no conflicting evidence was found in the targeted review. The score does not validate benefit magnitudes, reliability, broader assurances or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need product release/access terms, household-signal provenance, consent/opt-out enforcement, reidentification testing and incremental advertising outcomes.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Charter Names John Lee Head of Intelligence Ventures | Charter",
+                            "url":  "https://corporate.charter.com/newsroom/charter-names-john-lee-head-of-intelligence-ventures",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Charter leadership page: Latis within Intelligence Ventures",
+                            "url":  "https://corporate.charter.com/leadership/rich-digeronimo",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Charter Announces Strategic Collaboration With AWS",
+                            "url":  "https://corporate.charter.com/newsroom/charter-strategic-collaboration-with-amazon-web-services",
+                            "source_type":  "company",
+                            "published_on":  "2025-11-18",
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "No specific deployed product evaluation or privacy audit reviewed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Verified Latis attribution on the issuer leadership page rather than relying on unrelated companies with the same name."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need product release/access terms, household-signal provenance, consent/opt-out enforcement, reidentification testing and incremental advertising outcomes."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Charter Communications\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Charter Communications\" AI independent review performance limitations claims",
+                                                  "\"Charter\" \"SpectrumGPT\" AWS implementation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need product release/access terms, household-signal provenance, consent/opt-out enforcement, reidentification testing and incremental advertising outcomes."
+                                                          ]
+                              },
+        "deep_review_notes":  "Charter and AWS identify an adopted GitLab Duo/Amazon Q Developer software-development workflow and Claude Sonnet 4.5 access, with separate future plans for wider operational agents. Customer and supplier statements substantiate a narrow coding-assistant implementation; they are interested-party accounts, not independent productivity tests. Latis household-data privacy and monetization claims remain unresolved."
+    },
+    {
+        "id":  "SP0000093410",
+        "company":  "Chevron Corporation",
+        "symbols":  [
+                        "CVX"
+                    ],
+        "sector":  "Energy",
+        "cik":  "0000093410",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Chevron/DataRobot robotic-inspection collaboration, June 2026.",
+        "searches":  [
+                         "\"Chevron\" artificial intelligence official operations",
+                         "\"Chevron\" AI claims criticism evaluation",
+                         "Chevron DataRobot autonomous inspections 2026 results",
+                         "\"Chevron\" \"robotics supports\" \"25 million\"",
+                         "\"Chevron Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"Chevron Corporation\" AI independent review performance limitations claims",
+                         "\"Chevron\" \"DataRobot\" autonomous inspection safety"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "DataRobot says Chevron uses AI agents to plan and assess robotic inspection missions under operational standards.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The partner release explains edge processing, existing gas sensors, vision inputs and mission-condition assessments. Search found AI-risk disclosures and energy/climate debate, not an independent test of mission safety or productivity.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Detailed partner description supports relevance, but safe autonomous performance is not independently validated here."
+                       },
+                       {
+                           "claim":  "Chevron reports more than $92 million saved and more than 143,000 at-risk hours eliminated by robotics initiatives since 2024.",
+                           "evidence":  "The November 2025 account includes tank inspection and cleaning savings and describes remote-controlled equipment and an autonomous-drone development effort.",
+                           "reasoning":  "Historical robotics totals are not measured benefits of the June 2026 DataRobot agents. Avoid assigning aggregate savings, including non-AI automation, to that specific AI deployment.",
+                           "limitations":  "Need project-level cost accounting, AI/non-AI contribution, exposure-hour definition, mission intervention/failure logs and independent safety assessment. Indexed access limits verification of the article.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need project-level cost accounting, AI/non-AI contribution, exposure-hour definition, mission intervention/failure logs and independent safety assessment. Indexed access limits verification of the article.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "DataRobot Chevron collaboration",
+                            "url":  "https://www.datarobot.com/newsroom/press/datarobot-and-chevron-collaborate-to-advance-agentic-ai-for-autonomous-inspections/",
+                            "source_type":  "partner",
+                            "published_on":  "2026-06-02",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Chevron robotics savings account",
+                            "url":  "https://www.chevron.com/newsroom/2025/q4/robotics-supports-more-efficient-workplace",
+                            "published_on":  "2025-11-10",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Inspected indexed issuer article text; direct page open failed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Chevron uses UptimeAI to strengthen operations with initial technology pilot | Control Global",
+                            "url":  "https://www.controlglobal.com/industry-news/news/55423702/chevron-uses-uptimeai-to-strengthen-operations-with-initial-technology-pilot",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-12-08",
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Detailed partner description supports relevance, but safe autonomous performance is not independently validated here.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Compared the dates and scopes of robotics savings and the later agentic collaboration; retained the access limitation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need project-level cost accounting, AI/non-AI contribution, exposure-hour definition, mission intervention/failure logs and independent safety assessment. Indexed access limits verification of the article."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Chevron Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Chevron Corporation\" AI independent review performance limitations claims",
+                                                  "\"Chevron\" \"DataRobot\" autonomous inspection safety"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need project-level cost accounting, AI/non-AI contribution, exposure-hour definition, mission intervention/failure logs and independent safety assessment. Indexed access limits verification of the article."
+                                                          ]
+                              },
+        "deep_review_notes":  "Control\u0027s December report attributes its UptimeAI account to the supplier and quotes Chevron confirming an initial pilot before a three-year agreement. Wider deployment and faster maintenance decisions remain prospective. This does not isolate AI\u0027s contribution to the separately claimed robotics savings or exposure-hour reduction. Pilot success is not a measured safety validation; those claims remain unscored."
+    },
+    {
+        "id":  "SP0000896159",
+        "company":  "Chubb Limited",
+        "symbols":  [
+                        "CB"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Chubb AI underwriting, claims and employee-productivity program.",
+        "searches":  [
+                         "site.chubb.com artificial intelligence 2026 underwriting",
+                         "Chubb AI underwriting evaluation limitations 2026",
+                         "https://s201.q4cdn.com/471466897/files/doc_presentations/2025/12/Chubb-Limited-Investor-Presentation-December-2025.pdf",
+                         "\"Chubb Limited\" artificial intelligence AI implementation customer deployment",
+                         "\"Chubb Limited\" AI independent review performance limitations claims",
+                         "\"Chubb\" artificial intelligence document processing errors"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Chubb describes AI assisting risk assessment, claims recommendations and employee work, with faster and more consistent decisions expected.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The investor presentation also calls adoption experimental; the 2026 proxy describes board oversight, not independent validation of operational benefits.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Issuer program description and governance disclosure.",
+                           "conditional":  false,
+                           "reasoning":  "No matched outcome evaluation supports a benefit score, and experimental language prevents treating ambitions as completed results.",
+                           "confidence":  "limited",
+                           "limitations":  "Insurance coverage for third-party AI liability is separate from Chubb\u0027s own AI capabilities."
+                       },
+                       {
+                           "claim":  "Chubb describes no-touch document processing and shorter claims first-contact times.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The deck anticipates over 3 million North American claim documents at an 85%+ no-touch rate and reports email-claim first contact falling from 24 to 3 hours. Broader expense/headcount goals are a three-to-four-year vision involving AI, data and process work.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Document handling is not fully autonomous claims adjudication; timing and denominators limit comparisons.",
+                           "confidence":  "limited",
+                           "limitations":  "Need realized 2026 results, document exception/error rates and attributable savings. Do not treat future transformation targets as achieved AI-only benefits."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need realized 2026 results, document exception/error rates and attributable savings. Do not treat future transformation targets as achieved AI-only benefits.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Chubb AI investor presentation",
+                            "url":  "https://s201.q4cdn.com/471466897/files/doc_presentations/2025/Dec/08/Chubb-Limited-Investor-Presentation-December-2025.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Chubb 2026 proxy",
+                            "url":  "https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/invitation-and-proxy-statement-for-the-2026-annual-general-meeting-of-shareholders.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Chubb December 2025 transformation detail",
+                            "url":  "https://s201.q4cdn.com/471466897/files/doc_presentations/2025/12/Chubb-Limited-Investor-Presentation-December-2025.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Chubb Limited Investor Presentation December 2026",
+                            "url":  "https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17",
+                            "source_type":  "company",
+                            "published_on":  "2026-12-07",
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Insurance coverage for third-party AI liability is separate from Chubb\u0027s own AI capabilities.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Inspected transformation and process-detail slides; searched for newer realized outcomes rather than treating targets as results."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need realized 2026 results, document exception/error rates and attributable savings. Do not treat future transformation targets as achieved AI-only benefits."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Chubb Limited\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Chubb Limited\" AI independent review performance limitations claims",
+                                                  "\"Chubb\" artificial intelligence document processing errors"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need realized 2026 results, document exception/error rates and attributable savings. Do not treat future transformation targets as achieved AI-only benefits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Chubb\u0027s December investor slides distinguish 2026 outcomes from 2029 targets and a ChubbLLM rollout in 2027. They report 90% no-touch North American claims-document processing and 92% Australian small-commercial new business, not universal autonomous adjudication. Digital and AI contributions are combined; no independent error sample or attributable savings reconciliation was found. These material results remain unscored."
+    },
+    {
+        "id":  "SP0000313927",
+        "company":  "Church \u0026 Dwight",
+        "symbols":  [
+                        "CHD"
+                    ],
+        "sector":  "Consumer Staples",
+        "cik":  "0000313927",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Early enterprise AI projects and training",
+        "searches":  [
+                         "\"Church \u0026 Dwight\" \"AI\" operations",
+                         "\"Church \u0026 Dwight\" \"AI\" 2026",
+                         "\"Church \u0026 Dwight\" artificial intelligence AI implementation customer deployment",
+                         "\"Church \u0026 Dwight\" AI independent review performance limitations claims",
+                         "\"Church Dwight\" \"OneTrack\" AI cameras results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Church \u0026 Dwight reports LLM access and AI uses across revenue management, R\u0026D and supply chain.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "September 2026 conference account says adoption is early and staff training is staged.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "No independently evaluated benefit or material contradiction established.",
+                           "confidence":  "limited",
+                           "limitations":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+                       },
+                       {
+                           "claim":  "Conference transcript distinguishes access/training from enterprise projects.",
+                           "source_ids":  [
+                                              "F2"
+                                          ],
+                           "evidence":  "Management describes LLM access for salaried employees, tiered training and projects in pricing, content, formulation and supply chain. The 2%-to-25% e-commerce comparison is a historical analogy.",
+                           "evidence_source_ids":  [
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source follow-up; no independently validated numerical claim/outcome gap.",
+                           "conditional":  false,
+                           "reasoning":  "Tool access and an analogy do not quantify AI-caused revenue or productivity gains.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain project-specific launch dates, adoption, controls and outcomes; do not label historical e-commerce growth as an AI result."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain project-specific launch dates, adoption, controls and outcomes; do not label historical e-commerce growth as an AI result.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Conference reporting",
+                            "url":  "https://uk.investing.com/news/stock-market-news/church--dwight-at-barclays-staples-conference-growth-model-holds-firm-93CH-4863237",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Church \u0026 Dwight September 2026 conference transcript",
+                            "url":  "https://in.investing.com/news/stock-market-news/church--dwight-at-barclays-staples-conference-growth-model-holds-firm-93CH-5587123",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-29",
+                            "review_basis":  "Opened and inspected relevant source passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Church \u0026 Dwight | Saved $300K in 5 Months | OneTrack",
+                            "url":  "https://www.onetrack.ai/case-studies/church-dwight/",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-29",
+                          "original_questions":  "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Inspected transcript passages rather than only summary bullets and resolved the e-commerce comparison\u0027s context."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain project-specific launch dates, adoption, controls and outcomes; do not label historical e-commerce growth as an AI result."
+                                                  ],
+                          "source_ids":  [
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Church \u0026 Dwight\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Church \u0026 Dwight\" AI independent review performance limitations claims",
+                                                  "\"Church Dwight\" \"OneTrack\" AI cameras results"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain project-specific launch dates, adoption, controls and outcomes; do not label historical e-commerce growth as an AI result."
+                                                          ]
+                              },
+        "deep_review_notes":  "OneTrack\u0027s Church \u0026 Dwight case study describes video/movement monitoring, supervisor alerts and AI-generated safety reviews at York, with a named logistics-manager account. It claims $287,000 annual savings, 84% fewer safety events and over 120 hours recovered weekly. These are supplier-selected results without disclosed comparison periods, exposure normalization or independent verification. The model-detail page was inaccessible, leaving the substantive AI contribution insufficiently resolved for a new score."
+    },
+    {
+        "id":  "SP0000936395",
+        "company":  "Ciena",
+        "symbols":  [
+                        "CIEN"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI network infrastructure and automation",
+        "searches":  [
+                         "Ciena AI AI artificial intelligence",
+                         "\"Ciena\" AI AI limitations review failure",
+                         "site.ciena.com \"AI\" \"2026\" \"Blue Planet\" results",
+                         "\"Ciena\" artificial intelligence AI implementation customer deployment",
+                         "\"Ciena\" AI independent review performance limitations claims",
+                         "\"Ciena\" \"Blue Planet\" customer AI deployment"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ciena promotes optical networking and AI-driven network operations as ways to meet AI demand and monetize services.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its portfolio description distinguishes physical connectivity from Blue Planet automation, but does not substantiate a defined revenue or operational gain.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "The broad commercial-benefit language lacks a sufficiently bounded evaluated outcome in this review.",
+                           "confidence":  "limited",
+                           "limitations":  "AI infrastructure supply is not itself evidence that every component runs AI; no independent performance benchmark reviewed."
+                       },
+                       {
+                           "claim":  "Ciena links network demand to AI while reporting Blue Planet automation separately from optical infrastructure.",
+                           "evidence":  "Quarterly total revenue is $1,671.1 million; Blue Planet is $23.2 million versus $27.8 million a year earlier. These are company financial results, not customer operational-benefit tests.",
+                           "reasoning":  "Overall AI-demand exposure cannot be equated with AI-software revenue or customer efficiency. A segment decline also does not establish false functionality.",
+                           "limitations":  "Need SKU-level AI revenue definitions and customer network trials measuring provisioning time, outages, manual overrides and net costs. The KDDI release and autonomy blog were inaccessible on this pass.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 13 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need SKU-level AI revenue definitions and customer network trials measuring provisioning time, outages, manual overrides and net costs. The KDDI release and autonomy blog were inaccessible on this pass.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Thrive in the AI era - Ciena",
+                            "url":  "https://www.ciena.com/insights/artificial-intelligence",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Ciena fiscal Q3 2026 segment results",
+                            "url":  "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Third-Quarter-2026-Financial-Results/default.aspx",
+                            "published_on":  "2026-09-03",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Ciena Corporation - Lumen Boosts AI Network Transformation with Blue Planet’s AI Studio and Agents",
+                            "url":  "https://investor.ciena.com/news/news-details/2026/Lumen-Boosts-AI-Network-Transformation-with-Blue-Planets-AI-Studio-and-Agents-02-19-2026/default.aspx",
+                            "source_type":  "company",
+                            "published_on":  "2026-02-19",
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "AI infrastructure supply is not itself evidence that every component runs AI; no independent performance benchmark reviewed.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened segment results and separated physical connectivity demand from automation software and customer outcomes."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need SKU-level AI revenue definitions and customer network trials measuring provisioning time, outages, manual overrides and net costs. The KDDI release and autonomy blog were inaccessible on this pass."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Ciena\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Ciena\" AI independent review performance limitations claims",
+                                                  "\"Ciena\" \"Blue Planet\" customer AI deployment"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need SKU-level AI revenue definitions and customer network trials measuring provisioning time, outages, manual overrides and net costs. The KDDI release and autonomy blog were inaccessible on this pass."
+                                                          ]
+                              },
+        "deep_review_notes":  "Ciena\u0027s February Lumen announcement names device-model creation, data discovery and digital-network-twin applications. The customer confirms introduction of AI-driven OSS workflows, while specific time reductions and expanded agentic use are expectations. The release supplies no model-level technical validation or achieved benchmark. This is relevant software activity separate from optical transport for AI workloads; numerical benefits remain unscored."
+    },
+    {
+        "id":  "SP0001739940",
+        "company":  "Cigna",
+        "symbols":  [
+                        "CI"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 Accredo clinical assistant and Health Sense; separate PxDx controversy.",
+        "searches":  [
+                         "site.cigna.com artificial intelligence 2026 claims",
+                         "Cigna PxDx not artificial intelligence lawsuit response 2026",
+                         "site.thecignagroup.com 2026 OpenAI oncology",
+                         "https://newsroom.thecignagroup.com/how-the-cigna-group-and-sierra-are-connecting-the-health-care-experience",
+                         "\"Cigna\" artificial intelligence AI implementation customer deployment",
+                         "\"Cigna\" AI independent review performance limitations claims",
+                         "\"Cigna\" \"Accredo\" \"Sierra\" AI calls"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cigna describes AI summaries assisting oncology nurses and development of patient-support tools with OpenAI.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The investor presentation differentiates current nurse use from planned tools. PxDx litigation challenges bulk post-service review, while Cigna\u0027s legislative response denies AI/ML substitution and states the process was sunset.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "S3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "New clinical-assistance claim unverified; historical automation allegations disputed.",
+                           "conditional":  false,
+                           "reasoning":  "PxDx allegations do not validate or refute the newer clinical assistant. AI classification and outcome attribution are unresolved, so no deduction is assigned.",
+                           "confidence":  "limited",
+                           "limitations":  "Plaintiffs\u0027 allegations are not findings. The presentation\u0027s patient scenario is a demonstration, not clinical validation."
+                       },
+                       {
+                           "claim":  "Sierra says the Accredo AI agent handles more than 40% of calls autonomously.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "Cigna\u0027s published discussion carries the supplier\u0027s call-handling claim and anticipated clinical benefits. Call handling is separate from oncology nurse summaries and the earlier patient demonstration.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "This is a specific deployment metric, but vendor testimony does not demonstrate clinical improvement or the quality of all resolutions.",
+                           "confidence":  "limited",
+                           "limitations":  "Need call eligibility denominator, transfer/repeat-contact rates, error review and patient outcomes; no inference about disputed claims-denial systems."
+                       },
+                       {
+                           "claim":  "Accredo uses Sierra conversational AI for member telephone interactions, with clinical judgment retained by people.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Cigna and Sierra describe a deployed conversational voice agent serving Accredo members, distinct from clinical decisions retained by professionals. Their joint discussion supports the bounded language-interaction function, but Sierra\u0027s greater-than-40% autonomy figure has no eligible-call denominator, repeat-contact analysis or error audit. The function can be narrowly assessed without endorsing that outcome or extending the conclusion to claims denial.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI component and specific operating workflow support this narrowly defined use claim; no conflicting evidence was found in the targeted review. The score does not validate benefit magnitudes, reliability, broader assurances or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need call eligibility denominator, transfer/repeat-contact rates, error review and patient outcomes; no inference about disputed claims-denial systems.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cigna September 2026 investor presentation transcript",
+                            "url":  "https://docs.publicnow.com/viewDoc?filename=33705%5CEXT%5CAFC939191167E30F40ABB9B1CA5AD2EF2FBCC82E_C5366265FDA716DA2B74E941A93F2F63D61D626D.PDF",
+                            "source_type":  "company",
+                            "published_on":  "2026-09-30",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "PxDx joint scheduling report",
+                            "url":  "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2023/08/Kisting-Leung-et-al-v.-Cigna_2025.05.23_JOINT-SCHEDULING-REPORT.pdf",
+                            "source_type":  "court",
+                            "published_on":  "2025-05-23",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "Health-plans association testimony conveying Cigna response",
+                            "url":  "https://www.cga.ct.gov/2024/insdata/TMY/2024SB-00405-R000312-Halpin%2C%20Susan%2C%20Executive%20Director-CT%20Association%20of%20Health%20Plans-Opposes-TMY.PDF",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cigna and Sierra customer-service account",
+                            "url":  "https://newsroom.thecignagroup.com/how-the-cigna-group-and-sierra-are-connecting-the-health-care-experience",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  "2026-11-03",
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "How The Cigna Group and Sierra are connecting the health care experience",
+                            "url":  "https://newsroom.thecignagroup.com/how-the-cigna-group-and-sierra-are-connecting-the-health-care-experience",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "Plaintiffs\u0027 allegations are not findings. The presentation\u0027s patient scenario is a demonstration, not clinical validation.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the November issuer-hosted supplier discussion and separated customer-service automation from clinical care."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need call eligibility denominator, transfer/repeat-contact rates, error review and patient outcomes; no inference about disputed claims-denial systems."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Cigna\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cigna\" AI independent review performance limitations claims",
+                                                  "\"Cigna\" \"Accredo\" \"Sierra\" AI calls"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need call eligibility denominator, transfer/repeat-contact rates, error review and patient outcomes; no inference about disputed claims-denial systems."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cigna and Sierra describe a deployed conversational voice agent serving Accredo members, distinct from clinical decisions retained by professionals. Their joint discussion supports the bounded language-interaction function, but Sierra\u0027s greater-than-40% autonomy figure has no eligible-call denominator, repeat-contact analysis or error audit. The function can be narrowly assessed without endorsing that outcome or extending the conclusion to claims denial."
+    },
+    {
+        "id":  "SP0000020286",
+        "company":  "Cincinnati Financial",
+        "symbols":  [
+                        "CINF"
+                    ],
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "2026 shareholder letter: underwriting reference chatbot and productivity.",
+        "searches":  [
+                         "site.cinfin.com \"2026\" \"AI\" assistants",
+                         "Cincinnati Financial AI underwriting evaluation limitations",
+                         "https://filecache.investorroom.com/mr5ir_cinfin/800/CINF_2026_Shareholder_Letter_Web_FINAL.pdf",
+                         "\"Cincinnati Financial\" artificial intelligence AI implementation customer deployment",
+                         "\"Cincinnati Financial\" AI independent review performance limitations claims",
+                         "\"Cincinnati Financial\" \"chatbot\" underwriting AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cincinnati says a proprietary generative-AI chatbot helps commercial underwriters locate reference information and that AI produces meaningful productivity gains.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The shareholder letter describes an assistive workflow, rather than autonomous underwriting. Its 2025 Form 10-K acknowledges pricing-model and technology execution risks. Neither document quantifies chatbot accuracy or isolates productivity effects.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company-described deployment; unmeasured benefit in reviewed material",
+                           "conditional":  false,
+                           "reasoning":  "A plausible described implementation does not independently establish the productivity claim; generic risk disclosures do not demonstrate washing.",
+                           "confidence":  "limited",
+                           "limitations":  "No controlled chatbot evaluation found in the targeted review; no conclusion about all underwriting models."
+                       },
+                       {
+                           "claim":  "Cincinnati describes an underwriter reference chatbot and meaningful productivity gains.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence":  "The letter specifies use of cloud-provider language models and insurance experts, with the chatbot assisting reference searches and decisions; additional profitability effects are expected.",
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped follow-up; independent substantiation remains incomplete",
+                           "conditional":  false,
+                           "reasoning":  "Calling an internally assembled application proprietary does not establish a false claim of owning its foundation model. No matched productivity result was supplied.",
+                           "confidence":  "limited",
+                           "limitations":  "Need representative time/accuracy studies, hallucination controls and actual benefit measurements; professional human participation is disclosed."
+                       },
+                       {
+                           "claim":  "Cincinnati uses a cloud-LLM reference chatbot to assist commercial underwriters.",
+                           "source_ids":  [
+                                              "D10S1",
+                                              "D10S2"
+                                          ],
+                           "evidence":  "Cincinnati\u0027s earnings discussion distinguishes ordinary workflow automation from cloud-provider LLMs powering a proprietary underwriter reference chatbot. MIT\u0027s public-disclosure inventory independently catalogs that disclosed use but does not test it. The described implementation supports a bounded human-assistance function; meaningful productivity, accuracy and profitability effects remain unmeasured in the reviewed material.",
+                           "evidence_source_ids":  [
+                                                       "D10S1",
+                                                       "D10S2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI component and specific operating workflow support this narrowly defined use claim; no conflicting evidence was found in the targeted review. The score does not validate benefit magnitudes, reliability, broader assurances or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need representative time/accuracy studies, hallucination controls and actual benefit measurements; professional human participation is disclosed.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "2026 shareholder letter",
+                            "url":  "https://filecache.investorroom.com/mr5ir_cinfin/800/CINF_2026_Shareholder_Letter_Web_FINAL.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "2025 Form 10-K",
+                            "url":  "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cincinnati 2026 shareholder letter: assistant scope",
+                            "url":  "https://filecache.investorroom.com/mr5ir_cinfin/800/CINF_2026_Shareholder_Letter_Web_FINAL.pdf",
+                            "source_type":  "Company or technology-partner disclosure",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-03",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Cincinnati Financial (CINF) Earnings Transcript | The Motley Fool",
+                            "url":  "https://www.fool.com/earnings/call-transcripts/2026/02/10/cincinnati-financial-cinf-earnings-transcript/",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-02-10",
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Cincinnati Financial AI risk disclosures | MIT AI Risk Initiative",
+                            "url":  "https://airisk.mit.edu/company-disclosures-explorer/companies/cincinnati-financial",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-13",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-03",
+                          "original_questions":  "No controlled chatbot evaluation found in the targeted review; no conclusion about all underwriting models.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the chatbot and AI Center of Excellence discussion and searched for controlled outcome evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need representative time/accuracy studies, hallucination controls and actual benefit measurements; professional human participation is disclosed."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"Cincinnati Financial\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cincinnati Financial\" AI independent review performance limitations claims",
+                                                  "\"Cincinnati Financial\" \"chatbot\" underwriting AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need representative time/accuracy studies, hallucination controls and actual benefit measurements; professional human participation is disclosed."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cincinnati\u0027s earnings discussion distinguishes ordinary workflow automation from cloud-provider LLMs powering a proprietary underwriter reference chatbot. MIT\u0027s public-disclosure inventory independently catalogs that disclosed use but does not test it. The described implementation supports a bounded human-assistance function; meaningful productivity, accuracy and profitability effects remain unmeasured in the reviewed material."
+    }
+]

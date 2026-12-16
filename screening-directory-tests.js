@@ -17,7 +17,7 @@ test("Eight companies have primary claim reviews",()=>ok(P.companies.filter(c=>c
 test("Primary claims retain limitations and unset scores",()=>ok(P.companies.flatMap(c=>c.primary_claims).every(c=>c.limits&&c.score===null)));
 test("No collection record lost",()=>ok(P.companies.every(c=>c.research)));
 test("Failures stay explicit",()=>ok(P.companies.filter(c=>c.research.errors.length).length===P.coverage.with_errors));
-test("No source collection gives incomplete, not clean",()=>{const c={id:"test",kind:"sp500",company:"Unreviewed",symbols:[],historical_case_ids:[],primary_claims:[],related_evidence:[],research:null};const a=D.assess(c,C,S);ok(a.score===null&&a.assessment.includes("incomplete"));});
+test("No source collection gives pending eligibility, not clean",()=>{const c={id:"test",kind:"sp500",company:"Unreviewed",symbols:[],historical_case_ids:[],primary_claims:[],related_evidence:[],research:null};const a=D.assess(c,C,S);ok(a.score===null&&a.screeningStatus==='pending_review');});
 test("Filtering leaves source ordering unchanged",()=>{const before=P.companies.map(c=>c.id).join(",");D.entries("sp500",C,P);ok(before===P.companies.map(c=>c.id).join(","));});
 test("Coverage distinguishes collected from scored",()=>{const c=D.coverage(P);ok(c.collected===500&&c.scored+c.unscored===500&&c.reviewed===P.coverage.reviewed);});
 const base={id:"synthetic",kind:"sp500",company:"Synthetic",symbols:[],historical_case_ids:[]};

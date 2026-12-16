@@ -1,6 +1,6 @@
 # Automatic company screening
 
-**Company review update:** Screening is the home page (`index.html`, also available at `aiwashingdetector.html`). It offers only S&P 500 companies. Historical examples are training material in `aiwashingcases.html`, not selectable screening targets. Relevant historical evidence remains linked to an S&P company where applicable. The rubric applies to supported reviewed claims; discovery leads alone remain unscored.
+**Company review update (November 30, 2026):** Company screening is at `aiwashingdetector.html`; `index.html` is the research homepage. Search covers dated S&P 500, CSI 300 and TSX rosters. Historical examples are training material in `aiwashingcases.html`, not selectable screening targets. Relevant historical evidence remains linked to matched companies where applicable. The rubric applies to supported reviewed claims; discovery leads and insufficient evidence remain unscored.
 
 Version 1.0.0. Scoring profiles reviewed October 31, 2026. Underlying library snapshot October 24, 2026.
 
@@ -8,7 +8,9 @@ Version 1.0.0. Scoring profiles reviewed October 31, 2026. Underlying library sn
 
 Open `aiwashingdetector.html`. Type a company name or ticker and select a suggestion; the assessment appears automatically. Use arrow keys and Enter or select with a pointer. No evidence entry is required. Download the assessment as JSON or standalone HTML, or print it.
 
-The selector includes 500 companies from the dated S&P roster. The separate case library preserves all 100 historical company, grouped-operation and enforcement examples, with expanded case analysis, suggested investigative records, review exercises and discussion guides. Historical summaries, dates, statuses and responses are preserved.
+The selector includes 1,464 directory entries: 500 S&P companies, 300 CSI constituents and 664 TSX issuers. Counts describe roster entries, not completed investigations or necessarily unique corporate groups across exchanges. Names, tickers and Chinese stock codes are searchable; a blank query does not show starting suggestions. TSX investment-product exclusions and grouped share classes are recorded in its roster. The separate case library preserves all 100 historical company, grouped-operation and enforcement examples, with expanded case analysis, suggested investigative records, review exercises and discussion guides. Historical summaries, dates, statuses and responses are preserved.
+
+Consult `company-review-progress.json`, `csi300-review-progress.json` and `tsx-review-progress.json` for current coverage. A saved initial screen is distinct from a follow-up pass, and a follow-up marked addressed can still require external evidence. Directory inclusion does not establish an AI-washing finding, and a company without sufficient evidence receives no score.
 
 The earlier manual workflow remains at `aiwashingreview.html` for optional investigation of new material.
 
@@ -37,7 +39,7 @@ The strongest described gap sets the extent category. These broad editorial anch
 
 100 means no identified concern in the reviewed scope, not proof that a company never engages in AI washing. A company with missing or unreviewed evidence gets no score, rather than a default 100. The current selected concern library has no level-0 records. That is selection bias, not an industry-wide result.
 
-## Aggregating S&P company reviews
+## Aggregating company reviews
 
 Each company review identifies the exact claims examined, evidence, source references, reasoning and limits. Only claims with a permitted score, reasoning, evidence and valid source references enter the aggregate. The lowest supported score determines the company display, retaining linked historical concerns. Unknown claims do not become 100 and cannot cancel a concern. An aggregate of 100 only describes the reviewed scope, even when other claims remain unresolved.
 
@@ -69,7 +71,9 @@ A type label describes the suspected or documented mechanism. It inherits the sa
 
 - `aiwashing-company-core.js`: fixed rubric, source-status interpretation and assessment calculation.
 - `aiwashing-company-data.js`: full case snapshot plus reviewed scoring annotations.
-- `aiwashing-company.js`: dropdowns, automatic rendering and exports.
+- `aiwashing-company.js`: search suggestions, automatic rendering and exports.
+- `screening-directory.js`: combined roster selection and assessment handling.
+- `sp500-screening-data.js`, `csi300-screening-data.js`, `tsx-screening-data.js`: generated market datasets; update their source review records and run the corresponding build scripts.
 - `aiwashing-company.css`: company selection and report styles.
 - `aiwashing-company-tests.html`: browser-runnable scoring checks.
 

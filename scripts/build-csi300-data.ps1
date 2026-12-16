@@ -1,5 +1,7 @@
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
+$eligibility=@{}
+if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
 $roster=Get-Content (Join-Path $root 'csi300-roster.json') -Raw -Encoding UTF8|ConvertFrom-Json
 if($roster.companies.Count -ne 300 -or @($roster.companies.id|Sort-Object -Unique).Count -ne 300){throw 'CSI roster must contain 300 distinct companies.'}
 $reviews=@{}
@@ -34,6 +36,7 @@ $records=@(foreach($c in $roster.companies){
  [pscustomobject][ordered]@{id=$c.id;kind='csi300';company=$c.company;name_zh=$c.name_zh;aliases=@($c.name_zh,($c.name_zh -replace '\s',''),$c.stock_code,($c.symbols[0] -replace '\.SS$','.SH'));symbols=@($c.symbols);exchange=$c.exchange;sector=$(if($r.sector){$r.sector}else{$c.sector});industry=$(if($r.industry){$r.industry}else{$c.industry});headquarters=$c.headquarters;historical_case_ids=@();primary_claims=@();related_evidence=@();company_review=$r;research=$research[$c.id]}
 })
 $pending=@($records|Where-Object {!$_.company_review}|Select-Object id,company,name_zh,symbols)
+foreach($record in $records){$record|Add-Member -NotePropertyName eligibility -NotePropertyValue $eligibility[$record.id] -Force}
 if(@($pending|Where-Object {!$_.id -or !$_.company -or !$_.name_zh -or !$_.symbols.Count}).Count){throw 'Incomplete pending-company identity.'}
 $followup=@($records|Where-Object {$_.company_review -and ($_.company_review.review_status -eq 'limited' -or @($_.company_review.claims|Where-Object {$null -eq $_.score -or $_.conditional}).Count)}|ForEach-Object {[ordered]@{id=$_.id;company=$_.company;name_zh=$_.name_zh;symbols=$_.symbols;questions=$_.company_review.limitations}})
 $coverage=[ordered]@{companies=300;securities=300;collected=$research.Count;filing_metadata=@($records|Where-Object {$_.research.submissions_status -eq 'collected'}).Count;annual_filings=@($records|Where-Object {$_.research.annual_filing}).Count;news_feeds=@($records|Where-Object {$_.research.news_status -eq 'collected'}).Count;with_errors=@($records|Where-Object {$_.research.errors.Count}).Count;reviewed=$reviews.Count;review_pending=$pending.Count;review_scored=@($records|Where-Object {$null -ne $_.company_review.overall_score}).Count;excluded=@($records|Where-Object {$_.company_review.review_status -eq 'excluded'}).Count;follow_up=$followup.Count}

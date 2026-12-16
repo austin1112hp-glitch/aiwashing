@@ -1,0 +1,2053 @@
+[
+  {
+    "id": "CSI600346",
+    "company": "Hengli Petrochemical Co.,Ltd.",
+    "symbols": [
+      "600346.SS"
+    ],
+    "sector": "Petrochemicals",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Hengli's annual report discusses AI and digital integration in petrochemical operations. December follow-up: Hengli discusses the national AI-plus-petrochemicals policy and opportunities for digital integration.",
+    "searches": [
+      "恒力石化 600346 人工智能 AI 2026",
+      "恒力石化 600346 人工智能 AI 应用 落地",
+      "恒力石化 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"恒力石化\" \"人工智能\" 生产"
+    ],
+    "claims": [
+      {
+        "claim": "Hengli's annual report discusses AI and digital integration in petrochemical operations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The report describes industry integration of AI, data acquisition, models and digital twins alongside the company's development strategy.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Industry-direction language must not be converted into a claim that a specific company AI system achieved measured benefits.",
+        "confidence": "limited",
+        "limitations": "Separate policy/industry discussion from issuer deployment; obtain production model validation, scope, safety controls and incremental benefits over existing process control."
+      },
+      {
+        "claim": "Hengli discusses the national AI-plus-petrochemicals policy and opportunities for digital integration.",
+        "source_ids": [
+          "D10B600346A"
+        ],
+        "evidence": "The opened annual-report passage is explicitly an industry-policy summary. It does not identify a deployed Hengli model or measured AI benefit.",
+        "evidence_source_ids": [
+          "D10B600346A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The opened annual-report passage is explicitly an industry-policy summary. It does not identify a deployed Hengli model or measured AI benefit.",
+        "confidence": "limited",
+        "limitations": "Separate issuer implementation from policy aspirations; obtain a named system, validation and operating scope."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Hengli Petrochemical 2025 annual report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101171.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600346A",
+        "title": "Hengli 2025 annual report, industry policy section",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101171.PDF",
+        "source_type": "company disclosure",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Separate issuer implementation from policy aspirations; obtain a named system, validation and operating scope.",
+    "limitations": "Separate issuer implementation from policy aspirations; obtain a named system, validation and operating scope. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "pending",
+      "reviewed_on": "2026-12-12",
+      "reason": "Hengli discusses the national AI-plus-petrochemicals policy and opportunities for digital integration. Separate issuer implementation from policy aspirations; obtain a named system, validation and operating scope.",
+      "source_ids": [
+        "D10B600346A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "恒力石化 600346 人工智能 AI 应用 落地",
+        "恒力石化 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"恒力石化\" \"人工智能\" 生产"
+      ],
+      "opened_source_ids": [
+        "D10B600346A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Separate issuer implementation from policy aspirations; obtain a named system, validation and operating scope."
+      ]
+    }
+  },
+  {
+    "id": "CSI600362",
+    "company": "Jiangxi Copper Co Ltd",
+    "symbols": [
+      "600362.SS"
+    ],
+    "sector": "Copper mining and refining",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Jiangxi Copper describes AI-model deployment and industrial applications. December follow-up: Jiangxi Copper's Dexing mine uses visual AI in remotely operated drilling and image-based flotation control.",
+    "searches": [
+      "江西铜业 600362 人工智能 AI 2026",
+      "江西铜业 600362 人工智能 AI 应用 落地",
+      "江西铜业 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"江西铜业\" AI 浮选 华为"
+    ],
+    "claims": [
+      {
+        "claim": "Jiangxi Copper describes AI-model deployment and industrial applications.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its sustainability report identifies computing infrastructure and staged model training, inference and application replication.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Infrastructure and rollout establish relevance but do not independently validate recovery-rate or safety improvements.",
+        "confidence": "limited",
+        "limitations": "Seek mine-specific deployment logs, mineral-grade-adjusted recovery comparisons and false-alert measures; computing capacity is an input, not an AI outcome."
+      },
+      {
+        "claim": "Jiangxi Copper's Dexing mine uses visual AI in remotely operated drilling and image-based flotation control.",
+        "source_ids": [
+          "D10B600362A"
+        ],
+        "evidence": "The safety administration case names the listed issuer and describes visual-AI drilling, flotation image features and grade prediction, with drilling productivity reported as 85% of manual operation. A later Nanchang government report describes group-level AI infrastructure and Guixi operations; it does not independently validate Dexing's figures.",
+        "evidence_source_ids": [
+          "D10B600362A",
+          "D10B600362B"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped AI implementation corroborated; broader performance unvalidated.",
+        "conditional": false,
+        "reasoning": "Positive AI-specific implementation evidence supports 100 only for this narrowly described use. No finding about all company claims or numerical benefits follows.",
+        "confidence": "moderate",
+        "limitations": "Government-hosted experience report is not an experimental audit. Do not generalize to all group assets or treat 85% of manual productivity as a contradiction to a superiority claim that was not made."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Jiangxi Copper 2025 sustainability report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225034783.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600362A",
+        "title": "National Mine Safety Administration: Dexing Copper Mine implementation case",
+        "url": "https://www.chinamine-safety.gov.cn/xw/zt/2018zt/mkjqryfyy/spzb/202409/t20240923_502082.shtml",
+        "source_type": "government-hosted implementation case",
+        "published_on": "2024-09-23",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      },
+      {
+        "id": "D10B600362B",
+        "title": "Nanchang government account: computing infrastructure and Jiangxi Copper operations",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34105877",
+        "source_type": "local government publication",
+        "published_on": "2026-09-20",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read the Jiangxi Copper/Guixi paragraphs; broader group claims and unverified metrics are not independent Dexing validation."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of assessed claim scores; unscored claims remain unresolved. Government-hosted experience report is not an experimental audit. Do not generalize to all group assets or treat 85% of manual productivity as a contradiction to a superiority claim that was not made.",
+    "limitations": "Government-hosted experience report is not an experimental audit. Do not generalize to all group assets or treat 85% of manual productivity as a contradiction to a superiority claim that was not made. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Jiangxi Copper's Dexing mine uses visual AI in remotely operated drilling and image-based flotation control. Government-hosted experience report is not an experimental audit. Do not generalize to all group assets or treat 85% of manual productivity as a contradiction to a superiority claim that was not made.",
+      "source_ids": [
+        "D10B600362A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "江西铜业 600362 人工智能 AI 应用 落地",
+        "江西铜业 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"江西铜业\" AI 浮选 华为"
+      ],
+      "opened_source_ids": [
+        "D10B600362A",
+        "D10B600362B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Government-hosted experience report is not an experimental audit. Do not generalize to all group assets or treat 85% of manual productivity as a contradiction to a superiority claim that was not made."
+      ]
+    }
+  },
+  {
+    "id": "CSI600372",
+    "company": "AVIC Airborne Systems Co., Ltd.",
+    "symbols": [
+      "600372.SS"
+    ],
+    "sector": "Aviation systems",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "AVIC Airborne identifies AI as a frontier technology while disclosing capability limitations. December follow-up: Subsidiary Dongfang Instruments reports local deployment of AI software and internal confidentiality rules.",
+    "searches": [
+      "中航机载 600372 人工智能 AI 2026",
+      "中航机载 600372 人工智能 AI 应用 落地",
+      "中航机载 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"中航机载\" \"东方仪表\" AI",
+      "\"中航机载\" \"东方仪表\" 人工智能 本地 部署"
+    ],
+    "claims": [
+      {
+        "claim": "AVIC Airborne identifies AI as a frontier technology while disclosing capability limitations.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 interim report expressly warns of insufficient AI technology and talent reserves and fragmented software-factory development.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "This is a material qualification of AI capability, not evidence of falsely claiming mature deployment.",
+        "confidence": "limited",
+        "limitations": "Separate the listed entity from similarly named parent companies and research institutes; require product-specific flight-critical validation before inferring autonomous functionality."
+      },
+      {
+        "claim": "Subsidiary Dongfang Instruments reports local deployment of AI software and internal confidentiality rules.",
+        "source_ids": [
+          "D10B600372A"
+        ],
+        "evidence": "The report names the subsidiary and says AI software was deployed locally and brought into use. It provides no model identity, user-test results or comparative operational outcomes.",
+        "evidence_source_ids": [
+          "D10B600372A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The report names the subsidiary and says AI software was deployed locally and brought into use. It provides no model identity, user-test results or comparative operational outcomes.",
+        "confidence": "limited",
+        "limitations": "Obtain software provenance and independent acceptance evidence; this office-software disclosure does not substantiate airborne autonomous capability."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "AVIC Airborne Systems 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225508888.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600372A",
+        "title": "AVIC Airborne 2025 sustainability report, Stockstar mirror",
+        "url": "https://stock.stockstar.com/notice/SN2026032800000159.shtml",
+        "source_type": "company disclosure",
+        "published_on": "2026-03-28",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Obtain software provenance and independent acceptance evidence; this office-software disclosure does not substantiate airborne autonomous capability.",
+    "limitations": "Obtain software provenance and independent acceptance evidence; this office-software disclosure does not substantiate airborne autonomous capability. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Subsidiary Dongfang Instruments reports local deployment of AI software and internal confidentiality rules. Obtain software provenance and independent acceptance evidence; this office-software disclosure does not substantiate airborne autonomous capability.",
+      "source_ids": [
+        "D10B600372A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中航机载 600372 人工智能 AI 应用 落地",
+        "中航机载 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"中航机载\" \"东方仪表\" AI",
+        "\"中航机载\" \"东方仪表\" 人工智能 本地 部署"
+      ],
+      "opened_source_ids": [
+        "D10B600372A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Obtain software provenance and independent acceptance evidence; this office-software disclosure does not substantiate airborne autonomous capability."
+      ]
+    }
+  },
+  {
+    "id": "CSI600426",
+    "company": "Shandong Hualu-Hengsheng Chemical Co Ltd",
+    "symbols": [
+      "600426.SS"
+    ],
+    "sector": "Chemicals",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Hualu Hengsheng says it is exploring AI applications while accelerating digital transformation. December follow-up: Hualu Hengsheng says it is exploring artificial-intelligence applications while advancing digital transformation.",
+    "searches": [
+      "华鲁恒升 600426 人工智能 AI 2026",
+      "华鲁恒升 600426 人工智能 AI 应用 落地",
+      "华鲁恒升 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"华鲁恒升\" AI 模型 应用"
+    ],
+    "claims": [
+      {
+        "claim": "Hualu Hengsheng says it is exploring AI applications while accelerating digital transformation.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 interim report places AI exploration alongside process modifications and operating improvements.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Exploration is qualified wording; record production load and longer operating cycles cannot be attributed solely to AI from this text.",
+        "confidence": "limited",
+        "limitations": "Identify actual deployed models and separate effects of engineering modifications and feedstock changes. The earlier ESG ethics-scope exclusion is not a categorical denial of AI use."
+      },
+      {
+        "claim": "Hualu Hengsheng says it is exploring artificial-intelligence applications while advancing digital transformation.",
+        "source_ids": [
+          "D10B600426A"
+        ],
+        "evidence": "The operating review preserves exploratory wording. Higher plant loading and longer operating cycles appear nearby but are not demonstrated to result from AI. Alternative searches found procurement and planning rather than validated production outcomes.",
+        "evidence_source_ids": [
+          "D10B600426A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The operating review preserves exploratory wording. Higher plant loading and longer operating cycles appear nearby but are not demonstrated to result from AI. Alternative searches found procurement and planning rather than validated production outcomes.",
+        "confidence": "limited",
+        "limitations": "A tender or exploration statement is not a completed deployment; obtain project delivery, model scope and controlled benefits."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Hualu Hengsheng 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481561.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600426A",
+        "title": "Hualu Hengsheng 2026 interim report, Sina mirror",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12504625&stockid=600426",
+        "source_type": "company disclosure",
+        "published_on": null,
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: A tender or exploration statement is not a completed deployment; obtain project delivery, model scope and controlled benefits.",
+    "limitations": "A tender or exploration statement is not a completed deployment; obtain project delivery, model scope and controlled benefits. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Hualu Hengsheng says it is exploring artificial-intelligence applications while advancing digital transformation. A tender or exploration statement is not a completed deployment; obtain project delivery, model scope and controlled benefits.",
+      "source_ids": [
+        "D10B600426A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "华鲁恒升 600426 人工智能 AI 应用 落地",
+        "华鲁恒升 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"华鲁恒升\" AI 模型 应用"
+      ],
+      "opened_source_ids": [
+        "D10B600426A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "A tender or exploration statement is not a completed deployment; obtain project delivery, model scope and controlled benefits."
+      ]
+    }
+  },
+  {
+    "id": "CSI600436",
+    "company": "Zhangzhou Pientzehuang Pharmaceutical Co Ltd",
+    "symbols": [
+      "600436.SS"
+    ],
+    "sector": "Traditional medicine",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Pien Tze Huang plans AI-assisted analysis of product mechanisms and prescription patterns. December follow-up: Pien Tze Huang says it has begun private deployment around DeepSeek R1 and Qwen models.",
+    "searches": [
+      "片仔癀 600436 人工智能 AI 2026",
+      "片仔癀 600436 人工智能 AI 应用 落地",
+      "片仔癀 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"片仔癀\" \"DeepSeek\" \"中电\""
+    ],
+    "claims": [
+      {
+        "claim": "Pien Tze Huang plans AI-assisted analysis of product mechanisms and prescription patterns.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its April 2026 disclosure describes modern data and AI methods alongside pharmacology and multicenter clinical research.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The source describes a research direction rather than a measured AI-discovered treatment benefit; no contradicted performance claim was established.",
+        "confidence": "limited",
+        "limitations": "Obtain named models, experimental validation and study results; AI-generated hypotheses must not substitute for clinical evidence."
+      },
+      {
+        "claim": "Pien Tze Huang says it has begun private deployment around DeepSeek R1 and Qwen models.",
+        "source_ids": [
+          "D10B600436A"
+        ],
+        "evidence": "The company describes staff training and a planned multimodel foundation, data platform and question-answering tools. Its language says deployment has begun; it supplies no completed acceptance test.",
+        "evidence_source_ids": [
+          "D10B600436A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The company describes staff training and a planned multimodel foundation, data platform and question-answering tools. Its language says deployment has begun; it supplies no completed acceptance test.",
+        "confidence": "limited",
+        "limitations": "Do not equate staff training or a database migration with validated AI or clinical effectiveness; verify current deployment and human review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Pien Tze Huang 2026 corporate disclosure",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262912.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600436A",
+        "title": "Pien Tze Huang: AI training and private-model platform project",
+        "url": "https://www.zzpzh.com/gsdt/info_18.aspx?itemid=38091",
+        "source_type": "company disclosure",
+        "published_on": "2025-03-06",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Do not equate staff training or a database migration with validated AI or clinical effectiveness; verify current deployment and human review.",
+    "limitations": "Do not equate staff training or a database migration with validated AI or clinical effectiveness; verify current deployment and human review. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Pien Tze Huang says it has begun private deployment around DeepSeek R1 and Qwen models. Do not equate staff training or a database migration with validated AI or clinical effectiveness; verify current deployment and human review.",
+      "source_ids": [
+        "D10B600436A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "片仔癀 600436 人工智能 AI 应用 落地",
+        "片仔癀 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"片仔癀\" \"DeepSeek\" \"中电\""
+      ],
+      "opened_source_ids": [
+        "D10B600436A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Do not equate staff training or a database migration with validated AI or clinical effectiveness; verify current deployment and human review."
+      ]
+    }
+  },
+  {
+    "id": "CSI600460",
+    "company": "Hangzhou Silan Microelectronics Co Ltd",
+    "symbols": [
+      "600460.SS"
+    ],
+    "sector": "Semiconductors",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Silan markets power-semiconductor relevance to AI data-center infrastructure. December follow-up: Silan reports participation in an award-winning AI-enabled chip design/manufacturing project.",
+    "searches": [
+      "士兰微 600460 人工智能 AI 2026",
+      "士兰微 600460 人工智能 AI 应用 落地",
+      "士兰微 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"士兰微\" \"人工智能赋能的芯片\""
+    ],
+    "claims": [
+      {
+        "claim": "Silan markets power-semiconductor relevance to AI data-center infrastructure.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its official news index lists a July 2026 presentation at an AI data-center infrastructure forum focused on power support.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Power-device participation in AI infrastructure is not a claim that the devices themselves perform AI inference; no misleading capability claim was established.",
+        "confidence": "limited",
+        "limitations": "Inspect the specific presentation, qualified customer applications and sales contribution before attributing AI revenue or functionality."
+      },
+      {
+        "claim": "Silan reports participation in an award-winning AI-enabled chip design/manufacturing project.",
+        "source_ids": [
+          "D10B600460A"
+        ],
+        "evidence": "The report names the 2024 Zhejiang science-and-technology award and separately discusses power-semiconductor demand from AI computing. The opened material does not explain the AI model's production behavior or matched benchmark.",
+        "evidence_source_ids": [
+          "D10B600460A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The report names the 2024 Zhejiang science-and-technology award and separately discusses power-semiconductor demand from AI computing. The opened material does not explain the AI model's production behavior or matched benchmark.",
+        "confidence": "limited",
+        "limitations": "Confirm award dossier and Silan-specific AI role; selling server power components alone is not evidence of AI functionality."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Silan official news: July 2026 AI infrastructure forum",
+        "url": "https://www.silan.com.cn/index.php/news.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600460A",
+        "title": "Silan 2025 sustainability report, Sina mirror",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12192840&stockid=600460",
+        "source_type": "company disclosure",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Confirm award dossier and Silan-specific AI role; selling server power components alone is not evidence of AI functionality.",
+    "limitations": "Confirm award dossier and Silan-specific AI role; selling server power components alone is not evidence of AI functionality. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Silan reports participation in an award-winning AI-enabled chip design/manufacturing project. Confirm award dossier and Silan-specific AI role; selling server power components alone is not evidence of AI functionality.",
+      "source_ids": [
+        "D10B600460A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "士兰微 600460 人工智能 AI 应用 落地",
+        "士兰微 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"士兰微\" \"人工智能赋能的芯片\""
+      ],
+      "opened_source_ids": [
+        "D10B600460A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Confirm award dossier and Silan-specific AI role; selling server power components alone is not evidence of AI functionality."
+      ]
+    }
+  },
+  {
+    "id": "CSI600482",
+    "company": "China Shipbuilding Industry Group Power Co.,Ltd",
+    "symbols": [
+      "600482.SS"
+    ],
+    "sector": "Marine power equipment",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "unclear",
+    "review_status": "limited",
+    "scope": "China Power discusses intelligent marine-power transformation and digital management. December follow-up: CSSC Power describes a general-model office assistant and digital employees for policy search and email review.",
+    "searches": [
+      "中国动力 600482 人工智能 AI 2026",
+      "中国动力 600482 人工智能 AI 应用 落地",
+      "中国动力 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"中船动力\" \"DeepSeek\""
+    ],
+    "claims": [
+      {
+        "claim": "China Power discusses intelligent marine-power transformation and digital management.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim report describes high-end, intelligent and green products, but returned text did not identify a concrete AI model or measured AI benefit.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Intelligent equipment and digital transformation cannot automatically be classified as AI claims; this scope remains unclear rather than AI-free.",
+        "confidence": "limited",
+        "limitations": "Inspect product specifications and subsidiary disclosures for machine learning; no whole-company exclusion or score follows from sparse returned evidence."
+      },
+      {
+        "claim": "CSSC Power describes a general-model office assistant and digital employees for policy search and email review.",
+        "source_ids": [
+          "D10B600482A"
+        ],
+        "evidence": "The launch account identifies March 12 availability and named assistant functions. It is a company-attributed launch narrative, not a hands-on review. A supplier-deck alternative was inaccessible.",
+        "evidence_source_ids": [
+          "D10B600482A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The launch account identifies March 12 availability and named assistant functions. It is a company-attributed launch narrative, not a hands-on review. A supplier-deck alternative was inaccessible.",
+        "confidence": "limited",
+        "limitations": "Obtain model lineage and user acceptance tests; around-the-clock availability and sensitive-email screening are not validated by launch copy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "China Shipbuilding Industry Group Power 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535009.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600482A",
+        "title": "International Shipbuilding and Offshore Network: CSSC Power AI assistant launch",
+        "url": "https://www.sohu.com/a/872295269_120407443",
+        "source_type": "company-attributed trade publication",
+        "published_on": "2025-03-17",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Obtain model lineage and user acceptance tests; around-the-clock availability and sensitive-email screening are not validated by launch copy.",
+    "limitations": "Obtain model lineage and user acceptance tests; around-the-clock availability and sensitive-email screening are not validated by launch copy. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "CSSC Power describes a general-model office assistant and digital employees for policy search and email review. Obtain model lineage and user acceptance tests; around-the-clock availability and sensitive-email screening are not validated by launch copy.",
+      "source_ids": [
+        "D10B600482A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中国动力 600482 人工智能 AI 应用 落地",
+        "中国动力 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"中船动力\" \"DeepSeek\""
+      ],
+      "opened_source_ids": [
+        "D10B600482A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Obtain model lineage and user acceptance tests; around-the-clock availability and sensitive-email screening are not validated by launch copy."
+      ]
+    }
+  },
+  {
+    "id": "CSI600489",
+    "company": "Zhongjin Gold Co Ltd",
+    "symbols": [
+      "600489.SS"
+    ],
+    "sector": "Gold mining",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Zhongjin Gold reports an AI-driven underground mining safety research project. December follow-up: Zhongjin Gold reports AI-assisted information analysis in subsidiary Liaoning Paishanlou's 5G smart-mine project.",
+    "searches": [
+      "中金黄金 600489 人工智能 AI 2026",
+      "中金黄金 600489 人工智能 AI 应用 落地",
+      "中金黄金 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"中金黄金\" \"AI\" 安全"
+    ],
+    "claims": [
+      {
+        "claim": "Zhongjin Gold reports an AI-driven underground mining safety research project.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its ESG report identifies Lingyuan Rixing's multisensor/AI platform project and provincial research funding.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "A funded research project supports relevance, but funding is not a measured safety outcome or proof of commercial maturity.",
+        "confidence": "limited",
+        "limitations": "Obtain project acceptance, underground trial conditions, incident-detection sensitivity and human escalation records before assessing claimed benefits."
+      },
+      {
+        "claim": "Zhongjin Gold reports AI-assisted information analysis in subsidiary Liaoning Paishanlou's 5G smart-mine project.",
+        "source_ids": [
+          "D10B600489A"
+        ],
+        "evidence": "The mirrored issuer report links cloud computing and AI analysis with remote mining operations and management information. Its innovation description supplies no independent AI-specific accuracy or causal safety evaluation.",
+        "evidence_source_ids": [
+          "D10B600489A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The mirrored issuer report links cloud computing and AI analysis with remote mining operations and management information. Its innovation description supplies no independent AI-specific accuracy or causal safety evaluation.",
+        "confidence": "limited",
+        "limitations": "OCR contains errors; verify material details against the original PDF and obtain model validation, incident denominators and human-control boundaries."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Zhongjin Gold 2025 ESG report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225232924.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600489A",
+        "title": "Zhongjin Gold 2025 ESG report, FinancialFilings mirror",
+        "url": "https://financialfilings.com/filings/zhongjin-gold-corp-ltd/environmental-social-information/2026/41004059/",
+        "source_type": "company disclosure",
+        "published_on": "2026-04-28",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: OCR contains errors; verify material details against the original PDF and obtain model validation, incident denominators and human-control boundaries.",
+    "limitations": "OCR contains errors; verify material details against the original PDF and obtain model validation, incident denominators and human-control boundaries. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Zhongjin Gold reports AI-assisted information analysis in subsidiary Liaoning Paishanlou's 5G smart-mine project. OCR contains errors; verify material details against the original PDF and obtain model validation, incident denominators and human-control boundaries.",
+      "source_ids": [
+        "D10B600489A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中金黄金 600489 人工智能 AI 应用 落地",
+        "中金黄金 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"中金黄金\" \"AI\" 安全"
+      ],
+      "opened_source_ids": [
+        "D10B600489A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "OCR contains errors; verify material details against the original PDF and obtain model validation, incident denominators and human-control boundaries."
+      ]
+    }
+  },
+  {
+    "id": "CSI600515",
+    "company": "Hainan Airport Infrastructure Co., Ltd",
+    "symbols": [
+      "600515.SS"
+    ],
+    "sector": "Airports and infrastructure",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Hainan Airport signed a robotics and digital-technology joint-laboratory agreement. December follow-up: Meilan Airport describes a local DeepSeek R1 operational-knowledge prototype.",
+    "searches": [
+      "海南机场 600515 人工智能 AI 2026",
+      "海南机场 600515 人工智能 AI 应用 落地",
+      "海南机场 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"海南机场\" \"美兰\" \"机器人\" DeepSeek"
+    ],
+    "claims": [
+      {
+        "claim": "Hainan Airport signed a robotics and digital-technology joint-laboratory agreement.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its June 2025 filing describes a three-year university collaboration intended to improve airport efficiency, service and costs.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "An agreement establishes planned research, not delivery of every proposed AI application. Airport-group and listed-company boundaries require care.",
+        "confidence": "limited",
+        "limitations": "Confirm participating subsidiaries, commissioned systems and passenger/safety performance. Do not infer that signing a laboratory agreement validates autonomous security decisions."
+      },
+      {
+        "claim": "Meilan Airport describes a local DeepSeek R1 operational-knowledge prototype.",
+        "source_ids": [
+          "D10B600515A"
+        ],
+        "evidence": "The report distinguishes a current 75% answer-accuracy estimate from a hoped-for 95% after dataset cleanup and future mobile access. Over-90% common-question coverage is a different metric. No reproducible test set or hands-on validation accompanies those figures.",
+        "evidence_source_ids": [
+          "D10B600515A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The report distinguishes a current 75% answer-accuracy estimate from a hoped-for 95% after dataset cleanup and future mobile access. Over-90% common-question coverage is a different metric. No reproducible test set or hands-on validation accompanies those figures.",
+        "confidence": "limited",
+        "limitations": "Confirm listed-issuer ownership and deployment version; do not chart the future 95% goal as an achieved promise breached by current 75% results."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Hainan Airport university collaboration disclosure",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-06-17/1223887011.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600515A",
+        "title": "Nanfang Plus: Meilan Airport local DeepSeek exploration",
+        "url": "https://static.nfnews.com/content/202503/03/c11041437.html?enterColumnId=13298",
+        "source_type": "reporting with company-attributed figures",
+        "published_on": "2025-03-03",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Confirm listed-issuer ownership and deployment version; do not chart the future 95% goal as an achieved promise breached by current 75% results.",
+    "limitations": "Confirm listed-issuer ownership and deployment version; do not chart the future 95% goal as an achieved promise breached by current 75% results. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Meilan Airport describes a local DeepSeek R1 operational-knowledge prototype. Confirm listed-issuer ownership and deployment version; do not chart the future 95% goal as an achieved promise breached by current 75% results.",
+      "source_ids": [
+        "D10B600515A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "海南机场 600515 人工智能 AI 应用 落地",
+        "海南机场 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"海南机场\" \"美兰\" \"机器人\" DeepSeek"
+      ],
+      "opened_source_ids": [
+        "D10B600515A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Confirm listed-issuer ownership and deployment version; do not chart the future 95% goal as an achieved promise breached by current 75% results."
+      ]
+    }
+  },
+  {
+    "id": "CSI600519",
+    "company": "Kweichow Moutai Co Ltd",
+    "symbols": [
+      "600519.SS"
+    ],
+    "sector": "Alcoholic beverages",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Kweichow Moutai plans AI agents in key business scenarios. December follow-up: Moutai's policy addresses AI marketing content, service assistants and internal tools.",
+    "searches": [
+      "贵州茅台 600519 人工智能 AI 2026",
+      "贵州茅台 600519 人工智能 AI 应用 落地",
+      "贵州茅台 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"贵州茅台\" AI 智能体 客户"
+    ],
+    "claims": [
+      {
+        "claim": "Kweichow Moutai plans AI agents in key business scenarios.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2025 annual report's 2026 operating plan places agents alongside iMoutai optimization and internal-system construction.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The plan supplies a bounded future intention; digital-sales growth is not evidence of AI effectiveness.",
+        "confidence": "limited",
+        "limitations": "Identify delivered agents, tasks, staff review and attributable packaging or service improvements; preserve the distinction between a plan and deployed performance."
+      },
+      {
+        "claim": "Moutai's policy addresses AI marketing content, service assistants and internal tools.",
+        "source_ids": [
+          "D10B600519A"
+        ],
+        "evidence": "The policy requires model provenance, records and human intervention and cautions against misleading alcohol-related outputs. A governance rule describes permitted use and controls rather than measured deployment performance.",
+        "evidence_source_ids": [
+          "D10B600519A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The policy requires model provenance, records and human intervention and cautions against misleading alcohol-related outputs. A governance rule describes permitted use and controls rather than measured deployment performance.",
+        "confidence": "limited",
+        "limitations": "Obtain implemented-tool inventory and operational evidence; policy adoption alone does not establish compliant outputs or efficacy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Kweichow Moutai 2025 annual report, reproduced filing",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000351&gather=1&id=12104117",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600519A",
+        "title": "Moutai AI application governance policy",
+        "url": "https://www.moutai.com.cn/mtgf/2026-09/14/article_2026091410533495547.html",
+        "source_type": "company disclosure",
+        "published_on": "2026-09-14",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Obtain implemented-tool inventory and operational evidence; policy adoption alone does not establish compliant outputs or efficacy.",
+    "limitations": "Obtain implemented-tool inventory and operational evidence; policy adoption alone does not establish compliant outputs or efficacy. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Moutai's policy addresses AI marketing content, service assistants and internal tools. Obtain implemented-tool inventory and operational evidence; policy adoption alone does not establish compliant outputs or efficacy.",
+      "source_ids": [
+        "D10B600519A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "贵州茅台 600519 人工智能 AI 应用 落地",
+        "贵州茅台 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"贵州茅台\" AI 智能体 客户"
+      ],
+      "opened_source_ids": [
+        "D10B600519A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Obtain implemented-tool inventory and operational evidence; policy adoption alone does not establish compliant outputs or efficacy."
+      ]
+    }
+  },
+  {
+    "id": "CSI600547",
+    "company": "Shandong Gold-Mining Co Ltd",
+    "symbols": [
+      "600547.SS"
+    ],
+    "sector": "Gold mining",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shandong Gold describes AI-assisted exploration research. December follow-up: Shandong Gold describes AI within a broader smart-mine transformation and remote-operation program.",
+    "searches": [
+      "山东黄金 600547 人工智能 AI 2026",
+      "山东黄金 600547 人工智能 AI 应用 落地",
+      "山东黄金 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"山东黄金\" \"智慧大脑\" 华为"
+    ],
+    "claims": [
+      {
+        "claim": "Shandong Gold describes AI-assisted exploration research.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 interim report lists AI prospecting among research-project and patent directions.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Research activity supports relevance but a patent/project count does not establish new economically recoverable reserves attributable to AI.",
+        "confidence": "limited",
+        "limitations": "Request blind prospective drill validation, geological baselines, unsuccessful targets and listed-subsidiary scope; separate group exploration projects from issuer results."
+      },
+      {
+        "claim": "Shandong Gold describes AI within a broader smart-mine transformation and remote-operation program.",
+        "source_ids": [
+          "D10B600547A"
+        ],
+        "evidence": "The full case describes Sanshandao remote controls, network infrastructure, data lakes and autonomous locomotives. Its aggregate efficiency and staffing figures combine many technologies; the author is a Shandong Gold employee, not an independent evaluator.",
+        "evidence_source_ids": [
+          "D10B600547A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The full case describes Sanshandao remote controls, network infrastructure, data lakes and autonomous locomotives. Its aggregate efficiency and staffing figures combine many technologies; the author is a Shandong Gold employee, not an independent evaluator.",
+        "confidence": "limited",
+        "limitations": "Distinguish learned AI from ordinary automation and isolate AI contributions; broad group claims need listed-asset mapping."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shandong Gold 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530687.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600547A",
+        "title": "HuaweiTech: Shandong Gold digitization case by its intelligent-systems director",
+        "url": "https://www.huawei.com/cn/publications/huaweitech/202204",
+        "source_type": "company-authored partner-hosted case",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Distinguish learned AI from ordinary automation and isolate AI contributions; broad group claims need listed-asset mapping.",
+    "limitations": "Distinguish learned AI from ordinary automation and isolate AI contributions; broad group claims need listed-asset mapping. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Shandong Gold describes AI within a broader smart-mine transformation and remote-operation program. Distinguish learned AI from ordinary automation and isolate AI contributions; broad group claims need listed-asset mapping.",
+      "source_ids": [
+        "D10B600547A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "山东黄金 600547 人工智能 AI 应用 落地",
+        "山东黄金 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"山东黄金\" \"智慧大脑\" 华为"
+      ],
+      "opened_source_ids": [
+        "D10B600547A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Distinguish learned AI from ordinary automation and isolate AI contributions; broad group claims need listed-asset mapping."
+      ]
+    }
+  },
+  {
+    "id": "CSI600549",
+    "company": "Xiamen Tungsten Co Ltd",
+    "symbols": [
+      "600549.SS"
+    ],
+    "sector": "Tungsten and advanced materials",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Xiamen Tungsten describes AI capacity, governance and agent integration. December follow-up: Xiamen Tungsten plans increased AI computing, AI governance and integration of intelligent agents.",
+    "searches": [
+      "厦门钨业 600549 人工智能 AI 2026",
+      "厦门钨业 600549 人工智能 AI 应用 落地",
+      "厦门钨业 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"厦门钨业\" \"AI\" \"智能体\""
+    ],
+    "claims": [
+      {
+        "claim": "Xiamen Tungsten describes AI capacity, governance and agent integration.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its interim report explicitly pairs AI computing and management rules with manufacturing digitization and cross-border data-compliance exploration.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "These are concrete governance and rollout activities, but do not quantify a delivered AI output advantage.",
+        "confidence": "limited",
+        "limitations": "Obtain agent-level deployment records, cross-border data controls and manufacturing benefit baselines; do not equate computing investment with successful automation."
+      },
+      {
+        "claim": "Xiamen Tungsten plans increased AI computing, AI governance and integration of intelligent agents.",
+        "source_ids": [
+          "D10B600549A"
+        ],
+        "evidence": "The relevant passage is explicitly in second-half planned work. Elsewhere, the report discusses materials demand from AI infrastructure, which is a separate commercial exposure.",
+        "evidence_source_ids": [
+          "D10B600549A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The relevant passage is explicitly in second-half planned work. Elsewhere, the report discusses materials demand from AI infrastructure, which is a separate commercial exposure.",
+        "confidence": "limited",
+        "limitations": "Future agent integration cannot be treated as delivered benefits; seek deployed workflows, model provenance and acceptance results."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Xiamen Tungsten 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485968.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600549A",
+        "title": "Xiamen Tungsten 2026 interim report, Sina mirror",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12510413&stockid=600549",
+        "source_type": "company disclosure",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Future agent integration cannot be treated as delivered benefits; seek deployed workflows, model provenance and acceptance results.",
+    "limitations": "Future agent integration cannot be treated as delivered benefits; seek deployed workflows, model provenance and acceptance results. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Xiamen Tungsten plans increased AI computing, AI governance and integration of intelligent agents. Future agent integration cannot be treated as delivered benefits; seek deployed workflows, model provenance and acceptance results.",
+      "source_ids": [
+        "D10B600549A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "厦门钨业 600549 人工智能 AI 应用 落地",
+        "厦门钨业 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"厦门钨业\" \"AI\" \"智能体\""
+      ],
+      "opened_source_ids": [
+        "D10B600549A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Future agent integration cannot be treated as delivered benefits; seek deployed workflows, model provenance and acceptance results."
+      ]
+    }
+  },
+  {
+    "id": "CSI600584",
+    "company": "JCET Group Co., Ltd.",
+    "symbols": [
+      "600584.SS"
+    ],
+    "sector": "Semiconductor packaging",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "JCET describes advanced packaging for high-performance computing and AI edge applications. December follow-up: JCET markets advanced packaging for AI and high-performance-computing chips.",
+    "searches": [
+      "长电科技 600584 人工智能 AI 2026",
+      "长电科技 600584 人工智能 AI 应用 落地",
+      "长电科技 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"JCET\" AI packaging customer XDFOI"
+    ],
+    "claims": [
+      {
+        "claim": "JCET describes advanced packaging for high-performance computing and AI edge applications.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 interim filing lists packaging technology and capacity supporting AI-related markets.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Providing packaging for AI chips is a hardware-service claim, not a representation of proprietary AI intelligence. Revenue categories need careful interpretation.",
+        "confidence": "limited",
+        "limitations": "Verify customer qualification and the AI share of computing revenue; do not assign all computing growth to AI or infer model capability from packaging expertise."
+      },
+      {
+        "claim": "JCET markets advanced packaging for AI and high-performance-computing chips.",
+        "source_ids": [
+          "D10B600584A"
+        ],
+        "evidence": "The announcement distinguishes small-volume production at 3x and 5.5x reticle sizes from larger customer-development packages. It describes interposers, bridges and packaging reliability work, not an AI algorithm in the packaging itself.",
+        "evidence_source_ids": [
+          "D10B600584A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The announcement distinguishes small-volume production at 3x and 5.5x reticle sizes from larger customer-development packages. It describes interposers, bridges and packaging reliability work, not an AI algorithm in the packaging itself.",
+        "confidence": "limited",
+        "limitations": "Confirm customer-qualified production and application scope; AI end-market exposure does not establish AI execution or independent performance validation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "JCET 2026 interim report, reproduced filing",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12513130&stockid=600584",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600584A",
+        "title": "JCET XDFOI packaging announcement, Chiplet Marketplace",
+        "url": "https://chiplet-marketplace.com/insights/news/jcet-xdfoi-computing-integration-platform",
+        "source_type": "company announcement syndication",
+        "published_on": "2026-12-07",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Confirm customer-qualified production and application scope; AI end-market exposure does not establish AI execution or independent performance validation.",
+    "limitations": "Confirm customer-qualified production and application scope; AI end-market exposure does not establish AI execution or independent performance validation. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "JCET markets advanced packaging for AI and high-performance-computing chips. Confirm customer-qualified production and application scope; AI end-market exposure does not establish AI execution or independent performance validation.",
+      "source_ids": [
+        "D10B600584A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "长电科技 600584 人工智能 AI 应用 落地",
+        "长电科技 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"JCET\" AI packaging customer XDFOI"
+      ],
+      "opened_source_ids": [
+        "D10B600584A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Confirm customer-qualified production and application scope; AI end-market exposure does not establish AI execution or independent performance validation."
+      ]
+    }
+  },
+  {
+    "id": "CSI600600",
+    "company": "Tsingtao Brewery Co Ltd",
+    "symbols": [
+      "600600.SS"
+    ],
+    "sector": "Brewing",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Tsingtao participates in an embodied-intelligence retail robot collaboration. December follow-up: Previously identified Tsingtao retail-robot collaboration requires full-source verification.",
+    "searches": [
+      "青岛啤酒 600600 人工智能 AI 2026",
+      "青岛啤酒 600600 人工智能 AI 应用 落地",
+      "青岛啤酒 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"青岛啤酒\" \"银河通用\" 机器人"
+    ],
+    "claims": [
+      {
+        "claim": "Tsingtao participates in an embodied-intelligence retail robot collaboration.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "A July 2026 Qingdao government announcement identifies the brewer and Galaxy General's robot retail/service initiative.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The event establishes a deployment/collaboration context but not unattended reliability or improved business economics.",
+        "confidence": "limited",
+        "limitations": "Confirm listed-company contracts, human assistance, service completion and downtime; a festival demonstration cannot establish fleet-wide autonomous performance."
+      },
+      {
+        "claim": "Previously identified Tsingtao retail-robot collaboration requires full-source verification.",
+        "source_ids": [
+          "D10B600600A"
+        ],
+        "evidence": "Three targeted searches found Qingdao government and newspaper accounts of festival robots, but repeated original and alternative host opens did not return readable articles. No new outcome evidence was verified in this pass.",
+        "evidence_source_ids": [
+          "D10B600600A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Source-access failure; further verification required.",
+        "conditional": false,
+        "reasoning": "Three targeted searches found Qingdao government and newspaper accounts of festival robots, but repeated original and alternative host opens did not return readable articles. No new outcome evidence was verified in this pass.",
+        "confidence": "limited",
+        "limitations": "Recover full source text, verify the listed brewer's role and measure human assistance and completion rates."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Qingdao government: Tsingtao robot retail initiative",
+        "url": "https://www.qingdao.gov.cn/ywdt/qsdt/202607/t20260720_10680448.shtml",
+        "source_type": "government",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600600A",
+        "title": "Qingdao festival retail-robot collaboration announcement",
+        "url": "https://www.qingdao.gov.cn/ywdt/qsdt/202607/t20260720_10680448.shtml",
+        "source_type": "company disclosure",
+        "published_on": null,
+        "accessed_on": "2026-12-11",
+        "review_basis": "Search result reviewed; full article could not be read despite alternative-host attempts."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Recover full source text, verify the listed brewer's role and measure human assistance and completion rates.",
+    "limitations": "Recover full source text, verify the listed brewer's role and measure human assistance and completion rates. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "pending",
+      "reviewed_on": "2026-12-12",
+      "reason": "Previously identified Tsingtao retail-robot collaboration requires full-source verification. Recover full source text, verify the listed brewer's role and measure human assistance and completion rates.",
+      "source_ids": [
+        "D10B600600A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "青岛啤酒 600600 人工智能 AI 应用 落地",
+        "青岛啤酒 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"青岛啤酒\" \"银河通用\" 机器人"
+      ],
+      "opened_source_ids": [],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Recover full source text, verify the listed brewer's role and measure human assistance and completion rates."
+      ]
+    }
+  },
+  {
+    "id": "CSI600660",
+    "company": "Fuyao Glass Industry Group Co.,Ltd",
+    "symbols": [
+      "600660.SS"
+    ],
+    "sector": "Automotive glass",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Fuyao seeks to embed AI in design, production, market analysis and customer service. December follow-up: Fuyao's Fuqing glass line uses deep-learning visual inspection for glass defects.",
+    "searches": [
+      "福耀玻璃 600660 人工智能 AI 2026",
+      "福耀玻璃 600660 人工智能 AI 应用 落地",
+      "福耀玻璃 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"福耀\" \"深度学习\" \"缺陷\""
+    ],
+    "claims": [
+      {
+        "claim": "Fuyao seeks to embed AI in design, production, market analysis and customer service.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2026 interim report describes a dual business-expert/AI-expert workforce structure.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "A staffing and integration strategy supports AI relevance but does not quantify actual production or product-quality improvement.",
+        "confidence": "limited",
+        "limitations": "Request deployed model inventory, glass-defect false negatives and controlled production comparisons; training and hiring do not establish validated capability."
+      },
+      {
+        "claim": "Fuyao's Fuqing glass line uses deep-learning visual inspection for glass defects.",
+        "source_ids": [
+          "D10B600660A"
+        ],
+        "evidence": "The factory report describes nine inspection systems and two positioning systems across seven process stages, learning crack and bubble features. Its on-site account distinguishes this function from robotic material handling and other digitalization.",
+        "evidence_source_ids": [
+          "D10B600660A"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped AI implementation corroborated; broader performance unvalidated.",
+        "conditional": false,
+        "reasoning": "Positive AI-specific implementation evidence supports 100 only for this narrowly described use. No finding about all company claims or numerical benefits follows.",
+        "confidence": "moderate",
+        "limitations": "Supports the existence of a scoped AI inspection use, not quoted plant-wide labor, productivity or defect-reduction benefits. No held-out defect test or false-negative rate is provided."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Fuyao Glass 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225479532.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600660A",
+        "title": "Fujian Daily factory report, Fujian industry department mirror",
+        "url": "https://gxt.fj.gov.cn/zwgk/xw/hydt/snhydt/202404/t20240412_6427508.htm",
+        "source_type": "reporting; government-hosted newspaper article",
+        "published_on": "2024-04-12",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of assessed claim scores; unscored claims remain unresolved. Supports the existence of a scoped AI inspection use, not quoted plant-wide labor, productivity or defect-reduction benefits. No held-out defect test or false-negative rate is provided.",
+    "limitations": "Supports the existence of a scoped AI inspection use, not quoted plant-wide labor, productivity or defect-reduction benefits. No held-out defect test or false-negative rate is provided. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Fuyao's Fuqing glass line uses deep-learning visual inspection for glass defects. Supports the existence of a scoped AI inspection use, not quoted plant-wide labor, productivity or defect-reduction benefits. No held-out defect test or false-negative rate is provided.",
+      "source_ids": [
+        "D10B600660A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "福耀玻璃 600660 人工智能 AI 应用 落地",
+        "福耀玻璃 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"福耀\" \"深度学习\" \"缺陷\""
+      ],
+      "opened_source_ids": [
+        "D10B600660A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Supports the existence of a scoped AI inspection use, not quoted plant-wide labor, productivity or defect-reduction benefits. No held-out defect test or false-negative rate is provided."
+      ]
+    }
+  },
+  {
+    "id": "CSI600674",
+    "company": "Sichuan Chuantou Energy Co Ltd",
+    "symbols": [
+      "600674.SS"
+    ],
+    "sector": "Hydropower investment",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "unclear",
+    "review_status": "limited",
+    "scope": "Chuantou Energy's bond-prospectus search surfaced an AI-software business-scope reference. December follow-up: Chuantou Energy stated that it had neither connected to nor planned to connect to DeepSeek at the time of its response.",
+    "searches": [
+      "川投能源 人工智能 数字化; 川投能源 AI",
+      "川投能源 600674 人工智能 AI 应用 落地",
+      "川投能源 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"川投能源\" \"人工智能\" \"2026\""
+    ],
+    "claims": [
+      {
+        "claim": "Chuantou Energy's bond-prospectus search surfaced an AI-software business-scope reference.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The returned passage lists AI software alongside diverse activities but does not establish which entity operates it or a customer-facing claim.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "A legal business-scope entry is not evidence of deployed AI or misleading promotion; attribution remains unresolved.",
+        "confidence": "limited",
+        "limitations": "Read the full entity context and subsidiary disclosures before inferring AI activity. Sparse findings do not justify exclusion as AI-free or a numeric score."
+      },
+      {
+        "claim": "Chuantou Energy stated that it had neither connected to nor planned to connect to DeepSeek at the time of its response.",
+        "source_ids": [
+          "D10B600674A"
+        ],
+        "evidence": "The issuer-specific denial narrows a previously ambiguous business-scope AI reference. Searches also surfaced activity at Chuantou Digital, which cannot automatically be assigned to this listed company.",
+        "evidence_source_ids": [
+          "D10B600674A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The issuer-specific denial narrows a previously ambiguous business-scope AI reference. Searches also surfaced activity at Chuantou Digital, which cannot automatically be assigned to this listed company.",
+        "confidence": "limited",
+        "limitations": "A dated denial about one model is not proof of no AI anywhere in the company; resolve legal-entity attribution and later disclosures."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Chuantou Energy July 2026 bond prospectus",
+        "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-07-23/245740_20260723_TPY8.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600674A",
+        "title": "National Business Daily: Chuantou Energy DeepSeek response",
+        "url": "https://www.nbd.com.cn/articles/2025-03-28/3809320.html",
+        "source_type": "reporting of issuer response",
+        "published_on": "2025-03-28",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: A dated denial about one model is not proof of no AI anywhere in the company; resolve legal-entity attribution and later disclosures.",
+    "limitations": "A dated denial about one model is not proof of no AI anywhere in the company; resolve legal-entity attribution and later disclosures. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "pending",
+      "reviewed_on": "2026-12-12",
+      "reason": "Chuantou Energy stated that it had neither connected to nor planned to connect to DeepSeek at the time of its response. A dated denial about one model is not proof of no AI anywhere in the company; resolve legal-entity attribution and later disclosures.",
+      "source_ids": [
+        "D10B600674A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "川投能源 600674 人工智能 AI 应用 落地",
+        "川投能源 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"川投能源\" \"人工智能\" \"2026\""
+      ],
+      "opened_source_ids": [
+        "D10B600674A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "A dated denial about one model is not proof of no AI anywhere in the company; resolve legal-entity attribution and later disclosures."
+      ]
+    }
+  },
+  {
+    "id": "CSI600741",
+    "company": "HUAYU Automotive Systems Company Limited",
+    "symbols": [
+      "600741.SS"
+    ],
+    "sector": "Automotive components",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "HASCO plans expanded AI vision applications in manufacturing. December follow-up: HASCO describes exploring AI in research, manufacturing and operations.",
+    "searches": [
+      "华域汽车 600741 人工智能 AI 2026",
+      "华域汽车 600741 人工智能 AI 应用 落地",
+      "华域汽车 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"延锋\" \"AI\" 检测 客户"
+    ],
+    "claims": [
+      {
+        "claim": "HASCO plans expanded AI vision applications in manufacturing.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its 2025 annual report describes a manufacturing-maturity framework and promotion of vision/AI in high-value scenarios.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The source supports planned process applications but does not establish autonomous vehicle capabilities or measured quality gains.",
+        "confidence": "limited",
+        "limitations": "Seek plant-level deployment and defect-validation results; supplying components to intelligent vehicles does not itself prove autonomous-driving technology."
+      },
+      {
+        "claim": "HASCO describes exploring AI in research, manufacturing and operations.",
+        "source_ids": [
+          "D10B600741A"
+        ],
+        "evidence": "The meeting record frames AI work as exploratory. Alternative searches surfaced later Yanfeng concepts, but this pass did not establish a matched deployed-system evaluation.",
+        "evidence_source_ids": [
+          "D10B600741A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The meeting record frames AI work as exploratory. Alternative searches surfaced later Yanfeng concepts, but this pass did not establish a matched deployed-system evaluation.",
+        "confidence": "limited",
+        "limitations": "Map subsidiary products and production status before assigning performance; do not convert exploratory wording into an unconditional benefit claim."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "HASCO 2025 annual report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225052214.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600741A",
+        "title": "HASCO investor-relations meeting record",
+        "url": "https://sns.sseinfo.com/resources/images/upload/202512/202512261627053899013328.pdf#page=1",
+        "source_type": "company disclosure",
+        "published_on": "2025-12-26",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Map subsidiary products and production status before assigning performance; do not convert exploratory wording into an unconditional benefit claim.",
+    "limitations": "Map subsidiary products and production status before assigning performance; do not convert exploratory wording into an unconditional benefit claim. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "HASCO describes exploring AI in research, manufacturing and operations. Map subsidiary products and production status before assigning performance; do not convert exploratory wording into an unconditional benefit claim.",
+      "source_ids": [
+        "D10B600741A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "华域汽车 600741 人工智能 AI 应用 落地",
+        "华域汽车 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"延锋\" \"AI\" 检测 客户"
+      ],
+      "opened_source_ids": [
+        "D10B600741A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Map subsidiary products and production status before assigning performance; do not convert exploratory wording into an unconditional benefit claim."
+      ]
+    }
+  },
+  {
+    "id": "CSI600760",
+    "company": "AVIC SHENYANG AIRCRAFT COMPANY LIMITED",
+    "symbols": [
+      "600760.SS"
+    ],
+    "sector": "Aircraft manufacturing",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "AVIC Shenyang describes AI, big data and digital-twin integration in manufacturing. December follow-up: Shenyang Aircraft's manufacturing team deployed a painting robot incorporating a large model, perception and autonomous path planning.",
+    "searches": [
+      "中航沈飞 600760 人工智能 AI 2026",
+      "中航沈飞 600760 人工智能 AI 应用 落地",
+      "中航沈飞 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"沈飞\" \"大模型\" \"喷漆\""
+    ],
+    "claims": [
+      {
+        "claim": "AVIC Shenyang describes AI, big data and digital-twin integration in manufacturing.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its ESG report mentions an embodied-intelligence equipment innovation center and new production lines.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The report supports industrial research and manufacturing activity, not a claim that aircraft fly autonomously or that manufacturing AI achieved a validated benefit.",
+        "confidence": "limited",
+        "limitations": "Identify manufacturing versus aircraft-system scope, operational sites, quality assurance and human supervision; security-sensitive disclosure gaps are not proof of deception."
+      },
+      {
+        "claim": "Shenyang Aircraft's manufacturing team deployed a painting robot incorporating a large model, perception and autonomous path planning.",
+        "source_ids": [
+          "D10B600760A"
+        ],
+        "evidence": "Xinhua reporters visited the plant and identify engineer Li Jiaguang's model-assisted coating project as in use. The report explicitly says robots complement craftspeople; the separate two-day-to-two-hour example concerns another machining task.",
+        "evidence_source_ids": [
+          "D10B600760A"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped AI implementation corroborated; broader performance unvalidated.",
+        "conditional": false,
+        "reasoning": "Positive AI-specific implementation evidence supports 100 only for this narrowly described use. No finding about all company claims or numerical benefits follows.",
+        "confidence": "moderate",
+        "limitations": "No controlled coating-quality or health-outcome study is provided. Do not attribute the separate machining speedup to this painting model or infer workforce replacement."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "AVIC Shenyang Aircraft 2025 ESG report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225054973.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600760A",
+        "title": "Xinhua on-site report: Shenyang Aircraft's manufacturing robots",
+        "url": "https://www.xinhuanet.com/20260724/b8433aa5a68d4312b00af45313de5e93/c.html",
+        "source_type": "reporting; on-site factory visit",
+        "published_on": "2026-07-24",
+        "accessed_on": "2026-12-11",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of assessed claim scores; unscored claims remain unresolved. No controlled coating-quality or health-outcome study is provided. Do not attribute the separate machining speedup to this painting model or infer workforce replacement.",
+    "limitations": "No controlled coating-quality or health-outcome study is provided. Do not attribute the separate machining speedup to this painting model or infer workforce replacement. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Shenyang Aircraft's manufacturing team deployed a painting robot incorporating a large model, perception and autonomous path planning. No controlled coating-quality or health-outcome study is provided. Do not attribute the separate machining speedup to this painting model or infer workforce replacement.",
+      "source_ids": [
+        "D10B600760A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中航沈飞 600760 人工智能 AI 应用 落地",
+        "中航沈飞 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"沈飞\" \"大模型\" \"喷漆\""
+      ],
+      "opened_source_ids": [
+        "D10B600760A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "No controlled coating-quality or health-outcome study is provided. Do not attribute the separate machining speedup to this painting model or infer workforce replacement."
+      ]
+    }
+  },
+  {
+    "id": "CSI600795",
+    "company": "GD Power Development Co Ltd",
+    "symbols": [
+      "600795.SS"
+    ],
+    "sector": "Power generation",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "GD Power reports agent-development skills and energy-model implementation work. December follow-up: GD Power describes digital employees built on the Qingyuan large model and agent technology.",
+    "searches": [
+      "国电电力 600795 人工智能 AI 2026",
+      "国电电力 600795 人工智能 AI 应用 落地",
+      "国电电力 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"国电电力\" \"擎源\" AI"
+    ],
+    "claims": [
+      {
+        "claim": "GD Power reports agent-development skills and energy-model implementation work.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its November 2026 company report describes staff competing in a group agent-development contest.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "The evidence demonstrates skills development, not independently verified plant optimization or safe autonomous operation.",
+        "confidence": "limited",
+        "limitations": "Request the production system inventory and plant-specific performance; competition awards and personnel credentials cannot serve as operational accuracy scores."
+      },
+      {
+        "claim": "GD Power describes digital employees built on the Qingyuan large model and agent technology.",
+        "source_ids": [
+          "D10B600795A"
+        ],
+        "evidence": "The corporate newspaper names Langfang, Suizhong and headquarters applications and includes a staff discussion of coal-mill advice. It is internal group reporting, not independent acceptance evidence.",
+        "evidence_source_ids": [
+          "D10B600795A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The corporate newspaper names Langfang, Suizhong and headquarters applications and includes a staff discussion of coal-mill advice. It is internal group reporting, not independent acceptance evidence.",
+        "confidence": "limited",
+        "limitations": "Validate model outputs, operating scope and staff overrides; a parent publication and system screenshot do not establish reliability or savings."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "GD Power November 2026 AI skills competition report",
+        "url": "https://gddl.chnenergy.com.cn/gddlwwNew/gsyw/202611/0487e9e28e214636a2683e3d0270c611.shtml",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600795A",
+        "title": "CHN Energy newspaper: GD Power digital employees",
+        "url": "https://epaper.ceic.com/pc/content/202604/20/content_21323.html",
+        "source_type": "parent-company publication",
+        "published_on": "2026-04-20",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Validate model outputs, operating scope and staff overrides; a parent publication and system screenshot do not establish reliability or savings.",
+    "limitations": "Validate model outputs, operating scope and staff overrides; a parent publication and system screenshot do not establish reliability or savings. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "GD Power describes digital employees built on the Qingyuan large model and agent technology. Validate model outputs, operating scope and staff overrides; a parent publication and system screenshot do not establish reliability or savings.",
+      "source_ids": [
+        "D10B600795A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "国电电力 600795 人工智能 AI 应用 落地",
+        "国电电力 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"国电电力\" \"擎源\" AI"
+      ],
+      "opened_source_ids": [
+        "D10B600795A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Validate model outputs, operating scope and staff overrides; a parent publication and system screenshot do not establish reliability or savings."
+      ]
+    }
+  },
+  {
+    "id": "CSI600803",
+    "company": "ENN Ecological Holdings Co., Ltd.",
+    "symbols": [
+      "600803.SS"
+    ],
+    "sector": "Natural gas and energy services",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "ENN describes intelligent scheduling and coordinated energy services. December follow-up: ENN reports an AI risk-control agent integrated into its ETMO derivatives-monitoring platform.",
+    "searches": [
+      "新奥股份 600803 人工智能 AI 2026",
+      "新奥股份 600803 人工智能 AI 应用 落地",
+      "新奥股份 人工智能 AI 记者 实地 验证 测试 争议",
+      "\"新奥\" \"泛能\" \"人工智能\" 实地"
+    ],
+    "claims": [
+      {
+        "claim": "ENN describes intelligent scheduling and coordinated energy services.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its interim report describes industrial-customer scheduling and coordinated load, solar and storage capabilities intended to lower energy costs.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped public-source screen; company statements are not independent performance validation.",
+        "conditional": false,
+        "reasoning": "Specific service functions support a review target, but returned evidence does not separate algorithmic AI from conventional optimization or independently isolate savings.",
+        "confidence": "limited",
+        "limitations": "Confirm model functionality, customer authorization, actual load-normalized savings and listed-entity versus ENN Energy scope; company profit changes do not measure AI efficacy."
+      },
+      {
+        "claim": "ENN reports an AI risk-control agent integrated into its ETMO derivatives-monitoring platform.",
+        "source_ids": [
+          "D10B600803A"
+        ],
+        "evidence": "The annual report describes daily mark-to-market monitoring and integration with existing risk models. It provides no reproducible evaluation separating the agent from conventional quantitative controls.",
+        "evidence_source_ids": [
+          "D10B600803A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant disclosure read; insufficient matched outcome or provenance evidence.",
+        "conditional": false,
+        "reasoning": "The annual report describes daily mark-to-market monitoring and integration with existing risk models. It provides no reproducible evaluation separating the agent from conventional quantitative controls.",
+        "confidence": "limited",
+        "limitations": "Request model provenance, false-alert rates, overrides and controlled risk outcomes. Do not equate a risk-management system with guaranteed investment returns."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "ENN Natural Gas 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526373.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Search-returned source text reviewed; full source not independently audited."
+      },
+      {
+        "id": "D10B600803A",
+        "title": "ENN Natural Gas 2025 annual report, Euroland mirror",
+        "url": "https://ea-cdn.eurolandir.com/press-releases-attachments./4010410/600803_20260328_HKOX.pdf",
+        "source_type": "company disclosure",
+        "published_on": "2026-03-28",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened and read relevant full passages; attribution and limitations are recorded in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score: Request model provenance, false-alert rates, overrides and controlled risk outcomes. Do not equate a risk-management system with guaranteed investment returns.",
+    "limitations": "Request model provenance, false-alert rates, overrides and controlled risk outcomes. Do not equate a risk-management system with guaranteed investment returns. Prior unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "ENN reports an AI risk-control agent integrated into its ETMO derivatives-monitoring platform. Request model provenance, false-alert rates, overrides and controlled risk outcomes. Do not equate a risk-management system with guaranteed investment returns.",
+      "source_ids": [
+        "D10B600803A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "新奥股份 600803 人工智能 AI 应用 落地",
+        "新奥股份 人工智能 AI 记者 实地 验证 测试 争议",
+        "\"新奥\" \"泛能\" \"人工智能\" 实地"
+      ],
+      "opened_source_ids": [
+        "D10B600803A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names/codes and independent outcomes, then sought implementation details or alternative full-text hosts; public-source limits retained.",
+      "remaining_questions": [
+        "Request model provenance, false-alert rates, overrides and controlled risk outcomes. Do not equate a risk-management system with guaranteed investment returns."
+      ]
+    }
+  }
+]

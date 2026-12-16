@@ -1,0 +1,338 @@
+[
+  {
+    "id": "TSXWES0066",
+    "company": "Lithium Argentina AG",
+    "symbols": [
+      "LAR"
+    ],
+    "sector": "Mining",
+    "business_summary": "Lithium producer and developer with projects in Argentina.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Discloses AI use in certain operations and potential increased reliance on third-party tools.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lithium Argentina\" artificial intelligence 2026",
+      "https://www.sec.gov/Archives/edgar/data/1440972/000119312526118478/lar-20251231.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Discloses AI use in certain operations and potential increased reliance on third-party tools.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 Form 20-F identifies current use and risks from unreliable outputs, privacy, intellectual property and limited visibility into third-party models.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Explicit use prevents a no-AI classification, but risk disclosure supplies no testable productivity or accuracy promise.",
+        "confidence": "Limited",
+        "limitations": "Need named deployments, claimed benefits, operating baselines and independent validation; risk language does not establish misleading conduct."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 Form 20-F — AI risk disclosure",
+        "url": "https://www.sec.gov/Archives/edgar/data/1440972/000119312526118478/lar-20251231.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Explicit use prevents a no-AI classification, but risk disclosure supplies no testable productivity or accuracy promise.",
+    "limitations": "Need named deployments, claimed benefits, operating baselines and independent validation; risk language does not establish misleading conduct."
+  },
+  {
+    "id": "TSXLOB0001",
+    "company": "Loblaw Companies Limited",
+    "symbols": [
+      "L"
+    ],
+    "sector": "Consumer Products & Services",
+    "business_summary": "Canadian grocery, pharmacy and retail operator.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Expands AI-powered yard access automation and offers AI-assisted shopping through Meta Muse.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Loblaw\" AI automation Muse 2026",
+      "https://www.loblaw.ca/en/eaigle-and-loblaw-expand-partnership-to-strengthen-supply-chains-with-ai-powered-gate-automation/",
+      "https://www.loblaw.ca/en/loblaw-becomes-first-canadian-retailer-to-bring-ai-powered-shopping-to-metas-muse/"
+    ],
+    "claims": [
+      {
+        "claim": "Expands AI-powered yard access automation and offers AI-assisted shopping through Meta Muse.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "September 16 release describes EAIGLE vehicle access and freight integration; November 18 release describes shopping catalog integration and checkout. Benefits are not independently quantified.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Named deployments substantiate the nature of the offering, but convenience and efficiency claims cannot be converted into measured accuracy or savings.",
+        "confidence": "Limited",
+        "limitations": "Need deployment coverage, comparable before/after measures, error rates and independent evaluation. The first-Canadian-retailer claim was not independently verified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "EAIGLE and Loblaw expand AI gate automation",
+        "url": "https://www.loblaw.ca/en/eaigle-and-loblaw-expand-partnership-to-strengthen-supply-chains-with-ai-powered-gate-automation/",
+        "source_type": "Issuer material",
+        "published_on": "2026-09-16",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Loblaw launches shopping through Meta Muse",
+        "url": "https://www.loblaw.ca/en/loblaw-becomes-first-canadian-retailer-to-bring-ai-powered-shopping-to-metas-muse/",
+        "published_on": "2026-11-18",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened and inspected issuer release.",
+        "source_type": "Issuer material"
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Named deployments substantiate the nature of the offering, but convenience and efficiency claims cannot be converted into measured accuracy or savings.",
+    "limitations": "Need deployment coverage, comparable before/after measures, error rates and independent evaluation. The first-Canadian-retailer claim was not independently verified."
+  },
+  {
+    "id": "TSXLUC0004",
+    "company": "Lucara Diamond Corp.",
+    "symbols": [
+      "LUC"
+    ],
+    "sector": "Mining",
+    "business_summary": "Diamond miner operating Karowe in Botswana.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Reports evaluation of AI-enabled cybersecurity; older reporting describes AI for physical security.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lucara\" AI cybersecurity security 2025",
+      "https://lucaradiamond.com/site/assets/files/5519/luc-2025-sustainability-report-compressed.pdf",
+      "https://www.mmegi.bw/business/lucara-adopts-ai-to-boost-karowes-security/news"
+    ],
+    "claims": [
+      {
+        "claim": "Reports evaluation of AI-enabled cybersecurity; older reporting describes AI for physical security.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "Indexed 2025 sustainability-report passages describe evaluating AI cybersecurity capabilities. An accessible 2019 news introduction describes AI and machine learning at Karowe for security.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Cybersecurity evaluation is not a validated deployment result. Older physical-security reporting concerns a different application and cannot substantiate current cyber effectiveness.",
+        "confidence": "Limited",
+        "limitations": "Issuer PDF could not be opened; indexed passages and a partially accessible news article limit verification. Need full deployment details, security outcomes and false-positive/negative rates."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 sustainability report",
+        "url": "https://lucaradiamond.com/site/assets/files/5519/luc-2025-sustainability-report-compressed.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Read search-indexed report passages; direct PDF open failed."
+      },
+      {
+        "id": "s2",
+        "title": "Lucara adopts AI to boost Karowe security",
+        "url": "https://www.mmegi.bw/business/lucara-adopts-ai-to-boost-karowes-security/news",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened accessible introduction; remainder not available.",
+        "source_type": "Secondary reporting"
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Cybersecurity evaluation is not a validated deployment result. Older physical-security reporting concerns a different application and cannot substantiate current cyber effectiveness.",
+    "limitations": "Issuer PDF could not be opened; indexed passages and a partially accessible news article limit verification. Need full deployment details, security outcomes and false-positive/negative rates."
+  },
+  {
+    "id": "TSXX-1509",
+    "company": "Lumina Metals Corp.",
+    "symbols": [
+      "LMCU"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper-silver exploration and development company focused on Poland.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI benefit claim identified in the reviewed quarterly disclosure.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lumina Metals\" artificial intelligence machine learning 2026",
+      "https://docs.luminametals.pl/mda/2026-09-30%20-%20LMCU%20MD%26A%20%28CA%20FINAL%29.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI benefit claim identified in the reviewed quarterly disclosure.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Q3 2026 MD&A describes drilling, project studies and technical development; the extracted text search did not identify artificial intelligence.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Technical modeling and prospective project economics are not by themselves AI claims. This scoped absence is not a company-wide no-AI conclusion.",
+        "confidence": "Limited",
+        "limitations": "Need broader issuer communications and vendor disclosures before deciding whether any material AI benefit claim exists; no numerical score or exclusion is justified."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q3 2026 MD&A",
+        "url": "https://docs.luminametals.pl/mda/2026-09-30%20-%20LMCU%20MD%26A%20%28CA%20FINAL%29.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Technical modeling and prospective project economics are not by themselves AI claims. This scoped absence is not a company-wide no-AI conclusion.",
+    "limitations": "Need broader issuer communications and vendor disclosures before deciding whether any material AI benefit claim exists; no numerical score or exclusion is justified."
+  },
+  {
+    "id": "TSXLUN0005",
+    "company": "Lundin Gold Inc.",
+    "symbols": [
+      "LUG"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold producer operating Fruta del Norte in Ecuador.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Reviewed annual disclosure mentions AI-related cyber risk rather than a quantified operational AI benefit.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lundin Gold\" artificial intelligence machine learning Fruta Norte",
+      "https://attachment.news.eu.nasdaq.com/ac95dd435dfbe523b3d7cb81c49cede60"
+    ],
+    "claims": [
+      {
+        "claim": "Reviewed annual disclosure mentions AI-related cyber risk rather than a quantified operational AI benefit.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "February 19, 2026 annual results and MD&A discuss increasing cyber threats and operational dependencies, including AI.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A cyber-risk reference does not establish use, performance or exaggeration of an AI product. Lundin Mining's projects must not be attributed to Lundin Gold.",
+        "confidence": "Limited",
+        "limitations": "Need company-specific deployment and benefit evidence; limited public-document screening cannot certify no AI use or no AI washing."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual results and MD&A",
+        "url": "https://attachment.news.eu.nasdaq.com/ac95dd435dfbe523b3d7cb81c49cede60",
+        "source_type": "Issuer material",
+        "published_on": "2026-02-19",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A cyber-risk reference does not establish use, performance or exaggeration of an AI product. Lundin Mining's projects must not be attributed to Lundin Gold.",
+    "limitations": "Need company-specific deployment and benefit evidence; limited public-document screening cannot certify no AI use or no AI washing."
+  },
+  {
+    "id": "TSXLUN0002",
+    "company": "Lundin Mining Corporation",
+    "symbols": [
+      "LUN"
+    ],
+    "sector": "Mining",
+    "business_summary": "Diversified metals producer with major copper operations.",
+    "reviewed_on": "2026-12-05",
+    "review_status": "limited",
+    "ai_relevance": "Discloses AI oversight; historical SmartMine reporting describes operational intelligence and automated reporting.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Lundin Mining\" SmartMine artificial intelligence",
+      "https://lundinmining.com/_resources/corporate-filings/AIF-2025.pdf?v=050709",
+      "https://lundinmining.com/_resources/sustainability/reports/2022_sustainability_report_lundin_mining_aoda.pdf?v=021905"
+    ],
+    "claims": [
+      {
+        "claim": "Discloses AI oversight; historical SmartMine reporting describes operational intelligence and automated reporting.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "evidence": "2025 AIF describes audit committee AI oversight. Indexed 2022 sustainability passages describe SmartMine's reporting rollout, not an independently tested AI performance benchmark.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Governance and operational data infrastructure are evidence of activity, but cannot establish model accuracy or AI-attributable production gains. Unrelated SmartMine vendors were excluded.",
+        "confidence": "Limited",
+        "limitations": "Need current deployment inventory, separation of conventional analytics from AI, matched operational results and independent evaluation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 Annual Information Form",
+        "url": "https://lundinmining.com/_resources/corporate-filings/AIF-2025.pdf?v=050709",
+        "source_type": "Issuer material",
+        "published_on": "2026-03-31",
+        "accessed_on": "2026-12-05",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2022 sustainability report — SmartMine",
+        "url": "https://lundinmining.com/_resources/sustainability/reports/2022_sustainability_report_lundin_mining_aoda.pdf?v=021905",
+        "published_on": null,
+        "accessed_on": "2026-12-05",
+        "review_basis": "Read search-indexed operational intelligence and rollout passages.",
+        "source_type": "Issuer material"
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Governance and operational data infrastructure are evidence of activity, but cannot establish model accuracy or AI-attributable production gains. Unrelated SmartMine vendors were excluded.",
+    "limitations": "Need current deployment inventory, separation of conventional analytics from AI, matched operational results and independent evaluation."
+  }
+]

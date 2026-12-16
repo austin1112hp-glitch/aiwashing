@@ -1,0 +1,222 @@
+[
+  {
+    "id": "TSXPRO0049",
+    "company": "Propel Holdings Inc.",
+    "symbols": [
+      "PRL"
+    ],
+    "sector": "Technology",
+    "business_summary": "Fintech platform facilitating consumer credit and underwriting for underserved borrowers.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "AI underwriting and staff assistance are claimed to expand access and improve efficiency.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Propel Holdings\" \"artificial intelligence\" 2026",
+      "site.propelholdings.com \"cash-flow\" \"2026\" Plaid"
+    ],
+    "claims": [
+      {
+        "claim": "AI underwriting and staff assistance are claimed to expand access and improve efficiency.",
+        "evidence": "The August shareholder letter reports roughly 30% more originations per customer-service representative year over year and AI contributing to nearly half of new code. The November model launch estimates up to 15% greater credit access, following early deployment, with US expansion expected in 2027.",
+        "reasoning": "Observed staff output, code contribution and projected approval expansion are different measures. The letter supplies no controlled AI-only productivity comparison; the 15% figure is an estimate, not a realized portfolio outcome. Credit access also needs repayment, affordability and fairness assessment.",
+        "limitations": "Request vintage-matched defaults, approval denominators, subgroup outcomes, manual overrides, workload controls and code-quality data. Loan-loss provisions divided by revenue are not a model accuracy rate. Evidence does not justify a company-wide score.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Q2 2026 shareholder letter",
+        "url": "https://www.propelholdings.com/propel-q2-2026-shareholder-letter-platform-expansion-driving-profitable-growth/",
+        "published_on": "2026-08-11",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Inspected full issuer letter text returned in search."
+      },
+      {
+        "id": "s2",
+        "title": "AI cash-flow underwriting model launch and Plaid partnership",
+        "url": "https://www.propelholdings.com/news/propel-launches-next-generation-ai-cash-flow-underwriting-model-partners-with-plaid/",
+        "published_on": "2026-11-18",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer release",
+        "review_basis": "Inspected source text returned in search."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Observed staff output, code contribution and projected approval expansion are different measures. The letter supplies no controlled AI-only productivity comparison; the 15% figure is an estimate, not a realized portfolio outcome. Credit access also needs repayment, affordability and fairness assessment.",
+    "limitations": "Request vintage-matched defaults, approval denominators, subgroup outcomes, manual overrides, workload controls and code-quality data. Loan-loss provisions divided by revenue are not a model accuracy rate. Evidence does not justify a company-wide score."
+  },
+  {
+    "id": "TSXPUL0001",
+    "company": "Pulse Seismic Inc.",
+    "symbols": [
+      "PSD"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Provider and licensor of seismic data used in subsurface exploration.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "A vendor-hosted 2026 webinar links a Pulse Seismic presenter to AI-assisted Montney interpretation.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Pulse Seismic\" \"artificial intelligence\" 2026",
+      "\"Pulse Seismic\" \"SubsurfaceAI\"",
+      "\"Pulse Seismic\" \"machine learning\""
+    ],
+    "claims": [
+      {
+        "claim": "A vendor-hosted 2026 webinar links a Pulse Seismic presenter to AI-assisted Montney interpretation.",
+        "evidence": "SubsurfaceAI's webinar announcement names Mantu Sihota of Pulse Seismic and describes its interpAI fault-detection and reservoir-mapping case study.",
+        "reasoning": "This is a concrete technical-use lead, not independent validation of company-wide deployment. The vendor site's general greater-than-20-times-faster navigation claim must not be treated as a measured Pulse result.",
+        "limitations": "Obtain the actual presentation, survey volumes, timing protocol, geologist corrections and validation wells. The announcement alone supplies no reproducible issuer-specific accuracy or speed benchmark.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Faults and Reservoir Properties in the Montney — webinar announcement",
+        "url": "https://subsurfaceai.ca/faults-and-reservoir-properties-in-the-montney-webinar/",
+        "published_on": "2026-02-17",
+        "accessed_on": "2026-12-08",
+        "source_type": "Technology vendor webinar announcement",
+        "review_basis": "Opened vendor page and inspected indexed event description; full presentation not reviewed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a concrete technical-use lead, not independent validation of company-wide deployment. The vendor site's general greater-than-20-times-faster navigation claim must not be treated as a measured Pulse result.",
+    "limitations": "Obtain the actual presentation, survey volumes, timing protocol, geologist corrections and validation wells. The announcement alone supplies no reproducible issuer-specific accuracy or speed benchmark."
+  },
+  {
+    "id": "TSXV-02349",
+    "company": "PyroGenesis Inc.",
+    "symbols": [
+      "PYR"
+    ],
+    "sector": "Clean Technology & Renewable Energy",
+    "business_summary": "Plasma-process technology and engineering supplier for industrial and defence applications.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "AI appears as agricultural-market context, not as an identified capability of the contracted plasma torch.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"PyroGenesis\" \"artificial intelligence\" 2026"
+    ],
+    "claims": [
+      {
+        "claim": "AI appears as agricultural-market context, not as an identified capability of the contracted plasma torch.",
+        "evidence": "The October release announces an initial 40 kW torch contract and mentions AI crop analysis among broader agritech trends. Larger follow-on torches remain potential orders and the issuer explicitly says additional orders are not guaranteed.",
+        "reasoning": "Sector adjacency does not establish an AI product. Torch capacity and possible follow-on sales are not AI performance metrics. AI-generated third-party news summaries are also not issuer AI claims.",
+        "limitations": "Review control-system architecture and other product lines before concluding non-use. The client is unnamed, so its AI practices cannot be verified from this contract announcement.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Plasma torch selected for agricultural innovation",
+        "url": "https://pyrogenesis.gcs-web.com/news-releases/news-release-details/pyrogenesis-plasma-torch-technology-selected-support-next",
+        "published_on": "2026-10-28",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Opened and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Sector adjacency does not establish an AI product. Torch capacity and possible follow-on sales are not AI performance metrics. AI-generated third-party news summaries are also not issuer AI claims.",
+    "limitations": "Review control-system architecture and other product lines before concluding non-use. The client is unnamed, so its AI practices cannot be verified from this contract announcement."
+  },
+  {
+    "id": "TSXWIL0001",
+    "company": "Quarterhill Inc.",
+    "symbols": [
+      "QTRH"
+    ],
+    "sector": "Technology",
+    "business_summary": "Intelligent transportation systems supplier providing traffic detection, tolling and enforcement technology.",
+    "reviewed_on": "2026-12-08",
+    "review_status": "limited",
+    "ai_relevance": "Company promotes AI-enabled transportation efficiency and announces UK registration of its TMB-13X radar.",
+    "scope": "Focused public-source screen of the cited materials and targeted searches; not an exhaustive company audit or independent product test.",
+    "searches": [
+      "\"Quarterhill\" \"artificial intelligence\" 2026",
+      "site.topasgroup.org.uk \"TMB-13X\""
+    ],
+    "claims": [
+      {
+        "claim": "Company promotes AI-enabled transportation efficiency and announces UK registration of its TMB-13X radar.",
+        "evidence": "The September release describes reduced installation disruption and costs versus in-road sensors. TOPAS's own product register lists TMB-13X Issue 1 from Quarterhill Icoms Detections, registration 2026-0303 dated July 29, 2026, under specification 2505B.",
+        "reasoning": "The external register corroborates the specific registration. It does not establish company-wide AI capability, prove AI is responsible for this radar's advantages, or quantify travel-time, safety or installation savings.",
+        "limitations": "Obtain model-specific AI architecture, registration test scope, field accuracy across weather and road users, and comparative installation/traffic outcomes. No unsupported numerical integrity score follows from certification.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "confidence": "Limited"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Quarterhill introduces TOPAS-registered intersection solution",
+        "url": "https://ir.quarterhill.com/news/news-details/2026/Quarterhill-Introduces-TOPAS-Registered-Intersection-Solution-in-United-Kingdom/default.aspx",
+        "published_on": "2026-09-24",
+        "accessed_on": "2026-12-08",
+        "source_type": "Issuer material",
+        "review_basis": "Inspected issuer release text returned in search."
+      },
+      {
+        "id": "s2",
+        "title": "TOPAS 2505B product registration list",
+        "url": "https://topasgroup.org.uk/specification/topas-2505b/",
+        "published_on": null,
+        "accessed_on": "2026-12-08",
+        "source_type": "Registration body's product register",
+        "review_basis": "Inspected source text returned in search."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The external register corroborates the specific registration. It does not establish company-wide AI capability, prove AI is responsible for this radar's advantages, or quantify travel-time, safety or installation savings.",
+    "limitations": "Obtain model-specific AI architecture, registration test scope, field accuracy across weather and road users, and comparative installation/traffic outcomes. No unsupported numerical integrity score follows from certification."
+  }
+]

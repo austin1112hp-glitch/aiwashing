@@ -1,0 +1,593 @@
+[
+  {
+    "id": "TSXEVE0007",
+    "company": "Evertz Technologies Limited",
+    "symbols": [
+      "ET"
+    ],
+    "sector": "Technology",
+    "business_summary": "Broadcast and media production hardware and software supplier.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "BRAVO tools are marketed as AI-assisted production that accelerates content creation while maintaining quality.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "Evertz Technologies AI 2026 evertz.com",
+      "https://evertz.com/resources/investor/2026_Annual_Report.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "BRAVO tools are marketed as AI-assisted production that accelerates content creation while maintaining quality.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2026 annual report names BRAVO-BLADE and describes integrating production into routing infrastructure; it reports an industry show award but no accuracy or workload benchmark.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Named products and awards support product identification, not measured AI performance. Hardware consolidation benefits should not all be attributed to AI.",
+        "confidence": "Limited",
+        "limitations": "Request assisted-versus-manual production comparisons, clip-selection errors, supported content types and operator intervention rates."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2026 annual report, BRAVO product discussion",
+        "url": "https://evertz.com/resources/investor/2026_Annual_Report.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Named products and awards support product identification, not measured AI performance. Hardware consolidation benefits should not all be attributed to AI.",
+    "limitations": "Request assisted-versus-manual production comparisons, clip-selection errors, supported content types and operator intervention rates."
+  },
+  {
+    "id": "TSXENT0006",
+    "company": "Evolution PowerX Corp.",
+    "symbols": [
+      "E"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Mobile power and infrastructure services company, including Evolution Power Solutions.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "SPG4 mobile turbines are marketed for AI data centres and GPU clusters.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Evolution PowerX\" \"AI\"",
+      "https://evolutionps.ca/ai-power"
+    ],
+    "claims": [
+      {
+        "claim": "SPG4 mobile turbines are marketed for AI data centres and GPU clusters.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The product specification separates 3.2 MWe ISO output, approximately 29% electrical efficiency and up to 85% combined heat-and-power efficiency. The 12-million-hour history is attributed to the underlying Honeywell engine platform.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is power infrastructure, not an AI algorithm. CHP efficiency cannot be presented as electricity conversion alone, and engine heritage is not proof of the new package's AI-site deployment record.",
+        "confidence": "Limited",
+        "limitations": "Obtain installations, site load tests, heat utilization and derating data; no contradictory field measurements were inspected."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SPG4 power for AI data centres",
+        "url": "https://evolutionps.ca/ai-power",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is power infrastructure, not an AI algorithm. CHP efficiency cannot be presented as electricity conversion alone, and engine heritage is not proof of the new package's AI-site deployment record.",
+    "limitations": "Obtain installations, site load tests, heat utilization and derating data; no contradictory field measurements were inspected."
+  },
+  {
+    "id": "TSXEXC0007",
+    "company": "Exchange Income Corporation",
+    "symbols": [
+      "EIF"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Diversified aviation, aerospace and manufacturing holding company.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Governance materials describe board attention to AI for operational excellence.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Exchange Income\" \"artificial intelligence\"",
+      "https://www.exchangeincomecorp.ca/corporate-governance",
+      "https://www.exchangeincomecorp.ca/wcm-docs/docs/2026_04_08_circular_2026_final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Governance materials describe board attention to AI for operational excellence.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The governance page discusses AI-related director education and subsidiary management; the 2026 circular search excerpt reports oversight of AI-related policies.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Governance attention is not proof of deployed models or savings. The reviewed page includes 2024 reporting context, so it cannot establish 2026 operational outcomes.",
+        "confidence": "Limited",
+        "limitations": "Need subsidiary-specific deployments, public benefit claims and measured outcomes before evaluating accuracy or assigning a score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Corporate governance and director education",
+        "url": "https://www.exchangeincomecorp.ca/corporate-governance",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2026 management information circular",
+        "url": "https://www.exchangeincomecorp.ca/wcm-docs/docs/2026_04_08_circular_2026_final.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Search excerpt on AI policy oversight only."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Governance attention is not proof of deployed models or savings. The reviewed page includes 2024 reporting context, so it cannot establish 2026 operational outcomes.",
+    "limitations": "Need subsidiary-specific deployments, public benefit claims and measured outcomes before evaluating accuracy or assigning a score."
+  },
+  {
+    "id": "TSXEXC0001",
+    "company": "Exco Technologies Limited",
+    "symbols": [
+      "XTC"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Manufacturer of die-casting and extrusion tooling and automotive components.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "The 2024 annual report says AI and machine learning improve production decisions and responsiveness.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Exco Technologies\" \"artificial intelligence\"",
+      "https://www.excocorp.com/wp-content/uploads/2024/11/Exco-AR2024-final.pdf",
+      "https://www.excocorp.com/wp-content/uploads/2025/11/Exco-AR2025-new.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "The 2024 annual report says AI and machine learning improve production decisions and responsiveness.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The claim is qualitative. The 2025 report separately discusses tooling orders from AI infrastructure customers and manufacturing expansion.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Internal AI use and supplying AI infrastructure are different claims. No isolated AI productivity result is provided in the inspected passages; unrelated EX.CO video software must not be attributed to this issuer.",
+        "confidence": "Limited",
+        "limitations": "Request plant/model details, deployment dates, scrap rates and matched production baselines; assess later results before scoring."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2024 annual report, AI and machine-learning discussion",
+        "url": "https://www.excocorp.com/wp-content/uploads/2024/11/Exco-AR2024-final.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2025 annual report, infrastructure end markets",
+        "url": "https://www.excocorp.com/wp-content/uploads/2025/11/Exco-AR2025-new.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Internal AI use and supplying AI infrastructure are different claims. No isolated AI productivity result is provided in the inspected passages; unrelated EX.CO video software must not be attributed to this issuer.",
+    "limitations": "Request plant/model details, deployment dates, scrap rates and matched production baselines; assess later results before scoring."
+  },
+  {
+    "id": "TSXEXT0001",
+    "company": "Extendicare Inc.",
+    "symbols": [
+      "EXE"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Long-term care, home health and related seniors' care services provider.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Starwood planned an AI-monitoring trial targeting a 30% fall reduction among monitored residents by December 2024.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.extendicare.com \"AI\" 2026",
+      "https://www.extendicare.com/@assets/site-40/file.progress-report.pdf",
+      "https://career.extendicare.com/job-posts/r37451/"
+    ],
+    "claims": [
+      {
+        "claim": "Starwood planned an AI-monitoring trial targeting a 30% fall reduction among monitored residents by December 2024.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Its 2025 progress report marks the plan not implemented because the technology did not meet expectations. A November 2026 engineering vacancy separately describes building and monitoring enterprise AI systems.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The 30% figure is a target, not achieved benefit. Explicitly reporting the unsuccessful plan is counterevidence to deceptive outcome presentation. Recruitment requirements do not demonstrate deployed care benefits.",
+        "confidence": "Limited",
+        "limitations": "Need trial evaluation criteria, denominators and any subsequent results. The report does not give a measured AI failure rate; no clinical efficacy conclusion or company-wide score follows."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Starwood 2025/26 quality improvement progress report",
+        "url": "https://www.extendicare.com/@assets/site-40/file.progress-report.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "AI Cloud Engineer vacancy, posted November 24, 2026",
+        "url": "https://career.extendicare.com/job-posts/r37451/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The 30% figure is a target, not achieved benefit. Explicitly reporting the unsuccessful plan is counterevidence to deceptive outcome presentation. Recruitment requirements do not demonstrate deployed care benefits.",
+    "limitations": "Need trial evaluation criteria, denominators and any subsequent results. The report does not give a measured AI failure rate; no clinical efficacy conclusion or company-wide score follows."
+  },
+  {
+    "id": "TSXFAI0001",
+    "company": "Fairfax Financial Holdings Limited",
+    "symbols": [
+      "FFH",
+      "FFH.PR.K",
+      "FFH.U"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Insurance, reinsurance and investment holding group.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Fairfax describes AI initiatives across operating companies and an AI Working Group.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.fairfax.ca 2026 \"artificial intelligence\"",
+      "https://www.fairfax.ca/wp-content/uploads/2026/06/2025-Fairfax-Financial-Sustainability-Report.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Fairfax describes AI initiatives across operating companies and an AI Working Group.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 sustainability report published in 2026 identifies governance, data processing, knowledge sharing and ROI calculation methodology as working-group topics.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This describes organizational processes and exploration, not a group-wide measured return. Subsidiary capabilities require separate attribution and testing.",
+        "confidence": "Limited",
+        "limitations": "Request implementation inventories and subsidiary-level outcome evidence; existence of a working group cannot establish efficacy or compliance."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 sustainability report, AI governance section",
+        "url": "https://www.fairfax.ca/wp-content/uploads/2026/06/2025-Fairfax-Financial-Sustainability-Report.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This describes organizational processes and exploration, not a group-wide measured return. Subsidiary capabilities require separate attribution and testing.",
+    "limitations": "Request implementation inventories and subsidiary-level outcome evidence; existence of a working group cannot establish efficacy or compliance."
+  },
+  {
+    "id": "TSXFAI0022",
+    "company": "Fairfax India Holdings Corporation",
+    "symbols": [
+      "FIH.U"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Investment holding company focused on Indian businesses.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Fairfax India describes investee 5paisa's robo-advisory platform as AI-powered.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.fairfaxindia.ca \"artificial intelligence\"",
+      "https://www.fairfaxindia.ca/wp-content/uploads/2026/03/Fairfax-India-2025-Annual-Report-WEBSITE.pdf",
+      "https://www.fairfaxindia.ca/wp-content/uploads/2026/11/FIH-2026-Q3-Interim-Report-Final-UmuUliR5.pdf",
+      "https://www.5paisa.com/privacy-policy"
+    ],
+    "claims": [
+      {
+        "claim": "Fairfax India describes investee 5paisa's robo-advisory platform as AI-powered.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The annual report and Q3 2026 report repeat this description. 5paisa's current policy describes AI information services, disclaims advisory status for those services and warns of third-party model errors.",
+        "evidence_source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The apparent terminology tension merits clarification, not a finding: robo-advisory and the policy's AI services may refer to different products. Investment ownership does not make Fairfax India the model developer.",
+        "confidence": "Limited",
+        "limitations": "Map the exact products and dates, investment-advice scope, human involvement and technical substantiation. Neither a disclaimer nor a product label resolves the comparison."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual report, 5paisa investment description",
+        "url": "https://www.fairfaxindia.ca/wp-content/uploads/2026/03/Fairfax-India-2025-Annual-Report-WEBSITE.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Q3 2026 interim report, 5paisa",
+        "url": "https://www.fairfaxindia.ca/wp-content/uploads/2026/11/FIH-2026-Q3-Interim-Report-Final-UmuUliR5.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant passages."
+      },
+      {
+        "id": "s3",
+        "title": "5paisa AI-services policy",
+        "url": "https://www.5paisa.com/privacy-policy",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The apparent terminology tension merits clarification, not a finding: robo-advisory and the policy's AI services may refer to different products. Investment ownership does not make Fairfax India the model developer.",
+    "limitations": "Map the exact products and dates, investment-advice scope, human involvement and technical substantiation. Neither a disclaimer nor a product label resolves the comparison."
+  },
+  {
+    "id": "TSXFAR0008",
+    "company": "Faraday Copper Corp.",
+    "symbols": [
+      "FDY"
+    ],
+    "sector": "Mining",
+    "business_summary": "Copper explorer and developer advancing Arizona's Redhawk Copper Complex.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "No specific issuer AI performance promise was located in this scoped search.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Faraday Copper\" \"AI\"",
+      "https://faradaycopper.com/",
+      "https://www.linkedin.com/posts/faraday-copper-corp_faradaycopper-coppercreek-arizona-activity-7470946798807703552-onCp"
+    ],
+    "claims": [
+      {
+        "claim": "No specific issuer AI performance promise was located in this scoped search.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The current company website describes Copper Creek and San Manuel development. An indexed company social post mentions an industry panel discussing AI, without describing an issuer AI system.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "General copper-demand exposure and conference participation are not AI product claims. Faraday Technology and Faraday Future are different companies.",
+        "confidence": "Limited",
+        "limitations": "Inspect any future technical report or vendor deployment claim; this screen does not establish absence of internal AI use."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Corporate project overview",
+        "url": "https://faradaycopper.com/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Company post about Raymond James copper conference",
+        "url": "https://www.linkedin.com/posts/faraday-copper-corp_faradaycopper-coppercreek-arizona-activity-7470946798807703552-onCp",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Search excerpt of company social post; no full conference transcript reviewed."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "General copper-demand exposure and conference participation are not AI product claims. Faraday Technology and Faraday Future are different companies.",
+    "limitations": "Inspect any future technical report or vendor deployment claim; this screen does not establish absence of internal AI use."
+  },
+  {
+    "id": "TSXADH0001",
+    "company": "Fennec Pharmaceuticals Inc.",
+    "symbols": [
+      "FRX"
+    ],
+    "sector": "Life Sciences",
+    "business_summary": "Pharmaceutical company commercializing treatments to reduce chemotherapy-related hearing loss.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "The located AI reference concerns exposure to AI-enabled cyberattacks rather than AI drug development.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fennec Pharmaceuticals\" \"artificial intelligence\"",
+      "https://www.sec.gov/Archives/edgar/data/1211583/000110465926036182/fencf-20251231x10k.htm"
+    ],
+    "claims": [
+      {
+        "claim": "The located AI reference concerns exposure to AI-enabled cyberattacks rather than AI drug development.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The March 27, 2026 Form 10-K lists AI-assisted attacks among security threats. No AI product-efficacy promise was identified in the reviewed passage or targeted search.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A cybersecurity risk disclosure cannot be converted into an issuer AI capability or washing finding. AI-generated third-party stock summaries are not company claims.",
+        "confidence": "Limited",
+        "limitations": "Revisit if a specific issuer AI application or performance claim emerges; the scope does not audit all internal tools or clinical efficacy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 Form 10-K, information technology risks",
+        "url": "https://www.sec.gov/Archives/edgar/data/1211583/000110465926036182/fencf-20251231x10k.htm",
+        "source_type": "Issuer material",
+        "published_on": "2026-03-27",
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A cybersecurity risk disclosure cannot be converted into an issuer AI capability or washing finding. AI-generated third-party stock summaries are not company claims.",
+    "limitations": "Revisit if a specific issuer AI application or performance claim emerges; the scope does not audit all internal tools or clinical efficacy."
+  },
+  {
+    "id": "TSXSCE0001",
+    "company": "Fiera Capital Corporation",
+    "symbols": [
+      "FSZ",
+      "FSZ.DB.C"
+    ],
+    "sector": "Financial Services",
+    "business_summary": "Investment management group serving institutional, intermediary and private clients.",
+    "reviewed_on": "2026-11-30",
+    "review_status": "limited",
+    "ai_relevance": "Fiera publishes AI investment-theme analysis and maintains AI oversight responsibilities.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "site.fieracapital.com \"artificial intelligence\" 2026",
+      "https://www.fieracapital.com/wp-content/uploads/insights/6309/white-paper-fc-atlas-the-ai-platform-shift.pdf",
+      "https://ir.fieracapital.com/wp-content/uploads/page/18/armc-charter-2026-english.pdf",
+      "https://www.privatebank.citibank.com/pdf/adv/Fiera_Capital_CRS.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Fiera publishes AI investment-theme analysis and maintains AI oversight responsibilities.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The July 2026 paper discusses investment positioning, not an AI stock-picking engine. The 2026 committee charter assigns AI-program and policy oversight. A US adviser brochure states that entity does not use AI for portfolio management or investment decisions.",
+        "evidence_source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Investing in AI-exposed companies is distinct from managing portfolios with AI. An entity-specific non-use statement must not be generalized across the group or later products.",
+        "confidence": "Limited",
+        "limitations": "Need current strategy-level methods, subsidiary scope and any quantitative AI benefit claims before assigning an outcome score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "The AI Platform Shift, July 2026 marketing paper",
+        "url": "https://www.fieracapital.com/wp-content/uploads/insights/6309/white-paper-fc-atlas-the-ai-platform-shift.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2026 audit and risk management committee charter",
+        "url": "https://ir.fieracapital.com/wp-content/uploads/page/18/armc-charter-2026-english.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant passages."
+      },
+      {
+        "id": "s3",
+        "title": "Fiera Capital Inc. adviser brochure hosted by Citi",
+        "url": "https://www.privatebank.citibank.com/pdf/adv/Fiera_Capital_CRS.pdf",
+        "source_type": "Adviser disclosure hosted by third party",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and inspected AI non-use statement; limited to the named US adviser."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Investing in AI-exposed companies is distinct from managing portfolios with AI. An entity-specific non-use statement must not be generalized across the group or later products.",
+    "limitations": "Need current strategy-level methods, subsidiary scope and any quantitative AI benefit claims before assigning an outcome score."
+  }
+]

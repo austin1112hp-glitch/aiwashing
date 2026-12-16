@@ -1,0 +1,1447 @@
+﻿[
+    {
+        "id":  "SP0000849395",
+        "company":  "CRH plc",
+        "symbols":  [
+                        "CRH"
+                    ],
+        "sector":  "Materials",
+        "cik":  "0000849395",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "CRH/Leviat Project HAL lift-anchor prediction trial.",
+        "searches":  [
+                         "\"CRH\" artificial intelligence official",
+                         "\"CRH\" artificial intelligence claims evaluation",
+                         "\"CRH\" \"HAL\" AI 2026",
+                         "site.crh.com/innovation/ \"HAL\" \"12\"",
+                         "\"CRH plc\" artificial intelligence AI implementation customer deployment",
+                         "\"CRH plc\" AI independent review performance limitations claims",
+                         "\"CRH\" \"HAL\" \"12\" AI lifting anchors"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CRH says its engineers trained a model to calculate lifting-anchor locations for concrete walls and speed engineering work.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The company Q\u0026A explicitly calls this an ongoing trial, notes ten years of training data and continued accuracy refinement. No external validation of safety-critical placement accuracy was found.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Human engineering and trial scope are retained; the headline is not treated as independent proof of accuracy or production readiness."
+                       },
+                       {
+                           "claim":  "CRH\u0027s indexed innovation overview says HAL has supported more than 12 CRH projects.",
+                           "evidence":  "This adds a deployment-count lead to the older trial account; the searchable excerpt supplies no engineering-error rate or safety acceptance result.",
+                           "reasoning":  "A project count does not resolve safety-critical anchor-placement accuracy. Indexed text is insufficient to determine the dates, use depth or independent sign-off for those projects.",
+                           "limitations":  "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "CRH\u0027s HAL uses a trained model for lifting-anchor placement on concrete-panel projects.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "CRH\u0027s accessible innovation page now confirms HAL was trained on a decade of engineering data and has supported more than 12 group projects involving lifting-anchor placement. This resolves the prior issuer-page access gap and supports a specific learned-model application. The claimed speed and accuracy benefits are still issuer assertions; no held-out stress test, rejected-suggestion log or structural sign-off sample was found.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified trained AI component and concrete workflow substantiate this bounded use claim. This is not a score for unverified accuracy, safety, economic benefits, benchmark superiority or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "CRH Project HAL Q\u0026A",
+                            "url":  "https://www.crh.com/news-and-insights/innovation/crh-proves-the-potential-for-ai/",
+                            "source_type":  "company",
+                            "published_on":  "2025-06-10",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "CRH current innovation overview",
+                            "url":  "https://www.crh.com/innovation/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened page, but extracted body omitted HAL details; inspected indexed excerpt reporting over 12 supported projects."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Driving Innovation - CRH",
+                            "url":  "https://www.crh.com/innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Human engineering and trial scope are retained; the headline is not treated as independent proof of accuracy or production readiness.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Searched for post-trial progress, found project-count disclosure and recorded the extraction limitation."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CRH plc\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CRH plc\" AI independent review performance limitations claims",
+                                                  "\"CRH\" \"HAL\" \"12\" AI lifting anchors"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record."
+                                                          ]
+                              },
+        "deep_review_notes":  "CRH\u0027s accessible innovation page now confirms HAL was trained on a decade of engineering data and has supported more than 12 group projects involving lifting-anchor placement. This resolves the prior issuer-page access gap and supports a specific learned-model application. The claimed speed and accuracy benefits are still issuer assertions; no held-out stress test, rejected-suggestion log or structural sign-off sample was found."
+    },
+    {
+        "id":  "SP0001051470",
+        "company":  "Crown Castle",
+        "symbols":  [
+                        "CCI"
+                    ],
+        "sector":  "Real Estate",
+        "cik":  "0001051470",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Employee AI policy.",
+        "searches":  [
+                         "\"Crown Castle\" \"AI\" operations",
+                         "site.crowncastle.com AI 2026 productivity",
+                         "\"Crown Castle\" artificial intelligence AI implementation customer deployment",
+                         "\"Crown Castle\" AI independent review performance limitations claims",
+                         "\"Crown Castle\" artificial intelligence deployed tools policy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Crown Castle supports AI tools subject to safeguards.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "November 2024 policy discusses productivity potential, training, bias and traceability. Follow-up: Crown Castle reports nearly all teammates completed foundational and advanced AI courses as of June 30, 2026. This measures training completion, not output accuracy or productivity.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source review; source assertions are not an independent audit.",
+                           "conditional":  false,
+                           "reasoning":  "The newer disclosure supports workforce preparation beyond a policy statement. It does not verify effective AI deployment or actual compliance with the policy.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "AI use policy",
+                            "url":  "https://www.crowncastle.com/sustainability/resources/artificial-intelligence-usage-policy_no-live-links.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Crown Castle sustainability disclosure",
+                            "url":  "https://www.crowncastle.com/sustainability/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25",
+                            "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Artificial Intelligence Usage Policy",
+                            "url":  "https://www.crowncastle.com/sustainability/resources/artificial-intelligence-usage-policy_no-live-links.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No specific outcome benchmark; policy is not a no-risk guarantee.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the updated sustainability disclosure and checked the date and meaning of its AI-training measure."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "pending",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Public policy lists examples and possible use; approved operational inventory remains internal and concrete deployment was not confirmed.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Crown Castle\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Crown Castle\" AI independent review performance limitations claims",
+                                                  "\"Crown Castle\" artificial intelligence deployed tools policy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Crown Castle\u0027s policy lists examples of AI tools and requires approval, output review and accuracy checks; the approved-tool inventory is on an internal SharePoint site. Examples are not evidence that every named product is deployed, and policy text does not establish safeguard compliance or productivity improvement. The additional search did not reveal sufficiently specific use or operational outcome evidence for a numerical score."
+    },
+    {
+        "id":  "SP0000277948",
+        "company":  "CSX Corporation",
+        "symbols":  [
+                        "CSX"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000277948",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "CSX AI-supported rail-car inspection and terminal camera workflows.",
+        "searches":  [
+                         "\"CSX\" artificial intelligence inspection official",
+                         "\"CSX\" AI inspection independent evaluation",
+                         "site:csx.com \"Train Inspection Portal\"",
+                         "\"CSX\" train inspection portal artificial intelligence 2026 defects",
+                         "\"CSX Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"CSX Corporation\" AI independent review performance limitations claims",
+                         "\"CSX\" Copilot Studio Azure AI Foundry Microsoft customer"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "CSX\u0027s supplier describes computer vision for rail-car safety conditions and automatic bobtail-truck detection at terminal gates.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Microsoft provides a named CSX architect account and architecture description. BMWED\u0027s 2026 challenge concerns separate automated track-geometry inspection waivers, including limits on defect detection and unavailable CSX data; it cannot directly test these rail-car or gate-camera claims.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "No matched independent accuracy/safety comparison for the reviewed systems. Track geometry and rail-car inspection are distinct scopes."
+                       },
+                       {
+                           "claim":  "CSX describes visual human inspection reinforced by wayside detectors and magnetic-particle testing.",
+                           "evidence":  "The issuer specifies more than 1,000 temperature-monitoring detectors and a separate shop process for subsurface cracks.",
+                           "reasoning":  "These different detection methods and human checks cannot be combined into one AI-accuracy metric. The disclosure does not imply AI replaces every mechanical inspection.",
+                           "limitations":  "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "CSX deployed Chessie for ShipCSX using generative retrieval and tool-connected shipment assistance.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Microsoft\u0027s CSX account details Chessie\u0027s retrieval-augmented document answers, Foundry prompt flows, shipment-data APIs and supervisor routing/authorization checks, with named CSX technical staff. It explicitly distinguishes an earlier rules-based property bot from later AI agents. The deployed natural-language assistant is substantiated; 4,000 conversations and repeat usage are not accuracy or safety tests and do not resolve the retained rail-inspection claims.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified trained AI component and concrete workflow substantiate this bounded use claim. This is not a score for unverified accuracy, safety, economic benefits, benchmark superiority or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Microsoft CSX case study",
+                            "url":  "https://www.microsoft.com/en/customers/story/23950-csx-azure-vmware-solution",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "BMWED automated track inspection critique",
+                            "url":  "https://www.bmwe.org/secondary.aspx?id=1138",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S3",
+                            "title":  "CSX inspection portal",
+                            "url":  "https://www.csx.com/index.cfm/about-us/third-csx-train-inspection-portal-now-in-operation/;?mobileFormat=true",
+                            "source_type":  "company",
+                            "published_on":  "2023-02-28",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "CSX mechanical inspection workflow, March 2026",
+                            "url":  "https://www.csx.com/index.cfm/about-us/how-csx-mechanical-teams-spot-issues-before-they-affect-safety-or-service/?mobileFormat=true",
+                            "published_on":  "2026-03-26",
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "company",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CSX boosts supply chain agility using Microsoft Copilot Studio and Azure AI Foundry | Microsoft Customer Stories",
+                            "url":  "https://www.microsoft.com/en/customers/story/24556-csx-microsoft-copilot-studio/",
+                            "source_type":  "partner",
+                            "published_on":  "2025-06-23",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "No matched independent accuracy/safety comparison for the reviewed systems. Track geometry and rail-car inspection are distinct scopes.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reviewed the current mechanical-inspection account and separated it from track-waiver and other-railroad evidence."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CSX Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CSX Corporation\" AI independent review performance limitations claims",
+                                                  "\"CSX\" Copilot Studio Azure AI Foundry Microsoft customer"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct."
+                                                          ]
+                              },
+        "deep_review_notes":  "Microsoft\u0027s CSX account details Chessie\u0027s retrieval-augmented document answers, Foundry prompt flows, shipment-data APIs and supervisor routing/authorization checks, with named CSX technical staff. It explicitly distinguishes an earlier rules-based property bot from later AI agents. The deployed natural-language assistant is substantiated; 4,000 conversations and repeat usage are not accuracy or safety tests and do not resolve the retained rail-inspection claims."
+    },
+    {
+        "id":  "SP0000026172",
+        "company":  "Cummins",
+        "symbols":  [
+                        "CMI"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000026172",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Cummins technician-assistance claims and separate C3 engine-optimization litigation.",
+        "searches":  [
+                         "\"Cummins\" artificial intelligence official",
+                         "\"Cummins\" artificial intelligence claims evaluation",
+                         "site:cummins.com \"AI\" \"employees\"",
+                         "site:cummins.com \"artificial intelligence\" \"Fuel\"",
+                         "site.cummins.com \"2025-26\" \"AI\" \"report\"",
+                         "\"Cummins\" artificial intelligence AI implementation customer deployment",
+                         "\"Cummins\" AI independent review performance limitations claims",
+                         "\"Cummins\" artificial intelligence technician troubleshooting faster"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Cummins says AI helps technicians troubleshoot faster while retaining human experience.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The July 2026 company interview gives no controlled timing metric. A Delaware pleading-stage opinion separately describes C3\u0027s AI engine-optimization project and permits trade-secret/contract claims to proceed; it is not a finding that Cummins\u0027 technician tool is fake or inaccurate.",
+                           "evidence_source_ids":  [
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Claim-specific time savings remain unverified. Supplier IP allegations are conditional and concern a different system; emissions settlements do not establish AI washing."
+                       },
+                       {
+                           "claim":  "Cummins says AI systems have defined decision rights, escalation paths and risk-tiered governance.",
+                           "evidence":  "The report describes stricter governance for customer-facing applications and AI that extends employee expertise. It provides governance assertions rather than technician troubleshooting test results.",
+                           "reasoning":  "Process descriptions are relevant to oversight but cannot substantiate faster repairs or diagnose errors in an individual system. The separate C3 intellectual-property dispute remains distinct.",
+                           "limitations":  "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit.",
+                           "source_ids":  [
+                                              "F1"
+                                          ],
+                           "evidence_source_ids":  [
+                                                       "F1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "conditional":  false,
+                           "evidence_status":  "Scoped evidence with unresolved substantiation",
+                           "confidence":  "limited"
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Cummins smarter service interview",
+                            "url":  "https://www.cummins.com/en-in/news/2026/07/08/smarter-service-stronger-reliability",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-08",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "C3 v. Cummins motion-to-dismiss opinion",
+                            "url":  "https://www.courts.delaware.gov/Opinions/Download.aspx?id=369100",
+                            "source_type":  "court",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Cummins 2025-26 sustainability report, reproduced filing",
+                            "url":  "https://financialfilings.com/filings/cummins-inc/environmental-social-information/2026/74207739/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-06",
+                            "source_type":  "Issuer filing mirror",
+                            "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Smarter service, stronger reliability | Cummins Inc.",
+                            "url":  "https://www.cummins.com/en-na/news/2026/07/08/smarter-service-stronger-reliability",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-08",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-06",
+                          "original_questions":  "Claim-specific time savings remain unverified. Supplier IP allegations are conditional and concern a different system; emissions settlements do not establish AI washing.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reviewed the broader sustainability governance disclosure and searched for service-specific benchmarks; retained the original system boundary."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit."
+                                                  ],
+                          "source_ids":  [
+                                             "F1"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Cummins\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cummins\" AI independent review performance limitations claims",
+                                                  "\"Cummins\" artificial intelligence technician troubleshooting faster"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cummins\u0027 service discussion explains that AI accelerates information gathering while technicians review relevance and retain the final diagnostic decision, explicitly acknowledging hallucination risk. It does not identify model/version-specific diagnostic accuracy, correction time or measured escalation performance. The described human role qualifies the promise, but neither efficiency nor governance operation is independently validated."
+    },
+    {
+        "id":  "SP0000313616",
+        "company":  "Danaher Corporation",
+        "symbols":  [
+                        "DHR"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "October 2026 planned autonomous antibody-development lab.",
+        "searches":  [
+                         "site.danaher.com artificial intelligence 2026",
+                         "Danaher AI validation limitations drug discovery",
+                         "Danaher autonomous lab October 2026 throughput evaluation",
+                         "site.prnewswire.com Danaher October 7 2026 autonomous lab",
+                         "\"Danaher Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"Danaher Corporation\" AI independent review performance limitations claims",
+                         "\"Danaher\" autonomous lab 2027 throughput 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Danaher plans an AI-and-robotics lab expected to operate at scale in early 2027 and accelerate development of custom antibodies and molecular tools.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The announcement describes planned integration rather than completed production results. Danaher\u0027s regulatory discussion separately acknowledges reproducibility, bias and continuing revalidation needs in AI drug workflows. Follow-up: Company PDF and Reuters both frame the lab and throughput multipliers prospectively. No completed independent throughput comparison was located.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Future facility and anticipated benefits",
+                           "conditional":  false,
+                           "reasoning":  "The announced timetable is explicit; efficacy or throughput cannot be scored before sufficient operational evidence. General drug-discovery limitations do not establish this lab\u0027s failure.",
+                           "confidence":  "limited",
+                           "limitations":  "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Danaher planned AI autonomous lab",
+                            "url":  "https://investors.danaher.com/2026-10-07-Danaher-Accelerates-Life-Sciences-Research-with-New-AI-powered-Autonomous-Lab",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-07",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "AI regulatory compliance challenges",
+                            "url":  "https://lifesciences.danaher.com/us/en/library/regulatory-compliance-ai-drug-discovery.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Autonomous-lab announcement PDF",
+                            "url":  "https://investors.danaher.com/2026-10-07-Danaher-Accelerates-Life-Sciences-Research-with-New-AI-powered-Autonomous-Lab?asPDF=",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-07",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Reuters on planned lab",
+                            "url":  "https://www.investing.com/news/stock-market-news/life-sciences-firm-danaher-to-launch-aipowered-autonomous-research-lab-in-2027-4936412",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-10-07",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Life sciences firm Danaher to launch AI-powered autonomous research lab in 2027 By Reuters",
+                            "url":  "https://www.investing.com/news/stock-market-news/life-sciences-firm-danaher-to-launch-aipowered-autonomous-research-lab-in-2027-4936412",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-10-07",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Not a claim of an approved AI-discovered therapy. No independent lab throughput evaluation in reviewed sources.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Opened the company\u0027s PDF version after its HTML returned403; confirmed planned early-2027 scale operation.",
+                                         "Opened Reuters coverage: the eightfold speed and tenfold output figures are expectations, not reported production measurements."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Danaher Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Danaher Corporation\" AI independent review performance limitations claims",
+                                                  "\"Danaher\" autonomous lab 2027 throughput 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified."
+                                                          ]
+                              },
+        "deep_review_notes":  "Reuters describes Danaher\u0027s lab as expected to operate at scale in early 2027, with eightfold discovery-speed and tenfold molecule-generation aspirations. The article attributes those numbers to the company and describes a proposed design-build-test feedback loop. A prospective launch is not an achieved throughput measurement; actual reproducibility, antibody quality and cost remain unscored."
+    },
+    {
+        "id":  "SP0000940944",
+        "company":  "Darden Restaurants",
+        "symbols":  [
+                        "DRI"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "AI governance and manager-demand forecasting disclosed in FY2026.",
+        "searches":  [
+                         "Darden Restaurants AI AI artificial intelligence",
+                         "\"Darden Restaurants\" AI AI limitations review failure",
+                         "Darden Restaurants AI forecasting independent evaluation 2026",
+                         "\"Darden Restaurants\" artificial intelligence AI implementation customer deployment",
+                         "\"Darden Restaurants\" AI independent review performance limitations claims",
+                         "\"Darden\" machine learning demand forecast accuracy"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Darden describes AI governance and says machine learning improves managers\u0027 demand forecasts used for staffing and food ordering.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Its impact report documents the council and responsible-use oversight but does not establish a specific AI-generated restaurant productivity result. Follow-up: The earnings transcript identifies intended operational decisions and retains human managers; it does not provide forecast-error, waste or service-level comparisons.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A governance statement is insufficient to score operational AI benefit claims.",
+                           "confidence":  "limited",
+                           "limitations":  "Need matched forecast error and food/labor outcomes, separating AI from operational changes; governance effectiveness remains unaudited."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need matched forecast error and food/labor outcomes, separating AI from operational changes; governance effectiveness remains unaudited.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "OUR APPROACH â€¢ PEOPLE â€¢ PLANET â€¢ PLATE â€¢ DATA APPENDIX",
+                            "url":  "https://www.darden.com/wp-content/uploads/2025/08/DRI-2025-Impact-Report.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Q3 FY2026 earnings transcript",
+                            "url":  "https://s27.q4cdn.com/308865545/files/doc_earnings/2026/q3/transcript/Q3-FY2026-Transcript.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "2025 impact report reopened",
+                            "url":  "https://www.darden.com/wp-content/uploads/2025/08/DRI-2025-Impact-Report.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Darden Restaurants, Inc. (DRI)",
+                            "url":  "https://s27.q4cdn.com/308865545/files/doc_earnings/2026/q3/transcript/Q3-FY2026-Transcript.pdf#page=20",
+                            "source_type":  "company",
+                            "published_on":  "2026-03-19",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No inference that Darden lacks AI; forecasting outcomes and internal controls were not independently audited.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read AI-governance language in the original impact report and opened the Q3 FY2026 earnings transcript.",
+                                         "The transcript identifies manager scheduling and food-order forecasts, resolving the previously generic activity description; external search produced no matched forecast-error study."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need matched forecast error and food/labor outcomes, separating AI from operational changes; governance effectiveness remains unaudited."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Darden Restaurants\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Darden Restaurants\" AI independent review performance limitations claims",
+                                                  "\"Darden\" machine learning demand forecast accuracy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need matched forecast error and food/labor outcomes, separating AI from operational changes; governance effectiveness remains unaudited."
+                                                          ]
+                              },
+        "deep_review_notes":  "Darden\u0027s March earnings transcript says AI/ML improves forecasts used by managers for staffing and ordering, alongside repetitive-task assistance. Management explicitly retains people and does not claim restaurant jobs already removed by AI. No matched forecast-error, food-waste or labor-cost comparison was located. The disclosure supports relevance without establishing the claimed performance magnitude."
+    },
+    {
+        "id":  "SP0001561550",
+        "company":  "Datadog",
+        "symbols":  [
+                        "DDOG"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Bits AI operational agents",
+        "searches":  [
+                         "Datadog Bits AI AI artificial intelligence",
+                         "\"Datadog\" Bits AI AI limitations review failure",
+                         "Datadog Bits AI Scout independent benchmark safety 2026",
+                         "\"Datadog\" \"Bits AI\" independent review evaluation",
+                         "\"Datadog\" \"AlertEval\" benchmark dataset",
+                         "\"Datadog\" artificial intelligence AI implementation customer deployment",
+                         "\"Datadog\" AI independent review performance limitations claims",
+                         "\"Datadog\" \"AlertEval\" independent evaluation",
+                         "Datadog Scout 1.0 AlertEval site:datadoghq.com"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Datadog documents agents for alert investigation, code fixes, security triage and interactive assistance.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Product documentation identifies distinct agent uses and billing documentation, but this review did not test delegated-task success rates. Follow-up: Scout\u0027s advertised cost/quality comparisons concern internal AlertEval target scenarios, not a general reliability test or independently audited remediation performance.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "Defined functionality is visible, but broad end-to-end task completion cannot be assessed from the overview alone.",
+                           "confidence":  "limited",
+                           "limitations":  "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material."
+                       },
+                       {
+                           "claim":  "Datadog integrates a post-trained Scout language model with Bits Investigation tools for production-issue investigation.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Datadog\u0027s current technical announcement identifies Scout as a GLM-5.3 Flash model post-trained with reinforcement learning on simulated investigations, integrated with Bits tools for querying telemetry and testing hypotheses. This substantively supports a specialized AI investigation function. AlertEval scores measure agreement with reference explanations, not incident-resolution percentages; cost estimates and self-run SREGym tests are not independent replication. Remediation remains a future direction.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified trained AI component and concrete workflow substantiate this bounded use claim. This is not a score for unverified accuracy, safety, economic benefits, benchmark superiority or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
+                       }
+                   ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
+        "exclusion_note":  null,
+        "limitations":  "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material. Additional evidence request: Obtain externally replicated incident investigations and AlertEval definitions matched to the advertised deployment.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Bits AI",
+                            "url":  "https://docs.datadoghq.com/bits_ai/?lang_pref=en",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Scout technical announcement",
+                            "url":  "https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/",
+                            "source_type":  "company",
+                            "published_on":  "2026-10-15",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Bits AI documentation reopened",
+                            "url":  "https://docs.datadoghq.com/bits_ai.md",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "How we built a real-world evaluation platform for autonomous SRE agents at scale | Datadog",
+                            "url":  "https://www.datadoghq.com/blog/engineering/bits-ai-eval-platform/",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. Datadog\u0027s engineering account describes regressions, replay infrastructure and evaluation of Bits investigations. Disclosure of development failures is not evidence that its marketed system is fictitious. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Introducing Scout 1.0: A new SRE model powering Bits AI with frontier performance at a fraction of the cost | Datadog",
+                            "url":  "https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Datadog\u0027s engineering account describes regressions, replay infrastructure and evaluation of Bits investigations. Disclosure of development failures is not evidence that its marketed system is fictitious.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Obtain externally replicated incident investigations and AlertEval definitions matched to the advertised deployment."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "prior_follow_ups":  [
+                                 {
+                                     "reviewed_on":  "2026-11-25",
+                                     "original_questions":  "No independently reproduced Scout-model performance or remediation-safety assessment.",
+                                     "status":  "addressed",
+                                     "disposition":  "external_evidence_needed",
+                                     "checks":  [
+                                                    "Opened Datadog\u0027s Scout technical announcement and current Bits documentation.",
+                                                    "Confirmed AlertEval is an internal expert-annotated benchmark and inference costs are estimated; the announcement identifies closed-preview availability.",
+                                                    "Searched independent Scout benchmark and remediation-safety evidence; no reproduced result was located."
+                                                ],
+                                     "remaining_questions":  [
+                                                                 "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material."
+                                                             ],
+                                     "source_ids":  [
+                                                        "F1",
+                                                        "F2"
+                                                    ]
+                                 }
+                             ],
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"Datadog\" \"Bits AI\" independent review evaluation",
+                                                    "\"Datadog\" \"AlertEval\" benchmark dataset"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "Datadog\u0027s engineering account describes regressions, replay infrastructure and evaluation of Bits investigations. Disclosure of development failures is not evidence that its marketed system is fictitious.",
+                                    "remaining_questions":  [
+                                                                "Obtain externally replicated incident investigations and AlertEval definitions matched to the advertised deployment."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Datadog\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Datadog\" AI independent review performance limitations claims",
+                                                  "\"Datadog\" \"AlertEval\" independent evaluation",
+                                                  "Datadog Scout 1.0 AlertEval site:datadoghq.com"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material. Additional evidence request: Obtain externally replicated incident investigations and AlertEval definitions matched to the advertised deployment."
+                                                          ]
+                              },
+        "deep_review_notes":  "Datadog\u0027s current technical announcement identifies Scout as a GLM-5.3 Flash model post-trained with reinforcement learning on simulated investigations, integrated with Bits tools for querying telemetry and testing hypotheses. This substantively supports a specialized AI investigation function. AlertEval scores measure agreement with reference explanations, not incident-resolution percentages; cost estimates and self-run SREGym tests are not independent replication. Remediation remains a future direction."
+    },
+    {
+        "id":  "SP0000927066",
+        "company":  "DaVita",
+        "symbols":  [
+                        "DVA"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Kidney-care predictive analytics and AI clinical-outcome claims.",
+        "searches":  [
+                         "site.davita.com artificial intelligence 2026",
+                         "DaVita AI predictive model validation mortality",
+                         "DaVita artificial intelligence hospitalizations predictive model 2026",
+                         "DaVita AI hospitalization predictive model prospective clinical outcomes 2026",
+                         "DaVita machine learning hospitalization prediction prospective validation",
+                         "\"DaVita\" artificial intelligence AI implementation customer deployment",
+                         "\"DaVita\" AI independent review performance limitations claims",
+                         "\"DaVita\" predictive model hospitalization validation"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "DaVita says predictive models stratify risk and AI insights help improve clinical outcomes and operational practices.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "A 2026 study using DaVita data found transformers and boosting performed similarly at full sample size (AUC 0.8568 versus 0.8598), with complex models needing substantial data. That tests mortality prediction, not the causal hospitalization reduction of DaVita\u0027s deployed care program. Follow-up: The hospitalization poster reports held-out discrimination and risk stratification. It says identifying high-risk patients may improve outcomes; it does not demonstrate that model deployment caused fewer admissions.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Specific research validation, but different from claimed clinical benefit",
+                           "conditional":  false,
+                           "reasoning":  "The paper is useful evidence against assuming greater model complexity guarantees superiority. It neither validates nor refutes the broad deployed-program outcome claim.",
+                           "confidence":  "limited",
+                           "limitations":  "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "DaVita innovation",
+                            "url":  "https://davita.com/about/innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Advanced AI versus simpler mortality models",
+                            "url":  "https://digitalcommons.library.tmc.edu/baylor_docs/6775/",
+                            "source_type":  "independent",
+                            "published_on":  "2026-04-01",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Hospitalization prediction poster",
+                            "url":  "https://www.davitaclinicalresearch.com/wp-content/uploads/2021/10/DCR_CKD-Hospitalization-Predictive-Model_ASN_PSTR_FINAL-1.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "DaVita innovation page reopened",
+                            "url":  "https://davita.com/about/innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "# Development and Validation of an Algorithm to Predict Risk of 90-Day Hospitalization for Patients With Chronic Kidney Disease",
+                            "url":  "https://www.davitaclinicalresearch.com/wp-content/uploads/2021/10/DCR_CKD-Hospitalization-Predictive-Model_ASN_PSTR_FINAL-1.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "The website\u0027s 25% lower hospitalization figure concerns integrated care, not AI alone. Prediction discrimination does not establish improved patient outcomes.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Reopened DaVita\u0027s innovation page and confirmed the25% hospitalization figure describes integrated care.",
+                                         "Opened DaVita\u0027s hospitalization-prediction poster and university-hosted mortality-model study; both evaluate prediction, not randomized intervention benefit."
+                                     ],
+                          "remaining_questions":  [
+                                                      "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"DaVita\" artificial intelligence AI implementation customer deployment",
+                                                  "\"DaVita\" AI independent review performance limitations claims",
+                                                  "\"DaVita\" predictive model hospitalization validation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified."
+                                                          ]
+                              },
+        "deep_review_notes":  "DaVita\u0027s 2021 poster reports a retrospective 40,000/10,000 derivation-validation split using 2017–2018 Medicare claims and AUC 0.73 in both sets. At the top-risk decile, validation PPV is 30.6% and sensitivity 28.8%. These are prediction metrics, not hospitalization reductions, and the historical poster does not establish current deployment calibration or a prospective intervention effect. No numerical washing conclusion is justified."
+    },
+    {
+        "id":  "SP0000910521",
+        "company":  "Deckers Brands",
+        "symbols":  [
+                        "DECK"
+                    ],
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Legion workforce-management partnership and FY2026 AI-risk disclosure.",
+        "searches":  [
+                         "Deckers Brands AI AI artificial intelligence",
+                         "\"Deckers Brands\" AI AI limitations review failure",
+                         "Deckers Brands AI artificial intelligence implementation 2026",
+                         "Deckers Legion workforce AI implementation results independent",
+                         "\"Deckers Brands\" artificial intelligence AI implementation customer deployment",
+                         "\"Deckers Brands\" AI independent review performance limitations claims",
+                         "\"Deckers\" \"Legion\" AI deployment results"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Deckers and Legion describe an AI-enabled workforce platform intended to improve scheduling, administrative work and employee experience.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The 2026 annual report discusses AI adoption and third-party platform dependence but the reviewed material supplies no specific evaluated AI benefit. Follow-up: The named Legion partnership resolves the previously unclear AI-use scope. Retail Systems repeats implementation and intended benefits; anonymous other-retailer case-study savings cannot be assigned to Deckers.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public source review",
+                           "conditional":  false,
+                           "reasoning":  "A generic risk discussion cannot be treated as a promotional product claim or proof of AI washing.",
+                           "confidence":  "limited",
+                           "limitations":  "Need Deckers-specific scheduling accuracy, employee outcomes and cost comparisons; other Legion customers\u0027 ROI does not substantiate Deckers\u0027 benefits."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Need Deckers-specific scheduling accuracy, employee outcomes and cost comparisons; other Legion customers\u0027 ROI does not substantiate Deckers\u0027 benefits.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "10-K - 05/22/2026 - Deckers Outdoor Corporation",
+                            "url":  "https://ir.deckers.com/sec-filings/all-sec-filings/content/0001628280-26-037664/0001628280-26-037664.pdf",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-22"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Legion Deckers partnership",
+                            "url":  "https://legion.co/company/press-releases/2025/02/26/legion-partners-with-deckers-brands/",
+                            "source_type":  "partner",
+                            "published_on":  "2025-02-26",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Retail Systems deployment coverage",
+                            "url":  "https://www.retail-systems.com/rs/Deckers_brands_boosts_workforce_management_with_new_ai_powered_platform.php",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-03-03",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Legion Announces Partnership with Deckers Brands | Legion PR",
+                            "url":  "https://legion.co/en-gb/company/press-releases/2025/02/26/legion-partners-with-deckers-brands/",
+                            "source_type":  "partner",
+                            "published_on":  "2025-02-26",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "No assertion that Deckers does not use AI; identified-use scope remains unclear.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "Read the2026 annual report and opened Legion\u0027s February2025 Deckers announcement.",
+                                         "Opened independent trade coverage confirming the named deployment; no Deckers-specific measured forecast or scheduling outcome was provided."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Need Deckers-specific scheduling accuracy, employee outcomes and cost comparisons; other Legion customers\u0027 ROI does not substantiate Deckers\u0027 benefits."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Deckers Brands\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Deckers Brands\" AI independent review performance limitations claims",
+                                                  "\"Deckers\" \"Legion\" AI deployment results"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need Deckers-specific scheduling accuracy, employee outcomes and cost comparisons; other Legion customers\u0027 ROI does not substantiate Deckers\u0027 benefits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Legion\u0027s Deckers announcement describes a selected workforce-management platform designed to improve scheduling and employee experience. The 13x ROI appears in Legion\u0027s generic company description, not a measured Deckers result. No Deckers-specific post-rollout comparison, adoption count or employee-outcome evaluation was found. The future/intended scope is retained without a new score."
+    },
+    {
+        "id":  "SP0000027904",
+        "company":  "Delta Air Lines",
+        "symbols":  [
+                        "DAL"
+                    ],
+        "sector":  "Industrials",
+        "cik":  "0000027904",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Fetcherr AI pricing pilot and Delta\u0027s July 2025 clarification",
+        "searches":  [
+                         "\"Delta\" AI pricing official response 2025 2026",
+                         "\"Delta\" AI pricing misleading claims investigation",
+                         "Delta Fetcherr AI pricing independent audit 2026",
+                         "\"Delta Air Lines\" artificial intelligence AI implementation customer deployment",
+                         "\"Delta Air Lines\" AI independent review performance limitations claims",
+                         "\"Delta\" AI surveillance pricing lawsuit 2026 response Fetcherr",
+                         "\"Forman\" \"Delta\" \"07320\" complaint pdf"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Delta says AI recommends fares from aggregated market data, with analysts supervising; it denies consumer-specific personal-data pricing.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Delta\u0027s letter specifies human oversight and public fares. Reporting records scrutiny after revenue-expansion statements, but the reviewed evidence does not establish fictitious AI or that the denied personalization occurred. Follow-up: Aviation Week describes a demand-based model and analyst override, broadly consistent with Delta\u0027s oversight response. Its6–9% uplift is a vendor assertion, not a Delta-specific independently tested result.",
+                           "evidence_source_ids":  [
+                                                       "S2",
+                                                       "F1",
+                                                       "F2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Company claim; comparative benefits not independently established",
+                           "conditional":  false,
+                           "reasoning":  "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+                           "confidence":  "limited",
+                           "limitations":  "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation."
+                       }
+                   ],
+        "overall_score":  null,
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+        "exclusion_note":  null,
+        "limitations":  "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation.",
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Delta letter to Senators",
+                            "url":  "https://www.gallego.senate.gov/wp-content/uploads/2025/08/Gallego-Response-Letter-07.31.25.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-07-31",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Delta denies personalized AI pricing",
+                            "url":  "https://arstechnica.com/tech-policy/2025/08/delta-denies-using-ai-to-come-up-with-inflated-personalized-prices/",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-08-01",
+                            "accessed_on":  "2026-11-23"
+                        },
+                        {
+                            "id":  "F1",
+                            "title":  "Delta response reopened",
+                            "url":  "https://www.gallego.senate.gov/wp-content/uploads/2025/08/Gallego-Response-Letter-07.31.25.pdf",
+                            "source_type":  "company",
+                            "published_on":  "2025-07-31",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "F2",
+                            "title":  "Aviation Week pricing-system reporting",
+                            "url":  "https://aviationweek.com/air-transport/airlines-lessors/generative-ai-super-analyst-may-change-how-airlines-set-prices",
+                            "source_type":  "reporting",
+                            "published_on":  "2025-01-07",
+                            "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Delta hit by lawsuit alleging AI surveillance pricing used to maximize fares",
+                            "url":  "https://www.techradar.com/ai-platforms-assistants/we-have-zero-tolerance-for-discriminatory-or-predatory-pricing-delta-air-lines-hit-with-class-action-lawsuit-over-alleged-ai-surveillance-pricing",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-12-08",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Delta Sued Over AI Fare Pricing With Fetcherr and Sabre",
+                            "url":  "https://openclassactions.com/lawsuits/privacy/delta-air-lines-ai-pricing-fetcherr-sabre-class-action-lawsuit.php",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-12-07",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        }
+                    ],
+        "follow_up":  {
+                          "reviewed_on":  "2026-11-25",
+                          "original_questions":  "Revenue uplift, fairness and input-data assertions were not independently audited; pricing-policy controversy is not itself AI washing.",
+                          "status":  "addressed",
+                          "disposition":  "monitoring_contested_record",
+                          "checks":  [
+                                         "Reopened Delta\u0027s signed July2025 response and compared its input-data and human-oversight description with Aviation Week\u0027s vendor/executive reporting.",
+                                         "Searched for an independent pricing audit; located reporting on pilot scope and vendor revenue estimates, not an audit of consumer personalization."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation."
+                                                  ],
+                          "source_ids":  [
+                                             "F1",
+                                             "F2"
+                                         ]
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Delta Air Lines\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Delta Air Lines\" AI independent review performance limitations claims",
+                                                  "\"Delta\" AI surveillance pricing lawsuit 2026 response Fetcherr",
+                                                  "\"Forman\" \"Delta\" \"07320\" complaint pdf"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation."
+                                                          ]
+                              },
+        "deep_review_notes":  "December reporting identifies Forman v. Delta Air Lines, No. 1:26-cv-07320, as an unadjudicated proposed class action alleging undisclosed profiling and personalized AI fares. Delta explicitly denies using, testing or planning individual personal-data-based pricing. The reported complaint cites tracking requests, patents and statements; those alone do not prove inputs caused individualized fares. The full complaint and fare-level causal evidence were not obtained, so the issue remains an adverse research lead, not a scored finding."
+    }
+]

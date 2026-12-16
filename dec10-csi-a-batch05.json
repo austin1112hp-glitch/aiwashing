@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "CSI002142",
+    "company": "Bank of Ningbo Co Ltd",
+    "symbols": [
+      "002142.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Ningbo Bank's Shanghai branch deployed a SenseTime digital receptionist with disclosed human takeover for questions outside its knowledge base.",
+    "searches": [
+      "宁波银行 002142 人工智能 AI 2026 应用 成效",
+      "宁波银行 002142.SZ 人工智能 应用 产品",
+      "宁波银行 AI 实测 记者 独立 评测",
+      "宁波银行 小宁 AI 客服 实测 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Bank of Ningbo describes AI/data-driven digital infrastructure supporting payments and risk control.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The interim report separates digital-industry loan volume from platform capabilities; the shareholder materials describe further investment.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Loan balance is not evidence of AI effectiveness; infrastructure and roadmap statements do not validate credit or service decisions.",
+        "confidence": "limited",
+        "limitations": "Obtain model inventory, credit fairness/error testing, service accuracy and measured operational outcomes."
+      },
+      {
+        "claim": "Ningbo Bank's Shanghai branch deployed a SenseTime digital receptionist with disclosed human takeover for questions outside its knowledge base.",
+        "source_ids": [
+          "D10A_CSI002142_1",
+          "D10A_CSI002142_2"
+        ],
+        "evidence": "Wenhui's February 2022 account names both bank and supplier representatives and explains remote staff takeover, knowledge-base updating and service workflow. The bank's July 2026 IR describes newer LLM work as exploration, not independently measured risk-control improvement.",
+        "evidence_source_ids": [
+          "D10A_CSI002142_1",
+          "D10A_CSI002142_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Named supplier/customer deployment and explicit human support substantiate the bounded receptionist-use claim; there is no identified concealment of that support.",
+        "confidence": "moderate",
+        "limitations": "Commercially interested interviewees; no independent accuracy benchmark. 2022 implementation does not validate all 2026 banking AI.",
+        "company_response": "Ningbo Bank's Shanghai branch deployed a SenseTime digital receptionist with disclosed human takeover for questions outside its knowledge base."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Bank of Ningbo interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482240.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "这家银行入职001号“数字人”员工，表现得怎么样？",
+        "url": "https://wenhui.whb.cn/third/zaker/202202/11/449219.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002142_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "宁波银行(002142)_公司公告_宁波银行：2026年7月17日投资者关系活动记录表新浪财经_新浪网",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12451543&stockid=002142",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002142_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Commercially interested interviewees; no independent accuracy benchmark. 2022 implementation does not validate all 2026 banking AI.",
+    "sector": "Banking",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Ningbo Bank's Shanghai branch deployed a SenseTime digital receptionist with disclosed human takeover for questions outside its knowledge base.",
+      "source_ids": [
+        "D10A_CSI002142_1",
+        "D10A_CSI002142_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "宁波银行 002142.SZ 人工智能 应用 产品",
+        "宁波银行 AI 实测 记者 独立 评测",
+        "宁波银行 小宁 AI 客服 实测 2026"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002142_1",
+        "D10A_CSI002142_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Commercially interested interviewees; no independent accuracy benchmark. 2022 implementation does not validate all 2026 banking AI."
+      ]
+    }
+  },
+  {
+    "id": "CSI002179",
+    "company": "Jonhon Optronic Technology Co.,Ltd",
+    "symbols": [
+      "002179.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Jonhon says it is introducing AI and embodied robots to assembly lines while supplying physical interconnect components to robot/data-center customers.",
+    "searches": [
+      "中航光电 002179 人工智能 AI 2026 应用 成效",
+      "中航光电 002179.SZ 人工智能 应用 产品",
+      "中航光电 AI 实测 记者 独立 评测",
+      "中航光电 AI 具身 机器人 装配 工厂"
+    ],
+    "claims": [
+      {
+        "claim": "AVIC Jonhon describes AI-assisted manufacturing and embodied robots in assembly, alongside interconnect hardware sold into AI data centres.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim report identifies assembly-line applications; subsequent investor materials distinguish volume-shipped 112G parts from 224G customer validation.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Hardware orders support infrastructure exposure, not proof of autonomous factory performance. No matched assembly quality baseline was found.",
+        "confidence": "limited",
+        "limitations": "Need robot deployment counts, intervention rates and defect outcomes; distinguish component supply from AI development."
+      },
+      {
+        "claim": "Jonhon says it is introducing AI and embodied robots to assembly lines while supplying physical interconnect components to robot/data-center customers.",
+        "source_ids": [
+          "D10A_CSI002179_1",
+          "D10A_CSI002179_2"
+        ],
+        "evidence": "The interim report distinguishes internal manufacturing applications from connector sales. Luoyang's report concerns a 900W wireless charger passing explosion-proof testing; this is not validation of AI assembly accuracy.",
+        "evidence_source_ids": [
+          "D10A_CSI002179_1",
+          "D10A_CSI002179_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Specific internal AI application is eligible, but hardware certification and generic automation capacity cannot establish its outcomes. No independent assembly benchmark located.",
+        "confidence": "limited",
+        "limitations": "2023 ESG technical PDF inaccessible. Need identifiable factory workflow, model role, and deployment acceptance evidence.",
+        "company_response": "Jonhon says it is introducing AI and embodied robots to assembly lines while supplying physical interconnect components to robot/data-center customers."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "AVIC Jonhon 2026 interim report",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-27/a7ce54b5-8d68-4b3e-b00f-5454fdac3e21.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "中航光电(002179)_公司公告_中航光电：2026年半年度报告新浪财经_新浪网",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12553581&stockid=002179",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002179_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "“洛阳制造”抢滩具身智能新赛道_今日洛阳_洛阳市人民政府",
+        "url": "https://www.ly.gov.cn/2026/10-09/1088467.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002179_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Specific internal AI application is eligible, but hardware certification and generic automation capacity cannot establish its outcomes. No independent assembly benchmark located.",
+    "limitations": "2023 ESG technical PDF inaccessible. Need identifiable factory workflow, model role, and deployment acceptance evidence.",
+    "sector": "Electronic connectors",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Jonhon says it is introducing AI and embodied robots to assembly lines while supplying physical interconnect components to robot/data-center customers.",
+      "source_ids": [
+        "D10A_CSI002179_1",
+        "D10A_CSI002179_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "中航光电 002179.SZ 人工智能 应用 产品",
+        "中航光电 AI 实测 记者 独立 评测",
+        "中航光电 AI 具身 机器人 装配 工厂"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002179_1",
+        "D10A_CSI002179_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "2023 ESG technical PDF inaccessible. Need identifiable factory workflow, model role, and deployment acceptance evidence."
+      ]
+    }
+  },
+  {
+    "id": "CSI002202",
+    "company": "GOLDWIND SCIENCE & TECHNOLOGY CO.,LTD.",
+    "symbols": [
+      "002202.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Goldwind's new prediction system claims 3–5% better overall power prediction and spatial resolution improved from 3km to100m.",
+    "searches": [
+      "金风科技 002202 人工智能 AI 2026 应用 成效",
+      "金风科技 002202.SZ 人工智能 应用 产品",
+      "金风科技 AI 实测 记者 独立 评测",
+      "金风科技 AI 气象 100米 3% 5% 实测"
+    ],
+    "claims": [
+      {
+        "claim": "Goldwind links AI/weather models to wind-power forecasts, claiming spatial resolution improved from 3km to100m and accuracy by3–5%.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "A 2026 financing prospectus describes the forecasting/assessment/training cycle and these gains.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "A resolution change is not itself forecast accuracy; the 3–5% claim lacks a disclosed denominator and independently reproduced site-level comparison in reviewed text.",
+        "confidence": "limited",
+        "limitations": "Obtain forecast horizon, baseline, weather/site sample, whether gain is relative or percentage points, and out-of-sample results."
+      },
+      {
+        "claim": "Goldwind's new prediction system claims 3–5% better overall power prediction and spatial resolution improved from 3km to100m.",
+        "source_ids": [
+          "D10A_CSI002202_1",
+          "D10A_CSI002202_2"
+        ],
+        "evidence": "The issuer's February 2025 technical announcement names 6,700 source sites and distinguishes wind-speed, power and extreme-weather metrics. Its CEO's 2026 interview discusses the economic motivation. Awards are reported by the issuer, not independently inspected here.",
+        "evidence_source_ids": [
+          "D10A_CSI002202_1",
+          "D10A_CSI002202_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Concrete methodology and scope establish an AI claim, but CEO interviews and company-reported awards do not independently reproduce the forecast advantage.",
+        "confidence": "limited",
+        "limitations": "Require utility-held out-of-sample errors, definitions of accuracy, baseline and test period. Do not confuse Goldwind with Envision Tianji or Zhongke Tianji.",
+        "company_response": "Goldwind's new prediction system claims 3–5% better overall power prediction and spatial resolution improved from 3km to100m."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Goldwind 2026 green technology bond prospectus",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3308198&mode=save&priority=0",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "Company-specific AI activity disclosure",
+        "url": "https://www.goldwind.com/en/news/focus-1079761898662247424/?id=1079761167985131520",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002202_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "风电“下半场”，比拼的是谁发的电更值钱",
+        "url": "https://paper.people.com.cn/zgnyb/pc/content/202610/26/content_30188208.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002202_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Concrete methodology and scope establish an AI claim, but CEO interviews and company-reported awards do not independently reproduce the forecast advantage.",
+    "limitations": "Require utility-held out-of-sample errors, definitions of accuracy, baseline and test period. Do not confuse Goldwind with Envision Tianji or Zhongke Tianji.",
+    "sector": "Wind energy",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Goldwind's new prediction system claims 3–5% better overall power prediction and spatial resolution improved from 3km to100m.",
+      "source_ids": [
+        "D10A_CSI002202_1",
+        "D10A_CSI002202_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "金风科技 002202.SZ 人工智能 应用 产品",
+        "金风科技 AI 实测 记者 独立 评测",
+        "金风科技 AI 气象 100米 3% 5% 实测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002202_1",
+        "D10A_CSI002202_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Require utility-held out-of-sample errors, definitions of accuracy, baseline and test period. Do not confuse Goldwind with Envision Tianji or Zhongke Tianji."
+      ]
+    }
+  },
+  {
+    "id": "CSI002230",
+    "company": "Iflytek Co.,Ltd.",
+    "symbols": [
+      "002230.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Spark's April2023 test version could conduct multiround conversation, generate text and write code, with factual limitations.",
+    "searches": [
+      "科大讯飞 002230 人工智能 AI 2026 应用 成效",
+      "科大讯飞 T90Lite 小悦 AI 老师 2026 投诉",
+      "site:tousu.sina.com.cn/complaint/view/17397035657",
+      "\"科大讯飞\" 002230 人工智能 独立 测评 AI 夸大 宣传 实测",
+      "\"科大讯飞\" \"同传\" \"造假\" 回应 2018",
+      "科大讯飞 002230.SZ 人工智能 应用 产品",
+      "科大讯飞 AI 实测 记者 独立 评测",
+      "科大讯飞 T90Lite AI 老师 未上线 投诉"
+    ],
+    "claims": [
+      {
+        "claim": "iFlytek markets Spark models and AI translation, learning and workplace hardware as improving user efficiency and capabilities.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2026 interim filing identifies model families and named projects, but also lists products at development stage.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Named products establish a concrete AI proposition; project investment and issuer descriptions do not independently establish learning gains or superiority across users.",
+        "confidence": "limited",
+        "limitations": "Separate released versions from development projects; obtain task-matched independent benchmarks, hallucination/error rates and controlled education outcomes."
+      },
+      {
+        "claim": "T90 learning devices are promoted with personalized AI tutoring; one purchaser alleges a promised T90Lite AI teacher was unavailable on delivery.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "evidence": "A May9 complaint about an April6 purchase alleges immediate availability was promised. The official launch page instead identifies Xiaoyue with T90Pro, phased late-March rollout and model-specific qualifications. The complaint is a research lead, not an adjudicated finding.",
+        "evidence_source_ids": [
+          "S2",
+          "S3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Unverified consumer allegation; issuer rollout qualifications reviewed.",
+        "conditional": true,
+        "reasoning": "Possible availability-versus-advertising mismatch depends on the actual Lite sales presentation and firmware date. The Pro-specific official announcement cannot prove what the merchant promised for Lite.",
+        "confidence": "limited",
+        "limitations": "Obtain archived livestream/product page, purchase SKU, firmware history and substantive merchant response. No inference of company-wide deception or numerical score from one complaint."
+      },
+      {
+        "claim": "Spark's April2023 test version could conduct multiround conversation, generate text and write code, with factual limitations.",
+        "source_ids": [
+          "D10A_CSI002230_1",
+          "D10A_CSI002230_2"
+        ],
+        "evidence": "A Beijing News reporter obtained test access and demonstrated these functions, while finding hallucinations, obscure-knowledge errors and lack of current-news coverage. The 2026 T90 launch separately specifies Xiaoyue for Pro; the unresolved Lite purchaser allegation remains preserved.",
+        "evidence_source_ids": [
+          "D10A_CSI002230_1",
+          "D10A_CSI002230_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Independent hands-on evidence supports basic generative functionality, not educational attainment, 2026 version quality or universal factual accuracy. This scoped score does not clear the separate availability lead.",
+        "confidence": "moderate",
+        "limitations": "Older version and small journalistic test; no controlled learning outcomes. Obtain archived Lite sales promise and firmware date before assessing allegation.",
+        "company_response": "Spark's April2023 test version could conduct multiround conversation, generate text and write code, with factual limitations."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "iFlytek 2026 interim report",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-21/96392fda-b44a-43a9-9587-02f277a34e67.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "S2",
+        "title": "Consumer complaint17397035657: T90Lite feature availability allegation",
+        "url": "https://tousu.sina.com.cn/complaint/view/17397035657",
+        "source_type": "consumer complaint",
+        "published_on": "2026-05-09",
+        "accessed_on": "2026-11-27",
+        "review_basis": "Opened complaint page via search-result URL; text reviewed. Merchant reply timestamp visible, substantive reply text unavailable."
+      },
+      {
+        "id": "S3",
+        "title": "iFlytek T90 series launch announcement",
+        "url": "https://edu.iflytek.com/about-us/news/company-news/2665",
+        "source_type": "company marketing",
+        "published_on": null,
+        "accessed_on": "2026-11-27",
+        "review_basis": "Opened page and reviewed feature/rollout qualifications around lines276–332 and440–442."
+      },
+      {
+        "id": "DX1",
+        "title": "AI同声传译被指造假，科大讯飞回应：没有造假",
+        "url": "https://m.thepaper.cn/newsDetail_forward_2472990",
+        "published_on": null,
+        "accessed_on": "2026-12-09",
+        "source_type": "research follow-up source; authority and limits described in follow-up",
+        "review_basis": "Opened source and reviewed relevant accessible passages. The opened The Paper item reproduces iFlytek's response about conference transcription of human interpreters. The company says organizers arranged that workflow; the article is not an independent finding of fabricated translation. Publication date not normalized in this follow-up record; consult the linked source."
+      },
+      {
+        "title": "实测科大讯飞大模型“星火”：多轮对话能写代码 还将迭代三轮|科大讯飞|迭代_新浪新闻",
+        "url": "https://news.sina.com.cn/o/2023-04-25/doc-imyrqtuv3883777.shtml",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002230_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "科大讯飞AI学习机T90系列发布：AI新进化 个性化学习新高度-公司新闻-科大讯飞智慧教育",
+        "url": "https://edu.iflytek.com/about-us/news/company-news/2665",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002230_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Older version and small journalistic test; no controlled learning outcomes. Obtain archived Lite sales promise and firmware date before assessing allegation.",
+    "sector": "AI software and education",
+    "follow_up": {
+      "reviewed_on": "2026-12-09",
+      "original_questions": "Separate released versions from development projects; obtain task-matched independent benchmarks, hallucination/error rates and controlled education outcomes.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "The opened The Paper item reproduces iFlytek's response about conference transcription of human interpreters. The company says organizers arranged that workflow; the article is not an independent finding of fabricated translation.",
+        "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+      ],
+      "remaining_questions": [
+        "Retrieve original audience-facing claims and independent accounts; human-assisted transcription and informed event use must be separated from concealed AI substitution."
+      ],
+      "source_ids": [
+        "DX1"
+      ]
+    },
+    "research_passes": [
+      {
+        "id": "expansion-2026-12-09",
+        "reviewed_on": "2026-12-09",
+        "status": "researched_unscored",
+        "queries": [
+          "\"科大讯飞\" 002230 人工智能 独立 测评 AI 夸大 宣传 实测",
+          "\"科大讯飞\" \"同传\" \"造假\" 回应 2018"
+        ],
+        "source_ids": [
+          "DX1"
+        ],
+        "inaccessible_sources": [],
+        "decision": "The opened The Paper item reproduces iFlytek's response about conference transcription of human interpreters. The company says organizers arranged that workflow; the article is not an independent finding of fabricated translation.",
+        "remaining_questions": [
+          "Retrieve original audience-facing claims and independent accounts; human-assisted transcription and informed event use must be separated from concealed AI substitution."
+        ]
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Spark's April2023 test version could conduct multiround conversation, generate text and write code, with factual limitations.",
+      "source_ids": [
+        "D10A_CSI002230_1",
+        "D10A_CSI002230_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "科大讯飞 002230.SZ 人工智能 应用 产品",
+        "科大讯飞 AI 实测 记者 独立 评测",
+        "科大讯飞 T90Lite AI 老师 未上线 投诉"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002230_1",
+        "D10A_CSI002230_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Older version and small journalistic test; no controlled learning outcomes. Obtain archived Lite sales promise and firmware date before assessing allegation."
+      ]
+    }
+  },
+  {
+    "id": "CSI002236",
+    "company": "Zhejiang Dahua Technology Co Ltd",
+    "symbols": [
+      "002236.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Certain Dahua 5442/3241 cameras provide configurable human/vehicle event detection with ONVIF alerts.",
+    "searches": [
+      "大华股份 002236 人工智能 AI 2026 应用 成效",
+      "\"大华股份\" 002236 人工智能 独立 测评 AI 夸大 宣传 实测",
+      "\"Dahua\" WizMind \"test\" review AI",
+      "大华股份 002236.SZ 人工智能 应用 产品",
+      "大华股份 AI 实测 记者 独立 评测",
+      "Dahua WizSense review AI human vehicle detection tested"
+    ],
+    "claims": [
+      {
+        "claim": "Dahua says small/large-model integration covers many products and AI deployments serve policing, traffic, energy and industry.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "August2026 investor disclosures distinguish standardized AI products from scenario projects; software growth is reported separately.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Deployment assertions and software revenue do not measure detection accuracy or demonstrate that all revenue is attributable to AI.",
+        "confidence": "limited",
+        "limitations": "Need false-positive/negative rates by setting, subgroup tests, human-review workload and project acceptance evidence."
+      },
+      {
+        "claim": "Certain Dahua 5442/3241 cameras provide configurable human/vehicle event detection with ONVIF alerts.",
+        "source_ids": [
+          "D10A_CSI002236_1",
+          "D10A_CSI002236_2",
+          "D10A_CSI002236_3"
+        ],
+        "evidence": "Camera users describe specific installed models, IVS zones and alerts delivered to Blue Iris, including lower nuisance triggering relative to motion detection. Dahua's catalog describes deep-learning detection; forum experience does not establish its 99% rate.",
+        "evidence_source_ids": [
+          "D10A_CSI002236_1",
+          "D10A_CSI002236_2",
+          "D10A_CSI002236_3"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Model-specific operational user reports corroborate the existence of scoped detection and alert functions. No material mismatch established in that narrow functionality.",
+        "confidence": "limited",
+        "limitations": "Limited-confidence anecdotal users, not controlled benchmark or identity-verified lab. No endorsement of advertised percentages or policing suitability.",
+        "company_response": "Certain Dahua 5442/3241 cameras provide configurable human/vehicle event detection with ONVIF alerts."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Dahua August15 2026 investor activity record",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12497362&stockid=002236",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "id": "DX1",
+        "title": "Dahua 3MP Dual Lens WizMind Camera Review | SEN.news - No. 1",
+        "url": "https://sen.news/dahua-3mp-dual-lens-wizmind-camera/",
+        "published_on": null,
+        "accessed_on": "2026-12-09",
+        "source_type": "research follow-up source; authority and limits described in follow-up",
+        "review_basis": "Opened source and reviewed relevant accessible passages. SEN's Dahua camera review includes firsthand optical and stereo-observation material, but much of its analytics section describes specifications rather than quantified fall, violence or emotion tests. Publication date not normalized in this follow-up record; consult the linked source."
+      },
+      {
+        "title": "Company-specific AI activity disclosure",
+        "url": "https://ipcamtalk.com/threads/who-uses-dahua-ai-capable-cameras-reliable-ai-for-triggering-events-pros-cons.54396/",
+        "source_type": "user_report",
+        "published_on": null,
+        "id": "D10A_CSI002236_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "大华股份(002236)_公司公告_大华股份：2026年5月8-15日投资者关系活动记录表新浪财经_新浪网",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80114646&gather=1&id=12331866",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002236_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "url": "https://device.report/m/6c350b3e60b79db50fc7aa5d0effb33d4032de804a7072c25cadc865db11b422",
+        "title": "Dahua WizSense product catalog mirror",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002236_3",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Limited-confidence anecdotal users, not controlled benchmark or identity-verified lab. No endorsement of advertised percentages or policing suitability.",
+    "sector": "Video surveillance and industrial vision",
+    "follow_up": {
+      "reviewed_on": "2026-12-09",
+      "original_questions": "Need false-positive/negative rates by setting, subgroup tests, human-review workload and project acceptance evidence.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "SEN's Dahua camera review includes firsthand optical and stereo-observation material, but much of its analytics section describes specifications rather than quantified fall, violence or emotion tests.",
+        "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+      ],
+      "remaining_questions": [
+        "Obtain labeled AI-event tests with false positives and misses; image quality and a feature list do not validate all behavioral analytics."
+      ],
+      "source_ids": [
+        "DX1"
+      ]
+    },
+    "research_passes": [
+      {
+        "id": "expansion-2026-12-09",
+        "reviewed_on": "2026-12-09",
+        "status": "researched_unscored",
+        "queries": [
+          "\"大华股份\" 002236 人工智能 独立 测评 AI 夸大 宣传 实测",
+          "\"Dahua\" WizMind \"test\" review AI"
+        ],
+        "source_ids": [
+          "DX1"
+        ],
+        "inaccessible_sources": [],
+        "decision": "SEN's Dahua camera review includes firsthand optical and stereo-observation material, but much of its analytics section describes specifications rather than quantified fall, violence or emotion tests.",
+        "remaining_questions": [
+          "Obtain labeled AI-event tests with false positives and misses; image quality and a feature list do not validate all behavioral analytics."
+        ]
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Certain Dahua 5442/3241 cameras provide configurable human/vehicle event detection with ONVIF alerts.",
+      "source_ids": [
+        "D10A_CSI002236_1",
+        "D10A_CSI002236_2",
+        "D10A_CSI002236_3"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "大华股份 002236.SZ 人工智能 应用 产品",
+        "大华股份 AI 实测 记者 独立 评测",
+        "Dahua WizSense review AI human vehicle detection tested"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002236_1",
+        "D10A_CSI002236_2",
+        "D10A_CSI002236_3"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Limited-confidence anecdotal users, not controlled benchmark or identity-verified lab. No endorsement of advertised percentages or policing suitability."
+      ]
+    }
+  },
+  {
+    "id": "CSI002241",
+    "company": "GoerTek Inc",
+    "symbols": [
+      "002241.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Goertek uses AI visual inspection on the Weifang speaker manufacturing line.",
+    "searches": [
+      "歌尔股份 002241 人工智能 AI 2026 应用 成效",
+      "歌尔股份 002241.SZ 人工智能 应用 产品",
+      "歌尔股份 AI 实测 记者 独立 评测",
+      "歌尔 智能 工厂 AI 记者 检测"
+    ],
+    "claims": [
+      {
+        "claim": "Goertek describes LLMs, agents and digital twins across production scheduling, testing and maintenance.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "2026 interim disclosures specify manufacturing use cases; AI glasses are separately described as a growth opportunity.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Process descriptions establish relevance but do not isolate AI's contribution from automation or demand growth.",
+        "confidence": "limited",
+        "limitations": "Require plant-level throughput/yield comparisons and customer product AI attribution."
+      },
+      {
+        "claim": "Goertek uses AI visual inspection on the Weifang speaker manufacturing line.",
+        "source_ids": [
+          "D10A_CSI002241_1",
+          "D10A_CSI002241_2"
+        ],
+        "evidence": "Onsite reporting by named Dazhong Daily journalists describes the March24,2025 Apple customer visit and visual inspection, with the customer's operations chief commenting on that function. It also reports weld-head lifetime prediction, without independent performance measurements.",
+        "evidence_source_ids": [
+          "D10A_CSI002241_1",
+          "D10A_CSI002241_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Onsite observation and named customer testimony corroborate bounded production use. The score does not validate all claimed LLM/agent manufacturing improvements.",
+        "confidence": "moderate",
+        "limitations": "Customer has commercial relationship; no controlled defect-detection or lifetime-prediction benchmark.",
+        "company_response": "Goertek uses AI visual inspection on the Weifang speaker manufacturing line."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Goertek 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484419.PDF",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "苹果高管到访歌尔感叹“惊喜”_山东各地 _山东新闻_新闻_齐鲁网",
+        "url": "https://news.iqilu.com/shandong/shandonggedi/20250327/5793775.shtml",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002241_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "证券代码：002241　　证券简称：歌尔股份　　公告编号：2026-049",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-21/998d0e4a-a77b-4ab0-bc29-9467e5ffca85.PDF#page=1",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002241_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Customer has commercial relationship; no controlled defect-detection or lifetime-prediction benchmark.",
+    "sector": "Electronics manufacturing",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Goertek uses AI visual inspection on the Weifang speaker manufacturing line.",
+      "source_ids": [
+        "D10A_CSI002241_1",
+        "D10A_CSI002241_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "歌尔股份 002241.SZ 人工智能 应用 产品",
+        "歌尔股份 AI 实测 记者 独立 评测",
+        "歌尔 智能 工厂 AI 记者 检测"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002241_1",
+        "D10A_CSI002241_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Customer has commercial relationship; no controlled defect-detection or lifetime-prediction benchmark."
+      ]
+    }
+  },
+  {
+    "id": "CSI002294",
+    "company": "Shenzhen Salubris Pharmaceuticals Co Ltd",
+    "symbols": [
+      "002294.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Salubris reports preliminary AI-assisted lead screening and CADD optimization, with early-stage applications.",
+    "searches": [
+      "信立泰 002294 人工智能 AI 2026 应用 成效",
+      "信立泰 002294.SZ 人工智能 应用 产品",
+      "信立泰 AI 实测 记者 独立 评测",
+      "信立泰 AI 药物 研发 平台 合作"
+    ],
+    "claims": [
+      {
+        "claim": "Salubris describes preliminary AI-assisted compound screening and optimization.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Investor response describes shorter research cycles but a separate2026 response says no public AI plans are available.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Exploratory screening is distinct from proven clinical success; no candidate-level controlled comparison is available in reviewed text.",
+        "confidence": "limited",
+        "limitations": "Obtain candidate provenance, prospective validation and failed experiments; do not infer drug efficacy from AI discovery."
+      },
+      {
+        "claim": "Salubris reports preliminary AI-assisted lead screening and CADD optimization, with early-stage applications.",
+        "source_ids": [
+          "D10A_CSI002294_1",
+          "D10A_CSI002294_2"
+        ],
+        "evidence": "Annual report describes small-molecule, nucleic-acid and cyclic-peptide work. In April2025 IR a question asserts 30% faster development and asks about40% cost reduction; management responds that AI applications remain early-stage, without endorsing those percentages.",
+        "evidence_source_ids": [
+          "D10A_CSI002294_1",
+          "D10A_CSI002294_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "Investor-question premises are not company promises. Preliminary issuer claims remain uncorroborated, and clinical progression alone does not establish AI-attributable gain.",
+        "confidence": "limited",
+        "limitations": "Need named compound workflow, baseline and validation; preserve early-stage qualification rather than invent quantified benefit.",
+        "company_response": "Salubris reports preliminary AI-assisted lead screening and CADD optimization, with early-stage applications."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Salubris investor response on AI research",
+        "url": "https://notice.10jqka.com.cn/api/pdf/4ca53bbf8cc0f421.pdf",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "证券代码：002294                        证券简称：信立泰",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202504191658869947_1.PDF#page=4",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002294_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "深圳信立泰药业股份有限公司 2024 年年度报告全文",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222946959.PDF#page=17",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002294_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Investor-question premises are not company promises. Preliminary issuer claims remain uncorroborated, and clinical progression alone does not establish AI-attributable gain.",
+    "limitations": "Need named compound workflow, baseline and validation; preserve early-stage qualification rather than invent quantified benefit.",
+    "sector": "Pharmaceuticals",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Salubris reports preliminary AI-assisted lead screening and CADD optimization, with early-stage applications.",
+      "source_ids": [
+        "D10A_CSI002294_1",
+        "D10A_CSI002294_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "信立泰 002294.SZ 人工智能 应用 产品",
+        "信立泰 AI 实测 记者 独立 评测",
+        "信立泰 AI 药物 研发 平台 合作"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002294_1",
+        "D10A_CSI002294_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Need named compound workflow, baseline and validation; preserve early-stage qualification rather than invent quantified benefit."
+      ]
+    }
+  },
+  {
+    "id": "CSI002304",
+    "company": "Jiangsu Yanghe Brewery Joint-Stock Co Ltd",
+    "symbols": [
+      "002304.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Yanghe demonstrated an interactive AI question-answer screen at the November2026 intelligent manufacturing expo.",
+    "searches": [
+      "洋河股份 002304 人工智能 AI 2026 应用 成效",
+      "洋河股份 002304.SZ 人工智能 应用 产品",
+      "洋河股份 AI 实测 记者 独立 评测",
+      "洋河 AI 互动 展会 记者 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Yanghe's board report proposes AI use in customer service and staff training.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The2024 board work report published2025 describes the digital management programme; this is narrower than broad2026 media promotion.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "An AI management plan does not establish brewing quality gains or successful deployment.",
+        "confidence": "limited",
+        "limitations": "Request release dates, service resolution accuracy and human escalation rates; reviewed source does not establish current rollout."
+      },
+      {
+        "claim": "Yanghe demonstrated an interactive AI question-answer screen at the November2026 intelligent manufacturing expo.",
+        "source_ids": [
+          "D10A_CSI002304_1",
+          "D10A_CSI002304_2"
+        ],
+        "evidence": "The issuer and a named Beijing News reporter describe visitors interacting with the display about brewing. The same reporting repeats issuer ESG service figures, which are not an independent test of customer satisfaction or production improvements.",
+        "evidence_source_ids": [
+          "D10A_CSI002304_1",
+          "D10A_CSI002304_2"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Publicly demonstrated, bounded interactive functionality is corroborated. No score is assigned to broad factory transformation or causal customer-service gains.",
+        "confidence": "moderate",
+        "limitations": "Small exhibition demonstration; no model benchmark. 99% service satisfaction and response deadlines cannot be attributed solely to AI.",
+        "company_response": "Yanghe demonstrated an interactive AI question-answer screen at the November2026 intelligent manufacturing expo."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Yanghe 2024 board work report",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11045698&stockid=002304",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "洋河，为何能用“一瓶酒”站上世界智能制造博览会舞台？ — 新京报",
+        "url": "https://www.bjnews.com.cn/detail/1795169389169279.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002304_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "智造标杆！洋河股份亮相2026世界智能制造博览会-江苏洋河酒厂股份有限公司（苏酒集团）",
+        "url": "https://www.chinayanghe.com/news/xwzx/company/8289.html",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002304_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Small exhibition demonstration; no model benchmark. 99% service satisfaction and response deadlines cannot be attributed solely to AI.",
+    "sector": "Alcoholic beverages",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Yanghe demonstrated an interactive AI question-answer screen at the November2026 intelligent manufacturing expo.",
+      "source_ids": [
+        "D10A_CSI002304_1",
+        "D10A_CSI002304_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "洋河股份 002304.SZ 人工智能 应用 产品",
+        "洋河股份 AI 实测 记者 独立 评测",
+        "洋河 AI 互动 展会 记者 2026"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002304_1",
+        "D10A_CSI002304_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Small exhibition demonstration; no model benchmark. 99% service satisfaction and response deadlines cannot be attributed solely to AI."
+      ]
+    }
+  },
+  {
+    "id": "CSI002311",
+    "company": "Guangdong Haid Group Co Ltd",
+    "symbols": [
+      "002311.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "unclear",
+    "review_status": "limited",
+    "scope": "No sufficiently attributable issuer AI implementation or benefit claim was established in the retrieved Haid operational material.",
+    "searches": [
+      "海大集团 002311 人工智能 AI 2026 应用 成效",
+      "海大集团 002311.SZ 人工智能 应用 产品",
+      "海大集团 AI 实测 记者 独立 评测",
+      "海大集团 人工智能 海小智 养殖"
+    ],
+    "claims": [
+      {
+        "claim": "No sufficiently specific attributable AI performance promise was established for Haid in the reviewed results.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The2026 interim report discusses technical service, feeding and management efficiency without identifying AI as their cause in returned text; AI-themed third-party commentary was insufficient.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Agricultural technical improvement cannot be relabelled AI without system-level evidence.",
+        "confidence": "limited",
+        "limitations": "This limited search does not prove absence of AI. Seek full technology disclosures and distinguish Haid Group from universities called Haida."
+      },
+      {
+        "claim": "No sufficiently attributable issuer AI implementation or benefit claim was established in the retrieved Haid operational material.",
+        "source_ids": [
+          "D10A_CSI002311_1",
+          "D10A_CSI002311_2"
+        ],
+        "evidence": "Reviewed interim-report business discussion and targeted AI/smart-feeding searches. Retrieved results emphasize feed, breeding and operational technology; searching report for artificial intelligence and smart terminology did not locate a claim. Research-technology website access failed.",
+        "evidence_source_ids": [
+          "D10A_CSI002311_1",
+          "D10A_CSI002311_2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient independently corroborated outcome evidence",
+        "conditional": false,
+        "reasoning": "The current preliminary review does not justify a numerical score or definitive exclusion because a potentially relevant issuer technical source remains inaccessible.",
+        "confidence": "limited",
+        "limitations": "Eligibility pending: need accessible technical subsidiary material on aquaculture control/feeding; absence in searched text does not establish no AI use.",
+        "company_response": "No sufficiently attributable issuer AI implementation or benefit claim was established in the retrieved Haid operational material."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Haid2026 interim report",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12525850&stockid=002311",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "海大集团(002311)_公司公告_海大集团：2026年半年度报告新浪财经_新浪网",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12525850&stockid=002311",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002311_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      },
+      {
+        "title": "海大集团股份有限公司 2026 年半年度报告全文",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495975.PDF#page=17",
+        "source_type": "company",
+        "published_on": null,
+        "id": "D10A_CSI002311_2",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The current preliminary review does not justify a numerical score or definitive exclusion because a potentially relevant issuer technical source remains inaccessible.",
+    "limitations": "Eligibility pending: need accessible technical subsidiary material on aquaculture control/feeding; absence in searched text does not establish no AI use.",
+    "sector": "Animal feed and aquaculture",
+    "eligibility": {
+      "status": "pending",
+      "reviewed_on": "2026-12-12",
+      "reason": "No sufficiently attributable issuer AI implementation or benefit claim was established in the retrieved Haid operational material.",
+      "source_ids": [
+        "D10A_CSI002311_1",
+        "D10A_CSI002311_2"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "海大集团 002311.SZ 人工智能 应用 产品",
+        "海大集团 AI 实测 记者 独立 评测",
+        "海大集团 人工智能 海小智 养殖"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002311_1",
+        "D10A_CSI002311_2"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Eligibility pending: need accessible technical subsidiary material on aquaculture control/feeding; absence in searched text does not establish no AI use."
+      ]
+    }
+  },
+  {
+    "id": "CSI002352",
+    "company": "S.F. Holding Co., Ltd.",
+    "symbols": [
+      "002352.SZ"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "SF's Qianwen-connected shipping assistant let users create parcel orders through natural-language conversation in August2026.",
+    "searches": [
+      "顺丰控股 002352 人工智能 AI 2026 应用 成效",
+      "顺丰控股 002352.SZ 人工智能 应用 产品",
+      "顺丰控股 AI 实测 记者 独立 评测",
+      "顺丰 AI 识别 快件 记者 现场"
+    ],
+    "claims": [
+      {
+        "claim": "SF describes AI parcel anomaly detection and thousands of agents replacing some manual analysis.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its2025 sustainability report provides agent/token activity and specified parcel monitoring applications.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company/partner assertions are not independent validation.",
+        "conditional": false,
+        "reasoning": "Activity counts show usage rather than accuracy or causal efficiency; operations research, machinery and AI effects must be separated.",
+        "confidence": "limited",
+        "limitations": "Request misrouted parcel rates, exception handling time, intervention costs and controlled operational comparison."
+      },
+      {
+        "claim": "SF's Qianwen-connected shipping assistant let users create parcel orders through natural-language conversation in August2026.",
+        "source_ids": [
+          "D10A_CSI002352_1"
+        ],
+        "evidence": "Zhuhai Daily interviewed local users who described completing orders through saved addresses and conversational instructions; it identifies AI Xiaofeng and the service entry point. This supports user-facing functionality, not internal token counts or universal accessibility.",
+        "evidence_source_ids": [
+          "D10A_CSI002352_1"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped implementation corroborated; quantitative benefits not independently validated",
+        "conditional": false,
+        "reasoning": "Named local user experiences corroborate an actual transaction workflow. No deception identified in that scoped deployment; broader industrial-agent productivity remains unscored.",
+        "confidence": "moderate",
+        "limitations": "Small user sample; no systematic error, price accuracy or accessibility test. Internal ESG PDF access failed, leaving that original claim unresolved.",
+        "company_response": "SF's Qianwen-connected shipping assistant let users create parcel orders through natural-language conversation in August2026."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "SF2025 sustainability report",
+        "url": "https://www-static.sf-express.com/uploads/2025_ec9ac23dcb.pdf",
+        "source_type": "company filing",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not opened."
+      },
+      {
+        "title": "“AI对话式”寄递服务，珠海市民“尝鲜”",
+        "url": "https://pub-zhtb.hizh.cn/a/202608/11/AP6a7a9121e4b02aa23974830d.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "id": "D10A_CSI002352_1",
+        "accessed_on": "2026-12-12",
+        "review_basis": "Opened source and read relevant full-text passages; no claim of reviewing every page."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+    "limitations": "Small user sample; no systematic error, price accuracy or accessibility test. Internal ESG PDF access failed, leaving that original claim unresolved.",
+    "sector": "Logistics",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "SF's Qianwen-connected shipping assistant let users create parcel orders through natural-language conversation in August2026.",
+      "source_ids": [
+        "D10A_CSI002352_1"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "顺丰控股 002352.SZ 人工智能 应用 产品",
+        "顺丰控股 AI 实测 记者 独立 评测",
+        "顺丰 AI 识别 快件 记者 现场"
+      ],
+      "opened_source_ids": [
+        "D10A_CSI002352_1"
+      ],
+      "alternative_strategy": "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+      "remaining_questions": [
+        "Small user sample; no systematic error, price accuracy or accessibility test. Internal ESG PDF access failed, leaving that original claim unresolved."
+      ]
+    }
+  }
+]

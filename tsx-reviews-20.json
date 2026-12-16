@@ -1,0 +1,550 @@
+[
+  {
+    "id": "TSXFIR0109",
+    "company": "FirstService Corporation",
+    "symbols": [
+      "FSV"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Residential property management and property services provider.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "FirstService attributes residential margin improvement partly to AI and process transformation; its partner describes the HODA resident assistant.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "FirstService HODA artificial intelligence margin EPAM",
+      "https://www.firstservice.com/ceo-message/"
+    ],
+    "claims": [
+      {
+        "claim": "FirstService attributes residential margin improvement partly to AI and process transformation; its partner describes the HODA resident assistant.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The CEO letter reports a 50-basis-point residential margin improvement in 2025 involving AI and process changes. EPAM reports HODA adoption and approximately 27% fewer weekly unanswered queries; these measure usage and responsiveness, not verified answer accuracy.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Deployment evidence exists, but the margin change combines multiple interventions and the partner metrics do not establish independent correctness or AI-only savings.",
+        "confidence": "Limited",
+        "limitations": "Request HODA error and escalation rates, comparison periods, resident outcomes, and a bridge isolating AI's contribution to margin."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "CEO message",
+        "url": "https://www.firstservice.com/ceo-message/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Taking a technological leap into the future",
+        "url": "https://www.epam.com/services/client-work/taking-a-technological-leap-into-the-future",
+        "source_type": "Implementation partner case study",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened and inspected HODA usage and unanswered-query metrics."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Deployment evidence exists, but the margin change combines multiple interventions and the partner metrics do not establish independent correctness or AI-only savings.",
+    "limitations": "Request HODA error and escalation rates, comparison periods, resident outcomes, and a bridge isolating AI's contribution to margin."
+  },
+  {
+    "id": "TSXFLA0005",
+    "company": "Flagship Communities Real Estate Investment Trust",
+    "symbols": [
+      "MHC.U",
+      "MHC.UN"
+    ],
+    "sector": "Real Estate",
+    "business_summary": "Owner and operator of US manufactured housing communities.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Flagship describes possible AI incorporation and associated risks.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Flagship Communities\" artificial intelligence",
+      "https://flagshipcommunities.com/wp-content/uploads/FlagshipCommunitiesREIT_MDA_2025Q4.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Flagship describes possible AI incorporation and associated risks.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 annual MD&A discusses potential efficiency benefits and risks from AI, including incorrect results, privacy and intellectual property issues. Conditional wording does not establish a deployed AI product.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "This is a risk and opportunity disclosure, not a measurable AI performance promise. No comparable output evidence was identified in this focused review.",
+        "confidence": "Limited",
+        "limitations": "Request a current deployment inventory and any tenant-facing claims. Do not attribute third-party AI-generated stock commentary to the issuer."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual MD&A",
+        "url": "https://flagshipcommunities.com/wp-content/uploads/FlagshipCommunitiesREIT_MDA_2025Q4.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "This is a risk and opportunity disclosure, not a measurable AI performance promise. No comparable output evidence was identified in this focused review.",
+    "limitations": "Request a current deployment inventory and any tenant-facing claims. Do not attribute third-party AI-generated stock commentary to the issuer."
+  },
+  {
+    "id": "TSXNEW0052",
+    "company": "FLINT Corp.",
+    "symbols": [
+      "FLNT"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "Industrial construction, maintenance and related services provider.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "FLINT identifies AI among technological changes that could affect its competitiveness.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"FLINT Corp\" artificial intelligence",
+      "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260311/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2340534.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "FLINT identifies AI among technological changes that could affect its competitiveness.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 annual information form, section 4.1.20, discusses keeping pace with technological developments and customer requirements, including AI. It does not demonstrate production deployment or quantify AI savings.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "A technology risk disclosure cannot establish either AI washing or successful AI operation.",
+        "confidence": "Limited",
+        "limitations": "Obtain current issuer-hosted filings and named deployment, customer and performance evidence. The inspected filing was retrieved from a third-party mirror."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form, technology risks",
+        "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260311/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2340534.pdf",
+        "source_type": "Issuer filing on third-party mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened mirrored issuer filing and inspected technology-risk passage."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "A technology risk disclosure cannot establish either AI washing or successful AI operation.",
+    "limitations": "Obtain current issuer-hosted filings and named deployment, customer and performance evidence. The inspected filing was retrieved from a third-party mirror."
+  },
+  {
+    "id": "TSXFOR0021",
+    "company": "Foraco International SA",
+    "symbols": [
+      "FAR"
+    ],
+    "sector": "Industrial Products & Services",
+    "business_summary": "International mineral exploration and water drilling contractor.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Foraco management describes exploring AI and evaluating automated drilling functions.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Foraco\" artificial intelligence",
+      "https://www.construction-outlook.com/mining/foraco-dominant-drilling-force"
+    ],
+    "claims": [
+      {
+        "claim": "Foraco management describes exploring AI and evaluating automated drilling functions.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "A corporate interview with CEO Tim Bremner discusses AI exploration and automation. The feature also describes NGBF800 rigs and a 2024 safety award, which is not a test of AI accuracy.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "Exploration-stage statements should not be converted into an implemented AI outcome. The management feature is not an independent performance audit.",
+        "confidence": "Limited",
+        "limitations": "Request deployment status, the functions using learned models rather than conventional automation, safety comparisons and attributable productivity results."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Foraco: Dominant Drilling Force",
+        "url": "https://www.construction-outlook.com/mining/foraco-dominant-drilling-force",
+        "source_type": "Management interview / corporate feature",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened and inspected management interview."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Exploration-stage statements should not be converted into an implemented AI outcome. The management feature is not an independent performance audit.",
+    "limitations": "Request deployment status, the functions using learned models rather than conventional automation, safety comparisons and attributable productivity results."
+  },
+  {
+    "id": "TSXFOR0011",
+    "company": "Fortis Inc.",
+    "symbols": [
+      "FTS",
+      "FTS.PR.F",
+      "FTS.PR.G",
+      "FTS.PR.H",
+      "FTS.PR.I",
+      "FTS.PR.J",
+      "FTS.PR.K",
+      "FTS.PR.M"
+    ],
+    "sector": "Utilities & Pipelines",
+    "business_summary": "Regulated electricity and gas utilities group operating primarily in North America.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Fortis reports AI-supported vegetation management, customer service and regulatory research.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fortis\" AI vegetation outages 40%",
+      "https://www.fortisinc.com/docs/default-source/corporate-environmental-statement/2026-fortis-sustainability-report-final.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Fortis reports AI-supported vegetation management, customer service and regulatory research.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2026 sustainability report describes an AI Centre of Excellence. Page 16 reports a 40% reduction in vegetation-related outages and regulatory research preparation reduced from weeks to minutes, alongside AI-driven tools.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "These are issuer-reported operational results, not independent tests. The inspected passage does not provide sufficient baseline, utility-level scope or controls to isolate the technology's contribution.",
+        "confidence": "Limited",
+        "limitations": "Request the utility, period, outage denominator, weather and vegetation-program controls, and research-task quality and review-time measurements."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2026 sustainability report, AI initiatives",
+        "url": "https://www.fortisinc.com/docs/default-source/corporate-environmental-statement/2026-fortis-sustainability-report-final.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "These are issuer-reported operational results, not independent tests. The inspected passage does not provide sufficient baseline, utility-level scope or controls to isolate the technology's contribution.",
+    "limitations": "Request the utility, period, outage denominator, weather and vegetation-program controls, and research-task quality and review-time measurements."
+  },
+  {
+    "id": "TSXFOR0023",
+    "company": "Fortuna Mining Corp.",
+    "symbols": [
+      "FVI"
+    ],
+    "sector": "Mining",
+    "business_summary": "Precious metals mining company with operations including Caylloma in Peru.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Fortuna discloses AI-related IT risks; a research-report excerpt identifies an AI-labelled sorting pilot at Minera Bateas.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fortuna Mining\" \"Minera Bateas\" AI ore sorting",
+      "https://www.sec.gov/Archives/edgar/data/1341335/000110465926035151/tmb-20251231xex99d1.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Fortuna discloses AI-related IT risks; a research-report excerpt identifies an AI-labelled sorting pilot at Minera Bateas.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The inspected annual information form describes possible adverse effects of AI in IT systems. A search-returned passage from Mind the Bridge's 2025 mining report identifies a TOMRA ore-sorting pilot at Minera Bateas; the full report exceeded retrieval limits.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The filing establishes risk disclosure, while the pilot lead still requires full-document and issuer confirmation. Sensor sorting should not automatically be classified as machine learning or a proven production benefit.",
+        "confidence": "Limited",
+        "limitations": "Retrieve the complete pilot description and verify ownership, technology, stage, recovery/rejection rates and commercial outcomes. No quantitative AI result is validated here."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341335/000110465926035151/tmb-20251231xex99d1.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "2025 Open Innovation: Future of Mining",
+        "url": "https://backend.mtbecosystem.com/v1/research/reports/2025-open-innovation-future-of-mining/serve?mode=inline",
+        "source_type": "Research report; search excerpt only",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Search-returned passage only; full report retrieval exceeded the tool size limit. Pilot details remain unverified."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The filing establishes risk disclosure, while the pilot lead still requires full-document and issuer confirmation. Sensor sorting should not automatically be classified as machine learning or a proven production benefit.",
+    "limitations": "Retrieve the complete pilot description and verify ownership, technology, stage, recovery/rejection rates and commercial outcomes. No quantitative AI result is validated here."
+  },
+  {
+    "id": "TSXFOR0013",
+    "company": "Fortune Minerals Limited",
+    "symbols": [
+      "FT"
+    ],
+    "sector": "Mining",
+    "business_summary": "Developer of the NICO cobalt, gold, bismuth and copper project.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Fortune presents bismuth as an input for AI data-centre electronics, rather than claiming to operate an AI system.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Fortune Minerals\" bismuth AI data centres",
+      "https://www.fortuneminerals.com/our-commodities/"
+    ],
+    "claims": [
+      {
+        "claim": "Fortune presents bismuth as an input for AI data-centre electronics, rather than claiming to operate an AI system.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "Its commodities page links bismuth solders to AI data centres and describes reported transistor research improvements of 40% in speed and 10% in energy efficiency. Those research figures are not results from a Fortune product. The Netherlands Materials Observatory independently identifies growing relevance of bismuth solder for AI data centres.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The materials application has corroboration, but this does not substantiate Fortune-specific sales, project economics, universal necessity of bismuth, or proprietary chip performance.",
+        "confidence": "Limited",
+        "limitations": "Request underlying transistor research, qualification of essentiality language, customer/offtake evidence and separation of commodity forecasts from realized project revenue."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Our commodities",
+        "url": "https://www.fortuneminerals.com/our-commodities/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Bismuth material file",
+        "url": "https://nederlandsmaterialenobservatorium.nl/en/critical-raw-materials/which-raw-materials-critical/bismuth-material-file/",
+        "source_type": "Public materials observatory",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Opened and inspected applications section."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The materials application has corroboration, but this does not substantiate Fortune-specific sales, project economics, universal necessity of bismuth, or proprietary chip performance.",
+    "limitations": "Request underlying transistor research, qualification of essentiality language, customer/offtake evidence and separation of commodity forecasts from realized project revenue."
+  },
+  {
+    "id": "TSXFRA0009",
+    "company": "Franco-Nevada Corporation",
+    "symbols": [
+      "FNV"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold-focused royalty and streaming investment company.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Franco-Nevada discusses possible incorporation of AI in information systems.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Franco-Nevada\" artificial intelligence",
+      "https://www.sec.gov/Archives/edgar/data/1456346/000110465926032133/fnv-20251231xex99d1.htm"
+    ],
+    "claims": [
+      {
+        "claim": "Franco-Nevada discusses possible incorporation of AI in information systems.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 annual information form uses conditional language about AI and describes algorithm, privacy and intellectual property risks. This is not a validated operating-performance claim.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "AI used by a mine operator cannot be attributed to the royalty owner without evidence. The inspected disclosure supplies no scored claim/output comparison.",
+        "confidence": "Limited",
+        "limitations": "Request current internal deployments and explicit issuer claims; distinguish portfolio operator activity from Franco-Nevada's own systems."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form",
+        "url": "https://www.sec.gov/Archives/edgar/data/1456346/000110465926032133/fnv-20251231xex99d1.htm",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "AI used by a mine operator cannot be attributed to the royalty owner without evidence. The inspected disclosure supplies no scored claim/output comparison.",
+    "limitations": "Request current internal deployments and explicit issuer claims; distinguish portfolio operator activity from Franco-Nevada's own systems."
+  },
+  {
+    "id": "TSXINT0028",
+    "company": "Freegold Limited",
+    "symbols": [
+      "FVL"
+    ],
+    "sector": "Mining",
+    "business_summary": "Gold exploration company developing Golden Summit in Alaska.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "No specific AI performance claim was identified in the inspected Golden Summit project overview.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Freegold Limited\" \"Freegold Ventures\" artificial intelligence",
+      "https://freegoldventures.com/projects/golden-summit/overview/"
+    ],
+    "claims": [
+      {
+        "claim": "No specific AI performance claim was identified in the inspected Golden Summit project overview.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The issuer describes drilling and project development at Golden Summit. Search results about Minerva AI at Freegold Mountain concern Triumph Gold's Yukon project, a different issuer and asset.",
+        "evidence_source_ids": [
+          "s1",
+          "s2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The name collision cannot support an AI-washing allegation against Freegold Limited. A focused review without a located claim is not proof that the issuer never uses AI.",
+        "confidence": "Limited",
+        "limitations": "Review additional filings and contractors for AI use. Preserve the distinction between Golden Summit, Alaska and Triumph Gold's Freegold Mountain, Yukon."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Golden Summit overview",
+        "url": "https://freegoldventures.com/projects/golden-summit/overview/",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      },
+      {
+        "id": "s2",
+        "title": "Triumph Gold completes artificial intelligence study at Freegold Mountain",
+        "url": "https://triumphgoldcorp.com/news/triumph-gold-completes-artificial-intelligence-study-at-the-freegold-mountain-project-yukon/",
+        "source_type": "Different issuer announcement; excluded identity match",
+        "published_on": null,
+        "accessed_on": "2026-12-01",
+        "review_basis": "Search-returned passage identifies Triumph Gold and a Yukon project, not the reviewed Alaska project."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The name collision cannot support an AI-washing allegation against Freegold Limited. A focused review without a located claim is not proof that the issuer never uses AI.",
+    "limitations": "Review additional filings and contractors for AI use. Preserve the distinction between Golden Summit, Alaska and Triumph Gold's Freegold Mountain, Yukon."
+  },
+  {
+    "id": "TSXFRE0001",
+    "company": "Freehold Royalties Ltd.",
+    "symbols": [
+      "FRU"
+    ],
+    "sector": "Oil & Gas",
+    "business_summary": "North American oil and gas royalty owner.",
+    "reviewed_on": "2026-12-01",
+    "review_status": "limited",
+    "ai_relevance": "Freehold describes possible AI incorporation in its information systems.",
+    "scope": "Focused review of the cited public materials and searches; not a complete company audit or independent product test.",
+    "searches": [
+      "\"Freehold Royalties\" artificial intelligence",
+      "https://freeholdroyalties.com/wp-content/uploads/2026/03/2025-AIF_FINAL.pdf"
+    ],
+    "claims": [
+      {
+        "claim": "Freehold describes possible AI incorporation in its information systems.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence": "The 2025 annual information form discusses ongoing AI development and potential algorithm, privacy and intellectual property risks. Conditional disclosure does not demonstrate measured AI output.",
+        "evidence_source_ids": [
+          "s1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for a numerical claim/outcome assessment",
+        "conditional": false,
+        "reasoning": "The royalty model does not make operators' drilling technology Freehold's proprietary capability. No supported numerical claim/output comparison was identified.",
+        "confidence": "Limited",
+        "limitations": "Request internal AI deployments and public performance promises; distinguish investee or operator technology from the royalty owner's activities."
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "2025 annual information form",
+        "url": "https://freeholdroyalties.com/wp-content/uploads/2026/03/2025-AIF_FINAL.pdf",
+        "source_type": "Issuer material",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and inspected relevant extracted passages."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "The royalty model does not make operators' drilling technology Freehold's proprietary capability. No supported numerical claim/output comparison was identified.",
+    "limitations": "Request internal AI deployments and public performance promises; distinguish investee or operator technology from the royalty owner's activities."
+  }
+]

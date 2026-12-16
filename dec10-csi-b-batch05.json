@@ -1,0 +1,2188 @@
+[
+  {
+    "id": "CSI601111",
+    "company": "Air China Ltd",
+    "symbols": [
+      "601111.SS"
+    ],
+    "sector": "Airlines",
+    "industry": "Airlines",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Air China reports 15 AI applications and service agents covering about 50,000 frontline staff. December follow-up: Air China presented AI booking, customer service and an operations assistant at the September 2026 aviation conference.",
+    "searches": [
+      "Air China Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国国航\" 601111 AI 大模型 落地 应用 2026",
+      "\"中国国航\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"国航\" \"运行E+\" \"AI订\" 评测 体验"
+    ],
+    "claims": [
+      {
+        "claim": "Air China reports 15 AI applications and service agents covering about 50,000 frontline staff.",
+        "evidence": "Its interim report identifies contract review, announcements, knowledge Q&A and compensation queries; deployment headcount is not an accuracy rate.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its interim report identifies contract review, announcements, knowledge Q&A and compensation queries; deployment headcount is not an accuracy rate. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain task-specific answer accuracy, safety escalation and human signoff; separate group affiliates and demonstrations from listed-company deployments."
+      },
+      {
+        "claim": "Air China presented AI booking, customer service and an operations assistant at the September 2026 aviation conference.",
+        "source_ids": [
+          "D10B601111A"
+        ],
+        "evidence": "Xinhua identifies Air China's own services separately from other group exhibitors and reports interactive demonstrations. The operations assistant is described as covering 25 scenarios; the article provides no reproducible operational test.",
+        "evidence_source_ids": [
+          "D10B601111A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "Xinhua identifies Air China's own services separately from other group exhibitors and reports interactive demonstrations. The operations assistant is described as covering 25 scenarios; the article provides no reproducible operational test.",
+        "confidence": "limited",
+        "limitations": "Conference demonstrations do not validate production safety or group-wide service metrics. Obtain model provenance, availability and actual-use evaluations."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Air China 2026 interim report",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12574529",
+        "source_type": "filing mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601111A",
+        "title": "Air China presented AI booking, customer service and an operations assistant at the September 2026 aviation conference.",
+        "url": "https://www3.xinhuanet.com/digital/20260918/56b4fa1192ea407f92a385695b7d1a72/c.html",
+        "source_type": "conference reporting",
+        "published_on": "2026-09-18",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Conference demonstrations do not validate production safety or group-wide service metrics. Obtain model provenance, availability and actual-use evaluations.",
+    "limitations": "Conference demonstrations do not validate production safety or group-wide service metrics. Obtain model provenance, availability and actual-use evaluations. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Air China presented AI booking, customer service and an operations assistant at the September 2026 aviation conference. Conference demonstrations do not validate production safety or group-wide service metrics. Obtain model provenance, availability and actual-use evaluations.",
+      "source_ids": [
+        "D10B601111A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国国航\" 601111 AI 大模型 落地 应用 2026",
+        "\"中国国航\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"国航\" \"运行E+\" \"AI订\" 评测 体验"
+      ],
+      "opened_source_ids": [
+        "D10B601111A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Conference demonstrations do not validate production safety or group-wide service metrics. Obtain model provenance, availability and actual-use evaluations."
+      ]
+    }
+  },
+  {
+    "id": "CSI601117",
+    "company": "China National Chemical Engineering Co Ltd",
+    "symbols": [
+      "601117.SS"
+    ],
+    "sector": "Engineering and construction",
+    "industry": "Engineering and construction",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "China National Chemical Engineering reports DeepSeek integration and trial Chemical Brain agents. December follow-up: CNCEC reports local DeepSeek integration at Tianchen and Hualu and an internal ChemBrain trial.",
+    "searches": [
+      "China National Chemical Engineering Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国化学\" 601117 AI 大模型 落地 应用 2026",
+      "\"中国化学\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"华陆\" \"DeepSeek\" 客户 大模型 验证"
+    ],
+    "claims": [
+      {
+        "claim": "China National Chemical Engineering reports DeepSeek integration and trial Chemical Brain agents.",
+        "evidence": "A reported investor-platform response attributes integration to Hualu and describes procurement, office, finance and contract applications with continuing improvement.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "A reported investor-platform response attributes integration to Hualu and describes procurement, office, finance and contract applications with continuing improvement. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Retrieve the original response and production logs; trial-agent availability does not validate engineering design safety or document accuracy."
+      },
+      {
+        "claim": "CNCEC reports local DeepSeek integration at Tianchen and Hualu and an internal ChemBrain trial.",
+        "source_ids": [
+          "D10B601117A"
+        ],
+        "evidence": "The issuer's investor response identifies private model hosting, office/tool integration and trial agents. Syndicated versions repeat that response, without independent output measurements.",
+        "evidence_source_ids": [
+          "D10B601117A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The issuer's investor response identifies private model hosting, office/tool integration and trial agents. Syndicated versions repeat that response, without independent output measurements.",
+        "confidence": "limited",
+        "limitations": "Keep trial status and named-subsidiary scope; require engineering-output validation and human signoff evidence."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Reported CNCEC investor response",
+        "url": "https://www.nbd.com.cn/articles/2025-03-12/3785472.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601117A",
+        "title": "中国化学：下属华陆公司将DeepSeek深度集成至企业核心办公系统与专业工具链 | 每经网",
+        "url": "https://www.nbd.com.cn/articles/2025-03-12/3785472.html",
+        "source_type": "reported issuer response",
+        "published_on": "2025-03-12",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Keep trial status and named-subsidiary scope; require engineering-output validation and human signoff evidence.",
+    "limitations": "Keep trial status and named-subsidiary scope; require engineering-output validation and human signoff evidence. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "CNCEC reports local DeepSeek integration at Tianchen and Hualu and an internal ChemBrain trial. Keep trial status and named-subsidiary scope; require engineering-output validation and human signoff evidence.",
+      "source_ids": [
+        "D10B601117A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国化学\" 601117 AI 大模型 落地 应用 2026",
+        "\"中国化学\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"华陆\" \"DeepSeek\" 客户 大模型 验证"
+      ],
+      "opened_source_ids": [
+        "D10B601117A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Keep trial status and named-subsidiary scope; require engineering-output validation and human signoff evidence."
+      ]
+    }
+  },
+  {
+    "id": "CSI601136",
+    "company": "Capital Securities Corporation Limited",
+    "symbols": [
+      "601136.SS"
+    ],
+    "sector": "Securities brokerage",
+    "industry": "Securities brokerage",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Capital Securities reports OCR, liveness detection and third-party large-model integration. December follow-up: First Capital Securities reports private DeepSeek models for coding, operations and research-agent development.",
+    "searches": [
+      "Capital Securities Corporation Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"首创证券\" 601136 AI 大模型 落地 应用 2026",
+      "\"首创证券\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"首创证券\" \"大模型\" 应用 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Capital Securities reports OCR, liveness detection and third-party large-model integration.",
+        "evidence": "Its March 2025 statement describes DeepSeek use for coding, AIOps, knowledge bases and agent development; lower operational error rates are asserted without a benchmark.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its March 2025 statement describes DeepSeek use for coding, AIOps, knowledge bases and agent development; lower operational error rates are asserted without a benchmark. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain 2026 production status, biometric false accepts/rejects and coding error/review measures; third-party integration is disclosed, not concealed."
+      },
+      {
+        "claim": "First Capital Securities reports private DeepSeek models for coding, operations and research-agent development.",
+        "source_ids": [
+          "D10B601136A"
+        ],
+        "evidence": "China Securities Journal explicitly attributes the account to the company and names R1/V3 671B, OCR and liveness uses. It does not establish deployed-agent accuracy or lower errors through independent testing.",
+        "evidence_source_ids": [
+          "D10B601136A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "China Securities Journal explicitly attributes the account to the company and names R1/V3 671B, OCR and liveness uses. It does not establish deployed-agent accuracy or lower errors through independent testing.",
+        "confidence": "limited",
+        "limitations": "Unrelated past research-report warnings are not proof of AI misrepresentation; obtain task-level acceptance tests."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Capital Securities digital finance statement",
+        "url": "https://www.cs.com.cn/qs/202503/t20250325_6481164.html",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601136A",
+        "title": "首创证券：持续做好数字金融大文章_中证网",
+        "url": "https://cs.com.cn/qs/202503/t20250325_6481164.html",
+        "source_type": "company-attributed financial reporting",
+        "published_on": "2025-03-25",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Unrelated past research-report warnings are not proof of AI misrepresentation; obtain task-level acceptance tests.",
+    "limitations": "Unrelated past research-report warnings are not proof of AI misrepresentation; obtain task-level acceptance tests. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "First Capital Securities reports private DeepSeek models for coding, operations and research-agent development. Unrelated past research-report warnings are not proof of AI misrepresentation; obtain task-level acceptance tests.",
+      "source_ids": [
+        "D10B601136A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"首创证券\" 601136 AI 大模型 落地 应用 2026",
+        "\"首创证券\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"首创证券\" \"大模型\" 应用 2026"
+      ],
+      "opened_source_ids": [
+        "D10B601136A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Unrelated past research-report warnings are not proof of AI misrepresentation; obtain task-level acceptance tests."
+      ]
+    }
+  },
+  {
+    "id": "CSI601166",
+    "company": "Industrial Bank",
+    "symbols": [
+      "601166.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Industrial Bank reports more than 500 running agents and one million document images processed daily. December follow-up: Industrial Bank describes AML-GPT-assisted drafting of suspicious-activity analysis.",
+    "searches": [
+      "Industrial Bank — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"兴业银行\" 601166 AI 大模型 落地 应用 2026",
+      "\"兴业银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"兴业银行\" \"AML-GPT\" 模型 合作 验证"
+    ],
+    "claims": [
+      {
+        "claim": "Industrial Bank reports more than 500 running agents and one million document images processed daily.",
+        "evidence": "The October 2026 corporate account identifies model evaluation and audit controls alongside throughput and token counts, not independently tested accuracy.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The October 2026 corporate account identifies model evaluation and audit controls alongside throughput and token counts, not independently tested accuracy. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain document-level errors, review overrides and customer outcomes; model-call volume and awards are not quality validation."
+      },
+      {
+        "claim": "Industrial Bank describes AML-GPT-assisted drafting of suspicious-activity analysis.",
+        "source_ids": [
+          "D10B601166A"
+        ],
+        "evidence": "The account explains a trained report-generation model, knowledge retrieval and preliminary handling suggestions. A larger-model upgrade is presented as planned; the issuer page repeats the implementation narrative.",
+        "evidence_source_ids": [
+          "D10B601166A",
+          "D10B601166B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The account explains a trained report-generation model, knowledge retrieval and preliminary handling suggestions. A larger-model upgrade is presented as planned; the issuer page repeats the implementation narrative.",
+        "confidence": "limited",
+        "limitations": "No independent suspicious-activity detection or false-positive study was obtained. Draft assistance is not autonomous regulatory reporting."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Industrial Bank AI platforms",
+        "url": "https://m.cib.com.cn/netbank/cn/aboutCIB/about/news/2026/20261009_9.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601166A",
+        "title": "“随兴写”技术方案落地|兴业银行_新浪财经_新浪网",
+        "url": "https://finance.sina.com.cn/jjxw/2024-07-01/doc-incaqvnp1732853.shtml",
+        "source_type": "reporting of issuer technical account",
+        "published_on": "2024-07-01",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601166B",
+        "title": "兴业银行“随兴写”：生成式大模型赋能反洗钱 -- 兴业银行官方网站",
+        "url": "https://www.cib.com.cn/cn/aboutCIB/about/news/2024/20240624_2.html",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: No independent suspicious-activity detection or false-positive study was obtained. Draft assistance is not autonomous regulatory reporting.",
+    "limitations": "No independent suspicious-activity detection or false-positive study was obtained. Draft assistance is not autonomous regulatory reporting. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Industrial Bank describes AML-GPT-assisted drafting of suspicious-activity analysis. No independent suspicious-activity detection or false-positive study was obtained. Draft assistance is not autonomous regulatory reporting.",
+      "source_ids": [
+        "D10B601166A",
+        "D10B601166B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"兴业银行\" 601166 AI 大模型 落地 应用 2026",
+        "\"兴业银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"兴业银行\" \"AML-GPT\" 模型 合作 验证"
+      ],
+      "opened_source_ids": [
+        "D10B601166A",
+        "D10B601166B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "No independent suspicious-activity detection or false-positive study was obtained. Draft assistance is not autonomous regulatory reporting."
+      ]
+    }
+  },
+  {
+    "id": "CSI601169",
+    "company": "Bank of Beijing Co Ltd",
+    "symbols": [
+      "601169.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Bank of Beijing reports more than 300 agents and faster digital credit processing. December follow-up: Bank of Beijing promotes Jingxin Miaobi report generation and other AI office, trading and customer-service tools.",
+    "searches": [
+      "Bank of Beijing Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"北京银行\" 601169 AI 大模型 落地 应用 2026",
+      "\"北京银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"北京银行\" 华为 \"京信妙笔\" 大模型"
+    ],
+    "claims": [
+      {
+        "claim": "Bank of Beijing reports more than 300 agents and faster digital credit processing.",
+        "evidence": "Its interim report separates a 30%-plus shorter loan-processing workflow from model deployment and AI knowledge services.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its interim report separates a 30%-plus shorter loan-processing workflow from model deployment and AI knowledge services. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain causal attribution, adverse-credit decision audits and agent-output tests; do not equate agent count with autonomous approvals."
+      },
+      {
+        "claim": "Bank of Beijing promotes Jingxin Miaobi report generation and other AI office, trading and customer-service tools.",
+        "source_ids": [
+          "D10B601169A"
+        ],
+        "evidence": "The chairman describes a three-day-to-five-minute drafting comparison. The Science and Technology China listing adds a GPT-based workflow, but speaks in the bank's own voice and supplies self-reported savings.",
+        "evidence_source_ids": [
+          "D10B601169A",
+          "D10B601169B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The chairman describes a three-day-to-five-minute drafting comparison. The Science and Technology China listing adds a GPT-based workflow, but speaks in the bank's own voice and supplies self-reported savings.",
+        "confidence": "limited",
+        "limitations": "Draft generation and an approved report are different endpoints; obtain matched workload, verification time and error data. A public project listing is not independent validation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Bank of Beijing 2026 interim report",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12573613&stockid=601169",
+        "source_type": "filing mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601169A",
+        "title": "宣布“All in AI”后，霍学文首度详解北京银行AI战略",
+        "url": "https://m.bjnews.com.cn/detail/1744768094168562.html",
+        "source_type": "executive interview and issuer project submission",
+        "published_on": "2025-04-16",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601169B",
+        "title": "北京银行“京智大脑”人工智能平台 _科创中国",
+        "url": "https://www.kczg.org.cn/fruit/detail?id=723565",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Draft generation and an approved report are different endpoints; obtain matched workload, verification time and error data. A public project listing is not independent validation.",
+    "limitations": "Draft generation and an approved report are different endpoints; obtain matched workload, verification time and error data. A public project listing is not independent validation. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Bank of Beijing promotes Jingxin Miaobi report generation and other AI office, trading and customer-service tools. Draft generation and an approved report are different endpoints; obtain matched workload, verification time and error data. A public project listing is not independent validation.",
+      "source_ids": [
+        "D10B601169A",
+        "D10B601169B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"北京银行\" 601169 AI 大模型 落地 应用 2026",
+        "\"北京银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"北京银行\" 华为 \"京信妙笔\" 大模型"
+      ],
+      "opened_source_ids": [
+        "D10B601169A",
+        "D10B601169B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Draft generation and an approved report are different endpoints; obtain matched workload, verification time and error data. A public project listing is not independent validation."
+      ]
+    }
+  },
+  {
+    "id": "CSI601186",
+    "company": "China Railway Construction Co Ltd",
+    "symbols": [
+      "601186.SS"
+    ],
+    "sector": "Construction and engineering",
+    "industry": "Construction and engineering",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "China Railway Construction reports 17 domain models and Tieji platform deployment. December follow-up: China Railway Construction's equipment subsidiary describes a tunnel-model operations and risk-control agent.",
+    "searches": [
+      "China Railway Construction Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国铁建\" 601186 AI 大模型 落地 应用 2026",
+      "\"中国铁建\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"铁建重工\" \"人工智能\" 盾构 记者"
+    ],
+    "claims": [
+      {
+        "claim": "China Railway Construction reports 17 domain models and Tieji platform deployment.",
+        "evidence": "The interim report lists domain-model development and smart-factory infrastructure; it does not supply task-level outcome comparisons in the reviewed passage.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The interim report lists domain-model development and smart-factory infrastructure; it does not supply task-level outcome comparisons in the reviewed passage. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain tunnel/design model benchmarks, engineer signoff and error severity; model launches and patents do not prove safer construction."
+      },
+      {
+        "claim": "China Railway Construction's equipment subsidiary describes a tunnel-model operations and risk-control agent.",
+        "source_ids": [
+          "D10B601186A"
+        ],
+        "evidence": "The company-government account attributes deployment to CRCHI, design/construction subsidiaries and Hunan University. It reports 90% parameter-decision accuracy and 10% construction efficiency improvement without a reproducible test protocol; the subsidiary filing confirms AI-equipment activity.",
+        "evidence_source_ids": [
+          "D10B601186A",
+          "D10B601186B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The company-government account attributes deployment to CRCHI, design/construction subsidiaries and Hunan University. It reports 90% parameter-decision accuracy and 10% construction efficiency improvement without a reproducible test protocol; the subsidiary filing confirms AI-equipment activity.",
+        "confidence": "limited",
+        "limitations": "Keep company-supplied engineering results conditional on independent project validation; do not confuse China Railway Construction with China Railway Group."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "CRCC 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225528697.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601186A",
+        "title": "中国铁建自研隧道AI大模型，应用！_澎湃号·政务_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_33367862",
+        "source_type": "company-owned public account",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601186B",
+        "title": "中国铁建重工集团股份有限公司2026年半年度报告",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482054.PDF#page=12",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Keep company-supplied engineering results conditional on independent project validation; do not confuse China Railway Construction with China Railway Group.",
+    "limitations": "Keep company-supplied engineering results conditional on independent project validation; do not confuse China Railway Construction with China Railway Group. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "China Railway Construction's equipment subsidiary describes a tunnel-model operations and risk-control agent. Keep company-supplied engineering results conditional on independent project validation; do not confuse China Railway Construction with China Railway Group.",
+      "source_ids": [
+        "D10B601186A",
+        "D10B601186B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国铁建\" 601186 AI 大模型 落地 应用 2026",
+        "\"中国铁建\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"铁建重工\" \"人工智能\" 盾构 记者"
+      ],
+      "opened_source_ids": [
+        "D10B601186A",
+        "D10B601186B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Keep company-supplied engineering results conditional on independent project validation; do not confuse China Railway Construction with China Railway Group."
+      ]
+    }
+  },
+  {
+    "id": "CSI601211",
+    "company": "GUOTAI HAITONG SECURITIES CO., LTD.",
+    "symbols": [
+      "601211.SS"
+    ],
+    "sector": "Securities brokerage",
+    "industry": "Securities brokerage",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Guotai Haitong promotes Junhong Lingxi and 1,314 agents in its 2026 interim action report. December follow-up: Guotai Haitong markets personalized AI investment-service functions and reports high answer accuracy.",
+    "searches": [
+      "GUOTAI HAITONG SECURITIES CO., LTD. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"国泰海通\" 601211 AI 大模型 落地 应用 2026",
+      "\"国泰海通\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"国泰海通\" \"智能投顾\" \"AI\" 服务 风险"
+    ],
+    "claims": [
+      {
+        "claim": "Guotai Haitong promotes Junhong Lingxi and 1,314 agents in its 2026 interim action report.",
+        "evidence": "The report supplies agent and skill counts and service-platform upgrades; regulatory registration and financial-technology awards establish neither answer accuracy nor return guarantees.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The report supplies agent and skill counts and service-platform upgrades; regulatory registration and financial-technology awards establish neither answer accuracy nor return guarantees. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain investment-advice suitability tests, hallucination rates, human approvals and comparable client outcomes; merger-driven financial growth is not AI performance."
+      },
+      {
+        "claim": "Guotai Haitong markets personalized AI investment-service functions and reports high answer accuracy.",
+        "source_ids": [
+          "D10B601211A"
+        ],
+        "evidence": "Its sustainability report describes Lingxi/Junhong AI question answering and investor education. Southern Weekly's February 3–9, 2026 retail-chatbot test found substantial market-answer capability, but AI-generated/not-investment-advice notices were lighter and less prominent than the recommendations. Its 85-point market-answer result is a publisher metric, not the company's accuracy denominator.",
+        "evidence_source_ids": [
+          "D10B601211A",
+          "D10B601211B"
+        ],
+        "score": 80,
+        "types": [
+          "disclosure"
+        ],
+        "evidence_status": "Independent test reports a bounded disclosure-presentation concern.",
+        "conditional": true,
+        "reasoning": "The rubric's 80 anchor applies to the documented prominence issue, while the same benchmark supports substantive answer capability. No numerical accuracy mismatch or fabricated AI is inferred.",
+        "confidence": "moderate",
+        "limitations": "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Guotai Haitong interim action implementation report",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12503091&stockid=601211",
+        "source_type": "filing mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601211A",
+        "title": "# 国泰海通 2025 年度可持续发展报告",
+        "url": "https://dl2.app.gtja.com/dzswem/publicFile/NEWOWS/OWSF/202603/28/%E5%9B%BD%E6%B3%B0%E6%B5%B7%E9%80%9A%E8%AF%81%E5%88%B8%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E5%BA%A6%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E6%8A%A5%E5%91%8A.pdf#page=145",
+        "source_type": "issuer sustainability report",
+        "published_on": "2026-03-28",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601211B",
+        "title": "3800次实测：六成券商“智能投顾”交白卷 | 南方周末",
+        "url": "https://www.infzm.com/contents/316849",
+        "source_type": "independent retail-chatbot benchmark",
+        "published_on": "2026-03-13",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": 80,
+    "overall_reasoning": "Minimum of supported claim scores only; other claims remain unscored. 80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed.",
+    "limitations": "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Guotai Haitong markets personalized AI investment-service functions and reports high answer accuracy. 80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed.",
+      "source_ids": [
+        "D10B601211A",
+        "D10B601211B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"国泰海通\" 601211 AI 大模型 落地 应用 2026",
+        "\"国泰海通\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"国泰海通\" \"智能投顾\" \"AI\" 服务 风险"
+      ],
+      "opened_source_ids": [
+        "D10B601211A",
+        "D10B601211B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
+      ]
+    }
+  },
+  {
+    "id": "CSI601225",
+    "company": "Shaanxi Coal Industry Company Limited",
+    "symbols": [
+      "601225.SS"
+    ],
+    "sector": "Coal mining",
+    "industry": "Coal mining",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shaanxi Coal describes AI+NOSA risk control and coordinated mine robots. December follow-up: Shaanxi Coal and Huawei describe 5G, cloud and AI integration at Hongliulin and Xiaobaodang mines.",
+    "searches": [
+      "Shaanxi Coal Industry Company Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"陕西煤业\" 601225 AI 大模型 落地 应用 2026",
+      "\"陕西煤业\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"陕西煤业\" \"红柳林\" \"盘古\" 记者",
+      "\"陕西煤业\" \"红柳林\" 智能矿山"
+    ],
+    "claims": [
+      {
+        "claim": "Shaanxi Coal describes AI+NOSA risk control and coordinated mine robots.",
+        "evidence": "The 2026 interim summary identifies Huangling risk management and Ningtiaota robot scheduling. Smart-mine capacity coverage is not measured AI safety effectiveness.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The 2026 interim summary identifies Huangling risk management and Ningtiaota robot scheduling. Smart-mine capacity coverage is not measured AI safety effectiveness. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain hazard detection sensitivity, overrides and normalized incident/worker exposure measures."
+      },
+      {
+        "claim": "Shaanxi Coal and Huawei describe 5G, cloud and AI integration at Hongliulin and Xiaobaodang mines.",
+        "source_ids": [
+          "D10B601225A"
+        ],
+        "evidence": "Xinhua's account quotes Huawei's coal-business CTO and reports mine-wide staffing and production metrics. These combine connectivity, conventional automation and AI rather than isolating a learned-model contribution.",
+        "evidence_source_ids": [
+          "D10B601225A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "Xinhua's account quotes Huawei's coal-business CTO and reports mine-wide staffing and production metrics. These combine connectivity, conventional automation and AI rather than isolating a learned-model contribution.",
+        "confidence": "limited",
+        "limitations": "Commercial-partner descriptions corroborate a digital project, but not specific AI provenance or causal safety/productivity gains."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shaanxi Coal interim summary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516377.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601225A",
+        "title": "Shaanxi Coal and Huawei describe 5G, cloud and AI integration at Hongliulin and Xiaobaodang mines.",
+        "url": "https://www.xinhuanet.com/info/20230505/9e2ab87e14b54eeca8a1553e2c743b51/c.html",
+        "source_type": "partner-attributed reporting",
+        "published_on": "2023-05-05",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Commercial-partner descriptions corroborate a digital project, but not specific AI provenance or causal safety/productivity gains.",
+    "limitations": "Commercial-partner descriptions corroborate a digital project, but not specific AI provenance or causal safety/productivity gains. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Shaanxi Coal and Huawei describe 5G, cloud and AI integration at Hongliulin and Xiaobaodang mines. Commercial-partner descriptions corroborate a digital project, but not specific AI provenance or causal safety/productivity gains.",
+      "source_ids": [
+        "D10B601225A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"陕西煤业\" 601225 AI 大模型 落地 应用 2026",
+        "\"陕西煤业\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"陕西煤业\" \"红柳林\" \"盘古\" 记者",
+        "\"陕西煤业\" \"红柳林\" 智能矿山"
+      ],
+      "opened_source_ids": [
+        "D10B601225A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Commercial-partner descriptions corroborate a digital project, but not specific AI provenance or causal safety/productivity gains."
+      ]
+    }
+  },
+  {
+    "id": "CSI601229",
+    "company": "Bank of Shanghai Co., Ltd.",
+    "symbols": [
+      "601229.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Bank of Shanghai management reports 10% greater relationship-manager efficiency and 80% automated financial-market trading. December follow-up: Bank of Shanghai demonstrated conversational model-assisted product information in its AI mobile-bank interface.",
+    "searches": [
+      "Bank of Shanghai Co., Ltd. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"上海银行\" 601229 AI 大模型 落地 应用 2026",
+      "\"上海银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"上海银行\" \"AI手机银行\" 体验"
+    ],
+    "claims": [
+      {
+        "claim": "Bank of Shanghai management reports 10% greater relationship-manager efficiency and 80% automated financial-market trading.",
+        "evidence": "The April 2026 earnings-meeting account distinguishes these figures from a fivefold compute-efficiency increase and planned expansion to 65 AI scenarios.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The April 2026 earnings-meeting account distinguishes these figures from a fivefold compute-efficiency increase and planned expansion to 65 AI scenarios. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain task baselines, automation definitions, risk-adjusted trading outcomes and false-positive rates; compute capacity and automated trading shares are not accuracy."
+      },
+      {
+        "claim": "Bank of Shanghai demonstrated conversational model-assisted product information in its AI mobile-bank interface.",
+        "source_ids": [
+          "D10B601229A"
+        ],
+        "evidence": "Economic Daily's reporter observed an audience member request investment products and follow up on risk and duration, with responsive explanations. The bank discusses continued vertical-model training and reducing hallucinations.",
+        "evidence_source_ids": [
+          "D10B601229A"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Scoped observed model-assisted interaction; wider performance unvalidated.",
+        "conditional": false,
+        "reasoning": "Firsthand observation supports the limited conversational demonstration, with no identified representation gap in that specific scope.",
+        "confidence": "moderate",
+        "limitations": "100 is limited to this observed conversational demonstration. It does not validate transaction execution, suitability, recommendations, production availability or zero hallucinations."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Bank of Shanghai technology briefing",
+        "url": "https://finance.sina.com.cn/roll/2026-04-28/doc-inhwaicu8463717.shtml",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601229A",
+        "title": "上海银行：AI手机银行亮相，让金融服务“可感可触”|银行相关基金|养老金|资产负债|金融科技|人工智能相关基金_手机新浪网",
+        "url": "https://finance.sina.cn/2025-07-28/detail-infhzpnv0120096.d.html",
+        "source_type": "reporting; firsthand conference demonstration",
+        "published_on": "2025-07-28",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Minimum of supported claim scores only; other claims remain unscored. 100 is limited to this observed conversational demonstration. It does not validate transaction execution, suitability, recommendations, production availability or zero hallucinations.",
+    "limitations": "100 is limited to this observed conversational demonstration. It does not validate transaction execution, suitability, recommendations, production availability or zero hallucinations. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Bank of Shanghai demonstrated conversational model-assisted product information in its AI mobile-bank interface. 100 is limited to this observed conversational demonstration. It does not validate transaction execution, suitability, recommendations, production availability or zero hallucinations.",
+      "source_ids": [
+        "D10B601229A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"上海银行\" 601229 AI 大模型 落地 应用 2026",
+        "\"上海银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"上海银行\" \"AI手机银行\" 体验"
+      ],
+      "opened_source_ids": [
+        "D10B601229A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "100 is limited to this observed conversational demonstration. It does not validate transaction execution, suitability, recommendations, production availability or zero hallucinations."
+      ]
+    }
+  },
+  {
+    "id": "CSI601288",
+    "company": "Agricultural Bank of China Co Ltd",
+    "symbols": [
+      "601288.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Agricultural Bank offers a large-model assistant for queries and transaction assistance. December follow-up: Agricultural Bank's mobile customer-service assistant offers banking information and navigation.",
+    "searches": [
+      "Agricultural Bank of China Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"农业银行\" 601288 AI 大模型 落地 应用 2026",
+      "\"农业银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"农业银行\" \"智能客服\" \"实测\" 2025"
+    ],
+    "claims": [
+      {
+        "claim": "Agricultural Bank offers a large-model assistant for queries and transaction assistance.",
+        "evidence": "Its May 2026 service agreement explicitly describes intent recognition, scheduling and generated guidance, supporting an actual assistive service rather than an undisclosed fully autonomous banker.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its May 2026 service agreement explicitly describes intent recognition, scheduling and generated guidance, supporting an actual assistive service rather than an undisclosed fully autonomous banker. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Review confirmation safeguards, erroneous transfers, financial guidance accuracy and customer redress; availability alone does not validate benefit."
+      },
+      {
+        "claim": "Agricultural Bank's mobile customer-service assistant offers banking information and navigation.",
+        "source_ids": [
+          "D10B601288A"
+        ],
+        "evidence": "TMTPost's April 2025 hands-on comparison reports Nongnong failed some ambiguous transfer, tuition-payment and accessibility instructions, while routing other requests to product pages. These are observable limitations, but this pass did not match them to a contemporaneous promise of those exact capabilities.",
+        "evidence_source_ids": [
+          "D10B601288A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "TMTPost's April 2025 hands-on comparison reports Nongnong failed some ambiguous transfer, tuition-payment and accessibility instructions, while routing other requests to product pages. These are observable limitations, but this pass did not match them to a contemporaneous promise of those exact capabilities.",
+        "confidence": "limited",
+        "limitations": "Do not infer no AI or fabricate a promised accuracy benchmark. Later deepfake fraud reports are separate from whether the bank misrepresented this chatbot."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "ABC intelligent assistant agreement",
+        "url": "https://www.abchina.com/Cn/PersonalServices/zcxy221101/ZNZSFWXY/202605/t20260521_2602909.htm",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601288A",
+        "title": "六大行APP智能客服实测：交行领跑，农行掉队｜银行APP测评__财经头条",
+        "url": "https://finance.sina.com.cn/cj/2025-04-30/doc-ineuxwex0298306.shtml",
+        "source_type": "independent hands-on review",
+        "published_on": "2025-04-30",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Do not infer no AI or fabricate a promised accuracy benchmark. Later deepfake fraud reports are separate from whether the bank misrepresented this chatbot.",
+    "limitations": "Do not infer no AI or fabricate a promised accuracy benchmark. Later deepfake fraud reports are separate from whether the bank misrepresented this chatbot. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Agricultural Bank's mobile customer-service assistant offers banking information and navigation. Do not infer no AI or fabricate a promised accuracy benchmark. Later deepfake fraud reports are separate from whether the bank misrepresented this chatbot.",
+      "source_ids": [
+        "D10B601288A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"农业银行\" 601288 AI 大模型 落地 应用 2026",
+        "\"农业银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"农业银行\" \"智能客服\" \"实测\" 2025"
+      ],
+      "opened_source_ids": [
+        "D10B601288A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Do not infer no AI or fabricate a promised accuracy benchmark. Later deepfake fraud reports are separate from whether the bank misrepresented this chatbot."
+      ]
+    }
+  },
+  {
+    "id": "CSI601319",
+    "company": "The People's Insurance Company (Group) of China Limited",
+    "symbols": [
+      "601319.SS"
+    ],
+    "sector": "Insurance",
+    "industry": "Insurance",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "PICC promotes AI/data-governance integration to improve customer experience. December follow-up: PICC reports large-scale AI calls and over-99% intent recognition and satisfaction.",
+    "searches": [
+      "The People's Insurance Company (Group) of China Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国人保\" 601319 AI 大模型 落地 应用 2026",
+      "\"中国人保\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"中国人保\" \"智能小马\" \"AI\" 评测"
+    ],
+    "claims": [
+      {
+        "claim": "PICC promotes AI/data-governance integration to improve customer experience.",
+        "evidence": "Its interim summary supports a transformation claim; the financing prospectus also acknowledges algorithmic bias and model risks at industry level.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its interim summary supports a transformation claim; the financing prospectus also acknowledges algorithmic bias and model risks at industry level. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain named deployed underwriting/claims applications and validation, rather than attributing every industry risk or benefit to PICC."
+      },
+      {
+        "claim": "PICC reports large-scale AI calls and over-99% intent recognition and satisfaction.",
+        "source_ids": [
+          "D10B601319A"
+        ],
+        "evidence": "People's Daily's September insurance overview attributes the figures to interim disclosures. Its customer anecdotes do not identify PICC as the insurer; the separate AI insurance-purchase test covers other providers and cannot validate or contradict PICC.",
+        "evidence_source_ids": [
+          "D10B601319A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "People's Daily's September insurance overview attributes the figures to interim disclosures. Its customer anecdotes do not identify PICC as the insurer; the separate AI insurance-purchase test covers other providers and cannot validate or contradict PICC.",
+        "confidence": "limited",
+        "limitations": "Obtain PICC-specific service logs, accuracy denominators and independent users; industry anecdotes and risk disclosures are not matched outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "PICC interim summary",
+        "url": "https://www.cnfin.com/announ/detail/index.html?dannoun=lcdetail&id=841265929054",
+        "source_type": "filing mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601319A",
+        "title": "AI+保险，服务更高效",
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202609/10/content_30180351.html",
+        "source_type": "reporting of issuer interim figures",
+        "published_on": "2026-09-10",
+        "accessed_on": "2026-12-14",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Obtain PICC-specific service logs, accuracy denominators and independent users; industry anecdotes and risk disclosures are not matched outcomes.",
+    "limitations": "Obtain PICC-specific service logs, accuracy denominators and independent users; industry anecdotes and risk disclosures are not matched outcomes. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "PICC reports large-scale AI calls and over-99% intent recognition and satisfaction. Obtain PICC-specific service logs, accuracy denominators and independent users; industry anecdotes and risk disclosures are not matched outcomes.",
+      "source_ids": [
+        "D10B601319A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国人保\" 601319 AI 大模型 落地 应用 2026",
+        "\"中国人保\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"中国人保\" \"智能小马\" \"AI\" 评测"
+      ],
+      "opened_source_ids": [
+        "D10B601319A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Obtain PICC-specific service logs, accuracy denominators and independent users; industry anecdotes and risk disclosures are not matched outcomes."
+      ]
+    }
+  },
+  {
+    "id": "CSI601328",
+    "company": "Bank of Communications Co LTD",
+    "symbols": [
+      "601328.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Bank of Communications says AI will reshape processes and enhance service productivity. December follow-up: Bank of Communications uses AI assistants for test review, outlines and case generation.",
+    "searches": [
+      "Bank of Communications Co LTD — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"交通银行\" 601328 AI 大模型 落地 应用 2026",
+      "\"交通银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"交通银行\" \"AI测试\" 孙莉 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Bank of Communications says AI will reshape processes and enhance service productivity.",
+        "evidence": "The 2026 action plan describes objectives across service, cross-border banking and risk control; the reviewed passage provides no independent comparison.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The 2026 action plan describes objectives across service, cross-border banking and risk control; the reviewed passage provides no independent comparison. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain deployed-use inventory, measured process costs and adverse customer outcomes; an action plan is not realized output."
+      },
+      {
+        "claim": "Bank of Communications uses AI assistants for test review, outlines and case generation.",
+        "source_ids": [
+          "D10B601328A"
+        ],
+        "evidence": "Testing-center manager Sun Li discloses average acceptable-output rates of 30–40%, reaching 70% on structured requirements, and warns of compounded errors. The later vice-president interview reports broader deployment counts but is not independent evaluation.",
+        "evidence_source_ids": [
+          "D10B601328A",
+          "D10B601328B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "Testing-center manager Sun Li discloses average acceptable-output rates of 30–40%, reaching 70% on structured requirements, and warns of compounded errors. The later vice-president interview reports broader deployment counts but is not independent evaluation.",
+        "confidence": "limited",
+        "limitations": "Disclosure of low acceptance is not itself washing. Obtain test datasets and verify production human-review practices before assigning a score."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Bank of Communications action plan",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12283641&stockid=601328",
+        "source_type": "filing mirror",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601328A",
+        "title": "交通银行孙莉：商业银行在AI测试方面的实践与思考|AI_新浪财经_新浪网",
+        "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-01-09/doc-inhftcfs1476912.shtml",
+        "source_type": "published bank-executive technical remarks",
+        "published_on": "2026-01-09",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601328B",
+        "title": "交行副行长钱斌答每经：围绕降成本、控风险、优体验、创价值四个维度，累计落地AI应用场景超过420个 | 每经网",
+        "url": "https://www.nbd.com.cn/articles/2026-08-28/4564102.html",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Disclosure of low acceptance is not itself washing. Obtain test datasets and verify production human-review practices before assigning a score.",
+    "limitations": "Disclosure of low acceptance is not itself washing. Obtain test datasets and verify production human-review practices before assigning a score. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Bank of Communications uses AI assistants for test review, outlines and case generation. Disclosure of low acceptance is not itself washing. Obtain test datasets and verify production human-review practices before assigning a score.",
+      "source_ids": [
+        "D10B601328A",
+        "D10B601328B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"交通银行\" 601328 AI 大模型 落地 应用 2026",
+        "\"交通银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"交通银行\" \"AI测试\" 孙莉 2026"
+      ],
+      "opened_source_ids": [
+        "D10B601328A",
+        "D10B601328B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Disclosure of low acceptance is not itself washing. Obtain test datasets and verify production human-review practices before assigning a score."
+      ]
+    }
+  },
+  {
+    "id": "CSI601336",
+    "company": "New China Life Insurance Co Ltd",
+    "symbols": [
+      "601336.SS"
+    ],
+    "sector": "Insurance",
+    "industry": "Insurance",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "New China Life reports AI projects for digital customer service and claims. December follow-up: New China Life describes AI recruitment, group-insurance proposals and claims-document processing.",
+    "searches": [
+      "New China Life Insurance Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"新华保险\" 601336 AI 大模型 落地 应用 2026",
+      "\"新华保险\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"新华保险\" \"智能\" \"理赔\" 误差 大模型"
+    ],
+    "claims": [
+      {
+        "claim": "New China Life reports AI projects for digital customer service and claims.",
+        "evidence": "The interim report describes project development; the Q3 discussion adds digital-channel leadership without isolating AI contribution.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The interim report describes project development; the Q3 discussion adds digital-channel leadership without isolating AI contribution. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Verify which projects reached production and obtain claims correctness, appeals and manual escalation rates; online service percentages are not AI accuracy."
+      },
+      {
+        "claim": "New China Life describes AI recruitment, group-insurance proposals and claims-document processing.",
+        "source_ids": [
+          "D10B601336A"
+        ],
+        "evidence": "The September account gives issuer-attributed proposal-hit-rate and recognition figures and names a multimodel AI platform. Separate coverage confirms announced DeepSeek adoption but does not independently test the performance metrics.",
+        "evidence_source_ids": [
+          "D10B601336A",
+          "D10B601336B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The September account gives issuer-attributed proposal-hit-rate and recognition figures and names a multimodel AI platform. Separate coverage confirms announced DeepSeek adoption but does not independently test the performance metrics.",
+        "confidence": "limited",
+        "limitations": "Customer adoption announcements and model counts are not fairness or accuracy validation; seek evaluation protocols and human appeal/oversight evidence."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "New China Life interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511713.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601336A",
+        "title": "以AI重构保险价值链，驱动价值跃迁——新华保险人工智能落地实践与启示-金融界",
+        "url": "https://insurance.jrj.com.cn/2026/09/14164858427561.shtml",
+        "source_type": "company-attributed practice article",
+        "published_on": "2026-09-14",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601336B",
+        "title": "跑步进场！太平人寿、人保财险、新华保险等官宣接入DeepSeek",
+        "url": "https://www.stcn.com/article/detail/1532171.html",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Customer adoption announcements and model counts are not fairness or accuracy validation; seek evaluation protocols and human appeal/oversight evidence.",
+    "limitations": "Customer adoption announcements and model counts are not fairness or accuracy validation; seek evaluation protocols and human appeal/oversight evidence. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "New China Life describes AI recruitment, group-insurance proposals and claims-document processing. Customer adoption announcements and model counts are not fairness or accuracy validation; seek evaluation protocols and human appeal/oversight evidence.",
+      "source_ids": [
+        "D10B601336A",
+        "D10B601336B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"新华保险\" 601336 AI 大模型 落地 应用 2026",
+        "\"新华保险\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"新华保险\" \"智能\" \"理赔\" 误差 大模型"
+      ],
+      "opened_source_ids": [
+        "D10B601336A",
+        "D10B601336B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Customer adoption announcements and model counts are not fairness or accuracy validation; seek evaluation protocols and human appeal/oversight evidence."
+      ]
+    }
+  },
+  {
+    "id": "CSI601377",
+    "company": "Industrial Securities Co Ltd",
+    "symbols": [
+      "601377.SS"
+    ],
+    "sector": "Securities brokerage",
+    "industry": "Securities brokerage",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Industrial Securities claims a top-level financial-model service-reliability assessment. December follow-up: Industrial Securities promotes Zhiji Guanjia and AI Laotie customer/employee services.",
+    "searches": [
+      "Industrial Securities Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"兴业证券\" 601377 AI 大模型 落地 应用 2026",
+      "\"兴业证券\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"兴业证券\" \"两基客户\" \"人工智能\" 回应"
+    ],
+    "claims": [
+      {
+        "claim": "Industrial Securities claims a top-level financial-model service-reliability assessment.",
+        "evidence": "Its September company announcement names CAICT FLMM level five in the reliability domain; this is a bounded assessment, not investment-performance certification.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its September company announcement names CAICT FLMM level five in the reliability domain; this is a bounded assessment, not investment-performance certification. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain certificate, tested version and domain criteria; independently test hallucinations, suitability and downstream investment claims."
+      },
+      {
+        "claim": "Industrial Securities promotes Zhiji Guanjia and AI Laotie customer/employee services.",
+        "source_ids": [
+          "D10B601377A"
+        ],
+        "evidence": "CLS describes company-attributed 2026 deployment and usage. Earlier 21st Century reporting documents reassignment of smaller customers and employee concerns; it does not show nonexistent AI or a measured false service claim.",
+        "evidence_source_ids": [
+          "D10B601377A",
+          "D10B601377B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "CLS describes company-attributed 2026 deployment and usage. Earlier 21st Century reporting documents reassignment of smaller customers and employee concerns; it does not show nonexistent AI or a measured false service claim.",
+        "confidence": "limited",
+        "limitations": "Preserve human staffing and customer-segmentation context. Obtain actual product tests and service-quality outcomes rather than treating staffing changes as washing."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Industrial Securities reliability assessment announcement",
+        "url": "https://xyzq.com.cn/xysec/charity/article/e4d70f46ace24a57abf2470cbed9baea",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601377A",
+        "title": "金融科技部升级为AI创新发展部，兴业证券AI转型跑出哪些新信号？",
+        "url": "https://api3.cls.cn/share/article/2459579?app=&os=andr&sv=839",
+        "source_type": "financial reporting",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601377B",
+        "title": "21独家｜ 划转“两基客户”给人工智能 券商试水“动刀”营业部服务|数字人|兴业证券|客户经理|财富管理|投资者_手机新浪网",
+        "url": "https://finance.sina.cn/2024-01-08/detail-inaavpww6178975.d.html",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Preserve human staffing and customer-segmentation context. Obtain actual product tests and service-quality outcomes rather than treating staffing changes as washing.",
+    "limitations": "Preserve human staffing and customer-segmentation context. Obtain actual product tests and service-quality outcomes rather than treating staffing changes as washing. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Industrial Securities promotes Zhiji Guanjia and AI Laotie customer/employee services. Preserve human staffing and customer-segmentation context. Obtain actual product tests and service-quality outcomes rather than treating staffing changes as washing.",
+      "source_ids": [
+        "D10B601377A",
+        "D10B601377B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"兴业证券\" 601377 AI 大模型 落地 应用 2026",
+        "\"兴业证券\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"兴业证券\" \"两基客户\" \"人工智能\" 回应"
+      ],
+      "opened_source_ids": [
+        "D10B601377A",
+        "D10B601377B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Preserve human staffing and customer-segmentation context. Obtain actual product tests and service-quality outcomes rather than treating staffing changes as washing."
+      ]
+    }
+  },
+  {
+    "id": "CSI601390",
+    "company": "China Railway Group Limited",
+    "symbols": [
+      "601390.SS"
+    ],
+    "sector": "Construction and engineering",
+    "industry": "Construction and engineering",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "China Railway's Pioneer design model is said to automate workflows across 23 capabilities. December follow-up: China Railway Group announced a tunnel and underground-space vertical model.",
+    "searches": [
+      "China Railway Group Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国中铁\" 601390 AI 大模型 落地 应用 2026",
+      "\"中国中铁\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"中国中铁\" \"2025\" \"大模型\" \"盾构\""
+    ],
+    "claims": [
+      {
+        "claim": "China Railway's Pioneer design model is said to automate workflows across 23 capabilities.",
+        "evidence": "The ESG report identifies geological analysis, bridge design and deployments on named projects; safety and engineering quality are not independently measured in the passage.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The ESG report identifies geological analysis, bridge design and deployments on named projects; safety and engineering quality are not independently measured in the passage. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain engineer approval logs and task-level design error benchmarks; distinguish workflow automation from autonomous structural responsibility."
+      },
+      {
+        "claim": "China Railway Group announced a tunnel and underground-space vertical model.",
+        "source_ids": [
+          "D10B601390A"
+        ],
+        "evidence": "Xinhua attributes the model architecture and completed project validations to the developer's team. It names three projects but provides no independently inspected validation report or results.",
+        "evidence_source_ids": [
+          "D10B601390A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "Xinhua attributes the model architecture and completed project validations to the developer's team. It names three projects but provides no independently inspected validation report or results.",
+        "confidence": "limited",
+        "limitations": "A release and developer assertion do not validate safety or construction benefits; this is a different issuer from China Railway Construction."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "China Railway 2025 ESG report",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002295_c.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601390A",
+        "title": "国内首个隧道与地下空间领域垂直大模型发布 - 新华网客户端",
+        "url": "https://app.xinhuanet.com/news/article.html?articleId=a0d674e76acfd12eca9ac4e79d1d69a0",
+        "source_type": "reporting of developer announcement",
+        "published_on": "2025-08-10",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: A release and developer assertion do not validate safety or construction benefits; this is a different issuer from China Railway Construction.",
+    "limitations": "A release and developer assertion do not validate safety or construction benefits; this is a different issuer from China Railway Construction. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "China Railway Group announced a tunnel and underground-space vertical model. A release and developer assertion do not validate safety or construction benefits; this is a different issuer from China Railway Construction.",
+      "source_ids": [
+        "D10B601390A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国中铁\" 601390 AI 大模型 落地 应用 2026",
+        "\"中国中铁\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"中国中铁\" \"2025\" \"大模型\" \"盾构\""
+      ],
+      "opened_source_ids": [
+        "D10B601390A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "A release and developer assertion do not validate safety or construction benefits; this is a different issuer from China Railway Construction."
+      ]
+    }
+  },
+  {
+    "id": "CSI601398",
+    "company": "Industrial and Commercial Bank of China Ltd",
+    "symbols": [
+      "601398.SS"
+    ],
+    "sector": "Banking",
+    "industry": "Banking",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "ICBC promotes a domestic multi-model Gongyin Zhiyong architecture. December follow-up: ICBC reports AI workload equivalence of 55,000 person-years.",
+    "searches": [
+      "Industrial and Commercial Bank of China Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"工商银行\" 601398 AI 大模型 落地 应用 2026",
+      "\"工商银行\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"工商银行\" \"千万小时\" AI 员工"
+    ],
+    "claims": [
+      {
+        "claim": "ICBC promotes a domestic multi-model Gongyin Zhiyong architecture.",
+        "evidence": "The bank describes secondary training of over ten mainstream models and a knowledge/RAG system; the architecture disclosure does not itself validate precision in credit or investment decisions.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The bank describes secondary training of over ten mainstream models and a knowledge/RAG system; the architecture disclosure does not itself validate precision in credit or investment decisions. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Obtain task-level evaluation, human review and adverse-decision tests; keep IT availability separate from AI answer accuracy."
+      },
+      {
+        "claim": "ICBC reports AI workload equivalence of 55,000 person-years.",
+        "source_ids": [
+          "D10B601398A"
+        ],
+        "evidence": "NBD questions the metric's financial interpretation and contrasts sector-level employee experiences. The interviewed banks are anonymous; their experiences cannot be attributed specifically to ICBC. Workload equivalents also need not equal layoffs or cash savings.",
+        "evidence_source_ids": [
+          "D10B601398A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "NBD questions the metric's financial interpretation and contrasts sector-level employee experiences. The interviewed banks are anonymous; their experiences cannot be attributed specifically to ICBC. Workload equivalents also need not equal layoffs or cash savings.",
+        "confidence": "limited",
+        "limitations": "Obtain ICBC's denominator, task mix, validation and human correction costs. Absent matching profit growth is not proof that a workload measure is false."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "ICBC AI technology briefing",
+        "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/2026032706.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601398A",
+        "title": "“替代人工超千万小时”VS“一线体感温度低”：银行AI投入的“统计数字与落地温差”|杰米·戴蒙|工商银行|商业银行|银行业|客户经理_手机新浪网",
+        "url": "https://finance.sina.cn/2026-05-11/detail-inhxpatr0570141.d.html?vt=4",
+        "source_type": "independent financial reporting",
+        "published_on": "2026-05-11",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Obtain ICBC's denominator, task mix, validation and human correction costs. Absent matching profit growth is not proof that a workload measure is false.",
+    "limitations": "Obtain ICBC's denominator, task mix, validation and human correction costs. Absent matching profit growth is not proof that a workload measure is false. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "ICBC reports AI workload equivalence of 55,000 person-years. Obtain ICBC's denominator, task mix, validation and human correction costs. Absent matching profit growth is not proof that a workload measure is false.",
+      "source_ids": [
+        "D10B601398A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"工商银行\" 601398 AI 大模型 落地 应用 2026",
+        "\"工商银行\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"工商银行\" \"千万小时\" AI 员工"
+      ],
+      "opened_source_ids": [
+        "D10B601398A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Obtain ICBC's denominator, task mix, validation and human correction costs. Absent matching profit growth is not proof that a workload measure is false."
+      ]
+    }
+  },
+  {
+    "id": "CSI601456",
+    "company": "Guolian Minsheng Securities Company Limited",
+    "symbols": [
+      "601456.SS"
+    ],
+    "sector": "Securities",
+    "industry": "Securities",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Guolian Minsheng publishes research discussing embodied AI and large models. December follow-up: Guolian Minsheng reports using AI for data governance and developing research-service workflows.",
+    "searches": [
+      "Guolian Minsheng Securities Company Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"国联民生\" 601456 AI 大模型 落地 应用 2026",
+      "\"国联民生\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"国联民生\" \"2026年半年度报告\" \"AI\"",
+      "\"国联民生\" \"2026年半年度报告\" 新浪"
+    ],
+    "claims": [
+      {
+        "claim": "Guolian Minsheng publishes research discussing embodied AI and large models.",
+        "evidence": "The retrieved November research report establishes sector analysis, not deployment of a proprietary AI investment engine.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The retrieved November research report establishes sector analysis, not deployment of a proprietary AI investment engine. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Do not attribute a covered industry's AI capabilities to the brokerage. Obtain issuer annual-report technology disclosures and service marketing before scoring."
+      },
+      {
+        "claim": "Guolian Minsheng reports using AI for data governance and developing research-service workflows.",
+        "source_ids": [
+          "D10B601456A"
+        ],
+        "evidence": "The full interim report identifies issuer-specific AI work and human-supported advisory services, extending beyond earlier sector-analysis evidence. It provides no matched output study or independent operational test.",
+        "evidence_source_ids": [
+          "D10B601456A"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The full interim report identifies issuer-specific AI work and human-supported advisory services, extending beyond earlier sector-analysis evidence. It provides no matched output study or independent operational test.",
+        "confidence": "limited",
+        "limitations": "Do not attribute capabilities of stocks covered in research to the brokerage. Verify live functions, model provenance and customer outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Guolian Minsheng computer-sector embodied intelligence research",
+        "url": "https://jinguxun.com/article/news/11082969",
+        "source_type": "secondary",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601456A",
+        "title": "国联民生(601456)_公司公告_国联民生：2026年半年度报告新浪财经_新浪网",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12571631&stockid=601456",
+        "source_type": "company disclosure",
+        "published_on": "2026-08-29",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Do not attribute capabilities of stocks covered in research to the brokerage. Verify live functions, model provenance and customer outcomes.",
+    "limitations": "Do not attribute capabilities of stocks covered in research to the brokerage. Verify live functions, model provenance and customer outcomes. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Guolian Minsheng reports using AI for data governance and developing research-service workflows. Do not attribute capabilities of stocks covered in research to the brokerage. Verify live functions, model provenance and customer outcomes.",
+      "source_ids": [
+        "D10B601456A"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"国联民生\" 601456 AI 大模型 落地 应用 2026",
+        "\"国联民生\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"国联民生\" \"2026年半年度报告\" \"AI\"",
+        "\"国联民生\" \"2026年半年度报告\" 新浪"
+      ],
+      "opened_source_ids": [
+        "D10B601456A"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Do not attribute capabilities of stocks covered in research to the brokerage. Verify live functions, model provenance and customer outcomes."
+      ]
+    }
+  },
+  {
+    "id": "CSI601600",
+    "company": "Aluminum Corporation of China Limited",
+    "symbols": [
+      "601600.SS"
+    ],
+    "sector": "Aluminium",
+    "industry": "Aluminium",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Chalco reports an industry data consortium and intelligent applications selected as industrial AI examples. December follow-up: Chinalco group describes AI inspection, weighing and the Kunan/Xiaokun model program.",
+    "searches": [
+      "Aluminum Corporation of China Limited — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国铝业\" 601600 AI 大模型 落地 应用 2026",
+      "\"中国铝业\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"中国铝业\" \"AI\" \"视觉\" 合作 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Chalco reports an industry data consortium and intelligent applications selected as industrial AI examples.",
+        "evidence": "Its 2026 interim filing gives specific institutional milestones; awards and inclusion are not controlled measurements of productivity or defect reduction.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "Its 2026 interim filing gives specific institutional milestones; awards and inclusion are not controlled measurements of productivity or defect reduction. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Request named plant deployments, baseline yields, downtime and safety results. Distinguish listed issuer from controlling group."
+      },
+      {
+        "claim": "Chinalco group describes AI inspection, weighing and the Kunan/Xiaokun model program.",
+        "source_ids": [
+          "D10B601600A"
+        ],
+        "evidence": "The opened factory account is written by a new employee, not an independent reporter. The industry project submission describes the parent group and training/implementation steps, but does not establish which claims belong to listed Chalco.",
+        "evidence_source_ids": [
+          "D10B601600A",
+          "D10B601600B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The opened factory account is written by a new employee, not an independent reporter. The industry project submission describes the parent group and training/implementation steps, but does not establish which claims belong to listed Chalco.",
+        "confidence": "limited",
+        "limitations": "Resolve parent-versus-listed-company asset ownership and obtain independent model tests; do not assign all group activity to the listed issuer."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Chalco 2026 interim report",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520152.PDF",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601600A",
+        "title": "老厂房长出“黑科技”，我在现场见证",
+        "url": "https://zlwebsite.chinalco.com.cn/pub/zljt/xwzx/xwzx_qydt/202511/t20251103_157681.html",
+        "source_type": "parent-company employee account and industry submission",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601600B",
+        "title": "有色金属企业管理现代化创新成果审定系统",
+        "url": "https://www.cnitdc.com/service9/cgdj/cgdj2/821499953578053.shtml",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Resolve parent-versus-listed-company asset ownership and obtain independent model tests; do not assign all group activity to the listed issuer.",
+    "limitations": "Resolve parent-versus-listed-company asset ownership and obtain independent model tests; do not assign all group activity to the listed issuer. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "pending",
+      "reviewed_on": "2026-12-14",
+      "reason": "Chinalco group describes AI inspection, weighing and the Kunan/Xiaokun model program. Resolve parent-versus-listed-company asset ownership and obtain independent model tests; do not assign all group activity to the listed issuer.",
+      "source_ids": [
+        "D10B601600A",
+        "D10B601600B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "incomplete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国铝业\" 601600 AI 大模型 落地 应用 2026",
+        "\"中国铝业\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"中国铝业\" \"AI\" \"视觉\" 合作 2026"
+      ],
+      "opened_source_ids": [
+        "D10B601600A",
+        "D10B601600B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Resolve parent-versus-listed-company asset ownership and obtain independent model tests; do not assign all group activity to the listed issuer."
+      ]
+    }
+  },
+  {
+    "id": "CSI601601",
+    "company": "China Pacific Insurance (Group) Co Ltd",
+    "symbols": [
+      "601601.SS"
+    ],
+    "sector": "Insurance",
+    "industry": "Insurance",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "CPIC markets its Xiaolan agent as improving insurance sales staff performance. December follow-up: China Pacific Insurance describes a large-model claims workflow and six AI return-on-investment measures.",
+    "searches": [
+      "China Pacific Insurance (Group) Co Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"中国太保\" 601601 AI 大模型 落地 应用 2026",
+      "\"中国太保\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"太平洋健康险\" \"大模型\" \"理赔\" 合作"
+    ],
+    "claims": [
+      {
+        "claim": "CPIC markets its Xiaolan agent as improving insurance sales staff performance.",
+        "evidence": "The interim presentation reports 87,000 monthly users and higher activity and commissions among users. Association does not establish AI causation or advice accuracy.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The interim presentation reports 87,000 monthly users and higher activity and commissions among users. Association does not establish AI causation or advice accuracy. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Control for agent selection and training; obtain equal-period comparison, suitability errors and complaints. No general clean score follows from usage."
+      },
+      {
+        "claim": "China Pacific Insurance describes a large-model claims workflow and six AI return-on-investment measures.",
+        "source_ids": [
+          "D10B601601A"
+        ],
+        "evidence": "The vice-president interview reports claims volumes, 96% review agreement and a future investment plan. The Shanghai state-assets bulletin repeats company-submitted rule-engine/knowledge-base/model claims, not an independent performance audit.",
+        "evidence_source_ids": [
+          "D10B601601A",
+          "D10B601601B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "The vice-president interview reports claims volumes, 96% review agreement and a future investment plan. The Shanghai state-assets bulletin repeats company-submitted rule-engine/knowledge-base/model claims, not an independent performance audit.",
+        "confidence": "limited",
+        "limitations": "Human agreement is not necessarily correct claims adjudication; request sampled truth labels, overrides, customer appeals and causal benefit accounting."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "CPIC 2026 interim results presentation",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12558334&stockid=601601",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601601A",
+        "title": "专访中国太保副总裁俞斌：AI投入将比去年翻一番，六大指标衡量AI投入产出比 | 每经网",
+        "url": "https://www.nbd.com.cn/articles/2026-05-07/4383109.html",
+        "source_type": "executive interview",
+        "published_on": "2026-05-07",
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601601B",
+        "title": "上海国资 第22期_信息简报",
+        "url": "https://www.gzw.sh.gov.cn/shgzw_zxzx_xxjb/20250731/d6a164160dfb48ddb56c46b144576a79.html",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Human agreement is not necessarily correct claims adjudication; request sampled truth labels, overrides, customer appeals and causal benefit accounting.",
+    "limitations": "Human agreement is not necessarily correct claims adjudication; request sampled truth labels, overrides, customer appeals and causal benefit accounting. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "China Pacific Insurance describes a large-model claims workflow and six AI return-on-investment measures. Human agreement is not necessarily correct claims adjudication; request sampled truth labels, overrides, customer appeals and causal benefit accounting.",
+      "source_ids": [
+        "D10B601601A",
+        "D10B601601B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"中国太保\" 601601 AI 大模型 落地 应用 2026",
+        "\"中国太保\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"太平洋健康险\" \"大模型\" \"理赔\" 合作"
+      ],
+      "opened_source_ids": [
+        "D10B601601A",
+        "D10B601601B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Human agreement is not necessarily correct claims adjudication; request sampled truth labels, overrides, customer appeals and causal benefit accounting."
+      ]
+    }
+  },
+  {
+    "id": "CSI601607",
+    "company": "Shanghai Pharmaceuticals Holding Co.,Ltd",
+    "symbols": [
+      "601607.SS"
+    ],
+    "sector": "Pharmaceutical distribution",
+    "industry": "Pharmaceutical distribution",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Shanghai Pharmaceuticals describes AI application guidelines spanning research, manufacturing and distribution. December follow-up: Shanghai Pharmaceuticals describes a macromolecule computing platform and quality-regulation AI assistant.",
+    "searches": [
+      "Shanghai Pharmaceuticals Holding Co.,Ltd — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
+      "\"上海医药\" 601607 AI 大模型 落地 应用 2026",
+      "\"上海医药\" 人工智能 记者 体验 实测 质疑 AI",
+      "\"上海医药\" \"大分子计算平台\" 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Shanghai Pharmaceuticals describes AI application guidelines spanning research, manufacturing and distribution.",
+        "evidence": "The 2026 annual-report publication identifies governance, platforms and risk controls; this supports a planned management framework rather than demonstrated clinical or logistics outcomes.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company or reported assertions; no independent outcome validation established.",
+        "conditional": false,
+        "reasoning": "The 2026 annual-report publication identifies governance, platforms and risk controls; this supports a planned management framework rather than demonstrated clinical or logistics outcomes. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
+        "confidence": "limited",
+        "limitations": "Request deployed systems and matched logistics or research benchmarks; do not confuse Shanghai Pharmaceuticals with other Shanghai-named drug companies."
+      },
+      {
+        "claim": "Shanghai Pharmaceuticals describes a macromolecule computing platform and quality-regulation AI assistant.",
+        "source_ids": [
+          "D10B601607A"
+        ],
+        "evidence": "A conference account records its technology director's caution about manufacturing validation and a March 2026 platform launch. The annual report separately lists the quality-regulation assistant; neither proves clinical efficacy or autonomous manufacturing performance.",
+        "evidence_source_ids": [
+          "D10B601607A",
+          "D10B601607B"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Relevant sources read; matched independent outcome/provenance evidence insufficient.",
+        "conditional": false,
+        "reasoning": "A conference account records its technology director's caution about manufacturing validation and a March 2026 platform launch. The annual report separately lists the quality-regulation assistant; neither proves clinical efficacy or autonomous manufacturing performance.",
+        "confidence": "limited",
+        "limitations": "Keep computational proposals separate from experimentally validated molecules. Other drugmakers' examples in the article are not Shanghai Pharmaceuticals outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shanghai Pharmaceuticals annual-report publication",
+        "url": "https://app.cnstock.com/zzb/zgzqb/html/2026-03/31/nw.D110000zgzqb_20260331_1-B259.htm",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-26",
+        "review_basis": "Search-returned source text reviewed; full document not independently audited."
+      },
+      {
+        "id": "D10B601607A",
+        "title": "AI制药进入“实战期”，产业创新与监管探索同步推进｜BIO-FORUM &BOIF 2026_澎湃号·政务_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34362324",
+        "source_type": "conference reporting and issuer annual report",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read relevant full passages; source ownership, claim scope and limitations are described in the appended claim."
+      },
+      {
+        "id": "D10B601607B",
+        "title": "Shanghai Pharmaceuticals Holding Annual Report 2025 (ZH)",
+        "url": "https://financialfilings.com/filings/shanghai-pharmaceuticals-holding-coltd/annual-report/2026/41711856/",
+        "source_type": "supporting source; attribution in claim",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "review_basis": "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "No numerical score supported: Keep computational proposals separate from experimentally validated molecules. Other drugmakers' examples in the article are not Shanghai Pharmaceuticals outcomes.",
+    "limitations": "Keep computational proposals separate from experimentally validated molecules. Other drugmakers' examples in the article are not Shanghai Pharmaceuticals outcomes. Earlier unresolved claims remain unresolved.",
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Shanghai Pharmaceuticals describes a macromolecule computing platform and quality-regulation AI assistant. Keep computational proposals separate from experimentally validated molecules. Other drugmakers' examples in the article are not Shanghai Pharmaceuticals outcomes.",
+      "source_ids": [
+        "D10B601607A",
+        "D10B601607B"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "\"上海医药\" 601607 AI 大模型 落地 应用 2026",
+        "\"上海医药\" 人工智能 记者 体验 实测 质疑 AI",
+        "\"上海医药\" \"大分子计算平台\" 2026"
+      ],
+      "opened_source_ids": [
+        "D10B601607A",
+        "D10B601607B"
+      ],
+      "alternative_strategy": "Searched issuer-specific Chinese names, independent tests and technical/implementation sources; used alternate full-text hosts and retained unresolved attribution and performance questions.",
+      "remaining_questions": [
+        "Keep computational proposals separate from experimentally validated molecules. Other drugmakers' examples in the article are not Shanghai Pharmaceuticals outcomes."
+      ]
+    }
+  }
+]

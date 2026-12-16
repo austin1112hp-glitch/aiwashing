@@ -1,0 +1,582 @@
+[
+  {
+    "id": "SP0001004980",
+    "company": "PG&E Corporation",
+    "symbols": [
+      "PCG"
+    ],
+    "sector": "Utilities",
+    "cik": "0001004980",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Wildfire camera alerts and risk models. Extended review: PG&E supports an operating wildfire-camera network equipped with AI smoke detection.",
+    "searches": [
+      "\"PG&E\" \"AI\" wildfire cameras results official",
+      "site.pge.com AI cameras 2026 false alerts wildfire",
+      "PG&E AI wildfire cameras independent CAL FIRE detection false alarms Pano",
+      "PG&E ALERTCalifornia AI cameras deployed wildfire 2026"
+    ],
+    "claims": [
+      {
+        "claim": "PG&E says AI cameras send rapid smoke/fire alerts and models help target shutoffs.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "2025 company account identifies over 600 cameras and explains alert and weather-model functions. Follow-up: The plan distinguishes ten-second AI updates from detection confirmation and describes separate satellite processing. Camera sponsorship count does not measure incident detection accuracy.",
+        "evidence_source_ids": [
+          "S1",
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "The technical plan supports a real alerting workflow but not guaranteed prevention. Update frequency must not be presented as a guaranteed ten-second fire response.",
+        "confidence": "limited",
+        "limitations": "Obtain SA-15 performance evaluations, camera uptime, detection-to-human-confirmation times and false positives/negatives by conditions."
+      },
+      {
+        "claim": "PG&E supports an operating wildfire-camera network equipped with AI smoke detection.",
+        "source_ids": [
+          "D10RSP0001004980"
+        ],
+        "evidence": "The draft regulator assessment's ignition-detection section records AI-equipped cameras. ALERTCalifornia separately explains algorithmic alerts and human confirmation; that describes the shared network rather than PG&E-owned AI.",
+        "evidence_source_ids": [
+          "D10RSP0001004980",
+          "D10RPGEnetwork"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Bounded implementation substantiated; no independent outcome audit.",
+        "conditional": false,
+        "reasoning": "Specific implementation evidence supports this limited use claim. It does not settle the broader retained performance claims.",
+        "confidence": "moderate",
+        "limitations": "Implementation-only scope. A draft planning decision is not a final finding or independent detection-accuracy audit. Network-wide fire counts cannot be attributed solely to PG&E; shutoff-model efficacy remains unassessed."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the appended implementation claim; retained broader claims remain unresolved.",
+    "exclusion_note": null,
+    "limitations": "Obtain SA-15 performance evaluations, camera uptime, detection-to-human-confirmation times and false positives/negatives by conditions. Implementation-only scope. A draft planning decision is not a final finding or independent detection-accuracy audit. Network-wide fire counts cannot be attributed solely to PG&E; shutoff-model efficacy remains unassessed.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Wildfire science account",
+        "url": "https://www.pge.com/en/newsroom/currents/safety/the-science-behind-wildfire-safety--pg-e-s-proactive-approach.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "F1",
+        "title": "PG&E 2026–2028 wildfire plan, volume 1",
+        "url": "https://www.pge.com/assets/pge/docs/outages-and-safety/outage-preparedness-and-support/pge-2026-2028-base-wmp-v1-r2.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-25",
+        "review_basis": "Opened source; relevant text reviewed."
+      },
+      {
+        "id": "D10RSP0001004980",
+        "title": "Energy Safety draft decision: PG&E 2026–2028 wildfire mitigation plan",
+        "url": "https://efiling.energysafety.ca.gov/eFiling/Getfile.aspx?docket=2026-2028-Base-WMPs&fileid=59785&shareable=true",
+        "published_on": "2025-11-26",
+        "accessed_on": "2026-12-13",
+        "source_type": "government draft assessment",
+        "review_basis": "Read relevant full-text passages; reviewed source attribution and stated limitations."
+      },
+      {
+        "id": "D10RPGEnetwork",
+        "title": "ALERTCalifornia research and technology",
+        "url": "https://alertcalifornia.org/technology/",
+        "published_on": null,
+        "accessed_on": "2026-12-13",
+        "source_type": "network operator",
+        "review_basis": "Read AI detection and trained-watchstander confirmation passages."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-25",
+      "original_questions": "Detection is not guaranteed prevention; weather, hardening and operations confound outcomes.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the 2026–2028 wildfire plan's detection, confirmation and false-positive sections."
+      ],
+      "remaining_questions": [
+        "Obtain SA-15 performance evaluations, camera uptime, detection-to-human-confirmation times and false positives/negatives by conditions."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "PG&E supports an operating wildfire-camera network equipped with AI smoke detection.",
+      "source_ids": [
+        "D10RSP0001004980"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "PG&E AI wildfire cameras independent CAL FIRE detection false alarms Pano",
+        "PG&E ALERTCalifornia AI cameras deployed wildfire 2026"
+      ],
+      "opened_source_ids": [
+        "D10RSP0001004980",
+        "D10RPGEnetwork"
+      ],
+      "alternative_strategy": "Compared utility claims with the regulator's ignition-detection discussion and the network operator's human-validation workflow.",
+      "remaining_questions": [
+        "Implementation-only scope. A draft planning decision is not a final finding or independent detection-accuracy audit. Network-wide fire counts cannot be attributed solely to PG&E; shutoff-model efficacy remains unassessed."
+      ]
+    }
+  },
+  {
+    "id": "SP0000077476",
+    "company": "PepsiCo",
+    "symbols": [
+      "PEP"
+    ],
+    "sector": "Consumer Staples",
+    "cik": "0000077476",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Digital twins and AI planning Extended review: PepsiCo and Siemens attribute improved plant throughput and anticipated capital savings to AI-enabled digital twins.",
+    "searches": [
+      "\"PepsiCo\" AI digital twins results",
+      "PepsiCo Siemens Nvidia digital twin throughput 20 percent 2026 independent",
+      "PepsiCo AI factory simulation implemented customer pilot limitations"
+    ],
+    "claims": [
+      {
+        "claim": "PepsiCo describes AI-assisted facility-layout simulation.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "January 2026 release identifies Siemens and NVIDIA, US deployments and later global plans.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Simulation/deployment evidence does not independently validate generalized productivity gains.",
+        "confidence": "limited",
+        "limitations": "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required."
+      },
+      {
+        "claim": "PepsiCo reports throughput and capital-efficiency benefits from its initial digital-twin deployment.",
+        "source_ids": [
+          "S2"
+        ],
+        "evidence": "Issuer reports 20% throughput improvement on initial deployment, 10–15% capex reductions, nearly complete design validation and identification of up to 90% of potential issues before modifications. These concern an integrated simulation/computer-vision/AI approach.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened and read relevant source passages. Company and vendor assertions are not independent outcome verification.",
+        "conditional": false,
+        "reasoning": "The source contains outcome claims, not just a future partnership. Initial-deployment results cannot be generalized across all facilities or treated as independently measured AI-only effects.",
+        "confidence": "limited",
+        "limitations": "Request site counts, throughput periods, actual versus simulated outputs, avoided-capex accounting, issue denominators, and independent validation."
+      },
+      {
+        "claim": "PepsiCo and Siemens attribute improved plant throughput and anticipated capital savings to AI-enabled digital twins.",
+        "source_ids": [
+          "D10RSP0000077476"
+        ],
+        "evidence": "The partner describes a Gatorade pilot and reports 20% throughput improvement, while characterizing 10–15% capital savings as estimates. The article supplies no comparison data isolating AI from other plant changes.",
+        "evidence_source_ids": [
+          "D10RSP0000077476"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient outcome substantiation.",
+        "conditional": false,
+        "reasoning": "The claims warrant review, but the available evidence cannot isolate or reproduce the material AI benefit. No penalty is inferred from missing evidence.",
+        "confidence": "limited",
+        "limitations": "Specific AI architecture and causal benefit attribution remain insufficiently verified. Partner statements, keynote claims and their syndication are not independent replication; digital-twin simulation alone does not establish a learned AI component."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Unscored: material AI benefit remains insufficiently substantiated.",
+    "exclusion_note": null,
+    "limitations": "Request site counts, throughput periods, actual versus simulated outputs, avoided-capex accounting, issue denominators, and independent validation. Specific AI architecture and causal benefit attribution remain insufficiently verified. Partner statements, keynote claims and their syndication are not independent replication; digital-twin simulation alone does not establish a learned AI component.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "2026 digital twins announcement",
+        "url": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-announces-industry-first-ai-and-digital-twin-collaboration-with-siemens-and-nvidia",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-23"
+      },
+      {
+        "id": "S2",
+        "title": "PepsiCo CES digital-twin and AI deployment metrics",
+        "url": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-announces-industry-first-ai-and-digital-twin-collaboration-with-siemens-and-nvidia",
+        "source_type": "company",
+        "published_on": "2026-01-06",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened and read relevant source passages."
+      },
+      {
+        "id": "D10RSP0000077476",
+        "title": "Siemens account of PepsiCo digital-twin deployment",
+        "url": "https://blogs.sw.siemens.com/digital-logistics/2026/01/14/pepsico-reimagines-supply-chain-performance-through-digital-twins-and-ai-with-siemens/",
+        "published_on": "2026-01-14",
+        "accessed_on": "2026-12-13",
+        "source_type": "commercial implementation partner",
+        "review_basis": "Read relevant full-text passages; reviewed source attribution and stated limitations."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Limited public-source review, not a complete product or company audit. Additional independent outcome evidence is required.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened and read relevant source passages. PepsiCo CES digital-twin and AI deployment metrics: The source contains outcome claims, not just a future partnership. Initial-deployment results cannot be generalized across all facilities or treated as independently measured AI-only effects."
+      ],
+      "remaining_questions": [
+        "Request site counts, throughput periods, actual versus simulated outputs, avoided-capex accounting, issue denominators, and independent validation."
+      ],
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "PepsiCo and Siemens attribute improved plant throughput and anticipated capital savings to AI-enabled digital twins.",
+      "source_ids": [
+        "D10RSP0000077476"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "PepsiCo Siemens Nvidia digital twin throughput 20 percent 2026 independent",
+        "PepsiCo AI factory simulation implemented customer pilot limitations"
+      ],
+      "opened_source_ids": [
+        "D10RSP0000077476"
+      ],
+      "alternative_strategy": "Searched independent evaluation and pilot-specific detail; retrieved partner implementation reporting instead of treating repeated launch announcements as independent evidence.",
+      "remaining_questions": [
+        "Specific AI architecture and causal benefit attribution remain insufficiently verified. Partner statements, keynote claims and their syndication are not independent replication; digital-twin simulation alone does not establish a learned AI component."
+      ]
+    }
+  },
+  {
+    "id": "SP0000079879",
+    "company": "PPG Industries",
+    "symbols": [
+      "PPG"
+    ],
+    "sector": "Materials",
+    "cik": "0000079879",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Initial public-source screening: AI-assisted coatings development. Extended review: PPG uses AI models and chemist review to assist formulation selection in its coatings R&D.",
+    "searches": [
+      "site.ppg.com artificial intelligence 2026 paint",
+      "PPG DELTRON NXT artificial intelligence machine learning clearcoat independent review",
+      "PPG artificial intelligence developed coating machine learning technical validation"
+    ],
+    "claims": [
+      {
+        "claim": "PPG says AI accelerates design, application processes and technical support.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Its innovation page describes AI uses; reporting attributes shorter formulation timelines to company officials.",
+        "evidence_source_ids": [
+          "S1",
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Named product-development uses support relevance, but company-reported speed does not isolate AI's contribution or establish a misleading claim.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "PPG identifies DELTRON NXT Premium Glamour Speed Clearcoat as its first AI/ML-developed product meeting full commercial specifications.",
+        "source_ids": [
+          "S3"
+        ],
+        "evidence": "Letter links digital twins and AI-supported chemistry selection to the launch and claims faster curing, lower energy use and better shop productivity.",
+        "evidence_source_ids": [
+          "S3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened source and read relevant passages. Outcome assertions are not independently verified.",
+        "conditional": false,
+        "reasoning": "A named commercial product is stronger evidence than a generic AI claim, but coating performance and faster development are separate hypotheses; neither establishes AI's incremental effect alone.",
+        "confidence": "limited",
+        "limitations": "Request development-cycle baseline, formulation/model contribution, matched cure/energy tests and customer field measurements."
+      },
+      {
+        "claim": "PPG uses AI models and chemist review to assist formulation selection in its coatings R&D.",
+        "source_ids": [
+          "D10RSP0000079879"
+        ],
+        "evidence": "A journalist visits the laboratory and interviews named scientists about model inputs, candidate selection and chemist constraints. The account links the workflow to Deltron development.",
+        "evidence_source_ids": [
+          "D10RSP0000079879"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Bounded implementation substantiated; no independent outcome audit.",
+        "conditional": false,
+        "reasoning": "Specific implementation evidence supports this limited use claim. It does not settle the broader retained performance claims.",
+        "confidence": "moderate",
+        "limitations": "Scope is observed and described AI-assisted R&D, not independently replicated product performance or AI-only development. Chronology, proprietary training data and causal time savings were not audited."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the appended implementation claim; retained broader claims remain unresolved.",
+    "exclusion_note": null,
+    "limitations": "Request development-cycle baseline, formulation/model contribution, matched cure/energy tests and customer field measurements. Scope is observed and described AI-assisted R&D, not independently replicated product performance or AI-only development. Chronology, proprietary training data and causal time savings were not audited.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "PPG AI and digitalization",
+        "url": "https://www.ppg.com/en-US/about-ppg/innovation/ai-and-digitalization",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S2",
+        "title": "Repairer Driven News: PPG product development",
+        "url": "https://www.repairerdrivennews.com/2026/06/02/ppg-shares-how-it-uses-ai-to-speed-up-product-development-reduce-shop-cycle-times/",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S3",
+        "title": "PPG 2025 sustainability CEO letter: AI-assisted commercial product",
+        "url": "https://www.ppg.com/en-GB/sustainability/message-chairman-ceo",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-30",
+        "review_basis": "Opened source and read relevant passages."
+      },
+      {
+        "id": "D10RSP0000079879",
+        "title": "Chemical Processing: site visit to PPG coatings formulation R&D",
+        "url": "https://www.chemicalprocessing.com/voices/cp-notebook/article/55385361/chemical-processing-notebook-how-ppg-is-using-ai-to-crack-coatings-formulation",
+        "published_on": "2026-06-23",
+        "accessed_on": "2026-12-13",
+        "source_type": "trade journalism; site visit",
+        "review_basis": "Read relevant full-text passages; reviewed source attribution and stated limitations."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-11-30",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "PPG 2025 sustainability CEO letter: AI-assisted commercial product: Opened source and read relevant passages. A named commercial product is stronger evidence than a generic AI claim, but coating performance and faster development are separate hypotheses; neither establishes AI's incremental effect alone."
+      ],
+      "remaining_questions": [
+        "Request development-cycle baseline, formulation/model contribution, matched cure/energy tests and customer field measurements."
+      ],
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "PPG uses AI models and chemist review to assist formulation selection in its coatings R&D.",
+      "source_ids": [
+        "D10RSP0000079879"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "PPG DELTRON NXT artificial intelligence machine learning clearcoat independent review",
+        "PPG artificial intelligence developed coating machine learning technical validation"
+      ],
+      "opened_source_ids": [
+        "D10RSP0000079879"
+      ],
+      "alternative_strategy": "Sought product reviews and technical formulation evidence; used original laboratory reporting rather than merely inferring AI provenance from a successful commercial coating.",
+      "remaining_questions": [
+        "Scope is observed and described AI-assisted R&D, not independently replicated product performance or AI-only development. Chronology, proprietary training data and causal time savings were not audited."
+      ]
+    }
+  },
+  {
+    "id": "SP0001126328",
+    "company": "Principal Financial Group",
+    "symbols": [
+      "PFG"
+    ],
+    "sector": "Financials",
+    "cik": "0001126328",
+    "reviewed_on": "2026-12-14",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Initial public-source screening: Generative-AI post-call analytics. Additional source-specific follow-up completed December 2, 2026; residual substantiation remains open. Extended review: Principal deployed ML-supported call transcription and topic/intent analytics integrated with its Genesys contact centre.",
+    "searches": [
+      "\"Principal Financial\" AI assistant 2026",
+      "AWS post-call analytics architecture",
+      "Principal Financial Group AI accuracy misleading independent evaluation",
+      "Principal Financial Amazon Bedrock million calls NLP implemented technical case study",
+      "Principal Financial AI call analytics independent customer deployment limitations"
+    ],
+    "claims": [
+      {
+        "claim": "An AWS case study describes Principal processing over one million calls using Amazon Bedrock.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The vendor presentation identifies post-call analytics and the technology used.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Processing volume demonstrates scale asserted by the vendor, not summary accuracy, customer outcomes or absence of misleading advertising.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "Principal describes custom NLP analytics and generative-AI transcript augmentation.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence": "AWS documents Genesys integration, SageMaker models and Bedrock augmentation. Its 2023 account separates deployed analytics from planned additional summarization.",
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Scoped follow-up; public assertions are not independent outcome verification.",
+        "conditional": false,
+        "reasoning": "Technical implementation supports a concrete system, but call volume and architecture do not quantify accuracy or customer benefit. An older implementation account cannot verify 2026 performance.",
+        "confidence": "limited",
+        "limitations": "Obtain representative transcript/summary accuracy tests, complaint outcomes and current deployment coverage."
+      },
+      {
+        "claim": "Principal deployed ML-supported call transcription and topic/intent analytics integrated with its Genesys contact centre.",
+        "source_ids": [
+          "D10RSP0001126328"
+        ],
+        "evidence": "The coauthored technical account details data ingestion, transcription, custom NLP endpoints and code contributions. It differentiates existing analytics from proposed generative-AI extensions.",
+        "evidence_source_ids": [
+          "D10RSP0001126328"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Bounded implementation substantiated; no independent outcome audit.",
+        "conditional": false,
+        "reasoning": "Specific implementation evidence supports this limited use claim. It does not settle the broader retained performance claims.",
+        "confidence": "moderate",
+        "limitations": "Implementation-only assessment based on commercially interested technical participants. Processed-call counts do not prove every call used generative AI. Accuracy, universal redaction, customer benefit and investment outcomes remain unverified."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "100 applies only to the appended implementation claim; retained broader claims remain unresolved.",
+    "exclusion_note": null,
+    "limitations": "Obtain representative transcript/summary accuracy tests, complaint outcomes and current deployment coverage. Implementation-only assessment based on commercially interested technical participants. Processed-call counts do not prove every call used generative AI. Accuracy, universal redaction, customer benefit and investment outcomes remain unverified.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "AWS: Principal post-call analytics",
+        "url": "https://www.youtube.com/watch?v=OTJ2Uwy-YQU",
+        "source_type": "partner",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "F1",
+        "title": "AWS post-call analytics architecture",
+        "url": "https://aws.amazon.com/blogs/machine-learning/principal-financial-group-uses-aws-post-call-analytics-solution-to-extract-omnichannel-customer-insights/",
+        "source_type": "partner",
+        "published_on": "2023-11-15",
+        "accessed_on": "2026-12-02",
+        "review_basis": "Opened source and inspected relevant passages."
+      },
+      {
+        "id": "D10RSP0001126328",
+        "title": "AWS and Principal: post-call analytics implementation",
+        "url": "https://aws.amazon.com/blogs/machine-learning/principal-financial-group-uses-aws-post-call-analytics-solution-to-extract-omnichannel-customer-insights/",
+        "published_on": "2023-11-15",
+        "accessed_on": "2026-12-13",
+        "source_type": "customer and vendor technical account",
+        "review_basis": "Read relevant full-text passages; reviewed source attribution and stated limitations."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-12-02",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the AWS implementation account and searched for independent post-call accuracy evidence; no matched outcome dataset was established."
+      ],
+      "remaining_questions": [
+        "Obtain representative transcript/summary accuracy tests, complaint outcomes and current deployment coverage."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-14",
+      "reason": "Principal deployed ML-supported call transcription and topic/intent analytics integrated with its Genesys contact centre.",
+      "source_ids": [
+        "D10RSP0001126328"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-14",
+      "queries": [
+        "Principal Financial Amazon Bedrock million calls NLP implemented technical case study",
+        "Principal Financial AI call analytics independent customer deployment limitations"
+      ],
+      "opened_source_ids": [
+        "D10RSP0001126328"
+      ],
+      "alternative_strategy": "Compared technical architecture and roadmap language against broad Bedrock marketing; excluded other financial firms' case studies and secondary summaries as independent tests.",
+      "remaining_questions": [
+        "Implementation-only assessment based on commercially interested technical participants. Processed-call counts do not prove every call used generative AI. Accuracy, universal redaction, customer benefit and investment outcomes remain unverified."
+      ]
+    }
+  }
+]

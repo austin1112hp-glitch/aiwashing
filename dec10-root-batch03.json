@@ -1,0 +1,621 @@
+[
+  {
+    "id": "SP0001120193",
+    "company": "Nasdaq, Inc.",
+    "symbols": [
+      "NDAQ"
+    ],
+    "sector": "Financials",
+    "cik": "0001120193",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Initial public-source screening: 2026 surveillance and Calypso disclosures. December pass: Nasdaq advertises generative-AI investigation assistance with an estimated 33% time reduction in proof-of-concept testing.",
+    "searches": [
+      "site.nasdaq.com 2026 AI surveillance Calypso performance",
+      "Nasdaq generative AI surveillance 33 percent investigation proof concept independent evaluation",
+      "Nasdaq Verafin bank machine learning deployment customer false positives"
+    ],
+    "claims": [
+      {
+        "claim": "Nasdaq reports AI-enabled surveillance workflows and agentic access for Calypso customers.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "Quarterly materials identify product launches and adoption; revenue and client wins measure commercial uptake, not model accuracy.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "AI product activity is identified, but financial growth cannot substantiate surveillance effectiveness or absence of misleading claims.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "Nasdaq reports a 33% average investigation-time reduction estimated by proof-of-concept participants.",
+        "source_ids": [
+          "S2"
+        ],
+        "evidence": "Issuer describes generative-AI alert triage with final decisions retained by analysts; the timing statistic is a participant estimate.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened and read relevant source passages. Company and vendor assertions are not independent outcome verification.",
+        "conditional": false,
+        "reasoning": "A proof-of-concept timing estimate is not a production false-positive rate or independently validated detection-accuracy measure.",
+        "confidence": "limited",
+        "limitations": "Request sample sizes, measured time logs, control workflows, missed-abuse rates and production replication."
+      },
+      {
+        "claim": "Nasdaq markets AI-enhanced detection and reduced false positives across surveillance offerings.",
+        "source_ids": [
+          "S3"
+        ],
+        "evidence": "Page distinguishes trade and market surveillance; states live-market validation, 300-plus scenarios and 60 billion peak daily transactions. It does not disclose an AI detection benchmark in the reviewed passages.",
+        "evidence_source_ids": [
+          "S3"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened and read relevant source passages. Company and vendor assertions are not independent outcome verification.",
+        "conditional": false,
+        "reasoning": "Capacity, scenario counts and customer adoption cannot substitute for precision/recall or quantify AI's incremental effect. The Q3 investor PDF remained inaccessible (403).",
+        "confidence": "limited",
+        "limitations": "Request independent validation protocols, labelled evaluation sets, precision/recall by abuse class, configuration/version details and accessible Q3 materials."
+      },
+      {
+        "claim": "Nasdaq advertises generative-AI investigation assistance with an estimated 33% time reduction in proof-of-concept testing.",
+        "source_ids": [
+          "D10RSP0001120193"
+        ],
+        "evidence": "The issuer identifies Amazon Bedrock and proposed evidence summaries, but characterizes the time reduction as analysts' estimates. The release does not supply the study population or an independent measured comparison.",
+        "evidence_source_ids": [
+          "D10RSP0001120193"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for numerical assessment.",
+        "conditional": false,
+        "reasoning": "Specific architecture and a qualified pilot estimate establish meaningful AI claims, but do not substantiate the material efficiency magnitude.",
+        "confidence": "limited",
+        "limitations": "Obtain measured task timings, comparison groups, error outcomes and deployed customer evidence. Verafin discovery results concern another product and do not validate this surveillance result."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "Specific architecture and a qualified pilot estimate establish meaningful AI claims, but do not substantiate the material efficiency magnitude. Earlier unresolved claims remain unscored.",
+    "exclusion_note": null,
+    "limitations": "Request sample sizes, measured time logs, control workflows, missed-abuse rates and production replication. Request independent validation protocols, labelled evaluation sets, precision/recall by abuse class, configuration/version details and accessible Q3 materials. Obtain measured task timings, comparison groups, error outcomes and deployed customer evidence. Verafin discovery results concern another product and do not validate this surveillance result.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Nasdaq third-quarter 2026 earnings release",
+        "url": "https://ir.nasdaq.com/static-files/83ca6992-6374-4358-838f-402a1d65daf4",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S2",
+        "title": "Nasdaq surveillance proof-of-concept investigation timing",
+        "url": "https://www.nasdaq.com/newsroom/nasdaq-unveils-ai-tools-for-market-surveillance-offering",
+        "source_type": "company",
+        "published_on": "2024-05-20",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened and read relevant source passages."
+      },
+      {
+        "id": "S3",
+        "title": "Nasdaq current surveillance product scope",
+        "url": "https://www.nasdaq.com/products/fintech/surveillance",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened and read relevant source passages."
+      },
+      {
+        "id": "D10RSP0001120193",
+        "title": "Nasdaq generative-AI market surveillance announcement",
+        "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-enhance-global-market-surveillance-offering-generative-ai",
+        "published_on": "2024-05-15",
+        "accessed_on": "2026-12-12",
+        "source_type": "issuer or supplier statement",
+        "review_basis": "Opened and read relevant article passages; attribution and limitations recorded in appended claim."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened and read relevant source passages. Nasdaq surveillance proof-of-concept investigation timing: A proof-of-concept timing estimate is not a production false-positive rate or independently validated detection-accuracy measure.",
+        "Opened and read relevant source passages. Nasdaq current surveillance product scope: Capacity, scenario counts and customer adoption cannot substitute for precision/recall or quantify AI's incremental effect. The Q3 investor PDF remained inaccessible (403)."
+      ],
+      "remaining_questions": [
+        "Request sample sizes, measured time logs, control workflows, missed-abuse rates and production replication.",
+        "Request independent validation protocols, labelled evaluation sets, precision/recall by abuse class, configuration/version details and accessible Q3 materials."
+      ],
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Nasdaq advertises generative-AI investigation assistance with an estimated 33% time reduction in proof-of-concept testing.",
+      "source_ids": [
+        "D10RSP0001120193"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Nasdaq generative AI surveillance 33 percent investigation proof concept independent evaluation",
+        "Nasdaq Verafin bank machine learning deployment customer false positives"
+      ],
+      "opened_source_ids": [
+        "D10RSP0001120193"
+      ],
+      "alternative_strategy": "Searched Verafin customer implementations as an alternative product scope; discovery pages alone were not accepted as validation.",
+      "remaining_questions": [
+        "Obtain measured task timings, comparison groups, error outcomes and deployed customer evidence. Verafin discovery results concern another product and do not validate this surveillance result."
+      ]
+    }
+  },
+  {
+    "id": "SP0001164727",
+    "company": "Newmont",
+    "symbols": [
+      "NEM"
+    ],
+    "sector": "Materials",
+    "cik": "0001164727",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Initial public-source screening: AI governance in sustainability reporting. December pass: Newmont operates a partially autonomous Boddington mine with autonomous haulage and human control-room roles.",
+    "searches": [
+      "\"Newmont\" \"AI\" Microsoft 2026",
+      "Newmont Boddington autonomous haulage deployment performance independent ABC",
+      "Newmont Boddington autonomous trucks AI issues safety productivity Caterpillar"
+    ],
+    "claims": [
+      {
+        "claim": "Newmont describes governance intended to manage AI risks while using the technology.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The 2025 sustainability report discusses AI governance; this is not an independently measured mining-productivity result.",
+        "evidence_source_ids": [
+          "S1"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public-source review; source assertions are not an independent audit.",
+        "conditional": false,
+        "reasoning": "Governance statements identify a review area, but neither prove effective controls nor establish AI-washing.",
+        "confidence": "limited",
+        "limitations": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring."
+      },
+      {
+        "claim": "Boddington management says autonomous mining equipment improves safety and productivity.",
+        "source_ids": [
+          "S2"
+        ],
+        "evidence": "Reporting observes remote operators and semi-autonomous mining. Management acknowledges workforce changes; a CSIRO researcher discusses both benefits and new hazards.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Opened reporting and read management, worker and researcher passages. Outcome assertions are not independently verified.",
+        "conditional": false,
+        "reasoning": "Observed automation supports deployment, not an AI-specific causal safety improvement. Remote human control, autonomy and AI should be evaluated separately.",
+        "confidence": "limited",
+        "limitations": "Request technology boundaries, incident exposure denominators, productivity baselines and workforce-transition records; do not infer deception from labor concerns."
+      },
+      {
+        "claim": "Newmont operates a partially autonomous Boddington mine with autonomous haulage and human control-room roles.",
+        "source_ids": [
+          "D10RSP0001164727"
+        ],
+        "evidence": "ABC's site reporting depicts the control room and operating mine, interviews the manager about autonomous equipment, and presents expert and union concerns. Human operational roles remain visible.",
+        "evidence_source_ids": [
+          "D10RSP0001164727"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Substantiated bounded implementation; no independent performance audit.",
+        "conditional": false,
+        "reasoning": "Observed operations support the bounded autonomy claim, with no representation here that the entire mine operates without people. This is not a validation of every AI component or safety-benefit assertion.",
+        "confidence": "moderate",
+        "limitations": "Scope is actual autonomous-haulage operation, not proprietary model architecture, universal unattended operation, employment assurances or quantified safety/productivity benefits."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Observed operations support the bounded autonomy claim, with no representation here that the entire mine operates without people. This is not a validation of every AI component or safety-benefit assertion. Earlier unresolved claims remain unscored.",
+    "exclusion_note": null,
+    "limitations": "Request technology boundaries, incident exposure denominators, productivity baselines and workforce-transition records; do not infer deception from labor concerns. Scope is actual autonomous-haulage operation, not proprietary model architecture, universal unattended operation, employment assurances or quantified safety/productivity benefits.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Newmont 2025 sustainability report",
+        "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2026/05/2025-Annual-Sustainability-Report.pdf",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-24",
+        "review_basis": "Search-returned source text reviewed; full document not reviewed."
+      },
+      {
+        "id": "S2",
+        "title": "ABC reporting from Newmont Boddington",
+        "url": "https://www.abc.net.au/news/2026-04-19/mine-site-automation-growing-boddington/106525996",
+        "source_type": "reporting",
+        "published_on": "2026-04-19",
+        "accessed_on": "2026-11-29",
+        "review_basis": "Opened reporting and read management, worker and researcher passages."
+      },
+      {
+        "id": "D10RSP0001164727",
+        "title": "ABC News: automation at Boddington",
+        "url": "https://www.abc.net.au/news/2026-04-19/mine-site-automation-growing-boddington/106525996",
+        "published_on": "2026-04-19",
+        "accessed_on": "2026-12-12",
+        "source_type": "independent site reporting",
+        "review_basis": "Opened and read relevant article passages; attribution and limitations recorded in appended claim."
+      }
+    ],
+    "review_depth": "initial",
+    "follow_up": {
+      "reviewed_on": "2026-11-29",
+      "original_questions": "Bounded screening, not a deep company-wide audit. Source assertions and available search excerpts were reviewed; no independent representative outcome dataset or comprehensive adverse-record search was completed. Further substantiation is required before scoring.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "ABC reporting from Newmont Boddington: Opened reporting and read management, worker and researcher passages. Observed automation supports deployment, not an AI-specific causal safety improvement. Remote human control, autonomy and AI should be evaluated separately."
+      ],
+      "remaining_questions": [
+        "Request technology boundaries, incident exposure denominators, productivity baselines and workforce-transition records; do not infer deception from labor concerns."
+      ],
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Newmont operates a partially autonomous Boddington mine with autonomous haulage and human control-room roles.",
+      "source_ids": [
+        "D10RSP0001164727"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Newmont Boddington autonomous haulage deployment performance independent ABC",
+        "Newmont Boddington autonomous trucks AI issues safety productivity Caterpillar"
+      ],
+      "opened_source_ids": [
+        "D10RSP0001164727"
+      ],
+      "alternative_strategy": "Searched implementation problems and safety impacts rather than relying on launch publicity; reviewed independent site reporting.",
+      "remaining_questions": [
+        "Scope is actual autonomous-haulage operation, not proprietary model architecture, universal unattended operation, employment assurances or quantified safety/productivity benefits."
+      ]
+    }
+  },
+  {
+    "id": "SP0001285785",
+    "company": "Mosaic Company (The)",
+    "symbols": [
+      "MOS"
+    ],
+    "sector": "Materials",
+    "cik": "0001285785",
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "limited",
+    "scope": "Mosaic fertilizer company's November 2026 AI Solutions Analyst Lead recruitment disclosure. December pass: A supplier markets Mosaic's credit-management deployment as AI-based automation.",
+    "searches": [
+      "site.mosaicco.com artificial intelligence",
+      "\"Mosaic\" fertilizer AI independent evaluation",
+      "\"Mosaic\" fertilizer \"AI\" \"2026\"",
+      "Mosaic HighRadius credit management artificial intelligence model implementation review",
+      "Mosaic AI over invoicing 100 million 2026 achieved value capture"
+    ],
+    "claims": [
+      {
+        "claim": "A Mosaic recruitment description says its AI Office develops governed generative-AI, vision, ML and optimization solutions on an enterprise platform.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "A job-board transcription identifies the employer and links to its Workday listing; the primary listing opened without readable text. Hiring language describes intended responsibilities rather than independently verified deployment outcomes.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Company claim; comparative benefits not independently established",
+        "conditional": false,
+        "reasoning": "Insufficient corroborating evidence to assess the broader claimed benefit; no adverse inference from missing validation.",
+        "confidence": "limited",
+        "limitations": "Primary page text unavailable in browser. No quantified AI benefit established; exclude unrelated Mosaic insurance and HR software companies from this issuer's evidence."
+      },
+      {
+        "claim": "Mosaic includes AI-assisted over-invoicing prevention in its additional $100 million 2026 value-capture plan.",
+        "evidence": "Slide 21 bundles contract management with operational cuts, supply-chain efficiency, pricing, shared services and administrative reductions. The 2026 baseline is 2025; prior $150 million capture uses a 2023 baseline.",
+        "reasoning": "This accessible issuer evidence expands the earlier hiring-only scope. The full $100 million target is neither realized AI savings nor an AI-only forecast.",
+        "limitations": "Need deployed contract population, independently reconciled prevented overpayments, false-positive disputes and allocated implementation costs; reconcile outcomes against the stated baseline without double counting.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Scoped evidence with unresolved substantiation",
+        "confidence": "limited"
+      },
+      {
+        "claim": "A supplier markets Mosaic's credit-management deployment as AI-based automation.",
+        "source_ids": [
+          "D10RSP0001285785"
+        ],
+        "evidence": "The supplier names a Mosaic manager and describes approval routing, data aggregation and credit scoring. It reports business improvements but supplies no model-level verification or controlled AI contribution analysis.",
+        "evidence_source_ids": [
+          "D10RSP0001285785"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Insufficient evidence for numerical assessment.",
+        "conditional": false,
+        "reasoning": "An operating credit workflow alone does not distinguish learned-model functionality from configurable rules. It cannot resolve the separate AI over-invoicing forecast.",
+        "confidence": "limited",
+        "limitations": "Supplier-hosted testimonial, not independent testing. Do not assign the wider value-capture target entirely to AI or treat current vendor capabilities as proof of the historical deployed version."
+      }
+    ],
+    "overall_score": null,
+    "overall_reasoning": "An operating credit workflow alone does not distinguish learned-model functionality from configurable rules. It cannot resolve the separate AI over-invoicing forecast. Earlier unresolved claims remain unscored.",
+    "exclusion_note": null,
+    "limitations": "Need deployed contract population, independently reconciled prevented overpayments, false-positive disputes and allocated implementation costs; reconcile outcomes against the stated baseline without double counting. Supplier-hosted testimonial, not independent testing. Do not assign the wider value-capture target entirely to AI or treat current vendor capabilities as proof of the historical deployed version.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Mosaic AI Solutions Analyst Lead",
+        "url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/AI-Solutions-Analyst-Lead_65474",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-24"
+      },
+      {
+        "id": "S2",
+        "title": "Linked transcription of Mosaic job description",
+        "url": "https://www.sparcwork.com/jobs/39281701/ai-solutions-analyst-lead",
+        "source_type": "reporting",
+        "published_on": null,
+        "accessed_on": "2026-11-24"
+      },
+      {
+        "id": "F1",
+        "title": "Mosaic Q4 2025 earnings slides, value-capture plan",
+        "url": "https://s1.q4cdn.com/823038994/files/doc_financials/2025/q4/Q4-Earnings-Presentation-FINAL.pdf",
+        "published_on": "2026-02-24",
+        "accessed_on": "2026-12-06",
+        "source_type": "company",
+        "review_basis": "Opened and inspected relevant passages."
+      },
+      {
+        "id": "D10RSP0001285785",
+        "title": "HighRadius Mosaic credit-management case study",
+        "url": "https://www.highradius.com/resources/case-studies/mosaic/",
+        "published_on": null,
+        "accessed_on": "2026-12-12",
+        "source_type": "issuer or supplier statement",
+        "review_basis": "Opened and read relevant article passages; attribution and limitations recorded in appended claim."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-12-06",
+      "original_questions": "Primary page text unavailable in browser. No quantified AI benefit established; exclude unrelated Mosaic insurance and HR software companies from this issuer's evidence.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Opened the earnings presentation and inspected the value-capture components and baseline footnotes."
+      ],
+      "remaining_questions": [
+        "Need deployed contract population, independently reconciled prevented overpayments, false-positive disputes and allocated implementation costs; reconcile outcomes against the stated baseline without double counting."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "A supplier markets Mosaic's credit-management deployment as AI-based automation.",
+      "source_ids": [
+        "D10RSP0001285785"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Mosaic HighRadius credit management artificial intelligence model implementation review",
+        "Mosaic AI over invoicing 100 million 2026 achieved value capture"
+      ],
+      "opened_source_ids": [
+        "D10RSP0001285785"
+      ],
+      "alternative_strategy": "Sought customer-level technical detail and the separate investor value-capture context; current product marketing and syndication were not independent evidence.",
+      "remaining_questions": [
+        "Supplier-hosted testimonial, not independent testing. Do not assign the wider value-capture target entirely to AI or treat current vendor capabilities as proof of the historical deployed version."
+      ]
+    }
+  },
+  {
+    "id": "SP0000068505",
+    "company": "Motorola Solutions",
+    "symbols": [
+      "MSI"
+    ],
+    "reviewed_on": "2026-12-12",
+    "ai_relevance": "identified",
+    "review_status": "assessed",
+    "scope": "Assist public-safety performance December pass: Motorola Narrative Assist is used by White Bear Lake police to help draft reports and assemble supporting evidence.",
+    "searches": [
+      "Motorola Solutions AI Assist AI artificial intelligence",
+      "\"Motorola Solutions\" AI Assist AI limitations review failure",
+      "Motorola Solutions Assist AI accuracy human validation terms 2026",
+      "Motorola Solutions Assist AI police deployment independent testing report writing",
+      "Motorola Assist AI hallucinations human review police 2026"
+    ],
+    "claims": [
+      {
+        "claim": "Motorola says Assist reduces administrative burden and accelerates incident response.",
+        "source_ids": [
+          "S1"
+        ],
+        "evidence": "The June 2026 rollout identifies public-safety workflows; the AI terms explicitly require verification and acknowledge errors and omissions.",
+        "evidence_source_ids": [
+          "S2"
+        ],
+        "score": null,
+        "types": [],
+        "evidence_status": "Public source review",
+        "conditional": false,
+        "reasoning": "A disclaimer is not proof of false marketing, but deployment and terms alone do not establish speed or accuracy gains in safety-critical use.",
+        "confidence": "limited",
+        "limitations": "No independent emergency-response or translation benchmark; human validation obligations are material."
+      },
+      {
+        "claim": "Motorola requires customers to independently verify AI output before relying on it.",
+        "evidence": "Opened one-page terms encompass chat, voice and agentic workflows; they disclaim output accuracy, completeness and reliability and assign verification to customers.",
+        "reasoning": "Contractual caveats qualify autonomy claims but do not measure real-world error rates or prove purchasers saw equivalent qualifications in marketing.",
+        "limitations": "Obtain product-specific dispatch/translation error and response-time studies, human-review logs and customer-facing disclosure versions. Terms alone do not establish deception.",
+        "source_ids": [
+          "F1"
+        ],
+        "evidence_source_ids": [
+          "F1"
+        ],
+        "score": null,
+        "types": [],
+        "conditional": false,
+        "evidence_status": "Scoped evidence with unresolved substantiation",
+        "confidence": "limited"
+      },
+      {
+        "claim": "Motorola Narrative Assist is used by White Bear Lake police to help draft reports and assemble supporting evidence.",
+        "source_ids": [
+          "D10RSP0000068505"
+        ],
+        "evidence": "A named police sergeant describes use in an interview with a trade journalist, including linking incident evidence and identifying report gaps. A separate issuer release describes human review and audit logs.",
+        "evidence_source_ids": [
+          "D10RSP0000068505"
+        ],
+        "score": 100,
+        "types": [],
+        "evidence_status": "Substantiated bounded implementation; no independent performance audit.",
+        "conditional": false,
+        "reasoning": "Specific customer testimony to a journalist supports delivered AI-assisted drafting functionality. It is not a controlled accuracy or time-saving evaluation.",
+        "confidence": "moderate",
+        "limitations": "Scope is a named department's assisted workflow. Quoted timings differ between the trade interview and release and are anecdotal; no generalized savings, error-free reporting or fully autonomous policing assurance is scored."
+      }
+    ],
+    "overall_score": 100,
+    "overall_reasoning": "Specific customer testimony to a journalist supports delivered AI-assisted drafting functionality. It is not a controlled accuracy or time-saving evaluation. Earlier unresolved claims remain unscored.",
+    "exclusion_note": null,
+    "limitations": "Obtain product-specific dispatch/translation error and response-time studies, human-review logs and customer-facing disclosure versions. Terms alone do not establish deception. Scope is a named department's assisted workflow. Quoted timings differ between the trade interview and release and are anecdotal; no generalized savings, error-free reporting or fully autonomous policing assurance is scored.",
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Motorola Solutions Expanding Assist AI Globally - Motorola Solutions",
+        "url": "https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-expanding-assist-ai-globally.html",
+        "source_type": "company",
+        "published_on": null,
+        "accessed_on": "2026-11-22"
+      },
+      {
+        "id": "S2",
+        "title": "Motorola AI terms",
+        "url": "https://www.motorolasolutions.com/content/dam/msi/docs/msi-standards_terms-conditions/AI-Terms.pdf",
+        "source_type": "company",
+        "published_on": "2026-03-30",
+        "accessed_on": "2026-11-22"
+      },
+      {
+        "id": "F1",
+        "title": "Motorola AI Terms v3.30.2026",
+        "url": "https://www.motorolasolutions.com/content/dam/msi/docs/msi-standards_terms-conditions/AI-Terms.pdf",
+        "published_on": "2026-03-30",
+        "accessed_on": "2026-12-06",
+        "source_type": "company",
+        "review_basis": "Opened and inspected relevant passages."
+      },
+      {
+        "id": "D10RSP0000068505",
+        "title": "Urgent Communications: Motorola AI integrations and police-user interview",
+        "url": "https://urgentcomm.com/ai-analytics/motorola-solutions-offers-ai-powered-integrations-for-user-groups",
+        "published_on": "2026-01-28",
+        "accessed_on": "2026-12-12",
+        "source_type": "trade reporting; customer interview",
+        "review_basis": "Opened and read relevant article passages; attribution and limitations recorded in appended claim."
+      }
+    ],
+    "follow_up": {
+      "reviewed_on": "2026-12-06",
+      "original_questions": "No independent emergency-response or translation benchmark; human validation obligations are material.",
+      "status": "addressed",
+      "disposition": "external_evidence_needed",
+      "checks": [
+        "Read the actual AI terms and retained the distinction between contractual responsibility and empirical validation."
+      ],
+      "remaining_questions": [
+        "Obtain product-specific dispatch/translation error and response-time studies, human-review logs and customer-facing disclosure versions. Terms alone do not establish deception."
+      ],
+      "source_ids": [
+        "F1"
+      ]
+    },
+    "eligibility": {
+      "status": "eligible",
+      "reviewed_on": "2026-12-12",
+      "reason": "Motorola Narrative Assist is used by White Bear Lake police to help draft reports and assemble supporting evidence.",
+      "source_ids": [
+        "D10RSP0000068505"
+      ]
+    },
+    "research_protocol": {
+      "version": "deep-review-2026-12",
+      "status": "complete",
+      "reviewed_on": "2026-12-12",
+      "queries": [
+        "Motorola Solutions Assist AI police deployment independent testing report writing",
+        "Motorola Assist AI hallucinations human review police 2026"
+      ],
+      "opened_source_ids": [
+        "D10RSP0000068505"
+      ],
+      "alternative_strategy": "Searched the named department beyond the issuer announcement and read the trade journalist's original customer interview.",
+      "remaining_questions": [
+        "Scope is a named department's assisted workflow. Quoted timings differ between the trade interview and release and are anecdotal; no generalized savings, error-free reporting or fully autonomous policing assurance is scored."
+      ]
+    }
+  }
+]

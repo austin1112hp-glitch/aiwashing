@@ -1,0 +1,101 @@
+{
+    "updated_on":  "2026-12-14",
+    "complete":  false,
+    "stop_reason":  "All three research workers reported the usage limit. Completed batches were integrated and validated; unfinished research remains unassessed.",
+    "integrated_latest":  [
+                              "dec10-sp-batch09.json",
+                              "dec10-csi-a-batch07.json"
+                          ],
+    "browser_checks_passed":  257,
+    "browser_checks_total":  257,
+    "site_validation":  "Passed: 6 main pages, 138 local links/assets, 100 cases and 100 training notes.",
+    "metrics":  [
+                    {
+                        "market":  "sp500",
+                        "companies":  500,
+                        "scored_before":  117,
+                        "scored_after":  151,
+                        "overall_coverage":  30.2,
+                        "eligible":  492,
+                        "eligible_coverage":  30.69,
+                        "not_applicable":  1,
+                        "pending_eligibility":  7,
+                        "eligibility_review_coverage":  98.6,
+                        "protocol_complete":  88,
+                        "protocol_completion_coverage":  17.6,
+                        "new_protocol_started":  103,
+                        "remaining_active":  348
+                    },
+                    {
+                        "market":  "csi300",
+                        "companies":  300,
+                        "scored_before":  10,
+                        "scored_after":  59,
+                        "overall_coverage":  19.67,
+                        "eligible":  279,
+                        "eligible_coverage":  21.15,
+                        "not_applicable":  1,
+                        "pending_eligibility":  20,
+                        "eligibility_review_coverage":  93.33,
+                        "protocol_complete":  124,
+                        "protocol_completion_coverage":  41.33,
+                        "new_protocol_started":  150,
+                        "remaining_active":  240
+                    },
+                    {
+                        "market":  "combined",
+                        "companies":  800,
+                        "scored_before":  127,
+                        "scored_after":  210,
+                        "overall_coverage":  26.25,
+                        "eligible":  771,
+                        "eligible_coverage":  27.24,
+                        "not_applicable":  2,
+                        "pending_eligibility":  27,
+                        "eligibility_review_coverage":  96.62,
+                        "protocol_complete":  212,
+                        "protocol_completion_coverage":  26.5,
+                        "new_protocol_started":  253,
+                        "remaining_active":  588
+                    }
+                ],
+    "assignments":  [
+                        {
+                            "name":  "sp",
+                            "assignment":  "research-assignments/dec10-sp.json",
+                            "assigned_first":  233,
+                            "completed":  90,
+                            "remaining":  143
+                        },
+                        {
+                            "name":  "csi_a",
+                            "assignment":  "research-assignments/dec10-csi-a.json",
+                            "assigned":  145,
+                            "completed":  70,
+                            "remaining":  75
+                        },
+                        {
+                            "name":  "csi_b",
+                            "assignment":  "research-assignments/dec10-csi-b.json",
+                            "assigned":  145,
+                            "completed":  80,
+                            "remaining":  65
+                        },
+                        {
+                            "name":  "root",
+                            "assignment":  "research-assignments/dec10-root.json",
+                            "assigned":  150,
+                            "completed":  13,
+                            "remaining":  137
+                        }
+                    ],
+    "resume_notes":  [
+                         "Use canonical research_protocol metadata to avoid redoing completed reviews. Completed protocols may still have unresolved evidence gaps.",
+                         "CSI B batch06 searches and source opens are saved in research-assignments; no full batch06 reviews integrated.",
+                         "Root searches for Otis, Paccar, Palo Alto Networks and Paychex are saved in research-assignments/dec14-root-search-checkpoint.json; source-body verification and assessments are unfinished.",
+                         "Latest batches are already integrated; do not apply them as new reviews.",
+                         "deep-review-progress.json is the current active queue; legacy follow-up totals describe earlier passes."
+                     ],
+    "report":  "deep-review-report.html",
+    "queue":  "deep-review-progress.json"
+}

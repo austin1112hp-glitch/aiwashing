@@ -1,428 +1,979 @@
 [
-  {
-    "id": "CSI600941",
-    "company": "China Mobile Limited",
-    "symbols": [
-      "600941.SS"
-    ],
-    "sector": "Telecommunications",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use.",
-    "searches": [
-      "中国移动 600941 2026 人工智能 九天 成效",
-      "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询"
-    ],
-    "claims": [
-      {
-        "claim": "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "The interim report describes token-service trials in multiple locations and over 90,000 active digital workers across operations. It separates rollout plans, computing resources and intelligent services.",
-        "evidence_source_ids": [
-          "S1"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "Digital-worker counts and bundled service revenue do not measure autonomous task completion or model accuracy. Product and deployment detail establishes AI relevance, but not an independently measured representation gap.",
-        "confidence": "limited",
-        "limitations": "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "China Mobile 2026 interim report",
-        "url": "https://docs.publicnow.com/viewDoc?filename=41879%5CEXT%5CA4A9462E13CACD1CE74B2ABFDAC30FA1ED587B77_744AD5C0638485850C6E680732935498EF2AFF53.PDF",
-        "source_type": "filing mirror",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Opened source; relevant passages reviewed. No independent audit performed."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "Digital-worker counts and bundled service revenue do not measure autonomous task completion or model accuracy. Product and deployment detail establishes AI relevance, but not an independently measured representation gap.",
-    "limitations": "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results."
-  },
-  {
-    "id": "CSI600958",
-    "company": "ORIENT SECURITIES COMPANY LIMITED",
-    "symbols": [
-      "600958.SS"
-    ],
-    "sector": "Securities brokerage",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "Orient Securities reports an AI governance framework, an Oriental Brain computing cluster and a domestic cloud-computing pilot.",
-    "searches": [
-      "东方证券 600958 2026 人工智能 应用",
-      "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询"
-    ],
-    "claims": [
-      {
-        "claim": "Orient Securities reports an AI governance framework, an Oriental Brain computing cluster and a domestic cloud-computing pilot.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "The interim summary lists these initiatives alongside transaction algorithms, pricing systems and other digitalization. It describes collecting AI-use needs across business lines rather than providing a controlled AI outcome study.",
-        "evidence_source_ids": [
-          "S1"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "Digital-system improvements cannot all be attributed to AI. A pilot and governance framework do not establish deployed effectiveness or deceptive claims; proposed acquisition targets' AI capabilities also require separate attribution.",
-        "confidence": "limited",
-        "limitations": "Obtain deployed-use inventory, AI versus conventional algorithm boundaries, compliance-review error rates and matched productivity comparisons; separate the issuer from acquisition targets."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "Orient Securities 2026 interim report summary",
-        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526568.PDF",
-        "source_type": "company filing",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Opened source; relevant passages reviewed. No independent audit performed."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "Digital-system improvements cannot all be attributed to AI. A pilot and governance framework do not establish deployed effectiveness or deceptive claims; proposed acquisition targets' AI capabilities also require separate attribution.",
-    "limitations": "Obtain deployed-use inventory, AI versus conventional algorithm boundaries, compliance-review error rates and matched productivity comparisons; separate the issuer from acquisition targets."
-  },
-  {
-    "id": "CSI600989",
-    "company": "Ningxia Baofeng Energy Group Co., Ltd.",
-    "symbols": [
-      "600989.SS"
-    ],
-    "sector": "Coal chemicals and energy",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "Baofeng's attributed investor response describes an industrial AI model and 47 agent applications across production and business operations.",
-    "searches": [
-      "宝丰能源 600989 2026 人工智能 智能 工厂",
-      "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询"
-    ],
-    "claims": [
-      {
-        "claim": "Baofeng's attributed investor response describes an industrial AI model and 47 agent applications across production and business operations.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "Search-returned investor-response text describes combining industrial data, algorithms and production systems. Separately, the interim report describes inspection and leak-monitoring projects at procurement/implementation-preparation stages.",
-        "evidence_source_ids": [
-          "S1",
-          "S2"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "Agent counts and broad factory language do not establish savings or safety accuracy. Different projects have different rollout stages; planned inspection systems cannot be treated as completed validation of the agent portfolio.",
-        "confidence": "limited",
-        "limitations": "Obtain the dated original investor reply, 47-use-case inventory, actual commissioning dates, safety overrides and matched production, energy and maintenance results."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "Baofeng investor-response page",
-        "url": "https://ir.p5w.net/question/000115DFA9B0817841069B703AB0645285BC.shtml",
-        "source_type": "company or attributed statement",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
-      },
-      {
-        "id": "S2",
-        "title": "Baofeng 2026 interim report",
-        "url": "https://static.cninfo.com.cn/finalpage/2026-08-13/1225470229.PDF",
-        "source_type": "company filing",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned filing text reviewed; full document not opened."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "Agent counts and broad factory language do not establish savings or safety accuracy. Different projects have different rollout stages; planned inspection systems cannot be treated as completed validation of the agent portfolio.",
-    "limitations": "Obtain the dated original investor reply, 47-use-case inventory, actual commissioning dates, safety overrides and matched production, energy and maintenance results."
-  },
-  {
-    "id": "CSI600999",
-    "company": "China Merchants Securities Co Ltd",
-    "symbols": [
-      "600999.SS"
-    ],
-    "sector": "Securities brokerage",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "China Merchants Securities reports launching an AI-Xiaozhao performance assistant to improve service and operating efficiency.",
-    "searches": [
-      "招商证券 600999 2026 AI 大模型 应用",
-      "招商证券 2026 AI 智能体 半年度报告",
-      "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询"
-    ],
-    "claims": [
-      {
-        "claim": "China Merchants Securities reports launching an AI-Xiaozhao performance assistant to improve service and operating efficiency.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "The interim summary identifies the assistant within custody/outsourcing operations and separately reports business volume and income growth. Other sections describe AI plans at fund-management businesses.",
-        "evidence_source_ids": [
-          "S1"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "A named assistant supports product relevance, but adjacent revenue and market-share statistics are not causal AI benefit measurements. Fund-subsidiary plans must not be presented as validated capabilities of every group service.",
-        "confidence": "limited",
-        "limitations": "Obtain assistant function boundaries, input/output validation, human approvals, error and rework rates, and time/cost comparisons that control for business-volume growth."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "China Merchants Securities 2026 interim summary",
-        "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506894.PDF",
-        "source_type": "company filing",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Opened source; relevant passages reviewed. No independent audit performed."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "A named assistant supports product relevance, but adjacent revenue and market-share statistics are not causal AI benefit measurements. Fund-subsidiary plans must not be presented as validated capabilities of every group service.",
-    "limitations": "Obtain assistant function boundaries, input/output validation, human approvals, error and rework rates, and time/cost comparisons that control for business-volume growth."
-  },
-  {
-    "id": "CSI601006",
-    "company": "Daqin Railway Co Ltd",
-    "symbols": [
-      "601006.SS"
-    ],
-    "sector": "Rail freight and passenger transport",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "unclear",
-    "review_status": "limited",
-    "scope": "Daqin's attributed investor-response text expresses interest in integrating AI into heavy-haul rail; a specific validated AI capability was not established.",
-    "searches": [
-      "大秦铁路 601006 2026 人工智能 应用",
-      "大秦铁路 人工智能 2026 报告 检测",
-      "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传"
-    ],
-    "claims": [
-      {
-        "claim": "Daqin's attributed investor-response text expresses interest in integrating AI into heavy-haul rail; a specific validated AI capability was not established.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "A secondary investor-Q&A index returns broad digitalization language. The opened interim report's operating discussion describes transport activity; an extracted-text search for intelligent-technology wording did not establish a concrete AI deployment.",
-        "evidence_source_ids": [
-          "S1",
-          "S2"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "An investor question is not a company capability claim, and a broad attributed response does not prove an operational model. Neither weak search evidence nor conventional rail automation justifies a no-AI exclusion or a score.",
-        "confidence": "limited",
-        "limitations": "Retrieve the original investor reply and named deployed systems, distinguish the listed issuer from China Railway group programs, and obtain safety-case validation and operating tests."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "Daqin investor-Q&A index",
-        "url": "https://www.xiaojingji.com/stock/one/notice?code=601006&pageNo=2&type=5",
-        "source_type": "company or attributed statement",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
-      },
-      {
-        "id": "S2",
-        "title": "Daqin 2026 interim report",
-        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225486045.PDF",
-        "source_type": "company filing",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Opened report and inspected operating discussion/extracted-text search. Not an exhaustive full-report review."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "An investor question is not a company capability claim, and a broad attributed response does not prove an operational model. Neither weak search evidence nor conventional rail automation justifies a no-AI exclusion or a score.",
-    "limitations": "Retrieve the original investor reply and named deployed systems, distinguish the listed issuer from China Railway group programs, and obtain safety-case validation and operating tests."
-  },
-  {
-    "id": "CSI601009",
-    "company": "Bank of Nanjing Co Ltd",
-    "symbols": [
-      "601009.SS"
-    ],
-    "sector": "Banking",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "Bank of Nanjing reports locally deployed multimodal models and an intelligent recommendation system for wealth-management customers.",
-    "searches": [
-      "南京银行 601009 2026 大模型 成效",
-      "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传"
-    ],
-    "claims": [
-      {
-        "claim": "Bank of Nanjing reports locally deployed multimodal models and an intelligent recommendation system for wealth-management customers.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "Search-returned interim-report text describes an upgraded enterprise AI platform and recommendation tools; management reporting also names corporate and retail assistants. Awards and broad business growth accompany these claims but are not comparative tests.",
-        "evidence_source_ids": [
-          "S1"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "Local deployment establishes neither suitable advice nor financial benefit. Model installation, awards and customer-business growth cannot substitute for recommendation accuracy, suitability controls and attributable outcomes.",
-        "confidence": "limited",
-        "limitations": "Obtain original model documentation, suitability and fairness tests, hallucination and escalation rates, approval logs and comparisons with non-AI service; separate pilot from scaled deployment."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "Bank of Nanjing 2026 interim report mirror",
-        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001483&gather=1&id=12503252",
-        "source_type": "filing mirror",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "Local deployment establishes neither suitable advice nor financial benefit. Model installation, awards and customer-business growth cannot substitute for recommendation accuracy, suitability controls and attributable outcomes.",
-    "limitations": "Obtain original model documentation, suitability and fairness tests, hallucination and escalation rates, approval logs and comparisons with non-AI service; separate pilot from scaled deployment."
-  },
-  {
-    "id": "CSI601012",
-    "company": "Longi Green Energy Technology Co., Ltd.",
-    "symbols": [
-      "601012.SS"
-    ],
-    "sector": "Solar equipment and energy technology",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "LONGi and OSW market GreenSketch's Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates.",
-    "searches": [
-      "隆基绿能 601012 2026 人工智能 工厂 成效",
-      "LONGi GreenSketch Emily AI 2026 site:longi.com",
-      "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传"
-    ],
-    "claims": [
-      {
-        "claim": "LONGi and OSW market GreenSketch's Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "The June launch describes satellite-based roof modeling in minutes and hardware-linked predictions. A related white paper projects German household solar economics; these are estimates, not observed returns from all installed systems.",
-        "evidence_source_ids": [
-          "S1"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "A concrete planning tool is identifiable, but incorporating module specifications does not prove predicted energy or financial returns match reality. National roof potential and modeled household returns must remain projections.",
-        "confidence": "limited",
-        "limitations": "Obtain measured roof/shading error, local weather and tariff assumptions, out-of-sample generation validation, installation-cost sensitivity and comparison with actual customer returns."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "LONGi GreenSketch and Emily launch",
-        "url": "https://www.longi.com/cn/news/greensketch/",
-        "source_type": "company or attributed statement",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Opened source; relevant passages reviewed. No independent audit performed."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "A concrete planning tool is identifiable, but incorporating module specifications does not prove predicted energy or financial returns match reality. National roof potential and modeled household returns must remain projections.",
-    "limitations": "Obtain measured roof/shading error, local weather and tariff assumptions, out-of-sample generation validation, installation-cost sensitivity and comparison with actual customer returns."
-  },
-  {
-    "id": "CSI601018",
-    "company": "Ningbo Port Co Ltd",
-    "symbols": [
-      "601018.SS"
-    ],
-    "sector": "Ports and logistics",
-    "reviewed_on": "2026-11-27",
-    "ai_relevance": "identified",
-    "review_status": "limited",
-    "scope": "Ningbo Zhoushan Port says it deployed DeepSeek in intelligent gates and expanded its own operating/control systems.",
-    "searches": [
-      "宁波港 601018 2026 人工智能 智能 效率",
-      "宁波舟山港 2026 AI 港口 大模型 宁波港",
-      "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传"
-    ],
-    "claims": [
-      {
-        "claim": "Ningbo Zhoushan Port says it deployed DeepSeek in intelligent gates and expanded its own operating/control systems.",
-        "source_ids": [
-          "S1"
-        ],
-        "evidence": "The issuer's January retrospective describes a first-use claim for DeepSeek at smart gates. A transport-ministry report separately discusses AI-glasses inspections supporting export services; these accounts provide no matched throughput or inspection-error dataset.",
-        "evidence_source_ids": [
-          "S1",
-          "S2"
-        ],
-        "score": null,
-        "types": [],
-        "evidence_status": "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
-        "conditional": false,
-        "reasoning": "Deployment accounts support AI relevance, but port throughput and broader digital transformation cannot isolate AI gains. Customs-system accuracy reported elsewhere must not be attributed to the listed port operator.",
-        "confidence": "limited",
-        "limitations": "Obtain gate recognition errors, exception handling, human intervention, weather/lighting tests and matched queue-time results. Verify the scope of any global-first claim and distinguish port subsidiaries from customs agencies."
-      }
-    ],
-    "sources": [
-      {
-        "id": "S1",
-        "title": "Ningbo port January 2026 operational retrospective",
-        "url": "https://www.nbport.com.cn/gfww/c/2026-01-06/1055688.html",
-        "source_type": "company or attributed statement",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
-      },
-      {
-        "id": "S2",
-        "title": "Transport ministry account of port export services",
-        "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260904_4223779.html",
-        "source_type": "company or attributed statement",
-        "published_on": null,
-        "accessed_on": "2026-11-27",
-        "review_basis": "Search-returned source text reviewed; full page not opened."
-      }
-    ],
-    "overall_score": null,
-    "overall_reasoning": "Deployment accounts support AI relevance, but port throughput and broader digital transformation cannot isolate AI gains. Customs-system accuracy reported elsewhere must not be attributed to the listed port operator.",
-    "limitations": "Obtain gate recognition errors, exception handling, human intervention, weather/lighting tests and matched queue-time results. Verify the scope of any global-first claim and distinguish port subsidiaries from customs agencies."
-  }
+    {
+        "id":  "CSI600941",
+        "company":  "China Mobile Limited",
+        "symbols":  [
+                        "600941.SS"
+                    ],
+        "sector":  "Telecommunications",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use. December follow-up: China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+        "searches":  [
+                         "中国移动 600941 2026 人工智能 九天 成效",
+                         "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询",
+                         "\"中国移动\" 600941 人工智能 独立 测评 AI 夸大 宣传 实测",
+                         "\"中国移动\" \"九天\" \"开源\" 评测",
+                         "中国移动 MoMA 大模型 开源 模型 测试 GitHub",
+                         "中国移动 九天 MoMA 模型 独立 评测 MMLU",
+                         "中国移动 九天 模型 HuggingFace JIUTIAN 开源 代码 权重"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "China Mobile describes MoMA model orchestration, AI-service pilots and extensive internal digital-worker use.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The interim report describes token-service trials in multiple locations and over 90,000 active digital workers across operations. It separates rollout plans, computing resources and intelligent services.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Digital-worker counts and bundled service revenue do not measure autonomous task completion or model accuracy. Product and deployment detail establishes AI relevance, but not an independently measured representation gap.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results."
+                       },
+                       {
+                           "claim":  "China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+                           "source_ids":  [
+                                              "D10B600941A",
+                                              "D10B600941B"
+                                          ],
+                           "evidence":  "The opened model card identifies an 8B decoder model, training data and table-processing workflow. The public repository file tree exposes four weight shards, configuration, tokenizer and modeling_jiutian.py, with an Apache-2.0 licence.",
+                           "evidence_source_ids":  [
+                                                       "D10B600941A",
+                                                       "D10B600941B"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Inspectable model artifacts positively substantiate this narrow model-publication claim. This is not an untested default score, and it does not validate benchmark superiority or MoMA cost savings.",
+                           "limitations":  "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "China Mobile 2026 interim report",
+                            "url":  "https://docs.publicnow.com/viewDoc?filename=41879%5CEXT%5CA4A9462E13CACD1CE74B2ABFDAC30FA1ED587B77_744AD5C0638485850C6E680732935498EF2AFF53.PDF",
+                            "source_type":  "filing mirror",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "DX1",
+                            "title":  "中国移动“九天”通用基础大模型 3.0 发布，核心技术开源 - IT之家",
+                            "url":  "https://www.ithome.com/0/870/968.htm",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-09",
+                            "source_type":  "research follow-up source; authority and limits described in follow-up",
+                            "review_basis":  "Opened source and reviewed relevant accessible passages. IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "id":  "D10B600941A",
+                            "title":  "China Mobile Jiutian JT-DA-8B model card and technical method",
+                            "url":  "https://huggingface.co/JT-LM/JT-DA-8B",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "company technical artifact",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        },
+                        {
+                            "id":  "D10B600941B",
+                            "title":  "JT-DA-8B public repository files",
+                            "url":  "https://huggingface.co/JT-LM/JT-DA-8B/tree/main",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "company technical artifact",
+                            "review_basis":  "Opened and read the linked source; the appended claim explains the exact inspected evidence and its limits."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored.",
+        "follow_up":  {
+                          "reviewed_on":  "2026-12-09",
+                          "original_questions":  "Obtain digital-worker definitions, task completion and intervention rates, model-selection benchmarks, service revenue allocation and customer-impact results.",
+                          "status":  "addressed",
+                          "disposition":  "external_evidence_needed",
+                          "checks":  [
+                                         "IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation.",
+                                         "Completed multiple company-specific searches; retained unresolved evidence instead of assigning a default score."
+                                     ],
+                          "remaining_questions":  [
+                                                      "Retrieve model weights, benchmark protocol and failure tests for the zero-hallucination scope; reported ranks alone cannot establish either validity or deception."
+                                                  ],
+                          "source_ids":  [
+                                             "DX1"
+                                         ]
+                      },
+        "research_passes":  [
+                                {
+                                    "id":  "expansion-2026-12-09",
+                                    "reviewed_on":  "2026-12-09",
+                                    "status":  "researched_unscored",
+                                    "queries":  [
+                                                    "\"中国移动\" 600941 人工智能 独立 测评 AI 夸大 宣传 实测",
+                                                    "\"中国移动\" \"九天\" \"开源\" 评测"
+                                                ],
+                                    "source_ids":  [
+                                                       "DX1"
+                                                   ],
+                                    "inaccessible_sources":  [
+
+                                                             ],
+                                    "decision":  "IT Home\u0027s Jiutian 3.0 release account reports benchmark and tightly scoped zero-hallucination assertions. It reproduces announced results rather than supplying a new independent evaluation.",
+                                    "remaining_questions":  [
+                                                                "Retrieve model weights, benchmark protocol and failure tests for the zero-hallucination scope; reported ranks alone cannot establish either validity or deception."
+                                                            ]
+                                }
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "China Mobile\u0027s Jiutian organisation has published an identifiable transformer model and inference implementation for table reasoning.",
+                            "source_ids":  [
+                                               "D10B600941A",
+                                               "D10B600941B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "中国移动 MoMA 大模型 开源 模型 测试 GitHub",
+                                                  "中国移动 九天 MoMA 模型 独立 评测 MMLU",
+                                                  "中国移动 九天 模型 HuggingFace JIUTIAN 开源 代码 权重"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600941A",
+                                                            "D10B600941B"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Weights were listed, not downloaded or executed. Publisher-reported benchmarks and the separate MoMA service\u0027s 30% cost reduction remain unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600958",
+        "company":  "ORIENT SECURITIES COMPANY LIMITED",
+        "symbols":  [
+                        "600958.SS"
+                    ],
+        "sector":  "Securities brokerage",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Orient Securities reports an AI governance framework, an Oriental Brain computing cluster and a domestic cloud-computing pilot. December follow-up: Orient Securities describes AI governance and digital platforms including Oriental Brain and Fanwei research.",
+        "searches":  [
+                         "东方证券 600958 2026 人工智能 应用",
+                         "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询",
+                         "\"东方证券\" 600958 人工智能 大模型 应用 落地",
+                         "\"东方证券\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"东方证券\" \"大模型\" 测评 应用 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Orient Securities reports an AI governance framework, an Oriental Brain computing cluster and a domestic cloud-computing pilot.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The interim summary lists these initiatives alongside transaction algorithms, pricing systems and other digitalization. It describes collecting AI-use needs across business lines rather than providing a controlled AI outcome study.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Digital-system improvements cannot all be attributed to AI. A pilot and governance framework do not establish deployed effectiveness or deceptive claims; proposed acquisition targets\u0027 AI capabilities also require separate attribution.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain deployed-use inventory, AI versus conventional algorithm boundaries, compliance-review error rates and matched productivity comparisons; separate the issuer from acquisition targets."
+                       },
+                       {
+                           "claim":  "Orient Securities describes AI governance and digital platforms including Oriental Brain and Fanwei research.",
+                           "source_ids":  [
+                                              "D10B600958A"
+                                          ],
+                           "evidence":  "The opened sustainability section sets governance, technical and ethical risks and identifies digital platforms. It does not provide reproducible AI task evaluation or verify that every named digital system uses learned models.",
+                           "evidence_source_ids":  [
+                                                       "D10B600958A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant source read; matched outcome/provenance evidence insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "The opened sustainability section sets governance, technical and ethical risks and identifies digital platforms. It does not provide reproducible AI task evaluation or verify that every named digital system uses learned models.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain model-specific capabilities and measured output; search results concerning impostor investment accounts are not issuer misconduct."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Orient Securities 2026 interim report summary",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526568.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "D10B600958A",
+                            "title":  "东方证券｜2025 年度可持续发展报告",
+                            "url":  "https://www.dfzq.com.cn/upload/png_upload/20260414/202604141776133323752.pdf#page=48",
+                            "source_type":  "company disclosure",
+                            "published_on":  "2026-04-14",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "No numerical assessment supported: Obtain model-specific capabilities and measured output; search results concerning impostor investment accounts are not issuer misconduct.",
+        "limitations":  "Obtain model-specific capabilities and measured output; search results concerning impostor investment accounts are not issuer misconduct. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "Orient Securities describes AI governance and digital platforms including Oriental Brain and Fanwei research. Obtain model-specific capabilities and measured output; search results concerning impostor investment accounts are not issuer misconduct.",
+                            "source_ids":  [
+                                               "D10B600958A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"东方证券\" 600958 人工智能 大模型 应用 落地",
+                                                  "\"东方证券\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"东方证券\" \"大模型\" 测评 应用 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600958A"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Obtain model-specific capabilities and measured output; search results concerning impostor investment accounts are not issuer misconduct."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600989",
+        "company":  "Ningxia Baofeng Energy Group Co., Ltd.",
+        "symbols":  [
+                        "600989.SS"
+                    ],
+        "sector":  "Coal chemicals and energy",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "Baofeng\u0027s attributed investor response describes an industrial AI model and 47 agent applications across production and business operations. December follow-up: Baofeng Energy describes a vertically specialized AI coal-blending model.",
+        "searches":  [
+                         "宝丰能源 600989 2026 人工智能 智能 工厂",
+                         "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询",
+                         "\"宝丰能源\" 600989 人工智能 大模型 应用 落地",
+                         "\"宝丰能源\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"宝丰能源\" 人工智能 记者 生产 2026"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Baofeng\u0027s attributed investor response describes an industrial AI model and 47 agent applications across production and business operations.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Search-returned investor-response text describes combining industrial data, algorithms and production systems. Separately, the interim report describes inspection and leak-monitoring projects at procurement/implementation-preparation stages.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Agent counts and broad factory language do not establish savings or safety accuracy. Different projects have different rollout stages; planned inspection systems cannot be treated as completed validation of the agent portfolio.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain the dated original investor reply, 47-use-case inventory, actual commissioning dates, safety overrides and matched production, energy and maintenance results."
+                       },
+                       {
+                           "claim":  "Baofeng Energy describes a vertically specialized AI coal-blending model.",
+                           "source_ids":  [
+                                              "D10B600989A"
+                                          ],
+                           "evidence":  "Xinhua quotes the production director saying the company developed its model in 2024, selects among more than 100 coal types in a minute and improves conversion by over 15%. The quoted figures lack a published controlled comparison in the opened account.",
+                           "evidence_source_ids":  [
+                                                       "D10B600989A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant source read; matched outcome/provenance evidence insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "Xinhua quotes the production director saying the company developed its model in 2024, selects among more than 100 coal types in a minute and improves conversion by over 15%. The quoted figures lack a published controlled comparison in the opened account.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain model deployment and baseline data; reported management metrics do not independently establish AI-specific savings."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Baofeng investor-response page",
+                            "url":  "https://ir.p5w.net/question/000115DFA9B0817841069B703AB0645285BC.shtml",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Baofeng 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-13/1225470229.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned filing text reviewed; full document not opened."
+                        },
+                        {
+                            "id":  "D10B600989A",
+                            "title":  "Baofeng Energy describes a vertically specialized AI coal-blending model.",
+                            "url":  "https://www2.xinhuanet.com/politics/leaders/20261203/2fa8b22218f44cc89b526f1f4c04883e/c.html",
+                            "source_type":  "reporting with company-attributed performance",
+                            "published_on":  "2026-12-03",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "No numerical assessment supported: Obtain model deployment and baseline data; reported management metrics do not independently establish AI-specific savings.",
+        "limitations":  "Obtain model deployment and baseline data; reported management metrics do not independently establish AI-specific savings. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "Baofeng Energy describes a vertically specialized AI coal-blending model. Obtain model deployment and baseline data; reported management metrics do not independently establish AI-specific savings.",
+                            "source_ids":  [
+                                               "D10B600989A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"宝丰能源\" 600989 人工智能 大模型 应用 落地",
+                                                  "\"宝丰能源\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"宝丰能源\" 人工智能 记者 生产 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600989A"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Obtain model deployment and baseline data; reported management metrics do not independently establish AI-specific savings."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI600999",
+        "company":  "China Merchants Securities Co Ltd",
+        "symbols":  [
+                        "600999.SS"
+                    ],
+        "sector":  "Securities brokerage",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "limited",
+        "scope":  "China Merchants Securities reports launching an AI-Xiaozhao performance assistant to improve service and operating efficiency. December follow-up: China Merchants Securities promoted an analyst digital double with multimodal interaction and ongoing learning.",
+        "searches":  [
+                         "招商证券 600999 2026 AI 大模型 应用",
+                         "招商证券 2026 AI 智能体 半年度报告",
+                         "中国移动 东方证券 宝丰能源 招商证券 2026 AI 夸大 问询",
+                         "\"招商证券\" 600999 人工智能 大模型 应用 落地",
+                         "\"招商证券\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"顾佳\" \"数字分身\" 回应 招商证券"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "China Merchants Securities reports launching an AI-Xiaozhao performance assistant to improve service and operating efficiency.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The interim summary identifies the assistant within custody/outsourcing operations and separately reports business volume and income growth. Other sections describe AI plans at fund-management businesses.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "A named assistant supports product relevance, but adjacent revenue and market-share statistics are not causal AI benefit measurements. Fund-subsidiary plans must not be presented as validated capabilities of every group service.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain assistant function boundaries, input/output validation, human approvals, error and rework rates, and time/cost comparisons that control for business-volume growth."
+                       },
+                       {
+                           "claim":  "China Merchants Securities promoted an analyst digital double with multimodal interaction and ongoing learning.",
+                           "source_ids":  [
+                                              "D10B600999A"
+                                          ],
+                           "evidence":  "NBD examined the promotional video and asked whether interaction was generative or repackaged human research; no company reply was received by publication. International Finance News later reported the company declined an interview. Neither account demonstrated absent AI or measured a claim-output failure.",
+                           "evidence_source_ids":  [
+                                                       "D10B600999A",
+                                                       "D10B600999B"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant source read; matched outcome/provenance evidence insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "NBD examined the promotional video and asked whether interaction was generative or repackaged human research; no company reply was received by publication. International Finance News later reported the company declined an interview. Neither account demonstrated absent AI or measured a claim-output failure.",
+                           "confidence":  "limited",
+                           "limitations":  "Non-response and legal debate are not proof of washing; obtain the actual model, interactive trial and human-editor controls."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "China Merchants Securities 2026 interim summary",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506894.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "D10B600999A",
+                            "title":  "万物皆可“AI+”！券商分析师AI数字分身来了，24小时不眠不休，此前业内已有虚拟数字员工推出 | 每经网",
+                            "url":  "https://www.nbd.com.cn/articles/2023-05-12/2822589.html",
+                            "source_type":  "independent reporting with unanswered questions",
+                            "published_on":  "2023-05-12",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        },
+                        {
+                            "id":  "D10B600999B",
+                            "title":  "合规性存疑！分析师“AI分身”陷尴尬_澎湃号·媒体_澎湃新闻-The Paper",
+                            "url":  "https://m.thepaper.cn/newsDetail_forward_23092224?from=timeline",
+                            "source_type":  "supporting disclosure/reporting; attribution in claim",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant supporting passages; sources sharing issuer claims are not treated as independent tests."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "No numerical assessment supported: Non-response and legal debate are not proof of washing; obtain the actual model, interactive trial and human-editor controls.",
+        "limitations":  "Non-response and legal debate are not proof of washing; obtain the actual model, interactive trial and human-editor controls. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "China Merchants Securities promoted an analyst digital double with multimodal interaction and ongoing learning. Non-response and legal debate are not proof of washing; obtain the actual model, interactive trial and human-editor controls.",
+                            "source_ids":  [
+                                               "D10B600999A",
+                                               "D10B600999B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"招商证券\" 600999 人工智能 大模型 应用 落地",
+                                                  "\"招商证券\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"顾佳\" \"数字分身\" 回应 招商证券"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B600999A",
+                                                            "D10B600999B"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Non-response and legal debate are not proof of washing; obtain the actual model, interactive trial and human-editor controls."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601006",
+        "company":  "Daqin Railway Co Ltd",
+        "symbols":  [
+                        "601006.SS"
+                    ],
+        "sector":  "Rail freight and passenger transport",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "unclear",
+        "review_status":  "limited",
+        "scope":  "Daqin\u0027s attributed investor-response text expresses interest in integrating AI into heavy-haul rail; a specific validated AI capability was not established. December follow-up: Hudong vehicle depot uses a trained image-screening system to flag train faults for human confirmation.",
+        "searches":  [
+                         "大秦铁路 601006 2026 人工智能 应用",
+                         "大秦铁路 人工智能 2026 报告 检测",
+                         "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传",
+                         "\"大秦铁路\" 601006 人工智能 大模型 应用 落地",
+                         "\"大秦铁路\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"湖东车辆段\" \"大秦铁路股份有限公司\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Daqin\u0027s attributed investor-response text expresses interest in integrating AI into heavy-haul rail; a specific validated AI capability was not established.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "A secondary investor-Q\u0026A index returns broad digitalization language. The opened interim report\u0027s operating discussion describes transport activity; an extracted-text search for intelligent-technology wording did not establish a concrete AI deployment.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "An investor question is not a company capability claim, and a broad attributed response does not prove an operational model. Neither weak search evidence nor conventional rail automation justifies a no-AI exclusion or a score.",
+                           "confidence":  "limited",
+                           "limitations":  "Retrieve the original investor reply and named deployed systems, distinguish the listed issuer from China Railway group programs, and obtain safety-case validation and operating tests."
+                       },
+                       {
+                           "claim":  "Hudong vehicle depot uses a trained image-screening system to flag train faults for human confirmation.",
+                           "source_ids":  [
+                                              "D10B601006A"
+                                          ],
+                           "evidence":  "Workers\u0027 Daily interviews depot staff about AI pre-screening and historical fault-image training. It expressly describes reviewers confirming flagged images rather than autonomous safety approval.",
+                           "evidence_source_ids":  [
+                                                       "D10B601006A"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Relevant source read; matched outcome/provenance evidence insufficient.",
+                           "conditional":  false,
+                           "reasoning":  "Workers\u0027 Daily interviews depot staff about AI pre-screening and historical fault-image training. It expressly describes reviewers confirming flagged images rather than autonomous safety approval.",
+                           "confidence":  "limited",
+                           "limitations":  "Listed-issuer/depot legal attribution needs primary confirmation. Reported detection rates and work reductions are not independently validated in this pass."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Daqin investor-Q\u0026A index",
+                            "url":  "https://www.xiaojingji.com/stock/one/notice?code=601006\u0026pageNo=2\u0026type=5",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Daqin 2026 interim report",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-08-21/1225486045.PDF",
+                            "source_type":  "company filing",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened report and inspected operating discussion/extracted-text search. Not an exhaustive full-report review."
+                        },
+                        {
+                            "id":  "D10B601006A",
+                            "title":  "​“数智大脑”加速推进检修变革_新浪财经_新浪网",
+                            "url":  "https://finance.sina.com.cn/jjxw/2026-07-14/doc-inihtewq8631811.shtml",
+                            "source_type":  "reporting; operator interviews",
+                            "published_on":  "2026-07-14",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  null,
+        "overall_reasoning":  "No numerical assessment supported: Listed-issuer/depot legal attribution needs primary confirmation. Reported detection rates and work reductions are not independently validated in this pass.",
+        "limitations":  "Listed-issuer/depot legal attribution needs primary confirmation. Reported detection rates and work reductions are not independently validated in this pass. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "pending",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "Hudong vehicle depot uses a trained image-screening system to flag train faults for human confirmation. Listed-issuer/depot legal attribution needs primary confirmation. Reported detection rates and work reductions are not independently validated in this pass.",
+                            "source_ids":  [
+                                               "D10B601006A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"大秦铁路\" 601006 人工智能 大模型 应用 落地",
+                                                  "\"大秦铁路\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"湖东车辆段\" \"大秦铁路股份有限公司\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601006A"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Listed-issuer/depot legal attribution needs primary confirmation. Reported detection rates and work reductions are not independently validated in this pass."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601009",
+        "company":  "Bank of Nanjing Co Ltd",
+        "symbols":  [
+                        "601009.SS"
+                    ],
+        "sector":  "Banking",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Bank of Nanjing reports locally deployed multimodal models and an intelligent recommendation system for wealth-management customers. December follow-up: Bank of Nanjing and Huawei implemented multimodal document extraction and agent-assisted retail-credit workflows.",
+        "searches":  [
+                         "南京银行 601009 2026 大模型 成效",
+                         "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传",
+                         "\"南京银行\" 601009 人工智能 大模型 应用 落地",
+                         "\"南京银行\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"南京银行\" \"AI Agent\" \"落地挑战\""
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Bank of Nanjing reports locally deployed multimodal models and an intelligent recommendation system for wealth-management customers.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "Search-returned interim-report text describes an upgraded enterprise AI platform and recommendation tools; management reporting also names corporate and retail assistants. Awards and broad business growth accompany these claims but are not comparative tests.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Local deployment establishes neither suitable advice nor financial benefit. Model installation, awards and customer-business growth cannot substitute for recommendation accuracy, suitability controls and attributable outcomes.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain original model documentation, suitability and fairness tests, hallucination and escalation rates, approval logs and comparisons with non-AI service; separate pilot from scaled deployment."
+                       },
+                       {
+                           "claim":  "Bank of Nanjing and Huawei implemented multimodal document extraction and agent-assisted retail-credit workflows.",
+                           "source_ids":  [
+                                              "D10B601009A"
+                                          ],
+                           "evidence":  "Huawei\u0027s technical case explains model-based layout recognition, CV positioning and information extraction integrated into bank systems, with deployed engineers. A bank executive separately discusses immature evaluation standards and table-understanding limits.",
+                           "evidence_source_ids":  [
+                                                       "D10B601009A",
+                                                       "D10B601009B"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped AI activity corroborated; wider performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI-specific activity is positively substantiated in this narrow scope, supporting 100 without implying company-wide absence of washing.",
+                           "confidence":  "moderate",
+                           "limitations":  "Commercial-partner evidence supports this narrow implementation, not unbiased credit decisions, error-free processing or bank-wide savings; final decision and review boundaries remain important."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Bank of Nanjing 2026 interim report mirror",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001483\u0026gather=1\u0026id=12503252",
+                            "source_type":  "filing mirror",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
+                        },
+                        {
+                            "id":  "D10B601009A",
+                            "title":  "南京银行携手华为以联合创新推动零售信贷业务AI应用规模化落地 - 华为企业业务",
+                            "url":  "https://e.huawei.com/cn/case-studies/industries/finance/202611-bank-of-nanjing",
+                            "source_type":  "commercial technology partner case",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        },
+                        {
+                            "id":  "D10B601009B",
+                            "title":  "南京银行黄涛：AI Agent的落地挑战及未来发展|智能体_新浪财经_新浪网",
+                            "url":  "https://finance.sina.com.cn/stock/relnews/cn/2026-01-08/doc-inhfreqf5152262.shtml",
+                            "source_type":  "supporting disclosure/reporting; attribution in claim",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant supporting passages; sources sharing issuer claims are not treated as independent tests."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only; unknown claims remain unresolved. Commercial-partner evidence supports this narrow implementation, not unbiased credit decisions, error-free processing or bank-wide savings; final decision and review boundaries remain important.",
+        "limitations":  "Commercial-partner evidence supports this narrow implementation, not unbiased credit decisions, error-free processing or bank-wide savings; final decision and review boundaries remain important. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "Bank of Nanjing and Huawei implemented multimodal document extraction and agent-assisted retail-credit workflows. Commercial-partner evidence supports this narrow implementation, not unbiased credit decisions, error-free processing or bank-wide savings; final decision and review boundaries remain important.",
+                            "source_ids":  [
+                                               "D10B601009A",
+                                               "D10B601009B"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"南京银行\" 601009 人工智能 大模型 应用 落地",
+                                                  "\"南京银行\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"南京银行\" \"AI Agent\" \"落地挑战\""
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601009A",
+                                                            "D10B601009B"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Commercial-partner evidence supports this narrow implementation, not unbiased credit decisions, error-free processing or bank-wide savings; final decision and review boundaries remain important."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601012",
+        "company":  "Longi Green Energy Technology Co., Ltd.",
+        "symbols":  [
+                        "601012.SS"
+                    ],
+        "sector":  "Solar equipment and energy technology",
+        "reviewed_on":  "2026-12-11",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "LONGi and OSW market GreenSketch\u0027s Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates. December follow-up: LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+        "searches":  [
+                         "隆基绿能 601012 2026 人工智能 工厂 成效",
+                         "LONGi GreenSketch Emily AI 2026 site:longi.com",
+                         "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传",
+                         "LONGi OSW GreenSketch Emily AI solar roof independent review",
+                         "OSW GreenSketch Emily AI customer demonstration limitations",
+                         "隆基 AI 视觉 检测 华为 工厂 记者 实地",
+                         "\"张玄玄\" \"隆基\" AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "LONGi and OSW market GreenSketch\u0027s Emily AI agent for rapid 3D roof modeling, GIS analysis and generation/return estimates.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The June launch describes satellite-based roof modeling in minutes and hardware-linked predictions. A related white paper projects German household solar economics; these are estimates, not observed returns from all installed systems.",
+                           "evidence_source_ids":  [
+                                                       "S1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "A concrete planning tool is identifiable, but incorporating module specifications does not prove predicted energy or financial returns match reality. National roof potential and modeled household returns must remain projections.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain measured roof/shading error, local weather and tariff assumptions, out-of-sample generation validation, installation-cost sensitivity and comparison with actual customer returns."
+                       },
+                       {
+                           "claim":  "LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+                           "source_ids":  [
+                                              "D10B601012A"
+                                          ],
+                           "evidence":  "Reporters visited the factory and interviewed named operators who label defect examples and review flagged components. They describe a difficult broken-grid defect, model training and a central human-review room, rather than depicting all inspection as autonomous.",
+                           "evidence_source_ids":  [
+                                                       "D10B601012A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped positive implementation substantiation; not whole-company assurance.",
+                           "conditional":  false,
+                           "confidence":  "moderate",
+                           "reasoning":  "Named firsthand operational evidence supports actual AI-assisted inspection with disclosed human involvement. It does not independently establish every detection-speed or accuracy claim.",
+                           "limitations":  "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "LONGi GreenSketch and Emily launch",
+                            "url":  "https://www.longi.com/cn/news/greensketch/",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Opened source; relevant passages reviewed. No independent audit performed."
+                        },
+                        {
+                            "id":  "D10B601012A",
+                            "title":  "Zhejiang Daily factory visit: LONGi staff train and supervise AI quality inspection",
+                            "url":  "https://zjnews.zjol.com.cn/zjnews/202412/t20241208_30695936.shtml",
+                            "published_on":  "2024-12-08",
+                            "accessed_on":  "2026-12-11",
+                            "source_type":  "reporting",
+                            "review_basis":  "Relevant source passages opened and read during December 10–11 follow-up."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of assessed claims, scoped to the positively supported implementation. Retained unscored claims are unresolved, not presumed clean.",
+        "limitations":  "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-11",
+                            "reason":  "LONGi\u0027s Jiaxing factory operates learned image-based quality inspection with human training and secondary review.",
+                            "source_ids":  [
+                                               "D10B601012A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-11",
+                                  "queries":  [
+                                                  "LONGi OSW GreenSketch Emily AI solar roof independent review",
+                                                  "OSW GreenSketch Emily AI customer demonstration limitations",
+                                                  "隆基 AI 视觉 检测 华为 工厂 记者 实地",
+                                                  "\"张玄玄\" \"隆基\" AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601012A"
+                                                        ],
+                                  "alternative_strategy":  "Expanded beyond initial marketing/results searches to named technical artifacts, customer/site reporting or historical independent evaluation; inaccessible and mismatched sources were not treated as validation.",
+                                  "remaining_questions":  [
+                                                              "Historical site scope; no raw defect benchmark or independent false-negative audit obtained. The GreenSketch rooftop-return forecasts remain separate and unscored."
+                                                          ]
+                              }
+    },
+    {
+        "id":  "CSI601018",
+        "company":  "Ningbo Port Co Ltd",
+        "symbols":  [
+                        "601018.SS"
+                    ],
+        "sector":  "Ports and logistics",
+        "reviewed_on":  "2026-12-13",
+        "ai_relevance":  "identified",
+        "review_status":  "assessed",
+        "scope":  "Ningbo Zhoushan Port says it deployed DeepSeek in intelligent gates and expanded its own operating/control systems. December follow-up: Ningbo Port\u0027s Meishan gate uses an AI visual model to read vehicle, container and seal identifiers.",
+        "searches":  [
+                         "宁波港 601018 2026 人工智能 智能 效率",
+                         "宁波舟山港 2026 AI 港口 大模型 宁波港",
+                         "南京银行 隆基绿能 宁波港 大秦铁路 2026 人工智能 虚假宣传",
+                         "\"宁波港\" 601018 人工智能 大模型 应用 落地",
+                         "\"宁波港\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                         "\"宁波港\" \"梅山\" \"大模型\" AI"
+                     ],
+        "claims":  [
+                       {
+                           "claim":  "Ningbo Zhoushan Port says it deployed DeepSeek in intelligent gates and expanded its own operating/control systems.",
+                           "source_ids":  [
+                                              "S1"
+                                          ],
+                           "evidence":  "The issuer\u0027s January retrospective describes a first-use claim for DeepSeek at smart gates. A transport-ministry report separately discusses AI-glasses inspections supporting export services; these accounts provide no matched throughput or inspection-error dataset.",
+                           "evidence_source_ids":  [
+                                                       "S1",
+                                                       "S2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Public-source screen; company assertions and attributed statements are not independently validated outcomes.",
+                           "conditional":  false,
+                           "reasoning":  "Deployment accounts support AI relevance, but port throughput and broader digital transformation cannot isolate AI gains. Customs-system accuracy reported elsewhere must not be attributed to the listed port operator.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain gate recognition errors, exception handling, human intervention, weather/lighting tests and matched queue-time results. Verify the scope of any global-first claim and distinguish port subsidiaries from customs agencies."
+                       },
+                       {
+                           "claim":  "Ningbo Port\u0027s Meishan gate uses an AI visual model to read vehicle, container and seal identifiers.",
+                           "source_ids":  [
+                                              "D10B601018A"
+                                          ],
+                           "evidence":  "Chao News reporters observed gate processing and describe the image-recognition engineer\u0027s model explanation. They also rode an autonomous truck and explicitly distinguish remote-controlled cranes and human intervention.",
+                           "evidence_source_ids":  [
+                                                       "D10B601018A"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped AI activity corroborated; wider performance remains unvalidated.",
+                           "conditional":  false,
+                           "reasoning":  "The identified AI-specific activity is positively substantiated in this narrow scope, supporting 100 without implying company-wide absence of washing.",
+                           "confidence":  "moderate",
+                           "limitations":  "Score is limited to model-assisted identifier reading. One site visit is not a false-read benchmark, a labor-savings audit or validation of all port autonomy."
+                       }
+                   ],
+        "sources":  [
+                        {
+                            "id":  "S1",
+                            "title":  "Ningbo port January 2026 operational retrospective",
+                            "url":  "https://www.nbport.com.cn/gfww/c/2026-01-06/1055688.html",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; opened page did not expose the relevant passage. Full source not reviewed."
+                        },
+                        {
+                            "id":  "S2",
+                            "title":  "Transport ministry account of port export services",
+                            "url":  "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260904_4223779.html",
+                            "source_type":  "company or attributed statement",
+                            "published_on":  null,
+                            "accessed_on":  "2026-11-27",
+                            "review_basis":  "Search-returned source text reviewed; full page not opened."
+                        },
+                        {
+                            "id":  "D10B601018A",
+                            "title":  "潮声视频丨当AI赋能“千万箱级”集装箱码头，“东方速度”能有多快？",
+                            "url":  "https://zjnews.zjol.com.cn/zjnews/202503/t20250327_30903851.shtml",
+                            "source_type":  "reporting; firsthand port visit",
+                            "published_on":  "2025-03-27",
+                            "accessed_on":  "2026-12-12",
+                            "review_basis":  "Opened and read relevant full passages; exact provenance and evidentiary limits recorded in the appended claim."
+                        }
+                    ],
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only; unknown claims remain unresolved. Score is limited to model-assisted identifier reading. One site visit is not a false-read benchmark, a labor-savings audit or validation of all port autonomy.",
+        "limitations":  "Score is limited to model-assisted identifier reading. One site visit is not a false-read benchmark, a labor-savings audit or validation of all port autonomy. Earlier unscored claims remain unresolved.",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-13",
+                            "reason":  "Ningbo Port\u0027s Meishan gate uses an AI visual model to read vehicle, container and seal identifiers. Score is limited to model-assisted identifier reading. One site visit is not a false-read benchmark, a labor-savings audit or validation of all port autonomy.",
+                            "source_ids":  [
+                                               "D10B601018A"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-13",
+                                  "queries":  [
+                                                  "\"宁波港\" 601018 人工智能 大模型 应用 落地",
+                                                  "\"宁波港\" AI 人工智能 独立 评测 记者 现场 效果 质疑",
+                                                  "\"宁波港\" \"梅山\" \"大模型\" AI"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10B601018A"
+                                                        ],
+                                  "alternative_strategy":  "Sought Chinese issuer-specific deployments and independent observations, then alternative technical sources or full-text mirrors; unresolved attribution/access retained.",
+                                  "remaining_questions":  [
+                                                              "Score is limited to model-assisted identifier reading. One site visit is not a false-read benchmark, a labor-savings audit or validation of all port autonomy."
+                                                          ]
+                              }
+    }
 ]
