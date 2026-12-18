@@ -9062,12 +9062,15 @@
         "symbols":  [
                         "002916.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "Shennan attributes growing board and substrate demand partly to AI infrastructure investment.",
+        "review_status":  "assessed",
+        "scope":  "Shennan reports using AI visual inspection for production defects and OCR in quality documentation.",
         "searches":  [
-                         "深南电路 002916 人工智能 AI 2026 应用 成效"
+                         "深南电路 002916 人工智能 AI 2026 应用 成效",
+                         "深南电路 002916 人工智能 AI 应用 2026",
+                         "深南电路 AI 实测 效果 问题 记者",
+                         "深南电路 人工智能 AOI 视觉 检测 工厂"
                      ],
         "claims":  [
                        {
@@ -9088,6 +9091,28 @@
                            "reasoning":  "Hardware revenue growth is consistent with exposure but cannot isolate AI\u0027s contribution.",
                            "confidence":  "limited",
                            "limitations":  "Need end-market mix and shipment/acceptance records; manufacturing expansion is a separate driver."
+                       },
+                       {
+                           "claim":  "Shennan reports using AI visual inspection for production defects and OCR in quality documentation.",
+                           "source_ids":  [
+                                              "D10A_CSI002916_1",
+                                              "D10A_CSI002916_2"
+                                          ],
+                           "evidence":  "The 2025 ESG report describes these workflows. A 2023 DOIT supplier case details AOI image storage, human sample checks and an NFS connection to the Simou training platform at Wuxi SUB-B. This is commercial ecosystem corroboration of implementation, not independent accuracy testing.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI002916_1",
+                                                       "D10A_CSI002916_2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation corroborated; quantitative benefits not independently validated",
+                           "conditional":  false,
+                           "reasoning":  "The identifiable inspection pipeline supports a narrow implementation score of100. Wider response-time, quality and efficiency figures are not validated by this score.",
+                           "confidence":  "moderate",
+                           "limitations":  "No held-out defect dataset or false-negative baseline reviewed; the older supplier account does not establish 2026 performance across all factories.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9099,12 +9124,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "深南电路(002916)_公司公告_深南电路：2025年可持续发展(ESG)报告新浪财经_新浪网",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11992833\u0026stockid=002916",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002916_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "百亿文件 On Demand， 深南电路是如何做到的?_DOIT",
+                            "url":  "https://www.doit.com.cn/p/502344.html",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002916_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "Hardware revenue growth is consistent with exposure but cannot isolate AI\u0027s contribution.",
-        "limitations":  "Need end-market mix and shipment/acceptance records; manufacturing expansion is a separate driver.",
-        "sector":  "PCBs and packaging substrates"
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "No held-out defect dataset or false-negative baseline reviewed; the older supplier account does not establish 2026 performance across all factories.",
+        "sector":  "PCBs and packaging substrates",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Shennan reports using AI visual inspection for production defects and OCR in quality documentation.",
+                            "source_ids":  [
+                                               "D10A_CSI002916_1",
+                                               "D10A_CSI002916_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "深南电路 002916 人工智能 AI 应用 2026",
+                                                  "深南电路 AI 实测 效果 问题 记者",
+                                                  "深南电路 人工智能 AOI 视觉 检测 工厂"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI002916_1",
+                                                            "D10A_CSI002916_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "No held-out defect dataset or false-negative baseline reviewed; the older supplier account does not establish 2026 performance across all factories."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI002920",
@@ -9112,12 +9182,15 @@
         "symbols":  [
                         "002920.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
-        "scope":  "Desay SV describes integrated cloud/edge AI cockpit solutions from compute platforms to agents.",
+        "scope":  "Desay describes a fourth-generation cockpit with a1.2B voice model and a November2026 Alibaba agreement for future Qwen-based cockpit agents.",
         "searches":  [
-                         "德赛西威 002920 人工智能 AI 2026 应用 成效"
+                         "德赛西威 002920 人工智能 AI 2026 应用 成效",
+                         "德赛西威 002920 人工智能 AI 应用 2026",
+                         "德赛西威 AI 实测 效果 问题 记者",
+                         "德赛西威 华为 星闪 AI 大模型 智能座舱 实测"
                      ],
         "claims":  [
                        {
@@ -9138,6 +9211,28 @@
                            "reasoning":  "Platform integration does not independently demonstrate safe, accurate in-car agent behavior.",
                            "confidence":  "limited",
                            "limitations":  "Need released vehicle/software versions, command accuracy, unsafe-action tests and driver interaction outcomes."
+                       },
+                       {
+                           "claim":  "Desay describes a fourth-generation cockpit with a1.2B voice model and a November2026 Alibaba agreement for future Qwen-based cockpit agents.",
+                           "source_ids":  [
+                                              "D10A_CSI002920_1",
+                                              "D10A_CSI002920_2"
+                                          ],
+                           "evidence":  "Issuer pages distinguish planned Qwen authorization from existing platform features and claim a2025 J.D.Power award. Award-provider search results match the award, but its full webpage and PDF could not be read.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI002920_1",
+                                                       "D10A_CSI002920_2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Insufficient independently corroborated outcome evidence",
+                           "conditional":  false,
+                           "reasoning":  "A cooperation announcement and issuer-described award do not independently establish model performance or current delivery of future agent features. No contradictory outcome was established; score remainsnull.",
+                           "confidence":  "limited",
+                           "limitations":  "Obtain award methodology/full text and vehicle-specific availability/performance tests. An inaccessible award page is not evidence the award is fabricated.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9149,12 +9244,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "“懂车”与“懂AI”相遇 德赛西威携手阿里云发力端侧AI上车-德赛西威",
+                            "url":  "https://www.desaysv.com/newsDetails/584.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002920_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "德赛西威第四代智能座舱系统解决方案获2025华舆奖-德赛西威",
+                            "url":  "https://www.desaysv.com/newsDetails/539.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002920_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
         "overall_score":  null,
-        "overall_reasoning":  "Platform integration does not independently demonstrate safe, accurate in-car agent behavior.",
-        "limitations":  "Need released vehicle/software versions, command accuracy, unsafe-action tests and driver interaction outcomes.",
-        "sector":  "Automotive electronics"
+        "overall_reasoning":  "A cooperation announcement and issuer-described award do not independently establish model performance or current delivery of future agent features. No contradictory outcome was established; score remainsnull.",
+        "limitations":  "Obtain award methodology/full text and vehicle-specific availability/performance tests. An inaccessible award page is not evidence the award is fabricated.",
+        "sector":  "Automotive electronics",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Desay describes a fourth-generation cockpit with a1.2B voice model and a November2026 Alibaba agreement for future Qwen-based cockpit agents.",
+                            "source_ids":  [
+                                               "D10A_CSI002920_1",
+                                               "D10A_CSI002920_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "德赛西威 002920 人工智能 AI 应用 2026",
+                                                  "德赛西威 AI 实测 效果 问题 记者",
+                                                  "德赛西威 华为 星闪 AI 大模型 智能座舱 实测"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI002920_1",
+                                                            "D10A_CSI002920_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Obtain award methodology/full text and vehicle-specific availability/performance tests. An inaccessible award page is not evidence the award is fabricated."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI002938",
@@ -9162,12 +9302,15 @@
         "symbols":  [
                         "002938.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
-        "scope":  "Avary plans new PCB campuses for AI computing and optical modules.",
+        "scope":  "Avary says AI optical inspection improves PCB defect detection and reduces inspection staffing; it separately markets capacity for AI-server boards.",
         "searches":  [
-                         "鹏鼎控股 002938 人工智能 AI 2026 应用 成效"
+                         "鹏鼎控股 002938 人工智能 AI 2026 应用 成效",
+                         "鹏鼎控股 002938 人工智能 AI 应用 2026",
+                         "鹏鼎控股 AI 实测 效果 问题 记者",
+                         "鹏鼎控股 AI AOI 智能制造 记者"
                      ],
         "claims":  [
                        {
@@ -9188,6 +9331,30 @@
                            "reasoning":  "Approved investment is not delivered AI capacity or proof of downstream AI performance.",
                            "confidence":  "limited",
                            "limitations":  "Verify construction, customer qualification, utilization and revenue milestones before treating plans as outcomes."
+                       },
+                       {
+                           "claim":  "Avary says AI optical inspection improves PCB defect detection and reduces inspection staffing; it separately markets capacity for AI-server boards.",
+                           "source_ids":  [
+                                              "D10A_CSI002938_1",
+                                              "D10A_CSI002938_2",
+                                              "D10A_CSI002938_3"
+                                          ],
+                           "evidence":  "A2024 forum transcript attributes optical-inspection claims to its deputy general manager. An onsite Shanghai Securities News report confirms factory automation but does not isolate AI detection accuracy. The2026 financing prospectus clearly identifies capacity-expansion and market-demand risks.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI002938_1",
+                                                       "D10A_CSI002938_2",
+                                                       "D10A_CSI002938_3"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Insufficient independently corroborated outcome evidence",
+                           "conditional":  false,
+                           "reasoning":  "Factory automation and AI hardware demand are not evidence of a particular AI inspection benefit. The specific AI outcome remains uncorroborated; no penalty inferred from missing testing.",
+                           "confidence":  "limited",
+                           "limitations":  "Need inspection model/provider identification, before-and-after defect rates, staffing scope and customer acceptance. Do not equate new PCB capacity with AI software capability.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9199,12 +9366,68 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "-\n周红、董理、姚臣谌、罗妍：好企业该如何拥抱AI？|基金|晶科能源|科创100ETF|鹏鼎控股|机遇_手机新浪网",
+                            "url":  "https://finance.sina.cn/fund/jjgdxw/2024-10-26/detail-inctvrqz8212900.d.html?cid=76568\u0026node_id=76568\u0026vt=4",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002938_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "鹏鼎控股：一块“板”的二十五载问“鼎”路|上海证券报",
+                            "url":  "https://paper.cnstock.com/html/2024-12/12/content_2005429.htm",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002938_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "鹏鼎控股(002938)_公司公告_鹏鼎控股：2026年度向特定对象发行A股股票并在主板上市募集说明书新浪财经_新浪网",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12631136\u0026stockid=002938",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI002938_3",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
         "overall_score":  null,
-        "overall_reasoning":  "Approved investment is not delivered AI capacity or proof of downstream AI performance.",
-        "limitations":  "Verify construction, customer qualification, utilization and revenue milestones before treating plans as outcomes.",
-        "sector":  "Printed circuit boards"
+        "overall_reasoning":  "Factory automation and AI hardware demand are not evidence of a particular AI inspection benefit. The specific AI outcome remains uncorroborated; no penalty inferred from missing testing.",
+        "limitations":  "Need inspection model/provider identification, before-and-after defect rates, staffing scope and customer acceptance. Do not equate new PCB capacity with AI software capability.",
+        "sector":  "Printed circuit boards",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Avary says AI optical inspection improves PCB defect detection and reduces inspection staffing; it separately markets capacity for AI-server boards.",
+                            "source_ids":  [
+                                               "D10A_CSI002938_1",
+                                               "D10A_CSI002938_2",
+                                               "D10A_CSI002938_3"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "鹏鼎控股 002938 人工智能 AI 应用 2026",
+                                                  "鹏鼎控股 AI 实测 效果 问题 记者",
+                                                  "鹏鼎控股 AI AOI 智能制造 记者"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI002938_1",
+                                                            "D10A_CSI002938_2",
+                                                            "D10A_CSI002938_3"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Need inspection model/provider identification, before-and-after defect rates, staffing scope and customer acceptance. Do not equate new PCB capacity with AI software capability."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI003816",
@@ -9212,12 +9435,15 @@
         "symbols":  [
                         "003816.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
-        "scope":  "No specific AI-performance representation was established for CGN Power in returned issuer text.",
+        "scope":  "CGN group reporting describes AI-assisted fuel-loading position recognition and warning, and localized DeepSeek applications at named nuclear sites.",
         "searches":  [
-                         "中国广核 003816 人工智能 AI 2026 应用 成效"
+                         "中国广核 003816 人工智能 AI 2026 应用 成效",
+                         "中国广核 003816 人工智能 AI 应用 2026",
+                         "中国广核 AI 实测 效果 问题 记者",
+                         "中国广核 白鹭 大模型 岭澳 核电 AI 记者"
                      ],
         "claims":  [
                        {
@@ -9238,6 +9464,26 @@
                            "reasoning":  "Electricity generation may support AI demand but does not itself substantiate an AI product claim.",
                            "confidence":  "limited",
                            "limitations":  "Limited retrieved text; inspect plant inspection and maintenance technology disclosures and distinguish parent-group projects."
+                       },
+                       {
+                           "claim":  "CGN group reporting describes AI-assisted fuel-loading position recognition and warning, and localized DeepSeek applications at named nuclear sites.",
+                           "source_ids":  [
+                                              "D10A_CSI003816_1"
+                                          ],
+                           "evidence":  "ScienceNet reports engineers describing cameras and recognition algorithms. This identifies a concrete use case, but much of the evidence is attributed to the broader CGN group. Attempts to obtain the listed CGN Power ESG full passages failed or returned a shell.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI003816_1"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Insufficient independently corroborated outcome evidence",
+                           "conditional":  false,
+                           "reasoning":  "Cannot confidently transfer the group implementation and safety benefits to the listed issuer scope without the ownership/operating-site linkage and supporting issuer text.",
+                           "confidence":  "limited",
+                           "limitations":  "Verify listed-company ownership/control of cited operations, current system use and human oversight; no nuclear safety assurance or washing allegation inferred.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9249,12 +9495,46 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "中广核AI大模型实现多个典型场景应用落地—新闻—科学网",
+                            "url":  "https://news.sciencenet.cn/htmlnews/2025/3/539850.shtm",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "id":  "D10A_CSI003816_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
         "overall_score":  null,
-        "overall_reasoning":  "Electricity generation may support AI demand but does not itself substantiate an AI product claim.",
-        "limitations":  "Limited retrieved text; inspect plant inspection and maintenance technology disclosures and distinguish parent-group projects.",
-        "sector":  "Nuclear electricity"
+        "overall_reasoning":  "Cannot confidently transfer the group implementation and safety benefits to the listed issuer scope without the ownership/operating-site linkage and supporting issuer text.",
+        "limitations":  "Verify listed-company ownership/control of cited operations, current system use and human oversight; no nuclear safety assurance or washing allegation inferred.",
+        "sector":  "Nuclear electricity",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "CGN group reporting describes AI-assisted fuel-loading position recognition and warning, and localized DeepSeek applications at named nuclear sites.",
+                            "source_ids":  [
+                                               "D10A_CSI003816_1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "中国广核 003816 人工智能 AI 应用 2026",
+                                                  "中国广核 AI 实测 效果 问题 记者",
+                                                  "中国广核 白鹭 大模型 岭澳 核电 AI 记者"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI003816_1"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Verify listed-company ownership/control of cited operations, current system use and human oversight; no nuclear safety assurance or washing allegation inferred."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300014",
@@ -9262,12 +9542,15 @@
         "symbols":  [
                         "300014.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "EVE promotes an energy foundation for an AI world and plans AI robots to improve production.",
+        "review_status":  "assessed",
+        "scope":  "EVE says its Jingmen manufacturing operations use AI and digital systems for quality and process control.",
         "searches":  [
-                         "亿纬锂能 300014 人工智能 AI 2026 应用 成效"
+                         "亿纬锂能 300014 人工智能 AI 2026 应用 成效",
+                         "亿纬锂能 300014 人工智能 AI 应用 2026",
+                         "亿纬锂能 AI 实测 效果 问题 记者",
+                         "亿纬锂能 AI 数字员工 测试 智能制造 记者"
                      ],
         "claims":  [
                        {
@@ -9288,6 +9571,28 @@
                            "reasoning":  "Planned automation and batteries serving AI are distinct; future productivity claims lack measured plant outcomes.",
                            "confidence":  "limited",
                            "limitations":  "Need deployment dates, cycle times and intervention rates; avoid counting2027 plans as delivered2026 benefits."
+                       },
+                       {
+                           "claim":  "EVE says its Jingmen manufacturing operations use AI and digital systems for quality and process control.",
+                           "source_ids":  [
+                                              "D10A_CSI300014_1",
+                                              "D10A_CSI300014_2"
+                                          ],
+                           "evidence":  "A February2026 company speech reported by NewExpress describes factory13 AI deployment. The WEF\u0027s own2026 Lighthouse announcement identifies EVE Jingmen and confirms over40 digital solutions incorporating AI, LLMs, simulation and AIoT for diagnosis, maintenance and optimization.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300014_1",
+                                                       "D10A_CSI300014_2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation corroborated; quantitative benefits not independently validated",
+                           "conditional":  false,
+                           "reasoning":  "Named-site implementation is corroborated by the awarding organization, supporting100 within that scope. WEF reports defect reduction52%, conversion-cost reduction41% and OEE88%; these are program/site metrics, not isolated causal estimates of AI.",
+                           "confidence":  "moderate",
+                           "limitations":  "No raw production logs or controlled AI-only comparison reviewed. Forecast2000 robot/agent badges and TSZ safety claims are not covered by this score.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9299,12 +9604,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "新快报-​AI机器人在广东工厂“组队打工”",
+                            "url":  "https://ep.ycwb.com/epaper/xkb/html/2026-02/28/content_1503_743097.htm",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300014_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "Global Lighthouse Network Recognizes 23 New Sites, Launches AI Platform for Industrial Transformation | World Economic Forum",
+                            "url":  "https://www.weforum.org/media/global-lighthouse-network-recognizes-23-new-sites-launches-ai-platform-for-industrial-transformation?trk=article-ssr-frontend-pulse_little-text-block",
+                            "source_type":  "independent",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300014_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "Planned automation and batteries serving AI are distinct; future productivity claims lack measured plant outcomes.",
-        "limitations":  "Need deployment dates, cycle times and intervention rates; avoid counting2027 plans as delivered2026 benefits.",
-        "sector":  "Batteries"
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "No raw production logs or controlled AI-only comparison reviewed. Forecast2000 robot/agent badges and TSZ safety claims are not covered by this score.",
+        "sector":  "Batteries",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "EVE says its Jingmen manufacturing operations use AI and digital systems for quality and process control.",
+                            "source_ids":  [
+                                               "D10A_CSI300014_1",
+                                               "D10A_CSI300014_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "亿纬锂能 300014 人工智能 AI 应用 2026",
+                                                  "亿纬锂能 AI 实测 效果 问题 记者",
+                                                  "亿纬锂能 AI 数字员工 测试 智能制造 记者"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300014_1",
+                                                            "D10A_CSI300014_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "No raw production logs or controlled AI-only comparison reviewed. Forecast2000 robot/agent badges and TSZ safety claims are not covered by this score."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300015",
@@ -9312,12 +9662,15 @@
         "symbols":  [
                         "300015.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "Aier describes AI-assisted diagnosis, patient service and hospital research systems.",
+        "review_status":  "assessed",
+        "scope":  "Aier and CAS collaborators developed the FedEYE federated-learning platform for ophthalmic model research.",
         "searches":  [
-                         "爱尔眼科 300015 人工智能 AI 2026 应用 成效"
+                         "爱尔眼科 300015 人工智能 AI 2026 应用 成效",
+                         "爱尔眼科 300015 人工智能 AI 应用 2026",
+                         "爱尔眼科 AI 实测 效果 问题 记者",
+                         "爱尔眼科 AI 糖网 筛查 验证 研究"
                      ],
         "claims":  [
                        {
@@ -9338,6 +9691,28 @@
                            "reasoning":  "A hospital AI programme is not independent proof of diagnostic effectiveness.",
                            "confidence":  "limited",
                            "limitations":  "Need device authorization and prospective sensitivity/specificity by disease and population, physician oversight and patient outcomes."
+                       },
+                       {
+                           "claim":  "Aier and CAS collaborators developed the FedEYE federated-learning platform for ophthalmic model research.",
+                           "source_ids":  [
+                                              "D10A_CSI300015_1",
+                                              "D10A_CSI300015_2"
+                                          ],
+                           "evidence":  "Aier describes local data retention and collaborative model training. Co-developer Bingjie Yan\u0027s academic CV corroborates development with Aier and the Patterns2024 publication. Publisher/PMC full-paper access was blocked; the unrelated HuiyanTangwang evaluation was excluded from Aier validation.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300015_1",
+                                                       "D10A_CSI300015_2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation corroborated; quantitative benefits not independently validated",
+                           "conditional":  false,
+                           "reasoning":  "A named external collaborator supports narrow platform development, warranting100 with limited confidence. This is not confirmation of clinical accuracy, privacy guarantees or autonomous diagnosis.",
+                           "confidence":  "limited",
+                           "limitations":  "Read the peer-reviewed paper and inspect code/deployment evaluations before validating institutional counts, accuracy or privacy guarantees; clinical outcomes remain unscored.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9349,12 +9724,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "爱尔数字眼科研究所",
+                            "url":  "https://ai.aierchina.com/mainProject/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300015_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "## RESEARCH EXPERIENCES",
+                            "url":  "https://www.bj-yan.top/pdf/cv_en.pdf#page=2",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300015_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "A hospital AI programme is not independent proof of diagnostic effectiveness.",
-        "limitations":  "Need device authorization and prospective sensitivity/specificity by disease and population, physician oversight and patient outcomes.",
-        "sector":  "Eye care"
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "Read the peer-reviewed paper and inspect code/deployment evaluations before validating institutional counts, accuracy or privacy guarantees; clinical outcomes remain unscored.",
+        "sector":  "Eye care",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Aier and CAS collaborators developed the FedEYE federated-learning platform for ophthalmic model research.",
+                            "source_ids":  [
+                                               "D10A_CSI300015_1",
+                                               "D10A_CSI300015_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "爱尔眼科 300015 人工智能 AI 应用 2026",
+                                                  "爱尔眼科 AI 实测 效果 问题 记者",
+                                                  "爱尔眼科 AI 糖网 筛查 验证 研究"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300015_1",
+                                                            "D10A_CSI300015_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Read the peer-reviewed paper and inspect code/deployment evaluations before validating institutional counts, accuracy or privacy guarantees; clinical outcomes remain unscored."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300033",
@@ -9362,14 +9782,17 @@
         "symbols":  [
                         "300033.SZ"
                     ],
-        "reviewed_on":  "2026-12-09",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "Hithink describes AI agents, data terminals and user services improving financial-information products.",
+        "review_status":  "assessed",
+        "scope":  "Wencai is marketed as an AI investment assistant; the user agreement describes HithinkGPT-generated answers and labeling safeguards.",
         "searches":  [
                          "同花顺 300033 人工智能 AI 2026 应用 成效",
                          "\"同花顺\" 300033 人工智能 独立 测评 AI 夸大 宣传 实测",
-                         "site.csrc.gov.cn \"同花顺\" \"宣传\" \"收益\""
+                         "site.csrc.gov.cn \"同花顺\" \"宣传\" \"收益\"",
+                         "同花顺 300033 人工智能 AI 应用 2026",
+                         "同花顺 AI 实测 效果 问题 记者",
+                         "同花顺 问财 AI 实测 幻觉 收费 监管"
                      ],
         "claims":  [
                        {
@@ -9390,6 +9813,29 @@
                            "reasoning":  "Revenue growth cannot isolate AI contribution; information assistance is not proof of investment alpha.",
                            "confidence":  "limited",
                            "limitations":  "Need factual accuracy, source freshness, user task outcomes and product-level attribution."
+                       },
+                       {
+                           "claim":  "Wencai is marketed as an AI investment assistant; the user agreement describes HithinkGPT-generated answers and labeling safeguards.",
+                           "source_ids":  [
+                                              "D10A_CSI300033_1",
+                                              "D10A_CSI300033_2"
+                                          ],
+                           "evidence":  "Southern Metropolis reporters tested Wencai in June2025 and observed stock recommendations without an AI-generated label, while another tested app displayed one. The currently accessible Wencai agreement explicitly requires visible/implicit labels and warns that generated answers can be wrong.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300033_1",
+                                                       "D10A_CSI300033_2"
+                                                   ],
+                           "score":  80,
+                           "types":  [
+                                         "disclosure",
+                                         "provenance"
+                                     ],
+                           "evidence_status":  "Historical independent reporter test; current UI not retested",
+                           "conditional":  true,
+                           "reasoning":  "The historical reporter-observed provenance-label gap supports a bounded disclosure concern (80), not fabricated AI or a legal finding. Current agreement safeguards are preserved as later context; present UI compliance was not retested.",
+                           "confidence":  "moderate",
+                           "limitations":  "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9410,11 +9856,29 @@
                             "accessed_on":  "2026-12-09",
                             "source_type":  "research follow-up source; authority and limits described in follow-up",
                             "review_basis":  "Opened source and reviewed relevant accessible passages. The Zhejiang regulator\u0027s November 2024 order identifies misleading advisory marketing and implied returns at the cloud-software subsidiary. It does not specify an AI model or an AI claim tested by the order. Publication date not normalized in this follow-up record; consult the linked source."
+                        },
+                        {
+                            "title":  "问财 用户协议",
+                            "url":  "https://eq.10jqka.com.cn/activepage/wencaiAgreement.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300033_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "AI化身“荐股大师”：平台现暗语、多款炒股软件有合规漏洞_南方+_南方plus",
+                            "url":  "https://static.nfnews.com/content/202506/12/c11392268.html",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300033_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "Revenue growth cannot isolate AI contribution; information assistance is not proof of investment alpha. Additional 2026-12-09 pass: The Zhejiang regulator\u0027s November 2024 order identifies misleading advisory marketing and implied returns at the cloud-software subsidiary. It does not specify an AI model or an AI claim tested by the order. Evidence remains insufficient for a numerical assessment.",
-        "limitations":  "Need factual accuracy, source freshness, user task outcomes and product-level attribution. Additional evidence request: Obtain a documented link between the sanctioned promotion and the particular marketed AI advisory product before assigning an AI-washing score.",
+        "overall_score":  80,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established.",
         "sector":  "Financial information",
         "follow_up":  {
                           "reviewed_on":  "2026-12-09",
@@ -9452,7 +9916,34 @@
                                                                 "Obtain a documented link between the sanctioned promotion and the particular marketed AI advisory product before assigning an AI-washing score."
                                                             ]
                                 }
-                            ]
+                            ],
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Wencai is marketed as an AI investment assistant; the user agreement describes HithinkGPT-generated answers and labeling safeguards.",
+                            "source_ids":  [
+                                               "D10A_CSI300033_1",
+                                               "D10A_CSI300033_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "同花顺 300033 人工智能 AI 应用 2026",
+                                                  "同花顺 AI 实测 效果 问题 记者",
+                                                  "同花顺 问财 AI 实测 幻觉 收费 监管"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300033_1",
+                                                            "D10A_CSI300033_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300059",
@@ -9460,12 +9951,15 @@
         "symbols":  [
                         "300059.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "East Money markets Miaoxiang AI across news, quotes, watchlists and customer service.",
+        "review_status":  "assessed",
+        "scope":  "East Money\u0027s Miaoxiang provides conversational financial analysis through an AI assistant.",
         "searches":  [
-                         "东方财富 300059 人工智能 AI 2026 应用 成效"
+                         "东方财富 300059 人工智能 AI 2026 应用 成效",
+                         "东方财富 300059 人工智能 AI 应用 2026",
+                         "东方财富 AI 实测 效果 问题 记者",
+                         "东方财富 妙想 AI 实测 幻觉"
                      ],
         "claims":  [
                        {
@@ -9486,6 +9980,28 @@
                            "reasoning":  "Named availability supports adoption but not reliable financial advice or superior portfolio results.",
                            "confidence":  "limited",
                            "limitations":  "Request hallucination audits, live-data freshness, suitability safeguards and feature-level usage/outcome tests."
+                       },
+                       {
+                           "claim":  "East Money\u0027s Miaoxiang provides conversational financial analysis through an AI assistant.",
+                           "source_ids":  [
+                                              "D10A_CSI300059_1",
+                                              "D10A_CSI300059_2"
+                                          ],
+                           "evidence":  "Its App Store listing describes financial questions and research assistance. Southern Metropolis\u0027s June2025 hands-on test observed generated stock responses with an explicit AI label and disclaimer. A2026 self-published platform comparison was reviewed but not treated as independent validation.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300059_1",
+                                                       "D10A_CSI300059_2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation corroborated; quantitative benefits not independently validated",
+                           "conditional":  false,
+                           "reasoning":  "The observed, labeled conversational functionality supports100 only for that bounded use/provenance claim. Direct-stock-answer compliance questions in reporting do not by themselves prove AI washing.",
+                           "confidence":  "moderate",
+                           "limitations":  "Newer Work features,100% traceable data claim, report accuracy, suitability and performance benefits remain unvalidated. App-store developer text is not Apple verification.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9497,12 +10013,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "‎妙想 App - App Store",
+                            "url":  "https://apps.apple.com/cn/app/%E5%A6%99%E6%83%B3/id6469681957",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300059_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "AI化身“荐股大师”：平台现暗语、多款炒股软件有合规漏洞_南方+_南方plus",
+                            "url":  "https://static.nfnews.com/content/202506/12/c11392268.html",
+                            "source_type":  "reporting",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300059_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "Named availability supports adoption but not reliable financial advice or superior portfolio results.",
-        "limitations":  "Request hallucination audits, live-data freshness, suitability safeguards and feature-level usage/outcome tests.",
-        "sector":  "Financial services"
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "Newer Work features,100% traceable data claim, report accuracy, suitability and performance benefits remain unvalidated. App-store developer text is not Apple verification.",
+        "sector":  "Financial services",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "East Money\u0027s Miaoxiang provides conversational financial analysis through an AI assistant.",
+                            "source_ids":  [
+                                               "D10A_CSI300059_1",
+                                               "D10A_CSI300059_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "东方财富 300059 人工智能 AI 应用 2026",
+                                                  "东方财富 AI 实测 效果 问题 记者",
+                                                  "东方财富 妙想 AI 实测 幻觉"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300059_1",
+                                                            "D10A_CSI300059_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Newer Work features,100% traceable data claim, report accuracy, suitability and performance benefits remain unvalidated. App-store developer text is not Apple verification."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300122",
@@ -9510,12 +10071,15 @@
         "symbols":  [
                         "300122.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
-        "ai_relevance":  "identified",
+        "reviewed_on":  "2026-12-14",
+        "ai_relevance":  "unclear",
         "review_status":  "limited",
-        "scope":  "No specific AI promise was established for Zhifei in reviewed issuer text.",
+        "scope":  "Asked about AI on May8,2026, Zhifei said it monitors frontier technologies and promotes innovation in research and production, without naming an implemented AI system.",
         "searches":  [
-                         "智飞生物 300122 人工智能 AI 2026 应用 成效"
+                         "智飞生物 300122 人工智能 AI 2026 应用 成效",
+                         "智飞生物 300122 人工智能 AI 应用 2026",
+                         "智飞生物 AI 实测 效果 问题 记者",
+                         "智飞生物 AI 人工智能 疫苗 模型"
                      ],
         "claims":  [
                        {
@@ -9536,6 +10100,28 @@
                            "reasoning":  "Intelligent manufacturing is not necessarily AI; accounting issues are not evidence of AI washing.",
                            "confidence":  "limited",
                            "limitations":  "Need attributable AI disclosures and system details; limited search does not establish absence of AI."
+                       },
+                       {
+                           "claim":  "Asked about AI on May8,2026, Zhifei said it monitors frontier technologies and promotes innovation in research and production, without naming an implemented AI system.",
+                           "source_ids":  [
+                                              "D10A_CSI300122_1",
+                                              "D10A_CSI300122_2"
+                                          ],
+                           "evidence":  "The full investor Q\u0026A contains a broad forward-looking response rather than a measured AI claim. Relevant2026 interim R\u0026D passages describe vaccine development; a targeted search and document find did not identify a specific AI deployment.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300122_1",
+                                                       "D10A_CSI300122_2"
+                                                   ],
+                           "score":  null,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Insufficient independently corroborated outcome evidence",
+                           "conditional":  false,
+                           "reasoning":  "Preliminary review does not establish a sufficiently specific AI claim to score, nor establish that the company never uses AI. Eligibility remains pending instead of default100 or a broad exclusion.",
+                           "confidence":  "limited",
+                           "limitations":  "Seek named research collaborations, internal tools or technical disclosures; distinguish publisher AI-written news disclaimers from Zhifei\u0027s own activities.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9547,12 +10133,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "智飞生物:投资者关系活动记录表（2026年5月8日）_九方智投",
+                            "url":  "https://www.9fzt.com/detail/sz_300122_2_4831586201909.html",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300122_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "公司公告_智飞生物：2026年半年度报告新浪财经_新浪网",
+                            "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12572255",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300122_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
         "overall_score":  null,
-        "overall_reasoning":  "Intelligent manufacturing is not necessarily AI; accounting issues are not evidence of AI washing.",
-        "limitations":  "Need attributable AI disclosures and system details; limited search does not establish absence of AI.",
-        "sector":  "Vaccines"
+        "overall_reasoning":  "Preliminary review does not establish a sufficiently specific AI claim to score, nor establish that the company never uses AI. Eligibility remains pending instead of default100 or a broad exclusion.",
+        "limitations":  "Seek named research collaborations, internal tools or technical disclosures; distinguish publisher AI-written news disclaimers from Zhifei\u0027s own activities.",
+        "sector":  "Vaccines",
+        "eligibility":  {
+                            "status":  "pending",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Asked about AI on May8,2026, Zhifei said it monitors frontier technologies and promotes innovation in research and production, without naming an implemented AI system.",
+                            "source_ids":  [
+                                               "D10A_CSI300122_1",
+                                               "D10A_CSI300122_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "智飞生物 300122 人工智能 AI 应用 2026",
+                                                  "智飞生物 AI 实测 效果 问题 记者",
+                                                  "智飞生物 AI 人工智能 疫苗 模型"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300122_1",
+                                                            "D10A_CSI300122_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Seek named research collaborations, internal tools or technical disclosures; distinguish publisher AI-written news disclaimers from Zhifei\u0027s own activities."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300124",
@@ -9560,12 +10191,15 @@
         "symbols":  [
                         "300124.SZ"
                     ],
-        "reviewed_on":  "2026-11-27",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
-        "review_status":  "limited",
-        "scope":  "Inovance describes AI code generation, diagnostics and IFG industrial agents.",
+        "review_status":  "assessed",
+        "scope":  "Inovance implemented AI-based machine-vision defect inspection in KN95/N95 production using KINOVISION and Intel OpenVINO.",
         "searches":  [
-                         "汇川技术 300124 人工智能 AI 2026 应用 成效"
+                         "汇川技术 300124 人工智能 AI 2026 应用 成效",
+                         "汇川技术 300124 人工智能 AI 应用 2026",
+                         "汇川技术 AI 实测 效果 问题 记者",
+                         "汇川技术 AI 工业 视觉 瑕疵 客户 案例"
                      ],
         "claims":  [
                        {
@@ -9586,6 +10220,28 @@
                            "reasoning":  "Attribution is usefully qualified; code generation and tool integration still require verified productivity/reliability outcomes.",
                            "confidence":  "limited",
                            "limitations":  "Need accepted-code share, rework/security failures and predictive-maintenance false alarms; distinguish generated-code percentage from productivity."
+                       },
+                       {
+                           "claim":  "Inovance implemented AI-based machine-vision defect inspection in KN95/N95 production using KINOVISION and Intel OpenVINO.",
+                           "source_ids":  [
+                                              "D10A_CSI300124_1",
+                                              "D10A_CSI300124_2"
+                                          ],
+                           "evidence":  "Intel\u0027s technical case describes four camera stations, inference and deployed inspection. Its footnotes explicitly identify99.98% as Inovance laboratory data and disclaim auditing third-party results. A2026 IR filing separately describes iFG and internal AI use, including up-to60% generated code on some product lines.",
+                           "evidence_source_ids":  [
+                                                       "D10A_CSI300124_1",
+                                                       "D10A_CSI300124_2"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped implementation corroborated; quantitative benefits not independently validated",
+                           "conditional":  false,
+                           "reasoning":  "Partner-supported inspection implementation merits100 scoped to that workflow. The explicit lab-data qualification is retained;80% production gains concern the servo system, not an AI-only causal comparison.",
+                           "confidence":  "moderate",
+                           "limitations":  "Older mask-line implementation does not validate all2026 iFG products, code productivity, customer revenue or general defect accuracy. No independent replication of laboratory percentages reviewed.",
+                           "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
                        }
                    ],
         "sources":  [
@@ -9597,12 +10253,57 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-27",
                             "review_basis":  "Search-returned source text reviewed; full document not opened."
+                        },
+                        {
+                            "title":  "20200610-huichuan-face-mask-automated-production",
+                            "url":  "https://www.intel.cn/content/dam/www/public/cn/zh/documents/iot/20200610-huichuan-face-mask-automated-production.pdf#page=1",
+                            "source_type":  "partner",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300124_1",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
+                        },
+                        {
+                            "title":  "证券代码：300124                                   证券简称：汇川技术",
+                            "url":  "https://static.cninfo.com.cn/finalpage/2026-07-27/1225443567.PDF#page=4",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "id":  "D10A_CSI300124_2",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                         }
                     ],
-        "overall_score":  null,
-        "overall_reasoning":  "Attribution is usefully qualified; code generation and tool integration still require verified productivity/reliability outcomes.",
-        "limitations":  "Need accepted-code share, rework/security failures and predictive-maintenance false alarms; distinguish generated-code percentage from productivity.",
-        "sector":  "Industrial automation"
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+        "limitations":  "Older mask-line implementation does not validate all2026 iFG products, code productivity, customer revenue or general defect accuracy. No independent replication of laboratory percentages reviewed.",
+        "sector":  "Industrial automation",
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Inovance implemented AI-based machine-vision defect inspection in KN95/N95 production using KINOVISION and Intel OpenVINO.",
+                            "source_ids":  [
+                                               "D10A_CSI300124_1",
+                                               "D10A_CSI300124_2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "汇川技术 300124 人工智能 AI 应用 2026",
+                                                  "汇川技术 AI 实测 效果 问题 记者",
+                                                  "汇川技术 AI 工业 视觉 瑕疵 客户 案例"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10A_CSI300124_1",
+                                                            "D10A_CSI300124_2"
+                                                        ],
+                                  "alternative_strategy":  "Searched named operational workflow, independent user or reporter observation, and alternative issuer or technical sources. Syndicated issuer assertions are not independent tests.",
+                                  "remaining_questions":  [
+                                                              "Older mask-line implementation does not validate all2026 iFG products, code productivity, customer revenue or general defect accuracy. No independent replication of laboratory percentages reviewed."
+                                                          ]
+                              }
     },
     {
         "id":  "CSI300251",

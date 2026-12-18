@@ -3009,7 +3009,7 @@
                     ],
         "sector":  "Materials",
         "cik":  "0000849395",
-        "reviewed_on":  "2026-12-06",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "CRH/Leviat Project HAL lift-anchor prediction trial.",
@@ -3017,7 +3017,10 @@
                          "\"CRH\" artificial intelligence official",
                          "\"CRH\" artificial intelligence claims evaluation",
                          "\"CRH\" \"HAL\" AI 2026",
-                         "site.crh.com/innovation/ \"HAL\" \"12\""
+                         "site.crh.com/innovation/ \"HAL\" \"12\"",
+                         "\"CRH plc\" artificial intelligence AI implementation customer deployment",
+                         "\"CRH plc\" AI independent review performance limitations claims",
+                         "\"CRH\" \"HAL\" \"12\" AI lifting anchors"
                      ],
         "claims":  [
                        {
@@ -3057,10 +3060,30 @@
                            "conditional":  false,
                            "evidence_status":  "Scoped evidence with unresolved substantiation",
                            "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "CRH\u0027s HAL uses a trained model for lifting-anchor placement on concrete-panel projects.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "CRH\u0027s accessible innovation page now confirms HAL was trained on a decade of engineering data and has supported more than 12 group projects involving lifting-anchor placement. This resolves the prior issuer-page access gap and supports a specific learned-model application. The claimed speed and accuracy benefits are still issuer assertions; no held-out stress test, rejected-suggestion log or structural sign-off sample was found.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified trained AI component and concrete workflow substantiate this bounded use claim. This is not a score for unverified accuracy, safety, economic benefits, benchmark superiority or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
                        }
                    ],
-        "overall_score":  null,
-        "overall_reasoning":  "A project count does not resolve safety-critical anchor-placement accuracy. Indexed text is insufficient to determine the dates, use depth or independent sign-off for those projects.",
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
         "exclusion_note":  null,
         "limitations":  "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record.",
         "sources":  [
@@ -3080,6 +3103,15 @@
                             "accessed_on":  "2026-12-06",
                             "source_type":  "company",
                             "review_basis":  "Opened page, but extracted body omitted HAL details; inspected indexed excerpt reporting over 12 supported projects."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Driving Innovation - CRH",
+                            "url":  "https://www.crh.com/innovation/",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -3096,7 +3128,33 @@
                           "source_ids":  [
                                              "F1"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CRH plc\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CRH plc\" AI independent review performance limitations claims",
+                                                  "\"CRH\" \"HAL\" \"12\" AI lifting anchors"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record."
+                                                          ]
+                              },
+        "deep_review_notes":  "CRH\u0027s accessible innovation page now confirms HAL was trained on a decade of engineering data and has supported more than 12 group projects involving lifting-anchor placement. This resolves the prior issuer-page access gap and supports a specific learned-model application. The claimed speed and accuracy benefits are still issuer assertions; no held-out stress test, rejected-suggestion log or structural sign-off sample was found."
     },
     {
         "id":  "SP0000277948",
@@ -3106,7 +3164,7 @@
                     ],
         "sector":  "Industrials",
         "cik":  "0000277948",
-        "reviewed_on":  "2026-12-06",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "CSX AI-supported rail-car inspection and terminal camera workflows.",
@@ -3114,7 +3172,10 @@
                          "\"CSX\" artificial intelligence inspection official",
                          "\"CSX\" AI inspection independent evaluation",
                          "site:csx.com \"Train Inspection Portal\"",
-                         "\"CSX\" train inspection portal artificial intelligence 2026 defects"
+                         "\"CSX\" train inspection portal artificial intelligence 2026 defects",
+                         "\"CSX Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"CSX Corporation\" AI independent review performance limitations claims",
+                         "\"CSX\" Copilot Studio Azure AI Foundry Microsoft customer"
                      ],
         "claims":  [
                        {
@@ -3154,10 +3215,30 @@
                            "conditional":  false,
                            "evidence_status":  "Scoped evidence with unresolved substantiation",
                            "confidence":  "limited"
+                       },
+                       {
+                           "claim":  "CSX deployed Chessie for ShipCSX using generative retrieval and tool-connected shipment assistance.",
+                           "source_ids":  [
+                                              "D10S1"
+                                          ],
+                           "evidence":  "Microsoft\u0027s CSX account details Chessie\u0027s retrieval-augmented document answers, Foundry prompt flows, shipment-data APIs and supervisor routing/authorization checks, with named CSX technical staff. It explicitly distinguishes an earlier rules-based property bot from later AI agents. The deployed natural-language assistant is substantiated; 4,000 conversations and repeat usage are not accuracy or safety tests and do not resolve the retained rail-inspection claims.",
+                           "evidence_source_ids":  [
+                                                       "D10S1"
+                                                   ],
+                           "score":  100,
+                           "types":  [
+
+                                     ],
+                           "evidence_status":  "Scoped deployment review; not an independent benchmark of claimed benefits",
+                           "conditional":  false,
+                           "reasoning":  "The identified trained AI component and concrete workflow substantiate this bounded use claim. This is not a score for unverified accuracy, safety, economic benefits, benchmark superiority or all company activities.",
+                           "confidence":  "limited",
+                           "limitations":  "Deployment-only assessment. Previously unresolved benefit, accuracy or assurance claims remain unresolved. No company-wide clearance.",
+                           "company_response":  "Company or executive position is represented in the cited implementation account; no separate response was sought for this non-adverse assessment."
                        }
                    ],
-        "overall_score":  null,
-        "overall_reasoning":  "These different detection methods and human checks cannot be combined into one AI-accuracy metric. The disclosure does not imply AI replaces every mechanical inspection.",
+        "overall_score":  100,
+        "overall_reasoning":  "Minimum of scored claims only. The new narrowly scoped deployment assessment does not resolve retained unscored claims or establish company-wide absence of AI washing.",
         "exclusion_note":  null,
         "limitations":  "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct.",
         "sources":  [
@@ -3193,6 +3274,15 @@
                             "accessed_on":  "2026-12-06",
                             "source_type":  "company",
                             "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "CSX boosts supply chain agility using Microsoft Copilot Studio and Azure AI Foundry | Microsoft Customer Stories",
+                            "url":  "https://www.microsoft.com/en/customers/story/24556-csx-microsoft-copilot-studio/",
+                            "source_type":  "partner",
+                            "published_on":  "2025-06-23",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -3209,7 +3299,33 @@
                           "source_ids":  [
                                              "F1"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"CSX Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"CSX Corporation\" AI independent review performance limitations claims",
+                                                  "\"CSX\" Copilot Studio Azure AI Foundry Microsoft customer"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct."
+                                                          ]
+                              },
+        "deep_review_notes":  "Microsoft\u0027s CSX account details Chessie\u0027s retrieval-augmented document answers, Foundry prompt flows, shipment-data APIs and supervisor routing/authorization checks, with named CSX technical staff. It explicitly distinguishes an earlier rules-based property bot from later AI agents. The deployed natural-language assistant is substantiated; 4,000 conversations and repeat usage are not accuracy or safety tests and do not resolve the retained rail-inspection claims."
     },
     {
         "id":  "SP0000026172",
@@ -3219,7 +3335,7 @@
                     ],
         "sector":  "Industrials",
         "cik":  "0000026172",
-        "reviewed_on":  "2026-12-06",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "Cummins technician-assistance claims and separate C3 engine-optimization litigation.",
@@ -3228,7 +3344,10 @@
                          "\"Cummins\" artificial intelligence claims evaluation",
                          "site:cummins.com \"AI\" \"employees\"",
                          "site:cummins.com \"artificial intelligence\" \"Fuel\"",
-                         "site.cummins.com \"2025-26\" \"AI\" \"report\""
+                         "site.cummins.com \"2025-26\" \"AI\" \"report\"",
+                         "\"Cummins\" artificial intelligence AI implementation customer deployment",
+                         "\"Cummins\" AI independent review performance limitations claims",
+                         "\"Cummins\" artificial intelligence technician troubleshooting faster"
                      ],
         "claims":  [
                        {
@@ -3271,7 +3390,7 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "Process descriptions are relevant to oversight but cannot substantiate faster repairs or diagnose errors in an individual system. The separate C3 intellectual-property dispute remains distinct.",
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
         "exclusion_note":  null,
         "limitations":  "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit.",
         "sources":  [
@@ -3299,6 +3418,15 @@
                             "accessed_on":  "2026-12-06",
                             "source_type":  "Issuer filing mirror",
                             "review_basis":  "Opened and inspected relevant passages."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Smarter service, stronger reliability | Cummins Inc.",
+                            "url":  "https://www.cummins.com/en-na/news/2026/07/08/smarter-service-stronger-reliability",
+                            "source_type":  "company",
+                            "published_on":  "2026-07-08",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -3315,7 +3443,33 @@
                           "source_ids":  [
                                              "F1"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Cummins\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Cummins\" AI independent review performance limitations claims",
+                                                  "\"Cummins\" artificial intelligence technician troubleshooting faster"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit."
+                                                          ]
+                              },
+        "deep_review_notes":  "Cummins\u0027 service discussion explains that AI accelerates information gathering while technicians review relevance and retain the final diagnostic decision, explicitly acknowledging hallucination risk. It does not identify model/version-specific diagnostic accuracy, correction time or measured escalation performance. The described human role qualifies the promise, but neither efficiency nor governance operation is independently validated."
     },
     {
         "id":  "SP0000315189",
@@ -3385,14 +3539,18 @@
                     ],
         "sector":  "Industrials",
         "cik":  "0000027904",
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "Fetcherr AI pricing pilot and Delta\u0027s July 2025 clarification",
         "searches":  [
                          "\"Delta\" AI pricing official response 2025 2026",
                          "\"Delta\" AI pricing misleading claims investigation",
-                         "Delta Fetcherr AI pricing independent audit 2026"
+                         "Delta Fetcherr AI pricing independent audit 2026",
+                         "\"Delta Air Lines\" artificial intelligence AI implementation customer deployment",
+                         "\"Delta Air Lines\" AI independent review performance limitations claims",
+                         "\"Delta\" AI surveillance pricing lawsuit 2026 response Fetcherr",
+                         "\"Forman\" \"Delta\" \"07320\" complaint pdf"
                      ],
         "claims":  [
                        {
@@ -3418,7 +3576,7 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "No adequately supported claim-level score in the reviewed scope.",
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
         "exclusion_note":  null,
         "limitations":  "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation.",
         "sources":  [
@@ -3453,6 +3611,24 @@
                             "source_type":  "reporting",
                             "published_on":  "2025-01-07",
                             "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Delta hit by lawsuit alleging AI surveillance pricing used to maximize fares",
+                            "url":  "https://www.techradar.com/ai-platforms-assistants/we-have-zero-tolerance-for-discriminatory-or-predatory-pricing-delta-air-lines-hit-with-class-action-lawsuit-over-alleged-ai-surveillance-pricing",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-12-08",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                        },
+                        {
+                            "id":  "D10S2",
+                            "title":  "Delta Sued Over AI Fare Pricing With Fetcherr and Sabre",
+                            "url":  "https://openclassactions.com/lawsuits/privacy/delta-air-lines-ai-pricing-fetcherr-sabre-class-action-lawsuit.php",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-12-07",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -3471,7 +3647,36 @@
                                              "F1",
                                              "F2"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1",
+                                               "D10S2"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Delta Air Lines\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Delta Air Lines\" AI independent review performance limitations claims",
+                                                  "\"Delta\" AI surveillance pricing lawsuit 2026 response Fetcherr",
+                                                  "\"Forman\" \"Delta\" \"07320\" complaint pdf"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1",
+                                                            "D10S2"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation."
+                                                          ]
+                              },
+        "deep_review_notes":  "December reporting identifies Forman v. Delta Air Lines, No. 1:26-cv-07320, as an unadjudicated proposed class action alleging undisclosed profiling and personalized AI fares. Delta explicitly denies using, testing or planning individual personal-data-based pricing. The reported complaint cites tracking requests, patents and statements; those alone do not prove inputs caused individualized fares. The full complaint and fare-level causal evidence were not obtained, so the issue remains an adverse research lead, not a scored finding."
     },
     {
         "id":  "SP0001090012",

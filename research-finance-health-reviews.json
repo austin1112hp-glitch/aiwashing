@@ -5529,7 +5529,7 @@
         "symbols":  [
                         "DHR"
                     ],
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "October 2026 planned autonomous antibody-development lab.",
@@ -5537,7 +5537,10 @@
                          "site.danaher.com artificial intelligence 2026",
                          "Danaher AI validation limitations drug discovery",
                          "Danaher autonomous lab October 2026 throughput evaluation",
-                         "site.prnewswire.com Danaher October 7 2026 autonomous lab"
+                         "site.prnewswire.com Danaher October 7 2026 autonomous lab",
+                         "\"Danaher Corporation\" artificial intelligence AI implementation customer deployment",
+                         "\"Danaher Corporation\" AI independent review performance limitations claims",
+                         "\"Danaher\" autonomous lab 2027 throughput 2026"
                      ],
         "claims":  [
                        {
@@ -5563,7 +5566,7 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
         "exclusion_note":  null,
         "limitations":  "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified.",
         "sources":  [
@@ -5598,6 +5601,15 @@
                             "source_type":  "reporting",
                             "published_on":  "2026-10-07",
                             "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Life sciences firm Danaher to launch AI-powered autonomous research lab in 2027 By Reuters",
+                            "url":  "https://www.investing.com/news/stock-market-news/life-sciences-firm-danaher-to-launch-aipowered-autonomous-research-lab-in-2027-4936412",
+                            "source_type":  "reporting",
+                            "published_on":  "2026-10-07",
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -5616,7 +5628,33 @@
                                              "F1",
                                              "F2"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Danaher Corporation\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Danaher Corporation\" AI independent review performance limitations claims",
+                                                  "\"Danaher\" autonomous lab 2027 throughput 2026"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified."
+                                                          ]
+                              },
+        "deep_review_notes":  "Reuters describes Danaher\u0027s lab as expected to operate at scale in early 2027, with eightfold discovery-speed and tenfold molecule-generation aspirations. The article attributes those numbers to the company and describes a proposed design-build-test feedback loop. A prospective launch is not an achieved throughput measurement; actual reproducibility, antibody quality and cost remain unscored."
     },
     {
         "id":  "SP0000927066",
@@ -5624,7 +5662,7 @@
         "symbols":  [
                         "DVA"
                     ],
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "Kidney-care predictive analytics and AI clinical-outcome claims.",
@@ -5633,7 +5671,10 @@
                          "DaVita AI predictive model validation mortality",
                          "DaVita artificial intelligence hospitalizations predictive model 2026",
                          "DaVita AI hospitalization predictive model prospective clinical outcomes 2026",
-                         "DaVita machine learning hospitalization prediction prospective validation"
+                         "DaVita machine learning hospitalization prediction prospective validation",
+                         "\"DaVita\" artificial intelligence AI implementation customer deployment",
+                         "\"DaVita\" AI independent review performance limitations claims",
+                         "\"DaVita\" predictive model hospitalization validation"
                      ],
         "claims":  [
                        {
@@ -5659,7 +5700,7 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "Insufficient evidence to assign a claim-level score; this is not a clean assessment.",
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
         "exclusion_note":  null,
         "limitations":  "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified.",
         "sources":  [
@@ -5694,6 +5735,15 @@
                             "source_type":  "company",
                             "published_on":  null,
                             "accessed_on":  "2026-11-25"
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "# Development and Validation of an Algorithm to Predict Risk of 90-Day Hospitalization for Patients With Chronic Kidney Disease",
+                            "url":  "https://www.davitaclinicalresearch.com/wp-content/uploads/2021/10/DCR_CKD-Hospitalization-Predictive-Model_ASN_PSTR_FINAL-1.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -5712,7 +5762,33 @@
                                              "F1",
                                              "F2"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "eligible",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "complete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"DaVita\" artificial intelligence AI implementation customer deployment",
+                                                  "\"DaVita\" AI independent review performance limitations claims",
+                                                  "\"DaVita\" predictive model hospitalization validation"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified."
+                                                          ]
+                              },
+        "deep_review_notes":  "DaVita\u0027s 2021 poster reports a retrospective 40,000/10,000 derivation-validation split using 2017–2018 Medicare claims and AUC 0.73 in both sets. At the top-risk decile, validation PPV is 30.6% and sensitivity 28.8%. These are prediction metrics, not hospitalization reductions, and the historical poster does not establish current deployment calibration or a prospective intervention effect. No numerical washing conclusion is justified."
     },
     {
         "id":  "SP0001093557",

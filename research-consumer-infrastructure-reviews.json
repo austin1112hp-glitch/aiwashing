@@ -3731,13 +3731,16 @@
                     ],
         "sector":  "Real Estate",
         "cik":  "0001051470",
-        "reviewed_on":  "2026-11-25",
+        "reviewed_on":  "2026-12-14",
         "ai_relevance":  "identified",
         "review_status":  "limited",
         "scope":  "Employee AI policy.",
         "searches":  [
                          "\"Crown Castle\" \"AI\" operations",
-                         "site.crowncastle.com AI 2026 productivity"
+                         "site.crowncastle.com AI 2026 productivity",
+                         "\"Crown Castle\" artificial intelligence AI implementation customer deployment",
+                         "\"Crown Castle\" AI independent review performance limitations claims",
+                         "\"Crown Castle\" artificial intelligence deployed tools policy"
                      ],
         "claims":  [
                        {
@@ -3762,7 +3765,7 @@
                        }
                    ],
         "overall_score":  null,
-        "overall_reasoning":  "The newer disclosure supports workforce preparation beyond a policy statement. It does not verify effective AI deployment or actual compliance with the policy.",
+        "overall_reasoning":  "The December 14 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
         "exclusion_note":  null,
         "limitations":  "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits.",
         "sources":  [
@@ -3782,6 +3785,15 @@
                             "published_on":  null,
                             "accessed_on":  "2026-11-25",
                             "review_basis":  "Opened source; relevant text reviewed."
+                        },
+                        {
+                            "id":  "D10S1",
+                            "title":  "Artificial Intelligence Usage Policy",
+                            "url":  "https://www.crowncastle.com/sustainability/resources/artificial-intelligence-usage-policy_no-live-links.pdf#page=1",
+                            "source_type":  "company",
+                            "published_on":  null,
+                            "accessed_on":  "2026-12-14",
+                            "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
                         }
                     ],
         "follow_up":  {
@@ -3798,7 +3810,33 @@
                           "source_ids":  [
                                              "F1"
                                          ]
-                      }
+                      },
+        "eligibility":  {
+                            "status":  "pending",
+                            "reviewed_on":  "2026-12-14",
+                            "reason":  "Public policy lists examples and possible use; approved operational inventory remains internal and concrete deployment was not confirmed.",
+                            "source_ids":  [
+                                               "D10S1"
+                                           ]
+                        },
+        "research_protocol":  {
+                                  "version":  "deep-review-2026-12",
+                                  "status":  "incomplete",
+                                  "reviewed_on":  "2026-12-14",
+                                  "queries":  [
+                                                  "\"Crown Castle\" artificial intelligence AI implementation customer deployment",
+                                                  "\"Crown Castle\" AI independent review performance limitations claims",
+                                                  "\"Crown Castle\" artificial intelligence deployed tools policy"
+                                              ],
+                                  "opened_source_ids":  [
+                                                            "D10S1"
+                                                        ],
+                                  "alternative_strategy":  "Followed broad claim/deployment and independent-review searches with a product-specific implementation, test, or response query.",
+                                  "remaining_questions":  [
+                                                              "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits."
+                                                          ]
+                              },
+        "deep_review_notes":  "Crown Castle\u0027s policy lists examples of AI tools and requires approval, output review and accuracy checks; the approved-tool inventory is on an internal SharePoint site. Examples are not evidence that every named product is deployed, and policy text does not establish safeguard compliance or productivity improvement. The additional search did not reveal sufficiently specific use or operational outcome evidence for a numerical score."
     },
     {
         "id":  "SP0001297996",

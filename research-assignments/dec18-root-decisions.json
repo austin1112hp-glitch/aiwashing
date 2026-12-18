@@ -1,0 +1,98 @@
+[
+  {
+    "id": "SP0000320187",
+    "score": 100,
+    "claim": "Nike used generative image ideation as an input to human-designed A.I.R. footwear prototypes.",
+    "evidence": "Nike describes prompted visual concepts followed by designer and athlete revisions. Axios observed the prototypes and interviewed a designer about AI-assisted ideation.",
+    "reasoning": "Visible project outputs, a documented workflow and contemporaneous reporting substantiate the narrow historical use. This does not establish quantified productivity or commercial performance.",
+    "limitations": "Historical prototype scope only. No validation of brief-writing speed, future hours saved, footwear performance, current Nike Fit availability or Celect forecasting accuracy. Human design and third-party models are compatible with the stated use.",
+    "response": "Nike explicitly describes designer control, athlete corrections and limitations of generated concepts.",
+    "sources": [
+      [
+        "Nike: Creating the Unreal",
+        "https://about.nike.com/en/magazine/nike-design-athlete-imagined-revolution",
+        null,
+        "issuer project account"
+      ],
+      [
+        "Axios: Nike AI prototype exhibition",
+        "https://www.axios.com/2024/07/25/nike-olympics-paris-ai-technology-design-air-sneakers",
+        "2024-07-25",
+        "journalism; exhibition visit and designer interview"
+      ]
+    ],
+    "queries": [
+      "Nike AI design brief minutes 2026 implementation testing",
+      "Nike Fit tested scan accuracy review",
+      "Nike Celect AI inventory predictive analytics 2019 2026 implementation"
+    ],
+    "alternative": "Followed a reported prototype exhibition to the original project workflow, separately from unverified operational benefit claims."
+  },
+  {
+    "id": "SP0001660134",
+    "score": null,
+    "claim": "Okta Identity Threat Protection uses an in-house gradient-boosted tree model and policy-driven responses to session risk.",
+    "evidence": "The model card specifies telemetry inputs, risk outputs and false-positive/negative limits. Okta's internal deployment account describes monitoring followed by Universal Logout enforcement on supported applications. Its LLM risk-scoring article labels that approach experimental.",
+    "reasoning": "Technical disclosure clarifies real model provenance, but the reviewed material does not independently establish detection efficacy or broad protection assurances. Rules-based responses do not invalidate the ML component.",
+    "limitations": "Obtain representative threat/benign-event results, false-positive rates and external deployment verification. Internal deployment testimony is interested evidence. Do not equate experimental LLM scoring with the released gradient-boosted model or with separate AI-agent identity/Gateway products.",
+    "response": "Okta discloses staged rollout, configuration dependencies and model error risks.",
+    "sources": [
+      [
+        "Okta ITP model card",
+        "https://www.okta.com/content/dam/okta---digital/en_us/legal/trustandcompliance/okta-model-card-for-okta-identity-threat-protection-09-30-25.pdf",
+        "2025-09-30",
+        "issuer model documentation",
+        "2026-12-14"
+      ],
+      [
+        "Okta internal ITP deployment",
+        "https://www.okta.com/en-gb/blog/product-innovation/adopting-okta-identity-threat-protection/",
+        "2025-10-16",
+        "issuer internal deployment account"
+      ],
+      [
+        "Okta LLM risk-scoring experiment",
+        "https://www.okta.com/blog/ai/llm-identity-risk-scoring/",
+        null,
+        "issuer engineering account",
+        "2026-12-14"
+      ]
+    ],
+    "queries": [
+      "Okta Identity Threat Protection AI independent test adaptive MFA risk model",
+      "Okta AI identity threat protection customer deployment false positives review",
+      "Okta Identity Threat Protection test review independent"
+    ],
+    "alternative": "Examined model-card provenance and internal rollout details; searched external evaluations without treating general Okta reviews as ITP tests."
+  },
+  {
+    "id": "SP0001564708",
+    "score": null,
+    "claim": "Dow Jones Integrity Check uses Xapien NLP, generative AI and entity resolution to produce sourced due-diligence reports.",
+    "evidence": "The launch release names the supplier and describes linked source material, five-minute report generation and false-positive reduction. The reviewed launch material contains no reproducible accuracy or timing evaluation.",
+    "reasoning": "A named integration supports eligibility but not the advertised quality and efficiency outcomes. Earlier newsroom article errors concern a different workflow and cannot establish an Integrity Check discrepancy.",
+    "limitations": "Obtain sample reports with ground truth, entity-resolution precision/recall, omitted-risk rates and latency distributions. Syndicated releases remain issuer evidence. Historical newsroom errors and disputed editorial oversight require their own claim and version mapping.",
+    "response": "Dow Jones says safeguards and continuing product review address hallucinations; no independent evaluation of that assurance was found in this pass.",
+    "sources": [
+      [
+        "Dow Jones Integrity Check launch",
+        "https://www.prnewswire.com/news-releases/dow-jones-risk--compliance-deploys-generative-ai-to-transform-due-diligence-302110975.html",
+        "2024-04-09",
+        "issuer release distributed by PR Newswire"
+      ],
+      [
+        "Crikey: Data Local article errors and company response",
+        "https://www.crikey.com.au/2023/08/11/news-corp-ai-artificially-generated-errors/",
+        "2023-08-11",
+        "journalism; historical content review",
+        "2026-12-14"
+      ]
+    ],
+    "queries": [
+      "News Corp AI newsroom tools NewsGPT journalist implementation errors",
+      "News Corp IntegrityCheck AI review Dow Jones due diligence testing",
+      "Integrity Check Xapien review accuracy independent"
+    ],
+    "alternative": "Compared current product claims with a named technical partnership and kept historical newsroom allegations separate."
+  }
+]

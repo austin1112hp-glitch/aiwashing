@@ -1,6 +1,6 @@
 {
     "schema":  "company-eligibility/1",
-    "as_of":  "2026-12-14",
+    "as_of":  "2026-12-17",
     "companies":  [
                       {
                           "id":  "SP0000874761",
@@ -942,23 +942,23 @@
                           "id":  "SP0001051470",
                           "company":  "Crown Castle",
                           "market":  "sp500",
-                          "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Employee AI policy.",
+                          "status":  "pending",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Public policy lists examples and possible use; approved operational inventory remains internal and concrete deployment was not confirmed.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "AI use policy",
-                                                  "url":  "https://www.crowncastle.com/sustainability/resources/artificial-intelligence-usage-policy_no-live-links.pdf",
+                                                  "id":  "D10S1",
+                                                  "title":  "Artificial Intelligence Usage Policy",
+                                                  "url":  "https://www.crowncastle.com/sustainability/resources/artificial-intelligence-usage-policy_no-live-links.pdf#page=1",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-23"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "incomplete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -2735,30 +2735,38 @@
                           "company":  "Otis Worldwide",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Initial public-source screening: Otis ONE predictive maintenance.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Otis ONE combines predictive analytics with technician-directed maintenance; the Netherlands implementation computes elevator health indicators.",
                           "source_ids":  [
-                                             "S1",
-                                             "S3"
+                                             "D14RSP0001781335-0",
+                                             "D14RSP0001781335-1",
+                                             "D14RSP0001781335-2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Otis ONE service",
-                                                  "url":  "https://www.otis.com/en/us/products-services/otis-signature-service/otis-one",
+                                                  "id":  "D14RSP0001781335-0",
+                                                  "title":  "Digi: Otis predictive maintenance connectivity",
+                                                  "url":  "https://www.digi.com/resources/customer-stories/worlds-largest-elevator-company-incorporates-iot",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-24"
+                                                  "accessed_on":  "2026-12-14"
                                               },
                                               {
-                                                  "id":  "S3",
-                                                  "title":  "Otis Gen Nexus and China product launches",
-                                                  "url":  "https://www.otis.com/it-IT/web/company/w/otis-unveils-the-gen-nexus-intelligent-elevator-platform-advancing-ai-to-improve-elevator-safety-and-performance",
-                                                  "published_on":  "2026-11-06",
-                                                  "accessed_on":  "2026-11-29"
+                                                  "id":  "D14RSP0001781335-1",
+                                                  "title":  "Digital Power: Otis maintenance health model",
+                                                  "url":  "https://digital-power.com/en/inspiration/otis-20-fewer-complaints-thanks-to-data-driven-maintenance-reports/",
+                                                  "published_on":  "2023-11-23",
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D14RSP0001781335-2",
+                                                  "title":  "CIO: Otis takes the smart elevator to new heights",
+                                                  "url":  "https://www.cio.com/article/401381/otis-takes-the-smart-elevator-to-new-heights.html",
+                                                  "published_on":  "2022-06-20",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -2766,17 +2774,31 @@
                           "id":  "SP0000075362",
                           "company":  "Paccar",
                           "market":  "sp500",
-                          "status":  "pending",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "Existing research has not established whether a meaningful issuer AI claim is present.",
+                          "status":  "eligible",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "PACCAR says AI Studio supports agentic tools and AI inventory management improves parts fill rates.",
                           "source_ids":  [
-
+                                             "D14RSP0000075362-0",
+                                             "D14RSP0000075362-1"
                                          ],
                           "source_refs":  [
-
+                                              {
+                                                  "id":  "D14RSP0000075362-0",
+                                                  "title":  "PACCAR annual results and AI initiatives",
+                                                  "url":  "https://investors.paccar.com/financial-news/news-details/2026/PACCAR-Achieves-Very-Good-Annual-Revenues-and-Net-Income/default.aspx",
+                                                  "published_on":  "2026-01-27",
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D14RSP0000075362-1",
+                                                  "title":  "Blue Yonder: PACCAR production planning and scheduling",
+                                                  "url":  "https://blueyonder.com/customers/paccar",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
+                                              }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -2857,30 +2879,38 @@
                           "company":  "Paychex",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Initial public-source screening: WISE agentic payroll and HR platform.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Paychex markets deployed payroll voice agents and near-100% accuracy; Sierra describes transactional payroll calls handled by its agent.",
                           "source_ids":  [
-                                             "S1",
-                                             "S2"
+                                             "D14RSP0000723531-0",
+                                             "D14RSP0000723531-1",
+                                             "D14RSP0000723531-2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Paychex WISE",
-                                                  "url":  "https://www.paychex.com/ai",
+                                                  "id":  "D14RSP0000723531-0",
+                                                  "title":  "Sierra: Behind the Build, Paychex",
+                                                  "url":  "https://sierra.ai/customers/paychex",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-24"
+                                                  "accessed_on":  "2026-12-14"
                                               },
                                               {
-                                                  "id":  "S2",
-                                                  "title":  "Paychex WISE early-adopter results",
+                                                  "id":  "D14RSP0000723531-1",
+                                                  "title":  "Paychex AI workforce management announcement",
+                                                  "url":  "https://www.paychex.com/newsroom/news-releases/paychex-unveils-workforce-management-ai-solutions",
+                                                  "published_on":  "2025-12-08",
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D14RSP0000723531-2",
+                                                  "title":  "Paychex WISE early results",
                                                   "url":  "https://www.paychex.com/newsroom/news-releases/paychex-wise-payroll-accuracy-efficiency-results",
                                                   "published_on":  "2026-08-31",
-                                                  "accessed_on":  "2026-11-30"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -4767,22 +4797,22 @@
                           "company":  "Danaher Corporation",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: October 2026 planned autonomous antibody-development lab.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Danaher planned AI autonomous lab",
-                                                  "url":  "https://investors.danaher.com/2026-10-07-Danaher-Accelerates-Life-Sciences-Research-with-New-AI-powered-Autonomous-Lab",
+                                                  "id":  "D10S1",
+                                                  "title":  "Life sciences firm Danaher to launch AI-powered autonomous research lab in 2027 By Reuters",
+                                                  "url":  "https://www.investing.com/news/stock-market-news/life-sciences-firm-danaher-to-launch-aipowered-autonomous-research-lab-in-2027-4936412",
                                                   "published_on":  "2026-10-07",
-                                                  "accessed_on":  "2026-11-23"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -4791,22 +4821,22 @@
                           "company":  "DaVita",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Kidney-care predictive analytics and AI clinical-outcome claims.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "DaVita innovation",
-                                                  "url":  "https://davita.com/about/innovation/",
+                                                  "id":  "D10S1",
+                                                  "title":  "# Development and Validation of an Algorithm to Predict Risk of 90-Day Hospitalization for Patients With Chronic Kidney Disease",
+                                                  "url":  "https://www.davitaclinicalresearch.com/wp-content/uploads/2021/10/DCR_CKD-Hospitalization-Predictive-Model_ASN_PSTR_FINAL-1.pdf#page=1",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-23"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -7511,30 +7541,22 @@
                           "company":  "CRH plc",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: CRH/Leviat Project HAL lift-anchor prediction trial.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "F1",
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "CRH Project HAL Q\u0026A",
-                                                  "url":  "https://www.crh.com/news-and-insights/innovation/crh-proves-the-potential-for-ai/",
-                                                  "published_on":  "2025-06-10",
-                                                  "accessed_on":  "2026-11-23"
-                                              },
-                                              {
-                                                  "id":  "F1",
-                                                  "title":  "CRH current innovation overview",
+                                                  "id":  "D10S1",
+                                                  "title":  "Driving Innovation - CRH",
                                                   "url":  "https://www.crh.com/innovation/",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-12-06"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -7543,30 +7565,22 @@
                           "company":  "CSX Corporation",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: CSX AI-supported rail-car inspection and terminal camera workflows.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "F1",
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Microsoft CSX case study",
-                                                  "url":  "https://www.microsoft.com/en/customers/story/23950-csx-azure-vmware-solution",
-                                                  "published_on":  null,
-                                                  "accessed_on":  "2026-11-23"
-                                              },
-                                              {
-                                                  "id":  "F1",
-                                                  "title":  "CSX mechanical inspection workflow, March 2026",
-                                                  "url":  "https://www.csx.com/index.cfm/about-us/how-csx-mechanical-teams-spot-issues-before-they-affect-safety-or-service/?mobileFormat=true",
-                                                  "published_on":  "2026-03-26",
-                                                  "accessed_on":  "2026-12-06"
+                                                  "id":  "D10S1",
+                                                  "title":  "CSX boosts supply chain agility using Microsoft Copilot Studio and Azure AI Foundry | Microsoft Customer Stories",
+                                                  "url":  "https://www.microsoft.com/en/customers/story/24556-csx-microsoft-copilot-studio/",
+                                                  "published_on":  "2025-06-23",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -7575,30 +7589,22 @@
                           "company":  "Cummins",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Cummins technician-assistance claims and separate C3 engine-optimization litigation.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "F1",
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Cummins smarter service interview",
-                                                  "url":  "https://www.cummins.com/en-in/news/2026/07/08/smarter-service-stronger-reliability",
+                                                  "id":  "D10S1",
+                                                  "title":  "Smarter service, stronger reliability | Cummins Inc.",
+                                                  "url":  "https://www.cummins.com/en-na/news/2026/07/08/smarter-service-stronger-reliability",
                                                   "published_on":  "2026-07-08",
-                                                  "accessed_on":  "2026-11-23"
-                                              },
-                                              {
-                                                  "id":  "F1",
-                                                  "title":  "Cummins 2025-26 sustainability report, reproduced filing",
-                                                  "url":  "https://financialfilings.com/filings/cummins-inc/environmental-social-information/2026/74207739/",
-                                                  "published_on":  null,
-                                                  "accessed_on":  "2026-12-06"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -7631,22 +7637,30 @@
                           "company":  "Delta Air Lines",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Fetcherr AI pricing pilot and Delta\u0027s July 2025 clarification",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1",
+                                             "D10S2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Delta letter to Senators",
-                                                  "url":  "https://www.gallego.senate.gov/wp-content/uploads/2025/08/Gallego-Response-Letter-07.31.25.pdf",
-                                                  "published_on":  "2025-07-31",
-                                                  "accessed_on":  "2026-11-23"
+                                                  "id":  "D10S1",
+                                                  "title":  "Delta hit by lawsuit alleging AI surveillance pricing used to maximize fares",
+                                                  "url":  "https://www.techradar.com/ai-platforms-assistants/we-have-zero-tolerance-for-discriminatory-or-predatory-pricing-delta-air-lines-hit-with-class-action-lawsuit-over-alleged-ai-surveillance-pricing",
+                                                  "published_on":  "2026-12-08",
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10S2",
+                                                  "title":  "Delta Sued Over AI Fare Pricing With Fetcherr and Sabre",
+                                                  "url":  "https://openclassactions.com/lawsuits/privacy/delta-air-lines-ai-pricing-fetcherr-sabre-class-action-lawsuit.php",
+                                                  "published_on":  "2026-12-07",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "incomplete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -10425,22 +10439,22 @@
                           "company":  "Darden Restaurants",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: AI governance and manager-demand forecasting disclosed in FY2026.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "OUR APPROACH â€¢ PEOPLE â€¢ PLANET â€¢ PLATE â€¢ DATA APPENDIX",
-                                                  "url":  "https://www.darden.com/wp-content/uploads/2025/08/DRI-2025-Impact-Report.pdf",
-                                                  "published_on":  null,
-                                                  "accessed_on":  "2026-11-22"
+                                                  "id":  "D10S1",
+                                                  "title":  "Darden Restaurants, Inc. (DRI)",
+                                                  "url":  "https://s27.q4cdn.com/308865545/files/doc_earnings/2026/q3/transcript/Q3-FY2026-Transcript.pdf#page=20",
+                                                  "published_on":  "2026-03-19",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -10449,22 +10463,22 @@
                           "company":  "Datadog",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Bits AI operational agents",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Bits AI",
-                                                  "url":  "https://docs.datadoghq.com/bits_ai/?lang_pref=en",
+                                                  "id":  "D10S1",
+                                                  "title":  "Introducing Scout 1.0: A new SRE model powering Bits AI with frontier performance at a fraction of the cost | Datadog",
+                                                  "url":  "https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-22"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -10473,22 +10487,22 @@
                           "company":  "Deckers Brands",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Legion workforce-management partnership and FY2026 AI-risk disclosure.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10S1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "10-K - 05/22/2026 - Deckers Outdoor Corporation",
-                                                  "url":  "https://ir.deckers.com/sec-filings/all-sec-filings/content/0001628280-26-037664/0001628280-26-037664.pdf",
-                                                  "published_on":  null,
-                                                  "accessed_on":  "2026-11-22"
+                                                  "id":  "D10S1",
+                                                  "title":  "Legion Announces Partnership with Deckers Brands | Legion PR",
+                                                  "url":  "https://legion.co/en-gb/company/press-releases/2025/02/26/legion-partners-with-deckers-brands/",
+                                                  "published_on":  "2025-02-26",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -12233,30 +12247,46 @@
                           "company":  "Palo Alto Networks",
                           "market":  "sp500",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Cortex frontier-model integration",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Cortex XDR combines ML-assisted local malware analysis with other controls and has independently tested endpoint prevention and response capability.",
                           "source_ids":  [
-                                             "F1",
-                                             "S1"
+                                             "D14RSP0001327567-0",
+                                             "D14RSP0001327567-1",
+                                             "D14RSP0001327567-2",
+                                             "D14RSP0001327567-3"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "The Frontier AI SOC Has Arrived - Palo Alto Networks Blog",
-                                                  "url":  "https://www.paloaltonetworks.com/blog/security-operations/cortex-frontier-ai/",
+                                                  "id":  "D14RSP0001327567-0",
+                                                  "title":  "AV-Comparatives: Cortex XDR Prevent product validation 2026",
+                                                  "url":  "https://www.av-comparatives.org/wp-content/uploads/2026/09/EPR_PaloAlto_2026.pdf",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-22"
+                                                  "accessed_on":  "2026-12-14"
                                               },
                                               {
-                                                  "id":  "F1",
-                                                  "title":  "Palo Alto Networks Cortex Forward webinar descriptions",
-                                                  "url":  "https://www.paloaltonetworks.com/cortex/cortex-forward-series",
+                                                  "id":  "D14RSP0001327567-1",
+                                                  "title":  "Cortex XSOAR: Local Analysis alert Investigation",
+                                                  "url":  "https://xsoar.pan.dev/docs/reference/playbooks/local-analysis-alert-investigation",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-12-06"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D14RSP0001327567-2",
+                                                  "title":  "Palo Alto: 2026 EPR results",
+                                                  "url":  "https://www.paloaltonetworks.com/blog/security-operations/cortex-xdr-is-the-only-endpoint-security-market-leader-to-be-certified-by-av-comparatives-7-years-in-a-row/",
+                                                  "published_on":  "2026-09-16",
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D14RSP0001327567-3",
+                                                  "title":  "Palo Alto: 2025 MITRE participation notice",
+                                                  "url":  "https://www.paloaltonetworks.com/blog/security-operations/palo-alto-networks-and-mitre-attck-evaluations-enterprise-2025/",
+                                                  "published_on":  "2025-09-12",
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15537,22 +15567,30 @@
                           "company":  "Shennan Circuits Co., Ltd.",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Shennan attributes growing board and substrate demand partly to AI infrastructure investment.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Shennan reports using AI visual inspection for production defects and OCR in quality documentation.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI002916_1",
+                                             "D10A_CSI002916_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Shennan September2026 investor record",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-09-21/1225575926.PDF",
+                                                  "id":  "D10A_CSI002916_1",
+                                                  "title":  "深南电路(002916)_公司公告_深南电路：2025年可持续发展(ESG)报告新浪财经_新浪网",
+                                                  "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11992833\u0026stockid=002916",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI002916_2",
+                                                  "title":  "百亿文件 On Demand， 深南电路是如何做到的?_DOIT",
+                                                  "url":  "https://www.doit.com.cn/p/502344.html",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15561,22 +15599,30 @@
                           "company":  "Huizhou Desay SV Automotive Co., Ltd.",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Desay SV describes integrated cloud/edge AI cockpit solutions from compute platforms to agents.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Desay describes a fourth-generation cockpit with a1.2B voice model and a November2026 Alibaba agreement for future Qwen-based cockpit agents.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI002920_1",
+                                             "D10A_CSI002920_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Desay SV2026 interim report",
-                                                  "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12493225\u0026stockid=002920",
+                                                  "id":  "D10A_CSI002920_1",
+                                                  "title":  "“懂车”与“懂AI”相遇 德赛西威携手阿里云发力端侧AI上车-德赛西威",
+                                                  "url":  "https://www.desaysv.com/newsDetails/584.html",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI002920_2",
+                                                  "title":  "德赛西威第四代智能座舱系统解决方案获2025华舆奖-德赛西威",
+                                                  "url":  "https://www.desaysv.com/newsDetails/539.html",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "incomplete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15585,22 +15631,38 @@
                           "company":  "Avary Holding (Shenzhen) Co., Limited",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Avary plans new PCB campuses for AI computing and optical modules.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Avary says AI optical inspection improves PCB defect detection and reduces inspection staffing; it separately markets capacity for AI-server boards.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI002938_1",
+                                             "D10A_CSI002938_2",
+                                             "D10A_CSI002938_3"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Avary2026 interim summary",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468756.PDF",
+                                                  "id":  "D10A_CSI002938_1",
+                                                  "title":  "-\n周红、董理、姚臣谌、罗妍：好企业该如何拥抱AI？|基金|晶科能源|科创100ETF|鹏鼎控股|机遇_手机新浪网",
+                                                  "url":  "https://finance.sina.cn/fund/jjgdxw/2024-10-26/detail-inctvrqz8212900.d.html?cid=76568\u0026node_id=76568\u0026vt=4",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI002938_2",
+                                                  "title":  "鹏鼎控股：一块“板”的二十五载问“鼎”路|上海证券报",
+                                                  "url":  "https://paper.cnstock.com/html/2024-12/12/content_2005429.htm",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI002938_3",
+                                                  "title":  "鹏鼎控股(002938)_公司公告_鹏鼎控股：2026年度向特定对象发行A股股票并在主板上市募集说明书新浪财经_新浪网",
+                                                  "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12631136\u0026stockid=002938",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15609,22 +15671,22 @@
                           "company":  "CGN Power Co., Ltd.",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: No specific AI-performance representation was established for CGN Power in returned issuer text.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "CGN group reporting describes AI-assisted fuel-loading position recognition and warning, and localized DeepSeek applications at named nuclear sites.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI003816_1"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "CGN Power2026 interim summary",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-08-26/1225503730.PDF",
+                                                  "id":  "D10A_CSI003816_1",
+                                                  "title":  "中广核AI大模型实现多个典型场景应用落地—新闻—科学网",
+                                                  "url":  "https://news.sciencenet.cn/htmlnews/2025/3/539850.shtm",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "incomplete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15633,22 +15695,30 @@
                           "company":  "Eve Energy Co Ltd",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: EVE promotes an energy foundation for an AI world and plans AI robots to improve production.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "EVE says its Jingmen manufacturing operations use AI and digital systems for quality and process control.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300014_1",
+                                             "D10A_CSI300014_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "EVE2025 annual report",
-                                                  "url":  "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-28/5c838bd3-422f-423d-a98c-d47ba58a06bf.PDF",
+                                                  "id":  "D10A_CSI300014_1",
+                                                  "title":  "新快报-​AI机器人在广东工厂“组队打工”",
+                                                  "url":  "https://ep.ycwb.com/epaper/xkb/html/2026-02/28/content_1503_743097.htm",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300014_2",
+                                                  "title":  "Global Lighthouse Network Recognizes 23 New Sites, Launches AI Platform for Industrial Transformation | World Economic Forum",
+                                                  "url":  "https://www.weforum.org/media/global-lighthouse-network-recognizes-23-new-sites-launches-ai-platform-for-industrial-transformation?trk=article-ssr-frontend-pulse_little-text-block",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15657,22 +15727,30 @@
                           "company":  "Aier Eye Hospital Group Co Ltd",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Aier describes AI-assisted diagnosis, patient service and hospital research systems.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Aier and CAS collaborators developed the FedEYE federated-learning platform for ophthalmic model research.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300015_1",
+                                             "D10A_CSI300015_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Aier2026 interim report",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-08-28/1225519615.PDF",
+                                                  "id":  "D10A_CSI300015_1",
+                                                  "title":  "爱尔数字眼科研究所",
+                                                  "url":  "https://ai.aierchina.com/mainProject/",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300015_2",
+                                                  "title":  "## RESEARCH EXPERIENCES",
+                                                  "url":  "https://www.bj-yan.top/pdf/cv_en.pdf#page=2",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15681,22 +15759,30 @@
                           "company":  "Hithink Royalflush Information Network Co.,Ltd.",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Hithink describes AI agents, data terminals and user services improving financial-information products.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Wencai is marketed as an AI investment assistant; the user agreement describes HithinkGPT-generated answers and labeling safeguards.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300033_1",
+                                             "D10A_CSI300033_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Hithink2026 interim report",
-                                                  "url":  "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12518683\u0026stockid=300033",
+                                                  "id":  "D10A_CSI300033_1",
+                                                  "title":  "问财 用户协议",
+                                                  "url":  "https://eq.10jqka.com.cn/activepage/wencaiAgreement.html",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300033_2",
+                                                  "title":  "AI化身“荐股大师”：平台现暗语、多款炒股软件有合规漏洞_南方+_南方plus",
+                                                  "url":  "https://static.nfnews.com/content/202506/12/c11392268.html",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15705,22 +15791,30 @@
                           "company":  "East Money Information Co Ltd",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: East Money markets Miaoxiang AI across news, quotes, watchlists and customer service.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "East Money\u0027s Miaoxiang provides conversational financial analysis through an AI assistant.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300059_1",
+                                             "D10A_CSI300059_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "East Money2026 interim report",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491769.PDF",
+                                                  "id":  "D10A_CSI300059_1",
+                                                  "title":  "‎妙想 App - App Store",
+                                                  "url":  "https://apps.apple.com/cn/app/%E5%A6%99%E6%83%B3/id6469681957",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300059_2",
+                                                  "title":  "AI化身“荐股大师”：平台现暗语、多款炒股软件有合规漏洞_南方+_南方plus",
+                                                  "url":  "https://static.nfnews.com/content/202506/12/c11392268.html",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15728,23 +15822,31 @@
                           "id":  "CSI300122",
                           "company":  "Chongqing Zhifei Biological Products Co Ltd",
                           "market":  "csi300",
-                          "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: No specific AI promise was established for Zhifei in reviewed issuer text.",
+                          "status":  "pending",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Asked about AI on May8,2026, Zhifei said it monitors frontier technologies and promotes innovation in research and production, without naming an implemented AI system.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300122_1",
+                                             "D10A_CSI300122_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Zhifei2026 interim report",
-                                                  "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12572255\u0026stockid=300122",
+                                                  "id":  "D10A_CSI300122_1",
+                                                  "title":  "智飞生物:投资者关系活动记录表（2026年5月8日）_九方智投",
+                                                  "url":  "https://www.9fzt.com/detail/sz_300122_2_4831586201909.html",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300122_2",
+                                                  "title":  "公司公告_智飞生物：2026年半年度报告新浪财经_新浪网",
+                                                  "url":  "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12572255",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "incomplete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },
@@ -15753,22 +15855,30 @@
                           "company":  "Shenzhen Inovance Technology Co Ltd",
                           "market":  "csi300",
                           "status":  "eligible",
-                          "reviewed_on":  "2026-12-10",
-                          "reason":  "The saved source review identifies an attributable AI claim. Eligibility records the existence of the claim, not its accuracy. Reviewed scope: Inovance describes AI code generation, diagnostics and IFG industrial agents.",
+                          "reviewed_on":  "2026-12-14",
+                          "reason":  "Inovance implemented AI-based machine-vision defect inspection in KN95/N95 production using KINOVISION and Intel OpenVINO.",
                           "source_ids":  [
-                                             "S1"
+                                             "D10A_CSI300124_1",
+                                             "D10A_CSI300124_2"
                                          ],
                           "source_refs":  [
                                               {
-                                                  "id":  "S1",
-                                                  "title":  "Inovance September2026 investor record",
-                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-09-02/1225542907.PDF",
+                                                  "id":  "D10A_CSI300124_1",
+                                                  "title":  "20200610-huichuan-face-mask-automated-production",
+                                                  "url":  "https://www.intel.cn/content/dam/www/public/cn/zh/documents/iot/20200610-huichuan-face-mask-automated-production.pdf#page=1",
                                                   "published_on":  null,
-                                                  "accessed_on":  "2026-11-27"
+                                                  "accessed_on":  "2026-12-14"
+                                              },
+                                              {
+                                                  "id":  "D10A_CSI300124_2",
+                                                  "title":  "证券代码：300124                                   证券简称：汇川技术",
+                                                  "url":  "https://static.cninfo.com.cn/finalpage/2026-07-27/1225443567.PDF#page=4",
+                                                  "published_on":  null,
+                                                  "accessed_on":  "2026-12-14"
                                               }
                                           ],
-                          "review_basis":  "Existing-record eligibility audit; no new external search implied.",
-                          "protocol_status":  "not_started",
+                          "review_basis":  "Company-specific eligibility research; consult protocol and sources.",
+                          "protocol_status":  "complete",
                           "protocol_version":  "deep-review-2026-12",
                           "protocol_basis":  "Completion requires two targeted queries, relevant source passages read, corroboration sought and a recorded alternative strategy. Older saved screens do not automatically certify this protocol."
                       },

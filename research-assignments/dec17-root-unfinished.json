@@ -1,0 +1,37 @@
+{
+  "saved_on": "2026-12-17",
+  "source_accessed_on": "2026-12-14",
+  "status": "unfinished; not integrated or numerically assessed",
+  "companies": [
+    {
+      "id": "SP0001564708",
+      "company": "News Corp",
+      "queries": ["News Corp AI newsroom tools NewsGPT journalist implementation errors", "News Corp AI generated articles News Corp Australia 3000 weekly verification", "News Corp AI automation not generative walked back 2023 Jaspan"],
+      "opened_sources": [
+        {"url":"https://www.crikey.com.au/2023/08/11/news-corp-ai-artificially-generated-errors/", "published_on":"2023-08-11", "finding":"Read reporter examples of timestamp and formatting errors in Data Local articles and the company's explicit defense of journalist oversight. These examples alone do not establish absent AI, absent human review or current product behavior."}
+      ],
+      "remaining": "Reconcile AI-versus-template provenance, original corporate representations and timing. Existing canonical IntegrityCheck and REA claims are different products. UTS April 2024 report retrieval failed; do not treat its search excerpt as a full read. No score proposed."
+    },
+    {
+      "id": "SP0000320187",
+      "company": "Nike",
+      "queries": ["Nike artificial intelligence supply chain demand forecasting Celect implementation results", "Nike Celect AI inventory forecast failure excess inventory evidence", "Nike Celect AI inventory predictive analytics 2019 2026 implementation", "Nike Fit tested scan accuracy review"],
+      "opened_sources": [
+        {"url":"https://www.supplychaindive.com/news/predictive-analytics-determine-in-stock-nike-new-la-warehouse/585727/", "published_on":"2020-09-23", "finding":"Warehouse predictive-model rollout reporting relies on CFO statements; no independent forecast-performance evaluation was supplied."},
+        {"url":"https://www.wired.com/story/nike-fit-trainers/", "published_on":"2019-05-09", "finding":"Read launch description of foot-scanning functionality. Measurement accuracy is attributed to Nike; article is not a controlled independent test."}
+      ],
+      "remaining": "Investigate current deployment and independently demonstrated capability; do not equate inventory losses with false AI claims. Existing design-brief and future hours-saved claims remain unresolved. Historical Nike Fit launch cannot establish current availability. No score proposed."
+    },
+    {
+      "id": "SP0001660134",
+      "company": "Okta",
+      "queries": ["Okta Identity Threat Protection AI independent test adaptive MFA risk model", "Okta AI identity threat protection customer deployment false positives review", "Okta Identity Threat Protection customer deployed"],
+      "opened_sources": [
+        {"url":"https://www.okta.com/content/dam/okta---digital/en_us/legal/trustandcompliance/okta-model-card-for-okta-identity-threat-protection-09-30-25.pdf", "published_on":"2025-09-30", "finding":"Read model details: in-house gradient-boosted trees, telemetry inputs, risk output and explicit false-positive/negative limitations. Internal monitoring is described, without reproducible performance metrics."},
+        {"url":"https://www.okta.com/blog/ai/llm-identity-risk-scoring/", "published_on":null, "finding":"Read distinction between current engineered-feature ML and experimental LLM sequence-based risk scoring."},
+        {"url":"https://www.okta.com/en-gb/blog/product-innovation/adopting-okta-identity-threat-protection/", "published_on":null, "finding":"Opened page, but relevant deployment body still needs extraction and review; navigation-only retrieval is not completed evidence."}
+      ],
+      "remaining": "Finish internal deployment account and seek external corroboration or technical evaluation. Separate Identity Threat Protection from existing AI-agent identity/Gateway claims. No score proposed."
+    }
+  ]
+}

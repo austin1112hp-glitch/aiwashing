@@ -1,0 +1,100 @@
+{
+    "updated_on":  "2026-12-17",
+    "complete":  false,
+    "stop_reason":  "Research workers reported usage limits; latest S\u0026P worker reports reset December 18, 2026 at 11:29 PM. All available completed review batches integrated and validated.",
+    "integrated_since_previous_checkpoint":  [
+                                                 "dec10-root-batch06.json",
+                                                 "dec10-sp-batch10.json",
+                                                 "dec10-csi-a-batch08.json"
+                                             ],
+    "reviews_added":  24,
+    "scores_added":  10,
+    "browser_checks_passed":  267,
+    "browser_checks_total":  267,
+    "site_validation":  "Passed: 6 main pages, 138 local links/assets, 100 cases and 100 training notes.",
+    "metrics":  [
+                    {
+                        "market":  "sp500",
+                        "companies":  500,
+                        "scored_before":  117,
+                        "scored_after":  155,
+                        "overall_coverage":  31,
+                        "eligible":  492,
+                        "eligible_coverage":  31.5,
+                        "not_applicable":  1,
+                        "pending_eligibility":  7,
+                        "eligibility_review_coverage":  98.6,
+                        "protocol_complete":  100,
+                        "protocol_completion_coverage":  20,
+                        "new_protocol_started":  117,
+                        "remaining_active":  344
+                    },
+                    {
+                        "market":  "csi300",
+                        "companies":  300,
+                        "scored_before":  10,
+                        "scored_after":  65,
+                        "overall_coverage":  21.67,
+                        "eligible":  278,
+                        "eligible_coverage":  23.38,
+                        "not_applicable":  1,
+                        "pending_eligibility":  21,
+                        "eligibility_review_coverage":  93,
+                        "protocol_complete":  131,
+                        "protocol_completion_coverage":  43.67,
+                        "new_protocol_started":  160,
+                        "remaining_active":  234
+                    },
+                    {
+                        "market":  "combined",
+                        "companies":  800,
+                        "scored_before":  127,
+                        "scored_after":  220,
+                        "overall_coverage":  27.5,
+                        "eligible":  770,
+                        "eligible_coverage":  28.57,
+                        "not_applicable":  2,
+                        "pending_eligibility":  28,
+                        "eligibility_review_coverage":  96.5,
+                        "protocol_complete":  231,
+                        "protocol_completion_coverage":  28.88,
+                        "new_protocol_started":  277,
+                        "remaining_active":  578
+                    }
+                ],
+    "assignments":  [
+                        {
+                            "name":  "sp",
+                            "assigned":  233,
+                            "completed":  100,
+                            "remaining":  133
+                        },
+                        {
+                            "name":  "csi_a",
+                            "assigned":  145,
+                            "completed":  80,
+                            "remaining":  65
+                        },
+                        {
+                            "name":  "csi_b",
+                            "assigned":  145,
+                            "completed":  80,
+                            "remaining":  65
+                        },
+                        {
+                            "name":  "root",
+                            "assigned":  150,
+                            "completed":  17,
+                            "remaining":  133
+                        }
+                    ],
+    "resume_notes":  [
+                         "Latest canonical research_protocol and deep-review-progress.json are authoritative; do not repeat integrated batches.",
+                         "research-assignments/dec17-root-unfinished.json preserves News Corp, Nike and Okta searches and source-read status. These three have no new full review or score.",
+                         "CSI B batch06 searches and opens remain saved in research-assignments; check for more recent checkpoints before resuming.",
+                         "Otis, PACCAR, Paychex and Palo Alto Networks are already integrated in root batch06.",
+                         "Legacy follow-up completion counts describe older passes, not the current protocol."
+                     ],
+    "report":  "deep-review-report.html",
+    "queue":  "deep-review-progress.json"
+}

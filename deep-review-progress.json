@@ -1,6 +1,6 @@
 {
     "schema":  "deep-review-progress/1",
-    "updated_on":  "2026-12-14",
+    "updated_on":  "2026-12-17",
     "complete":  false,
     "interpretation":  "Scores apply only to sufficiently substantiated claims. Legacy eligibility is a source-record audit, not a fresh external investigation. Completed protocols may retain unresolved evidence gaps. Active queue excludes N/A. Historical-linked scores are retained in display coverage.",
     "metrics":  [
@@ -8,49 +8,49 @@
                         "market":  "sp500",
                         "companies":  500,
                         "scored_before":  117,
-                        "scored_after":  151,
-                        "overall_coverage":  30.2,
+                        "scored_after":  155,
+                        "overall_coverage":  31,
                         "eligible":  492,
-                        "eligible_coverage":  30.69,
+                        "eligible_coverage":  31.5,
                         "not_applicable":  1,
                         "pending_eligibility":  7,
                         "eligibility_review_coverage":  98.6,
-                        "protocol_complete":  88,
-                        "protocol_completion_coverage":  17.6,
-                        "new_protocol_started":  103,
-                        "remaining_active":  348
+                        "protocol_complete":  100,
+                        "protocol_completion_coverage":  20,
+                        "new_protocol_started":  117,
+                        "remaining_active":  344
                     },
                     {
                         "market":  "csi300",
                         "companies":  300,
                         "scored_before":  10,
-                        "scored_after":  59,
-                        "overall_coverage":  19.67,
-                        "eligible":  279,
-                        "eligible_coverage":  21.15,
+                        "scored_after":  65,
+                        "overall_coverage":  21.67,
+                        "eligible":  278,
+                        "eligible_coverage":  23.38,
                         "not_applicable":  1,
-                        "pending_eligibility":  20,
-                        "eligibility_review_coverage":  93.33,
-                        "protocol_complete":  124,
-                        "protocol_completion_coverage":  41.33,
-                        "new_protocol_started":  150,
-                        "remaining_active":  240
+                        "pending_eligibility":  21,
+                        "eligibility_review_coverage":  93,
+                        "protocol_complete":  131,
+                        "protocol_completion_coverage":  43.67,
+                        "new_protocol_started":  160,
+                        "remaining_active":  234
                     },
                     {
                         "market":  "combined",
                         "companies":  800,
                         "scored_before":  127,
-                        "scored_after":  210,
-                        "overall_coverage":  26.25,
-                        "eligible":  771,
-                        "eligible_coverage":  27.24,
+                        "scored_after":  220,
+                        "overall_coverage":  27.5,
+                        "eligible":  770,
+                        "eligible_coverage":  28.57,
                         "not_applicable":  2,
-                        "pending_eligibility":  27,
-                        "eligibility_review_coverage":  96.62,
-                        "protocol_complete":  212,
-                        "protocol_completion_coverage":  26.5,
-                        "new_protocol_started":  253,
-                        "remaining_active":  588
+                        "pending_eligibility":  28,
+                        "eligibility_review_coverage":  96.5,
+                        "protocol_complete":  231,
+                        "protocol_completion_coverage":  28.88,
+                        "new_protocol_started":  277,
+                        "remaining_active":  578
                     }
                 ],
     "companies":  [
@@ -1993,15 +1993,15 @@
                           "id":  "SP0000849395",
                           "company":  "CRH plc",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Need full dated project list, structural-engineer sign-off, held-out placement/stress tests, rejected suggestions and model-version history. Confirm indexed text against an accessible issuer record."
                       },
                       {
@@ -2028,8 +2028,8 @@
                           "historical_case_ids":  [
 
                                                   ],
-                          "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "eligibility":  "pending",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
                           "remaining_questions":  "Obtain course-completion denominators and assessments, operational AI inventory, adoption outcomes and implemented safeguard audits."
@@ -2038,15 +2038,15 @@
                           "id":  "SP0000277948",
                           "company":  "CSX Corporation",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Need defect-specific sensitivity, false negatives, alert handling and matched outcomes for the actual vision models. Keep track geometry, temperature detection, magnetic testing and camera inspection distinct."
                       },
                       {
@@ -2059,9 +2059,9 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Need service-tool versions, technician trials with correction time, diagnostic error rates and records showing escalation controls operate. A governance statement or engineering vacancy is not an independent effectiveness audit."
                       },
                       {
@@ -2089,9 +2089,9 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Actual throughput, reproducibility, cost and quality must be evaluated after operation begins; projected multipliers remain unverified."
                       },
                       {
@@ -2104,24 +2104,24 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Need matched forecast error and food/labor outcomes, separating AI from operational changes; governance effectiveness remains unaudited."
                       },
                       {
                           "id":  "SP0001561550",
                           "company":  "Datadog",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "External replication of AlertEval, representativeness of incidents and production remediation error/safety rates remain unavailable in the reviewed material. Additional evidence request: Obtain externally replicated incident investigations and AlertEval definitions matched to the advertised deployment."
                       },
                       {
@@ -2134,9 +2134,9 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "A prospective controlled intervention study is still needed to isolate AI\u0027s contribution to hospitalization reduction; current deployment-specific calibration and subgroup outcomes remain unverified."
                       },
                       {
@@ -2149,9 +2149,9 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
                           "remaining_questions":  "Need Deckers-specific scheduling accuracy, employee outcomes and cost comparisons; other Legion customers\u0027 ROI does not substantiate Deckers\u0027 benefits."
                       },
                       {
@@ -2194,7 +2194,7 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
                           "remaining_questions":  "Input-data access, personalization behavior, fare-distribution effects and Delta-specific incremental revenue need independent records; controversy alone does not establish misrepresentation."
@@ -5299,10 +5299,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request shipping and installation counts, fall/scooter false-negative tests, matched downtime data, safety approvals and separation of certified controls from AI services."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request shipping and installation counts, fall/scooter false-negative tests, matched downtime data, safety approvals and separation of certified controls from AI services. Obtain model provenance and validation, prospective fault detection and false-alarm results. The Dutch health-report implementation is not proof of every Otis ONE feature or newer Chinese product. Partner-reported complaint reductions are not independently measured AI effects."
                       },
                       {
                           "id":  "SP0000075362",
@@ -5313,11 +5313,11 @@
                           "historical_case_ids":  [
 
                                                   ],
-                          "eligibility":  "pending",
-                          "protocol_status":  "not_started",
+                          "eligibility":  "eligible",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request deployment coverage, non-AI forecasting comparisons, parts availability metrics and predictive-maintenance false alarms."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request deployment coverage, non-AI forecasting comparisons, parts availability metrics and predictive-maintenance false alarms. Identify the inventory model, training and evaluation process, deployed version, customer cohorts and matched fill-rate baseline. Annual-report PDF retrieval failed; the accessible earnings release independently establishes the company claim. Autonomous trucks are outside this pass."
                       },
                       {
                           "id":  "SP0000075677",
@@ -5353,16 +5353,16 @@
                           "id":  "SP0001327567",
                           "company":  "Palo Alto Networks",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates. Additional evidence request: Retrieve the original MITRE scenario-level record and match it to the marketing scope; detection percentage is not universal protection."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain actual feature release notes and the underlying MTTR/manual-effort study populations, exclusions and analyst handoff/error rates. Additional evidence request: Retrieve the original MITRE scenario-level record and match it to the marketing scope; detection percentage is not universal protection. 100 is a scoped screening judgment, not a guarantee or 100% first-stage detection rate. Whole-product testing cannot attribute outcomes solely to ML, establish future protection, or validate XSIAM frontier-model investigations. Cost outputs are modeled. Seven-year exclusivity and universal zero-friction language were not validated. Three scenarios reached phase two; phase-three metrics are N/A, not separately tested perfection."
                       },
                       {
                           "id":  "SP0000076334",
@@ -5389,10 +5389,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request accuracy denominator, sampled conversations and adjudication rules, unflagged errors, escalation/rework time, comparable human workloads and independent replication."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request accuracy denominator, sampled conversations and adjudication rules, unflagged errors, escalation/rework time, comparable human workloads and independent replication. Request accuracy denominator, errors and corrections, call selection, escalation handling, sampled outputs and an independent evaluation. Vendor interviews and derivative case aggregators are not independent performance corroboration."
                       },
                       {
                           "id":  "SP0001633917",
@@ -8668,16 +8668,16 @@
                           "id":  "CSI002916",
                           "company":  "Shennan Circuits Co., Ltd.",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need end-market mix and shipment/acceptance records; manufacturing expansion is a separate driver."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "No held-out defect dataset or false-negative baseline reviewed; the older supplier account does not establish 2026 performance across all factories."
                       },
                       {
                           "id":  "CSI002920",
@@ -8689,10 +8689,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need released vehicle/software versions, command accuracy, unsafe-action tests and driver interaction outcomes."
+                          "remaining_questions":  "Obtain award methodology/full text and vehicle-specific availability/performance tests. An inaccessible award page is not evidence the award is fabricated."
                       },
                       {
                           "id":  "CSI002938",
@@ -8704,10 +8704,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Verify construction, customer qualification, utilization and revenue milestones before treating plans as outcomes."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Need inspection model/provider identification, before-and-after defect rates, staffing scope and customer acceptance. Do not equate new PCB capacity with AI software capability."
                       },
                       {
                           "id":  "CSI003816",
@@ -8719,70 +8719,70 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Limited retrieved text; inspect plant inspection and maintenance technology disclosures and distinguish parent-group projects."
+                          "remaining_questions":  "Verify listed-company ownership/control of cited operations, current system use and human oversight; no nuclear safety assurance or washing allegation inferred."
                       },
                       {
                           "id":  "CSI300014",
                           "company":  "Eve Energy Co Ltd",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need deployment dates, cycle times and intervention rates; avoid counting2027 plans as delivered2026 benefits."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "No raw production logs or controlled AI-only comparison reviewed. Forecast2000 robot/agent badges and TSZ safety claims are not covered by this score."
                       },
                       {
                           "id":  "CSI300015",
                           "company":  "Aier Eye Hospital Group Co Ltd",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need device authorization and prospective sensitivity/specificity by disease and population, physician oversight and patient outcomes."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Read the peer-reviewed paper and inspect code/deployment evaluations before validating institutional counts, accuracy or privacy guarantees; clinical outcomes remain unscored."
                       },
                       {
                           "id":  "CSI300033",
                           "company":  "Hithink Royalflush Information Network Co.,Ltd.",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  80,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need factual accuracy, source freshness, user task outcomes and product-level attribution. Additional evidence request: Obtain a documented link between the sanctioned promotion and the particular marketed AI advisory product before assigning an AI-washing score."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established."
                       },
                       {
                           "id":  "CSI300059",
                           "company":  "East Money Information Co Ltd",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request hallucination audits, live-data freshness, suitability safeguards and feature-level usage/outcome tests."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Newer Work features,100% traceable data claim, report accuracy, suitability and performance benefits remain unvalidated. App-store developer text is not Apple verification."
                       },
                       {
                           "id":  "CSI300122",
@@ -8793,26 +8793,26 @@
                           "historical_case_ids":  [
 
                                                   ],
-                          "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "eligibility":  "pending",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need attributable AI disclosures and system details; limited search does not establish absence of AI."
+                          "remaining_questions":  "Seek named research collaborations, internal tools or technical disclosures; distinguish publisher AI-written news disclaimers from Zhifei\u0027s own activities."
                       },
                       {
                           "id":  "CSI300124",
                           "company":  "Shenzhen Inovance Technology Co Ltd",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need accepted-code share, rework/security failures and predictive-maintenance false alarms; distinguish generated-code percentage from productivity."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Older mask-line implementation does not validate all2026 iFG products, code productivity, customer revenue or general defect accuracy. No independent replication of laboratory percentages reviewed."
                       },
                       {
                           "id":  "CSI300251",
