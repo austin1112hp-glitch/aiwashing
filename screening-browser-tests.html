@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Screening browser checks</title>
+<body><pre id="out">Starting</pre><iframe title="Screening" height="820" style="border:0"></iframe>
+<script>
+const output=document.querySelector('pre'),frame=document.querySelector('iframe');
+frame.width=new URLSearchParams(location.search).get('width')||(window.innerWidth<=500?375:window.innerWidth);
+let tests=0;
+function check(value,label){if(!value)throw Error(label);tests++;}
+frame.onload=()=>{
+ try{
+ const d=frame.contentDocument,w=frame.contentWindow,$=id=>d.getElementById(id);
+ const fire=(id,value,event='change')=>{$(id).value=value;$(id).dispatchEvent(new w.Event(event,{bubbles:true}));};
+ const type=text=>fire('company-choice',text,'input');
+ const choose=text=>{type(text);$('company-choice').dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter',bubbles:true}));};
+ const fits=()=>d.documentElement.scrollWidth<=d.documentElement.clientWidth+1;
+ check($('company-suggestions').hidden&&fits(),'initial viewport');
+ $('filter-panel').open=true;
+ fire('market','sp500');fire('min','97','input');fire('max','97','input');
+ check($('match-count').textContent.startsWith('1 ')&&fits(),'combined range');
+ $('browse').click();
+ check($('browse-list').querySelectorAll('[data-company]').length===1,'browse filter');
+ $('browse-list').querySelector('button').click();
+ check($('result-title').textContent.includes('eBay')&&$('company-result').textContent.includes('97')&&fits(),'selection');
+ check(!$('company-result').querySelector('.source-list'),'compact default');
+ $('why-open').focus();$('why-open').click();
+ check($('why').open&&d.activeElement===$('close-why'),'modal focus');
+ check($('report-body').textContent.includes('100 − (2 + 0 + 1 + 0) = 97')&&$('report-body').querySelector('.source-list a'),'math and sources');
+ check($('why').scrollWidth<=$('why').clientWidth+1,'modal overflow '+$('why').scrollWidth+'/'+$('why').clientWidth);
+ $('close-why').click();check(!$('why').open&&d.activeElement===$('why-open'),'restore focus');
+ $('reset-filters').click();check($('company-suggestions').hidden&&$('min').value==='','clear filters');
+ type('平安银行');check($('company-suggestions').textContent.includes('Ping An')&&!/[\u4e00-\u9fff]/.test($('company-suggestions').textContent),'English result');
+ choose('000001');check($('result-title').textContent.includes('Ping An'),'stock code');
+ choose('AAPL');check($('company-result').textContent.includes('Historical'),'historical scope');
+ const icon=d.querySelector('#company-result .company-logo img');
+ check(icon?.getAttribute('src')==='assets/logos/apple.svg','local mark');
+ icon.dispatchEvent(new w.Event('error'));check(!icon.isConnected&&d.querySelector('#company-result .company-logo').textContent.trim(),'fallback');
+ const all=w.ScreeningDirectory.entries('all',w.AICompanyData,w.SP500Data,w.CSI300Data,w.TSXData),rows=all.map(c=>w.ScreeningDirectory.assess(c,w.AICompanyData,w.AICompanyScreening));
+ const withMarks=all.filter(c=>w.CompanyLogos.html(c.id,c.company).includes('<img'));
+ check(withMarks.every(c=>c.id in w.CompanyLogos.mapping||w.CompanyMarks[c.id]),'mapped ids');
+ const scored=rows.filter(a=>a.score!==null),concerns=scored.filter(a=>a.score<100);
+ output.textContent=tests+' passed at '+w.innerWidth+'px. Entries '+all.length+', mapped '+withMarks.length+', scored '+scored.length+', concerns '+concerns.length+', conditional '+scored.filter(a=>a.conditional).length;
+ }catch(e){output.textContent='Failed after '+tests+' checks. '+e.message;}
+};
+frame.src='aiwashingdetector.html';
+</script></body></html>

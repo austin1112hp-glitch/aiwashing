@@ -20,7 +20,7 @@ Missing sources, no search results and provider blocks never establish that a co
 
 ## Scores and historical evidence
 
-The existing company rubric is unchanged: the lowest supported claim score determines the aggregate. Insufficient evidence stays null. Public claims alone do not justify either a concern deduction or a score of 100. Scoring requires evidence matched to the claim and a reasoned extent assessment.
+The [v2 scoring method](methodology.html#rubric) accepts integer scores from 0 through 100. It retains historical evidence and the largest deduction plus a capped contribution from additional independent incidents. Insufficient evidence stays null. Public claims alone do not justify either a concern deduction or a score of 100. Scoring requires evidence matched to the claim and a reasoned extent assessment.
 
 Thomson Reuters retains the existing AW046 historical assessment, including its conditional status and limitations. This is not a refreshed current-company verdict. All historical training cases remain in the case library; they are not added as separate company options.
 

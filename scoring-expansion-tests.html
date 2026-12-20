@@ -3,6 +3,7 @@
 <script src="aiwashing-company-core.js"></script>
 <script src="aiwashing-company-data.js"></script>
 <script src="screening-directory.js"></script>
+<script src="directory-v2-tests.js"></script>
 <script src="sp500-screening-data.js"></script>
 <script src="csi300-screening-data.js"></script>
 <script src="tsx-screening-data.js"></script>
@@ -24,8 +25,12 @@ const D=ScreeningDirectory,C=AICompanyData,P=SP500Data,Q=CSI300Data,T=TSXData,S=
 const targets=batch.updates.filter(u=>u.record.overall_score!==null).map(u=>({id:u.id,company:u.record.company,symbols:u.record.symbols,score:u.record.overall_score,conditional:!!u.record.claims.find(c=>c.research_pass_id===batch.pass_id).conditional}));
 for(const c of [...P.companies,...Q.companies]){if(!c.company_review?.research_protocol)continue;const a=D.assess(c,C,S);if(a.score===null)continue;const claim=c.company_review.claims.filter(x=>x.score!==null).at(-1);if(claim)targets.push({id:c.id,company:c.company,symbols:c.symbols,score:a.score,conditional:a.conditional,claim:claim.claim});}
 for(const status of ['not_applicable','pending_review','insufficient_evidence']){const c=[...P.companies,...Q.companies].find(c=>D.classification(c)===status&&c.company_review?.claims?.length&&c.eligibility?.reason);if(c){const a=D.assess(c,C,S);targets.push({id:c.id,company:c.company,symbols:c.symbols,score:null,conditional:false,claim:c.company_review.claims[0].claim,status});}}
+for(const c of P.companies){
+ const a=D.assess(c,C,S),claim=a.review?.claims.find(x=>x.original_score!=null);
+ if(claim)targets.push({id:c.id,company:c.company,symbols:c.symbols,score:a.score,conditional:a.conditional,claim:claim.claim,migrated:true});
+}
 const env={ScreeningDirectory:D,AICompanyData:C,SP500Data:P,CSI300Data:Q,TSXData:T,AICompanyScreening:S,AIReview,ResearchVisuals,CompanyLogos:{html:()=>'',mount:()=>{}}};
-const results=[...runEligibilityTests(D),...runAICompanyTests(S,C),...runDirectoryTests(D,C,P,S),...runCSI300Tests(D,C,P,Q,S),...runTSXTests(D,C,P,Q,T,S),...runResearchVisualTests(ResearchVisuals),...runAIReviewTests(AIReview),...runScoringExpansionUITests(env,source,targets)];
+const results=[...runDirectoryV2Tests(D,C,P,Q,T,S),...runEligibilityTests(D),...runAICompanyTests(S,C),...runDirectoryTests(D,C,P,S),...runCSI300Tests(D,C,P,Q,S),...runTSXTests(D,C,P,Q,T,S),...runResearchVisualTests(ResearchVisuals),...runAIReviewTests(AIReview),...runScoringExpansionUITests(env,source,targets)];
 for(const r of results){const li=document.createElement('li');li.className=r.pass?'pass':'fail';li.textContent=(r.pass?'PASS: ':'FAIL: ')+(r.name||r.id)+(r.error?' — '+r.error:'');document.getElementById('results').append(li);}
 document.getElementById('status').textContent=results.filter(r=>r.pass).length+' / '+results.length+' checks passed.';
 }catch(error){document.getElementById('status').textContent='Unable to finish: '+error.message;}

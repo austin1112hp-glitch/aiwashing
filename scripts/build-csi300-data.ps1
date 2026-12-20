@@ -1,4 +1,5 @@
 $ErrorActionPreference='Stop'
+. (Join-Path $PSScriptRoot 'score-rules.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $eligibility=@{}
 if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
@@ -17,10 +18,10 @@ foreach($file in Get-ChildItem -LiteralPath $root -Filter 'csi300-reviews-*.json
   foreach($c in $r.claims){
    if(!$c.claim -or !$c.evidence -or !$c.reasoning -or !$c.limitations){throw "Incomplete claim $($r.id)"}
    foreach($id in @($c.source_ids)+@($c.evidence_source_ids)){if($id -notin $ids){throw "Missing source reference $($r.id) $id"}}
-   if($null -ne $c.score -and ($c.score -notin @(0,20,40,60,80,100) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){throw "Invalid score $($r.id)"}
+   if($null -ne $c.score -and (!(Test-ClaimScore $c) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){throw "Invalid score $($r.id)"}
   }
   $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
-  if($scores.Count){if($r.overall_score -ne ($scores|Measure-Object -Minimum).Minimum){throw "Wrong aggregate $($r.id)"}}
+  if($scores.Count){if($r.overall_score -ne (Get-ReviewScore $r.claims)){throw "Wrong aggregate $($r.id)"}}
   elseif($null -ne $r.overall_score){throw "Unsupported score $($r.id)"}
   if($r.review_status -eq 'excluded' -and (!$r.exclusion_note -or $null -ne $r.overall_score)){throw "Invalid exclusion $($r.id)"}
   $reviews[$r.id]=$r

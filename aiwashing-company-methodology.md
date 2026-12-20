@@ -1,8 +1,8 @@
 # Automatic company screening
 
-**Company review update (November 30, 2026):** Company screening is at `aiwashingdetector.html`; `index.html` is the research homepage. Search covers dated S&P 500, CSI 300 and TSX rosters. Historical examples are training material in `aiwashingcases.html`, not selectable screening targets. Relevant historical evidence remains linked to matched companies where applicable. The rubric applies to supported reviewed claims; discovery leads and insufficient evidence remain unscored.
+**Company review update (December 20, 2026):** Company screening is at `aiwashingdetector.html`; `index.html` is the research homepage. Search covers dated S&P 500, CSI 300 and TSX rosters. Historical examples are training material in `aiwashingcases.html`, not selectable screening targets. Relevant historical evidence remains linked to matched companies where applicable. The rubric applies to supported reviewed claims; discovery leads and insufficient evidence remain unscored.
 
-Version 1.0.0. Scoring profiles reviewed October 31, 2026. Underlying library snapshot October 24, 2026.
+Directory rubric v2. Historical library v1.0.0 scoring profiles reviewed October 31, 2026. Underlying library snapshot October 24, 2026.
 
 ## Use
 
@@ -16,7 +16,7 @@ The earlier manual workflow remains at `aiwashingreview.html` for optional inves
 
 ## What is automatic, and what is reviewed
 
-The application automatically selects the relevant stored evidence, evaluates its reviewed extent profile against the fixed rubric, distinguishes procedural status, and builds a sourced report. It does not independently inspect systems or retrieve new web evidence when a company is selected.
+The application automatically selects the relevant stored evidence, evaluates its reviewed extent profile against the versioned rubric, distinguishes procedural status, and builds a sourced report. It does not independently inspect systems or retrieve new web evidence when a company is selected.
 
 Each record's `screening` object contains an editorial extent level, one or more pattern types, the source-based inclusion rationale and the scoring review date. These annotations were assigned from the existing claim, outcome and limitations. The source evidence has not been newly re-verified merely because the scoring annotation has a later date.
 
@@ -24,7 +24,9 @@ This makes the process reproducible and inspectable, but not an independently va
 
 ## Score direction and calculation
 
-**Overall score = 100 − extent deduction.**
+**Claim score = 100 − gap (0–50) − stakes (0–20) − reach (0–15) − separate omission (0–15).**
+
+See the [version 2 point rules and worked comparisons](methodology.html#rubric). Original v1 records retain these anchors unless a specific reassessment is documented in screening-directory.js. Original and revised scores are available in the company JSON report.
 
 | Level | Extent | Deduction | Score |
 | --- | --- | --- | --- |
@@ -35,13 +37,13 @@ This makes the process reproducible and inspectable, but not an independently va
 | 4 | Fabricated validation, concealed human delivery or materially misleading AI-linked investment results | 80 | 20 |
 | 5 | Advertised AI function/trading operation described as absent, unused or wholly fictitious | 100 | 0 |
 
-The strongest described gap sets the extent category. These broad editorial anchors are designed to avoid false numerical precision. They are not calibrated to measured losses, fraud prevalence or probability. Overlapping type labels are not summed. Company size, penalties, valuation and number of news articles do not affect the score.
+These are reference anchors for the integer scale. These broad editorial anchors are designed to avoid false numerical precision. They are not calibrated to measured losses, fraud prevalence or probability. Overlapping type labels are not summed. Company size, penalties, valuation and number of news articles do not affect the score.
 
 100 means no identified concern in the reviewed scope, not proof that a company never engages in AI washing. A company with missing or unreviewed evidence gets no score, rather than a default 100. The current selected concern library has no level-0 records. That is selection bias, not an industry-wide result.
 
 ## Aggregating company reviews
 
-Each company review identifies the exact claims examined, evidence, source references, reasoning and limits. Only claims with a permitted score, reasoning, evidence and valid source references enter the aggregate. The lowest supported score determines the company display, retaining linked historical concerns. Unknown claims do not become 100 and cannot cancel a concern. An aggregate of 100 only describes the reviewed scope, even when other claims remain unresolved.
+Each company review identifies the exact claims examined, evidence, source references, reasoning and limits. Only claims with a permitted score, reasoning, evidence and valid source references enter the aggregate. The [v2 scoring method](methodology.html#rubric) accepts integer scores from 0 through 100. It retains historical evidence and the largest deduction plus a capped contribution from additional independent incidents. Within each incident use the lowest supported score. Deduct the ceiling of one quarter of each additional incident’s penalty, capped at 20 extra points overall and floored at zero. Unseparated incidents count once. Unknown claims do not become 100 and cannot cancel a concern. An aggregate of 100 only describes the reviewed scope, even when other claims remain unresolved.
 
 The score is a transparent editorial screening judgment, not a validated statistical model. A sparse review or missing public benchmark does not itself establish washing. A no-claim exclusion requires an explicit scope disclaimer and remains unscored. The displayed date is the review date, not a guarantee that all sources describe current behavior.
 
@@ -63,7 +65,7 @@ Corrections and subsequent improvements are preserved in the report. The number 
 
 ## Pattern types
 
-Misrepresented AI use; overstated automation; overstated performance; misleading AI-linked returns; overstated safeguards; misrepresented origin/affiliation; overstated availability; missing material qualifications; misleading validation/benchmarks.
+The [eleven mechanisms](methodology.html) cover fabricated AI use, overstated autonomy, concealed human work, inflated performance, misrepresented expertise, overstated availability, false provenance, unsupported returns or productivity, omissions, safety and misleading validation. Historical profiles keep their original category codes.
 
 A type label describes the suspected or documented mechanism. It inherits the same evidence qualifications as the overall assessment.
 
@@ -74,7 +76,7 @@ A type label describes the suspected or documented mechanism. It inherits the sa
 - `aiwashing-company.js`: search suggestions, automatic rendering and exports.
 - `screening-directory.js`: combined roster selection and assessment handling.
 - `sp500-screening-data.js`, `csi300-screening-data.js`, `tsx-screening-data.js`: generated market datasets; update their source review records and run the corresponding build scripts.
-- `aiwashing-company.css`: company selection and report styles.
+- `screening-ui.css` and `research-design.css`: company selection and report styles.
 - `aiwashing-company-tests.html`: browser-runnable scoring checks.
 
 When updating evidence, review the underlying case, qualifications and scoring annotation together. Update snapshot and review dates accurately. Do not change a profile based on a company name or raw keyword counts.

@@ -1,3 +1,4 @@
+param([switch]$PageOnly)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $utf8=New-Object Text.UTF8Encoding($false)
@@ -5,6 +6,7 @@ $datasetPath=Join-Path $root 'aiwashing-cases.json'
 $htmlPath=Join-Path $root 'aiwashingcases.html'
 $dataset=Get-Content -Raw -Encoding UTF8 $datasetPath|ConvertFrom-Json
 $training=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'historical-case-training.json')|ConvertFrom-Json
+$proposals=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'historical-prevention.json')|ConvertFrom-Json
 $notes=@{}
 foreach($n in $training.cases){
  if($notes.ContainsKey($n.id)){throw "Duplicate training record $($n.id)"}
@@ -23,14 +25,23 @@ foreach($c in $dataset.cases){
  $start=$html.IndexOf('<details class="case-record" id="'+$c.id+'"')
  if($start -lt 0){throw "HTML case missing $($c.id)"}
  $next=$html.IndexOf('<details class="case-record"',($start+1))
- if($next -lt 0){$next=$html.IndexOf('</section></main>',$start)}
+ if($next -lt 0){$next=$html.IndexOf('</main>',$start)}
  if($next -lt 0){throw "Case boundary missing $($c.id)"}
  $block=$html.Substring($start,$next-$start)
  $end=$block.LastIndexOf('</details>')
  if($end -lt 0){throw "Case closing element missing $($c.id)"}
  $items=($n.records_to_check|ForEach-Object {'<li>'+(Encode $_)+'</li>'}) -join ''
  $addition='<!-- training-start:'+$c.id+' --><div class="training-notes" aria-labelledby="'+$c.id+'-training"><h3 id="'+$c.id+'-training">Case analysis and policy training</h3><p>'+(Encode $n.analysis)+'</p><div class="training-grid"><div><h4>Evidence to examine</h4><p class="sources">Suggested investigative records; not additional evidence obtained for this case.</p><ul>'+$items+'</ul></div><div><h4>Review exercise</h4><p>'+(Encode $n.review_exercise)+'</p><details class="discussion-guide"><summary>Discussion guide</summary><p>'+(Encode $n.teaching_point)+'</p></details></div></div><p class="sources">Editorial expansion: '+$training.expanded_on+'. Based on the cited historical record above; its evidence status, response and limitations still apply.</p></div><!-- training-end:'+$c.id+' -->'
+ $control=$proposals.($c.id)
+ if(!$control){throw "Missing prevention control $($c.id)"}
+ $proposal='<aside class="case-proposal"><h4>Proposed company safeguard</h4><p>'+(Encode $control)+'</p><p class="sources"><a href="policy.html#prevention">Original policy proposal</a> for the scenario above. Applicability depends on the facts and jurisdiction.</p></aside>'
+ $addition=$addition.Replace('<p class="sources">Editorial expansion:', $proposal+'<p class="sources">Editorial expansion:')
  $html=$html.Insert($start+$end,$addition)
+}
+if($PageOnly){
+ [IO.File]::WriteAllText($htmlPath,$html,$utf8)
+ Write-Output 'Rendered 100 cases and proposed safeguards. Evidence files unchanged.'
+ return
 }
 $dataset|Add-Member -NotePropertyName training_expanded_on -NotePropertyValue $training.expanded_on -Force
 $dataset|Add-Member -NotePropertyName training_basis -NotePropertyValue $training.basis -Force

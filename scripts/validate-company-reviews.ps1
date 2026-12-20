@@ -1,4 +1,5 @@
 $ErrorActionPreference='Stop'
+. (Join-Path $PSScriptRoot 'score-rules.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $roster=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'sp500-roster.json')|ConvertFrom-Json
 $reviews=@(Get-ChildItem -LiteralPath $root -Filter 'research-*-reviews.json'|ForEach-Object {Get-Content -Raw -Encoding UTF8 $_.FullName|ConvertFrom-Json|ForEach-Object {$_}})
@@ -21,10 +22,10 @@ foreach($r in $reviews){
  foreach($c in $r.claims){
   if(!$c.claim -or !$c.reasoning -or !$c.limitations){$issues+="Missing claim reasoning $($r.id)"}
   foreach($id in @($c.source_ids)+@($c.evidence_source_ids)){if($id -notin $sourceIds){$issues+="Missing source reference $($r.id) $id"}}
-  if($null -ne $c.score -and ($c.score -notin @(0,20,40,60,80,100) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){$issues+="Invalid scored claim $($r.id)"}
+  if($null -ne $c.score -and (!(Test-ClaimScore $c) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){$issues+="Invalid scored claim $($r.id)"}
  }
  $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
- if($scores.Count){if($r.overall_score -ne ($scores|Measure-Object -Minimum).Minimum){$issues+="Wrong aggregate $($r.id)"}}
+ if($scores.Count){if($r.overall_score -ne (Get-ReviewScore $r.claims)){$issues+="Wrong aggregate $($r.id)"}}
  elseif($null -ne $r.overall_score){$issues+="Unsupported aggregate $($r.id)"}
  if($r.review_status -eq 'excluded' -and (!$r.exclusion_note -or $null -ne $r.overall_score)){$issues+="Invalid exclusion $($r.id)"}
 }

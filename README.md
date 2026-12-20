@@ -1,5 +1,11 @@
 # AI Claim Review
 
+Start with [screening](aiwashingdetector.html), the [v2 rubric and generated three-market counts](methodology.html), and [policy and regulation](policy.html). Company exports include the current calculation and retain the legacy score. The source snapshots preserve the original reviewed values. After rebuilding market data run `scripts/update-home-stats.ps1` and `scripts/validate-site-pages.ps1`. See the [implementation report](implementation-report.md).
+
+## Research history
+
+Older counts and statements about unfinished work below describe individual checkpoints.
+
 The extended December research pass is ongoing. Use the [live progress report](deep-review-report.html) and [complete queue](deep-review-progress.json) for current S&P 500 and CSI 300 coverage; the older dated reports below are checkpoints, not current totals. Screening now distinguishes assessed, insufficient-evidence, N/A and pending-eligibility records and displays overall and eligible coverage. Protocol completion is tracked separately from numerical assessment.
 
 New records are saved in `dec10-*-batchNN.json`. Run `scripts/apply-deep-review.ps1` on a specified batch, then the eligibility, S&P/CSI data and deep-review-progress builders. The importer backs up files and validates source metadata and references before mutation. `scoring-expansion-tests.html` includes every new scored company's selection and JSON/HTML exports. During this pass, a PowerShell serialization problem was repaired from the complete generated dataset; all 500 S&P records were recovered and validated. Two hundred uncommitted follow-up snapshots were regrouped in `followup-recovered-updates.json`; the other 199 retain their tracked-file grouping.

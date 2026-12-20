@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-$pages = @('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','aiwashingreview.html')
-$labels = @('Home','Screening','Understanding','Case library','Methodology','Advanced review')
+$pages = @('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','policy.html','aiwashingreview.html')
+$labels = @('Home','Screening','Understanding','Case library','Methodology','Policy &amp; regulation','Advanced review')
 foreach ($page in $pages) {
  $path = Join-Path $root $page
  $html = Get-Content -LiteralPath $path -Raw -Encoding UTF8
@@ -21,6 +21,8 @@ foreach ($page in $pages) {
   $html=[regex]::Replace($html,'<div class="empty-icon" aria-hidden="true">.*?</div>','')
   $html=$html.Replace('<h2>Your assessment starts here</h2>','<div class="empty-icon" aria-hidden="true">&#8981;</div><h2>Your assessment starts here</h2>')
  }
+ $html=$html.Replace('<script defer src="company-marks.js"></script>','')
+ $html=$html.Replace('<script defer src="company-logos.js">','<script defer src="company-marks.js"></script><script defer src="company-logos.js">')
  # Run the shared enhancement only after its identity helper has loaded.
  $html=$html.Replace('<script defer src="site-interactions.js"></script>','')
  $html=$html.Replace('</head>','<script defer src="site-interactions.js"></script></head>')

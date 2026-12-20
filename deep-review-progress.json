@@ -1,8 +1,8 @@
 {
     "schema":  "deep-review-progress/1",
-    "updated_on":  "2026-12-17",
+    "updated_on":  "2026-12-20",
     "complete":  false,
-    "interpretation":  "Scores apply only to sufficiently substantiated claims. Legacy eligibility is a source-record audit, not a fresh external investigation. Completed protocols may retain unresolved evidence gaps. Active queue excludes N/A. Historical-linked scores are retained in display coverage.",
+    "interpretation":  "review_score preserves the original market review before directory reassessments or linked history. Use the company export for the current calculation. Scores apply only to sufficiently substantiated claims. Legacy eligibility is a source-record audit, not a fresh external investigation. Completed protocols may retain unresolved evidence gaps. Active queue excludes N/A. Historical-linked scores are retained in display coverage.",
     "metrics":  [
                     {
                         "market":  "sp500",
@@ -24,33 +24,33 @@
                         "market":  "csi300",
                         "companies":  300,
                         "scored_before":  10,
-                        "scored_after":  65,
-                        "overall_coverage":  21.67,
+                        "scored_after":  67,
+                        "overall_coverage":  22.33,
                         "eligible":  278,
-                        "eligible_coverage":  23.38,
+                        "eligible_coverage":  24.1,
                         "not_applicable":  1,
                         "pending_eligibility":  21,
                         "eligibility_review_coverage":  93,
-                        "protocol_complete":  131,
-                        "protocol_completion_coverage":  43.67,
-                        "new_protocol_started":  160,
-                        "remaining_active":  234
+                        "protocol_complete":  149,
+                        "protocol_completion_coverage":  49.67,
+                        "new_protocol_started":  180,
+                        "remaining_active":  232
                     },
                     {
                         "market":  "combined",
                         "companies":  800,
                         "scored_before":  127,
-                        "scored_after":  220,
-                        "overall_coverage":  27.5,
+                        "scored_after":  222,
+                        "overall_coverage":  27.75,
                         "eligible":  770,
-                        "eligible_coverage":  28.57,
+                        "eligible_coverage":  28.83,
                         "not_applicable":  2,
                         "pending_eligibility":  28,
                         "eligibility_review_coverage":  96.5,
-                        "protocol_complete":  231,
-                        "protocol_completion_coverage":  28.88,
-                        "new_protocol_started":  277,
-                        "remaining_active":  578
+                        "protocol_complete":  249,
+                        "protocol_completion_coverage":  31.12,
+                        "new_protocol_started":  297,
+                        "remaining_active":  576
                     }
                 ],
     "companies":  [
@@ -11029,10 +11029,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Compare actual marketing with this research-stage qualifier; obtain engineering validation and human approval controls."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain customer acceptance tests and matched baselines; do not treat society hosting as independent confirmation. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601628",
@@ -11044,10 +11044,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Test Mandarin/dialect recognition, accessibility and wrong-page routing; service-page count is not a resolution rate."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain the chatbot\u0027s contemporaneous service promise, model identity and company response; do not equate chatbot limitations with false claims about automated claims settlement. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601633",
@@ -11074,10 +11074,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Require baseline timing, sample sizes, human approvals and failed transactions; do not equate sales volume with AI correctness."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request the standard, actual test results and procurement acceptance; distinguish standardization from certification of every application. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601668",
@@ -11089,10 +11089,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Separate parent-group and listed-issuer projects; request project-level acceptance tests and structural safety review."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request measured error rates, representative plan sets and learned-model provenance; rules and standards databases alone do not establish AI performance. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601669",
@@ -11104,10 +11104,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain model-specific acceptance results, design-error comparisons and pilot-versus-commercial status."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain named subsidiary boundaries, technical delivery and actual-use validation. Product counts and awards do not measure output quality. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601688",
@@ -11119,10 +11119,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Review customer-facing performance promises, suitability, execution errors and human escalation. Assets under management cannot validate AI."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Match app package/version and contemporaneous promises before scoring a mismatch. This review does not validate suitability, returns or the claimed full feature set. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601689",
@@ -11134,10 +11134,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Verify delivered units and robot-related revenue separately from capacity plans; do not classify mechanical actuators as fake AI merely because inference occurs elsewhere."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Verify deliveries and AI-specific software claims separately; small revenue and ambitious capacity are not by themselves AI washing. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601698",
@@ -11149,10 +11149,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Require named operational models, outage or scheduling benchmarks and distinction between planned architecture and deployed functionality."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain issuer-specific model deployment and output evidence; do not transfer sister-company capabilities to this stock. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601727",
@@ -11164,40 +11164,40 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain individual agent usage, industrial acceptance and failure data; deployment count does not measure engineering accuracy."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain robot model provenance and inspection error rates. Government hosting and repeated issuer narrative are not independent performance tests. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601728",
                           "company":  "China Telecom Corporation Limited",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Verify fault denominator, excluded incidents, rollback rates and user-experience definition; preserve the human-review qualifier. Additional evidence request: Retrieve IDC\u0027s full protocol and score meanings plus network self-healing measurements; issuer descriptions of ratings are not independent replication."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "100 applies only to publication of the inspected model implementation. We did not run weights or verify comparative benchmarks, training-data legality, production reliability or newer TeleChat versions. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601766",
                           "company":  "CRRC Corporation Limited",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
-                          "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Do not infer unattended train safety from broad portfolio language; request named AI systems, rail certification and deployment-specific tests."
+                          "protocol_status":  "complete",
+                          "active":  false,
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "100 covers implementation/provenance only, with commercial-partner evidence. The advertised 24-hour-to-ten-second speedup, simulation fidelity and safety fitness have not been independently validated. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601788",
@@ -11209,10 +11209,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Seek customer-facing advertisements, deployed functions and error data. Brokerage profit growth is not AI performance evidence."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request acceptance records, actual deployment scope and compliance-review error rates; retain trial and future-tense qualifications. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601800",
@@ -11224,10 +11224,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain 2026 deployment updates, project acceptance and task error rates; retain distinction between parent-group demonstrations and issuer revenue."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain model provenance, named deployments and comparable quality/outcome tests; a token count or award does not substantiate effectiveness. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601816",
@@ -11239,10 +11239,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request operational acceptance, false-negative inspection rates and ownership boundaries with maintenance contractors."
+                          "remaining_questions":  "Recover the issuer presentation and verify operating ownership, model provenance and acceptance; do not credit a telecom partner\u0027s train-connectivity feature to the railway. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601818",
@@ -11254,10 +11254,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Seek tool-specific hallucination tests, restricted-data controls and independent control assurance; do not treat governance plans as already effective."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request text-to-query accuracy, hallucination and permission tests; separate 2,000 automation scenarios from learned-model applications. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601825",
@@ -11269,10 +11269,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain deployed application scope, human sign-off and credit fairness/error results; do not equate AI-sector financing with proprietary AI."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain the original test and matching phone-service promise/response. Do not infer intent from commentary or compare mobile-app access directly with phone routing. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601838",
@@ -11284,10 +11284,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Recruiting is not a claim of production success. Obtain product disclosures and model deployment records before evaluating any capability-performance gap."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Request completed procurement acceptance and pilot task outcomes; neither procurement plans nor restated management claims independently validate benefits. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601857",
@@ -11299,10 +11299,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Confirm listed-issuer deployments versus parent and sister companies; require reservoir, refining and safety validation rather than award nominations."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain diagnostic test-set composition, false-negative rates and field acceptance. Exhibition appearance does not establish broad production efficacy. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601868",
@@ -11314,10 +11314,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "complete",
                           "active":  true,
-                          "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request missed-risk and false-alert rates, human review logs and precise subsidiary coverage."
+                          "next_action":  "Protocol completed; retain unresolved evidence requirements.",
+                          "remaining_questions":  "Obtain exact models, representative document tests and independently verified labor savings; keep the reported before/after figures attributed to the issuer. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601872",
@@ -11329,10 +11329,10 @@
 
                                                   ],
                           "eligibility":  "eligible",
-                          "protocol_status":  "not_started",
+                          "protocol_status":  "incomplete",
                           "active":  true,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Seek vessel-level deployments, fuel or route baselines and maritime safety controls; training alone warrants neither a washing finding nor a clean score."
+                          "remaining_questions":  "Recover full technical and operating disclosures and distinguish planned products from deployment. No numerical assessment is supported by the accessible material. Earlier unresolved claims remain unresolved."
                       },
                       {
                           "id":  "CSI601877",

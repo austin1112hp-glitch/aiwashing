@@ -1,5 +1,6 @@
 param([string]$AsOf='2026-11-22')
 $ErrorActionPreference='Stop'
+. (Join-Path $PSScriptRoot 'score-rules.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $eligibility=@{}
 if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
@@ -12,6 +13,10 @@ $assessmentMap=@{}
 foreach($a in $assessments) {
   if($assessmentMap.ContainsKey($a.id)){throw "Duplicate company review: $($a.id)"}
   if($a.id -notin $roster.companies.id){throw "Review outside frozen roster: $($a.id)"}
+  foreach($claim in $a.claims){
+    if($null -ne $claim.score -and !(Test-ClaimScore $claim)){throw "Unsupported claim score $($a.id)"}
+  }
+  if((Get-ReviewScore $a.claims) -ne $a.overall_score){throw "Aggregate mismatch $($a.id)"}
   $assessmentMap[$a.id]=$a
 }
 function Is-AINews([string]$Title) {

@@ -1,4 +1,5 @@
 $ErrorActionPreference='Stop'
+. (Join-Path $PSScriptRoot 'score-rules.ps1')
 $root=Split-Path $PSScriptRoot -Parent
 $roster=Get-Content (Join-Path $root 'tsx-roster.json') -Raw -Encoding UTF8|ConvertFrom-Json
 $reviews=@{}
@@ -14,10 +15,10 @@ foreach($file in Get-ChildItem $root -Filter 'tsx-reviews-*.json'){
   foreach($c in $r.claims){
    if(!$c.claim -or !$c.evidence -or !$c.reasoning -or !$c.limitations){throw 'Incomplete claim'}
    foreach($id in @($c.source_ids)+@($c.evidence_source_ids)){if($id -notin $ids){throw 'Missing source reference'}}
-   if($null -ne $c.score -and ($c.score -notin @(0,20,40,60,80,100) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){throw 'Unsupported score'}
+   if($null -ne $c.score -and (!(Test-ClaimScore $c) -or !$c.source_ids.Count -or !$c.evidence_source_ids.Count)){throw 'Unsupported score'}
   }
   $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
-  if($scores.Count){if($r.overall_score -ne ($scores|Measure-Object -Minimum).Minimum){throw 'Aggregate mismatch'}}
+  if($scores.Count){if($r.overall_score -ne (Get-ReviewScore $r.claims)){throw 'Aggregate mismatch'}}
   elseif($null -ne $r.overall_score){throw 'Missing evidence cannot produce a score'}
   $reviews[$r.id]=$r
  }

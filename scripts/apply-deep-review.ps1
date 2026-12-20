@@ -1,5 +1,6 @@
 param([string[]]$Batches)
 $ErrorActionPreference='Stop'
+. (Join-Path $PSScriptRoot 'score-rules.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $updates=@{}
 foreach($batch in $Batches){foreach($r in (Get-Content -Raw -Encoding UTF8 (Join-Path $root $batch)|ConvertFrom-Json)){
@@ -11,10 +12,10 @@ foreach($batch in $Batches){foreach($r in (Get-Content -Raw -Encoding UTF8 (Join
  if(!$r.scope -or !$r.limitations -or !$r.overall_reasoning){throw "Missing scope $($r.id)"}
  foreach($c in $r.claims){
   foreach($id in @($c.source_ids)+@($c.evidence_source_ids)){if($id -notin $ids){throw "Missing source $($r.id): $id"}}
-  if($null -ne $c.score -and ($c.score -notin @(0,20,40,60,80,100) -or !$c.evidence -or !$c.reasoning -or !$c.limitations)){throw "Invalid assessment $($r.id)"}
+  if($null -ne $c.score -and (!(Test-ClaimScore $c) -or !$c.evidence -or !$c.reasoning -or !$c.limitations)){throw "Invalid assessment $($r.id)"}
  }
  $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
- if($scores.Count -and $r.overall_score -ne ($scores|Measure-Object -Minimum).Minimum){throw "Aggregate mismatch $($r.id)"}
+ if($scores.Count -and $r.overall_score -ne (Get-ReviewScore $r.claims)){throw "Aggregate mismatch $($r.id)"}
  if(!$scores.Count -and $null -ne $r.overall_score){throw "Unsupported score $($r.id)"}
  if(!$r.eligibility.reason -or !$r.research_protocol){throw "Missing eligibility/protocol $($r.id)"}
  $p=$r.research_protocol
