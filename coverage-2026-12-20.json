@@ -1,0 +1,2170 @@
+{
+  "reviewed_on": "2026-12-20",
+  "updates": [
+    {
+      "id": "TSXSHO0004",
+      "symbol": "SHOP",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Shopify Help Center | Creating workflows in Shopify Flow manually or from a template",
+          "url": "https://help.shopify.com/en/manual/shopify-flow/create/create-workflow",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Shopify Sidekick Test: When the AI Assistant Really Helps – Tante-E GmbH",
+          "url": "https://tante-e.com/en/blogs/tante-e-blog/shopify-sidekick-test",
+          "source_type": "Agency hands-on test",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Sidekick can draft a Shopify Flow workflow from a merchant’s natural-language instructions.",
+        "evidence": "Tante-E tested multiple tasks and found workflow creation consistently usable. It found substantially poorer results for theme edits, data maintenance and KPI analysis.",
+        "reasoning": "The agency tested the same workflow-creation action documented in Shopify Help. Its success supports this capability even though other tasks performed poorly.",
+        "limitations": "Do not generalize this result to other actions or a guarantee of correct analytics. Earlier approval and store-data questions remain open.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The agency tested the same workflow-creation action documented in Shopify Help. Its success supports this capability even though other tasks performed poorly.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The agency tested the same workflow-creation action documented in Shopify Help. Its success supports this capability even though other tasks performed poorly. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCOV0004",
+      "symbol": "CVO",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Coveo Wins CMSWire IMPACT Award for Best Use of AI in Customer Service with Coveo Relevance Generative Answering :: Coveo Solutions Inc. (CVO)",
+          "url": "https://ir.coveo.com/en/news-events/press-releases/detail/373/coveo-wins-cmswire-impact-award-for-best-use-of-ai-in",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Xero unveils new GenAI-driven search helping customers get answers faster | Xero US",
+          "url": "https://www.xero.com/us/media-releases/xero-unveils-generated-answers-available-in-xero-central/",
+          "source_type": "Customer implementation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Coveo’s generative answers were deployed in the Xero Central support service.",
+        "evidence": "Xero describes its own customer support implementation and explicitly names Coveo as the partner providing generated answers.",
+        "reasoning": "The named customer, feature and support site coincide. A live answer feature is corroborated separately from Coveo’s award announcement.",
+        "limitations": "The customer is a commercial partner. This does not test answer correctness, deflection or leadership claims.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The named customer, feature and support site coincide. A live answer feature is corroborated separately from Coveo’s award announcement.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The named customer, feature and support site coincide. A live answer feature is corroborated separately from Coveo’s award announcement. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXDTW0001",
+      "symbol": "DTOL",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Generate quiz questions using D2L Lumi Quiz - Brightspace",
+          "url": "https://community.d2l.com/brightspace/kb/articles/26321-generate-quiz-questions-using-d2l-lumi-question",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Generate Quiz Questions - eLearning Lansing Community College",
+          "url": "https://elearning.lcc.edu/instructors/help/ai/lumi/quizzes/question.html",
+          "source_type": "College instructor guide",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "D2L Lumi can generate quiz questions and optional answer feedback for instructor review in Brightspace.",
+        "evidence": "Lansing Community College’s instructor guide shows the generation workflow, feedback option and how to approve questions.",
+        "reasoning": "An institution documents the same user controls and output type. This supports the availability of instructor-assisted generation.",
+        "limitations": "Teaching instructions provide no controlled evidence of learning gains, completion rates or question quality.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "An institution documents the same user controls and output type. This supports the availability of instructor-assisted generation.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "An institution documents the same user controls and output type. This supports the availability of instructor-assisted generation. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXX-1475",
+      "symbol": "XNDU",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Xanadu | Machine learning and AI",
+          "url": "https://xanadu.ai/solutions/machine-learning/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Using PennyLane with Amazon Braket - Amazon Braket",
+          "url": "https://docs.aws.amazon.com/braket/latest/developerguide/hybrid.html",
+          "source_type": "Platform integration guide",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Xanadu’s PennyLane framework supports differentiable training of quantum circuits for machine learning.",
+        "evidence": "Amazon Braket documents integration with PennyLane, including how circuit parameters can be trained using differentiable programming.",
+        "reasoning": "The platform integration and technical instructions support the specific trainable-circuit capability in the claim.",
+        "limitations": "No inference about superiority over classical methods, practical speed or commercial adoption.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The platform integration and technical instructions support the specific trainable-circuit capability in the claim.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The platform integration and technical instructions support the specific trainable-circuit capability in the claim. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXV-04085",
+      "symbol": "WELL",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "WELL Health · Third quarter management discussion, 2025",
+          "url": "https://well.company/wp-content/uploads/2025/11/WELL-Health-MDA-Q3-2025-FINAL.pdf#page=3",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "AI Scribe | Canada Health Infoway",
+          "url": "https://aiscribe.infoway-inforoute.ca/",
+          "source_type": "Program administrator",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "WELL’s Nexus AI was offered as a clinical documentation tool through the Canadian AI Scribe initiative.",
+        "evidence": "Canada Health Infoway lists WELL Health and Nexus AI among prequalified vendors, with registration and a description of encounter-to-note drafting.",
+        "reasoning": "A program administrator’s roster independently confirms eligibility and the documented scribe offering. This supports procurement availability only.",
+        "limitations": "The program’s funding ceiling is not a count of active clinicians. Prequalification does not prove accuracy, privacy compliance or time savings.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "A program administrator’s roster independently confirms eligibility and the documented scribe offering. This supports procurement availability only.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "A program administrator’s roster independently confirms eligibility and the documented scribe offering. This supports procurement availability only. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCAN0041",
+      "symbol": "CTC",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Canadian Tire Corporation, Limited - More Than A Trend: Responsible AI is Essential to Retail Success",
+          "url": "https://corp.canadiantire.ca/English/ESG/ESG-news/ESG-news-details/2024/More-Than-A-Trend-Responsible-AI-is-Essential-to-Retail-Success/default.aspx",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Canadian Tire uses AI to take the friction out of buying tires",
+          "url": "https://news.microsoft.com/source/canada/features/ai/canadian-tire-ceetee-ai-app/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Canadian Tire offers CeeTee, a conversational tire-selection assistant built using Azure OpenAI.",
+        "evidence": "Microsoft documents questions about vehicle and driving needs and how CeeTee presents tire options in response.",
+        "reasoning": "The implementation partner describes the same retail interaction and user-facing function. Both accounts support availability of conversational selection.",
+        "limitations": "Microsoft supplies the technology. Purchase suitability, safety of each recommendation and increased conversion remain outside the test.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The implementation partner describes the same retail interaction and user-facing function. Both accounts support availability of conversational selection.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The implementation partner describes the same retail interaction and user-facing function. Both accounts support availability of conversational selection. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXMET0007",
+      "symbol": "MRU",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "METRO · Food loss and waste, 2024",
+          "url": "https://corpo.metro.ca/userfiles/file/PDF/Responsabilite_entreprise/EN/FLW_infosheet_2024.pdf#page=7",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Predict demand & manage workforce with AI - Metro + Moov AI",
+          "url": "https://moov.ai/en/projects/metro",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "METRO uses AI demand forecasts to support inventory planning for fresh food.",
+        "evidence": "Moov AI describes integrating daily perishable-product predictions into METRO’s store operations in Quebec and using them for order planning.",
+        "reasoning": "The implementation account identifies the data granularity, product class and ordering workflow described by METRO. It supports use of forecasting in that scope.",
+        "limitations": "The developer is commercially involved. No matched waste, sales or forecast-error series was available. National rollout remains untested.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The implementation account identifies the data granularity, product class and ordering workflow described by METRO. It supports use of forecasting in that scope.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The implementation account identifies the data granularity, product class and ordering workflow described by METRO. It supports use of forecasting in that scope. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXBAN0006",
+      "symbol": "BNS",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "How AI Agents are Transforming Scotiabank’s Payment Operations | Article",
+          "url": "https://gtb.scotiabank.com/en/global-transaction-banking/resources/insights/article.insights.how-ai-agents-are-transforming-scotiabank-s-payment-operations.html",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Canada’s Frontier Firms Are Emerging and They’re Redefining AI Leadership  - Source Canada",
+          "url": "https://news.microsoft.com/source/canada/features/ai/canadas-frontier-firms-are-emerging-and-theyre-redefining-ai-leadership/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Scotiabank prototyped Copilot agents for transforming payment data and preparing its Client Insight Report.",
+        "evidence": "Microsoft describes building specialized reporting agents with the bank and EY for this specific payments report.",
+        "reasoning": "The identified report, agent platform and prototype workflow match on both sides. The bank explicitly describes a prototype.",
+        "limitations": "A partner account cannot substantiate organization-wide automation, production coverage, labor savings or the original employee-count claim.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The identified report, agent platform and prototype workflow match on both sides. The bank explicitly describes a prototype.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The identified report, agent platform and prototype workflow match on both sides. The bank explicitly describes a prototype. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCAN0023",
+      "symbol": "CM",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "CIBC · First quarter 2026 presentation, slide 5",
+          "url": "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q126presentation-en.pdf#page=6",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "Microsoft · AI deployment at CIBC",
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/07/modern-banking-reinvented-cibcs-blueprint-for-successful-ai-transformation/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "CIBC deployed GitHub Copilot to software developers for assisted coding.",
+        "evidence": "Microsoft’s implementation account describes developer use, including assistance with boilerplate and tests, and reports more than 1,700 users at that time.",
+        "reasoning": "This matches the early fiscal 2026 presentation’s deployment and scale. It does not require equating later headcounts with the earlier snapshot.",
+        "limitations": "The supplier cites bank experience. The deployment check does not establish a 20% productivity effect or a change in code quality.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "This matches the early fiscal 2026 presentation’s deployment and scale. It does not require equating later headcounts with the earlier snapshot.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "This matches the early fiscal 2026 presentation’s deployment and scale. It does not require equating later headcounts with the earlier snapshot. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXBAN0005",
+      "symbol": "BMO",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "BMO Collaborates with Microsoft on AI Innovation to Enhance Insurance Experience - Oct 16, 2024",
+          "url": "https://newsroom.bmo.com/2024-10-16-BMO-Collaborates-with-Microsoft-on-AI-Innovation-to-Enhance-Insurance-Experience",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Canada’s Frontier Firms Are Emerging and They’re Redefining AI Leadership  - Source Canada",
+          "url": "https://news.microsoft.com/source/canada/features/ai/canadas-frontier-firms-are-emerging-and-theyre-redefining-ai-leadership/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "BMO has introduced Azure OpenAI digital assistance for its advisers.",
+        "evidence": "Microsoft’s Canadian deployment account describes digital assistants introduced by BMO using the Azure OpenAI service for advisor workflows.",
+        "reasoning": "The provider identifies the same bank, platform and user role. This supports the common adviser-assistance capability.",
+        "limitations": "The comparison does not verify individual underwriting decisions, the separate credit-card agent’s speed or BMO’s financial targets.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The provider identifies the same bank, platform and user role. This supports the common adviser-assistance capability.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The provider identifies the same bank, platform and user role. This supports the common adviser-assistance capability. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXSUN0014",
+      "symbol": "SLF",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Sun Life recognized for innovative employee GenAI chatbot with 2024 CIO Award | Sun Life",
+          "url": "https://www.sunlife.com/en/newsroom/news-releases/announcement/sun-life-recognized-for-innovative-employee-genai-chatbot-with-2024-cio-award/123877/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Sun Life Securely Answers 10,000+ Queries Each Week Using Amazon Bedrock",
+          "url": "https://aws.amazon.com/solutions/case-studies/sun-life-case-study/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Sun Life deployed its Sun Life Asks generative chatbot for employee questions.",
+        "evidence": "AWS describes the named chatbot using internal information and Claude through Amazon Bedrock for employee queries.",
+        "reasoning": "The provider documents the system, information source and internal user group. This substantiates the internal question-answering deployment.",
+        "limitations": "AWS is the supplier. Neither benefits adjudication accuracy nor independently measured productivity or security follows.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The provider documents the system, information source and internal user group. This substantiates the internal question-answering deployment.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The provider documents the system, information source and internal user group. This substantiates the internal question-answering deployment. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXBCE0001",
+      "symbol": "BCE",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "BCE · Investor Day 2025, Agent Assist",
+          "url": "https://www.bce.ca/cs-assets/BCE_Investor_day_Day_Transcript.pdf-blt5a62e3dadc186807#page=30",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "Introducing customer engagement suite with Google AI | Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-customer-engagement-suite-with-google-ai?e=48754805",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Bell uses AI-based Agent Assist to support contact-centre staff during customer interactions.",
+        "evidence": "Google Cloud lists Agent Assist among Bell Canada’s implemented contact-centre components alongside conversational agents and analytics.",
+        "reasoning": "The provider corroborates an identified human-support function in Bell’s contact centres. It does not describe replacement of all agents.",
+        "limitations": "The investor-day excerpt and provider account support deployment only. Revenue attribution, cost savings and response quality lack matched verification.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The provider corroborates an identified human-support function in Bell’s contact centres. It does not describe replacement of all agents.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The provider corroborates an identified human-support function in Bell’s contact centres. It does not describe replacement of all agents. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXTEL0021",
+      "symbol": "T",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "TELUS wins prestigious Mercure for AI-driven productivity enhancement",
+          "url": "https://www.telus.com/en/about/news-and-events/media-releases/telus-wins-prestigious-mercure-for-ai-driven-productivity-enhancement",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "TELUS case study | Google Cloud",
+          "url": "https://cloud.google.com/customers/telus-bigquery",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "TELUS deployed Fuel iX as a generative AI platform for its teams.",
+        "evidence": "Google Cloud documents the Fuel iX implementation, including its infrastructure and data tooling.",
+        "reasoning": "The provider identifies the same enterprise platform and AI use as TELUS. This is a deployment check.",
+        "limitations": "The cited average minutes saved and aggregate hours are not independently reproduced. The supplier has a commercial relationship.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The provider identifies the same enterprise platform and AI use as TELUS. This is a deployment check.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The provider identifies the same enterprise platform and AI use as TELUS. This is a deployment check. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXGEN0026",
+      "symbol": "WSP",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "WSP and Microsoft partner to drive digital transformation | WSP",
+          "url": "https://www.wsp.com/en-id/news/2025/wsp-and-microsoft-partner-to-drive-digital-transformation-in-the-aec-industry",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "WSP empowers engineers and scientists with Microsoft 365 Copilot | Microsoft Customer Stories",
+          "url": "https://www.microsoft.com/en/customers/story/26012-wsp-microsoft-365-copilot",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "WSP began expanding Microsoft 365 Copilot use among engineers and scientists.",
+        "evidence": "Microsoft describes WSP users, pilot experience and the ongoing expansion across its workforce.",
+        "reasoning": "The supplier’s account is consistent with a phased deployment. WSP’s announcement describes expansion rather than universal completion.",
+        "limitations": "User reports are not causal productivity tests. No company-wide adoption rate or engineering validation benefit is scored.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The supplier’s account is consistent with a phased deployment. WSP’s announcement describes expansion rather than universal completion.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The supplier’s account is consistent with a phased deployment. WSP’s announcement describes expansion rather than universal completion. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXALI0002",
+      "symbol": "ATD",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Circle K Introduces Fully Frictionless Checkout Experience in Arizona to Enhance Ease and Convenience for Customers - Oct 12, 2021",
+          "url": "https://corporate.couche-tard.com/2021-10-12-Circle-K-Introduces-Fully-Frictionless-Checkout-Experience-in-Arizona-to-Enhance-Ease-and-Convenience-for-Customers",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Standard AI deploys frictionless shopping system at Arizona Circle K store",
+          "url": "https://www.grocerydive.com/news/standard-ai-deploys-frictionless-shopping-system-at-arizona-circle-k-store/608223/?_sp=f2d3dda2-7a09-4113-b158-790b605fbada",
+          "source_type": "Trade reporting based in part on launch announcement",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Couche-Tard’s Circle K introduced Standard AI camera-based checkout at an Arizona store.",
+        "evidence": "Grocery Dive documents the Tempe installation and the role of computer vision in associating selected products with shoppers.",
+        "reasoning": "The named location and vendor installation support a bounded rollout, rather than a claim that all stores operate autonomously.",
+        "limitations": "The reporting draws partly on launch material. No independent intervention rate, checkout speed or billing accuracy was established.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The named location and vendor installation support a bounded rollout, rather than a claim that all stores operate autonomously.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The named location and vendor installation support a bounded rollout, rather than a claim that all stores operate autonomously. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXRES0002",
+      "symbol": "BB",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "BlackBerry · NVIDIA platform selection",
+          "url": "https://www.blackberry.com/content/dam/blackberry-com/Documents/pdf/financial-reports/2018/q4fy2018/Q4FY2018_Financial_Information.pdf#page=103",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "NVIDIA Announces World’s First Functionally Safe AI Self-Driving Platform | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-worlds-first-functionally-safe-ai-self-driving-platform",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "BlackBerry QNX supplied operating-system technology for NVIDIA’s AI self-driving development platform.",
+        "evidence": "NVIDIA’s technical description explicitly identifies QNX as its 64-bit real-time operating system within DRIVE OS.",
+        "reasoning": "The platform owner confirms the role and component named in the historical BlackBerry disclosure. The claim is about integration.",
+        "limitations": "QNX supplies a component. This does not demonstrate that it supplies the driving model, that a vehicle is autonomous or that current versions use the same stack.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The platform owner confirms the role and component named in the historical BlackBerry disclosure. The claim is about integration.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The platform owner confirms the role and component named in the historical BlackBerry disclosure. The claim is about integration. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCEL0003",
+      "symbol": "CLS",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Accelerating the Next Era of AI: Celestica and AMD Collaborate on the AMD Helios Rackscale Solution | Celestica",
+          "url": "https://www.celestica.com/blog/article/accelerating-the-next-era-of-ai-celestica-and-amd-collaborate-on-the-amd-helios-rackscale-solution?trk=ad_library_ad_preview_headline_content",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Accelerating the Next Era of AI: Celestica Scale-Up Switching",
+          "url": "https://www.amd.com/en/corporate/events/advancing-ai/sessions-catalog/accelerating-the-next-era-of-ai--celestica-scale-up-switching.html",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Celestica is co-developing networking switches for AMD’s Helios AI infrastructure.",
+        "evidence": "AMD describes Celestica’s scale-up switching work on the named Helios rack architecture in a separate technical presentation.",
+        "reasoning": "The platform partner confirms the design role and architecture. Co-development is the claim evaluated.",
+        "limitations": "No production volumes, deployment dates, achieved bandwidth or proprietary model capabilities are inferred.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The platform partner confirms the design role and architecture. Co-development is the claim evaluated.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The platform partner confirms the design role and architecture. Co-development is the claim evaluated. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXV-01553",
+      "symbol": "HIVE",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Hive Digital Technologies: Bridging Blockchain and AI :: HIVE Digital Technologies",
+          "url": "https://www.hivedigitaltechnologies.com/media/hive-digital-technologies-bridging-blockchain-and-ai/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "BUZZ High Performance Computing (BUZZ HPC) | Cloud Partner| NVIDIA Partner",
+          "url": "https://marketplace.nvidia.com/en-us/enterprise/partners/buzz-high-performance-computing-buzz-hpc/",
+          "source_type": "Partner directory",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_3",
+          "title": "Buzz HPC adds advanced NVIDIA GPU infrastructure to Bell AI Fabric",
+          "url": "https://explore.business.bell.ca/news-and-events/buzz-hpc-adds-advanced-nvidia-gpu-infrastructure-to-bell-ai-fabric?EXT=BBM_SOC_LinkedIn_ORG__Press-Release__081925_SS_DAI_Buzz_BellBus",
+          "source_type": "Counterparty publication of the partnership announcement",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Reviewed the BUZZ HPC announcement hosted by Bell. It shares the issuer’s account and is not an independent performance test."
+        }
+      ],
+      "item": {
+        "claim": "HIVE presents its BUZZ HPC subsidiary as an NVIDIA cloud partner for AI computing.",
+        "evidence": "NVIDIA’s partner marketplace identifies BUZZ High Performance Computing under its cloud partner category. The announcement hosted by Bell also names BUZZ as HIVE’s subsidiary and describes planned AI infrastructure for Bell.",
+        "reasoning": "The program owner’s directory corroborates the specific partner status and business identity.",
+        "limitations": "The NVIDIA directory was reviewed through an indexed passage. Bell hosts a shared announcement. Neither verifies utilized GPU capacity, contractual revenue or completed installations.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2",
+          "C20_3"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The program owner’s directory corroborates the specific partner status and business identity.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The program owner’s directory corroborates the specific partner status and business identity. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXROY0003",
+      "symbol": "RY",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "RBC maintains top three leadership position globally for AI maturity in financial services - RBC News & Stories",
+          "url": "https://www.rbc.com/newsroom/article.html?article=126160",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "Evident - Evident AI Index | Banks",
+          "url": "https://evidentinsights.com/ai-index/",
+          "source_type": "Independent index publisher",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "RBC reports a top-three position in the 2026 Evident bank AI maturity index.",
+        "evidence": "The index publisher places Royal Bank of Canada third overall in its banking table.",
+        "reasoning": "The correct institution, year, universe and placement match. The index evaluates organizational AI capacity across multiple dimensions.",
+        "limitations": "Only the ranking is scored. Index methodology does not establish deployed model accuracy, realized savings or effectiveness of particular services.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The correct institution, year, universe and placement match. The index evaluates organizational AI capacity across multiple dimensions.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The correct institution, year, universe and placement match. The index evaluates organizational AI capacity across multiple dimensions. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXTOR0001",
+      "symbol": "TD",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "TD · 2026 annual report, AI maturity",
+          "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-annual-report-en.pdf#page=14",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "Evident - Evident AI Index | Banks",
+          "url": "https://evidentinsights.com/ai-index/",
+          "source_type": "Independent index publisher",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "TD reports tenth place among 50 banks in the 2026 Evident AI maturity ranking.",
+        "evidence": "Evident lists TD Bank tenth overall, distinguishing that rank from its individual pillar placements.",
+        "reasoning": "The annual report’s overall claim matches the publisher’s table for the same year. No component rank was substituted.",
+        "limitations": "This does not resolve mortgage-memo time savings, client impact or the separate responsible-innovation distinction.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The annual report’s overall claim matches the publisher’s table for the same year. No component rank was substituted.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The annual report’s overall claim matches the publisher’s table for the same year. No component rank was substituted. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXMAN0013",
+      "symbol": "MFC",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Q3 2026 MFC Slides",
+          "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_QRS_2026_Q3_EN.pdf#page=7",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Evident - Evident AI Index | Insurance",
+          "url": "https://evidentinsights.com/insurance-ai-index",
+          "source_type": "Independent index publisher",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Manulife reports a top-three place overall in the 2026 Evident insurance AI index.",
+        "evidence": "The insurer table shows Manulife third overall behind Allianz and AXA.",
+        "reasoning": "The insurer, comparison group and edition match the issuer’s claim. This checks external recognition only.",
+        "limitations": "A relative maturity ranking does not measure investment returns from AI. The claimed realized value and future value target remain unverified.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The insurer, comparison group and edition match the issuer’s claim. This checks external recognition only.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The insurer, comparison group and edition match the issuer’s claim. This checks external recognition only. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXRES0014",
+      "symbol": "QSR",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Meet ‘Patty,’ Burger King’s new AI assistant that lives in employees’ headsets",
+          "url": "https://www.fastcompany.com/91499293/meet-patty-burger-kings-new-ai-assistant-that-lives-in-employees-headsets",
+          "source_type": "Interview with Burger King executive",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Fast-Food Workers Face Growing AI Surveillance",
+          "url": "https://capitalandmain.com/fast-food-workers-face-growing-ai-surveillance",
+          "source_type": "Investigative reporting and company response",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Burger King described its Patty headset system as coaching staff using anonymized information, without grading individual employees.",
+        "evidence": "Capital & Main examined training and dashboard images showing timestamped conversations marked for tone and upselling. Workers said managers could identify and assess individuals. Burger King described coaching as the purpose, said it had not heard similar bias reports and reported disabling both features for improvements.",
+        "reasoning": "The separation between team coaching and individual evaluation is contested. The displayed scores and worker accounts challenge the practical anonymity assurance even if Patty itself did not attach names.",
+        "limitations": "Conditional historical assessment of Burger King’s US deployment within Restaurant Brands International. Identifiability by a manager is different from software assigning an employee name. No company-wide finding of bias, discipline, intent or legal liability follows.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 65,
+        "original_score": null,
+        "types": [
+          "disclosure",
+          "safety"
+        ],
+        "conditional": true,
+        "confidence": "moderate",
+        "evidence_status": "Contested historical claim about staff monitoring",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          10,
+          20,
+          5,
+          0
+        ],
+        "factor_notes": [
+          "The categorical anonymity assurance is challenged by timestamps, playback and worker accounts. This is an attribute discrepancy, not proof of automated employee identification.",
+          "Using conversation scores for discipline could affect employment rights and access to shifts.",
+          "The reported issue is limited to a monitoring feature of the headset assistant.",
+          "Recognizability is the same disputed assurance. No separate charge is made for unproven discrimination or individual discipline."
+        ],
+        "factor_basis": "The categorical anonymity assurance is challenged by timestamps, playback and worker accounts. This is an attribute discrepancy, not proof of automated employee identification. Using conversation scores for discipline could affect employment rights and access to shifts. The reported issue is limited to a monitoring feature of the headset assistant. Recognizability is the same disputed assurance. No separate charge is made for unproven discrimination or individual discipline.",
+        "research_pass_id": "coverage-2026-12-20",
+        "period": "historical",
+        "company_response": "Burger King described the features as coaching aids, reported disabling them for improvements and said it had not previously heard similar reports of bias."
+      }
+    },
+    {
+      "id": "TSXENB0001",
+      "symbol": "ENB",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Enbridge · Energy Optimizer in the 2025 sustainability report",
+          "url": "https://www.enbridge.com/~/media/Enb/Documents/Reports/Sustainability-Report-2025/Enbridge_SR_2025.pdf?hash=56D227E5C9F3A8358E11182DC558E83B&rev=12caefdeac3a4219be884c2318636c31#page=22",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "Transforming the energy industry with the power of AI – Microsoft News Center Canada",
+          "url": "https://news.microsoft.com/en-ca/2024/10/07/transforming-the-energy-industry-with-the-power-of-ai/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Enbridge describes Energy Optimizer as using machine learning to help operators choose efficient pumping configurations.",
+        "evidence": "Microsoft identifies Energy Optimizer as a deployed operational decision-support tool for managing power use in energy transport.",
+        "reasoning": "The report’s named tool matches the implementation partner’s account of operational inputs and human control-centre decisions.",
+        "limitations": "No inference about exact electricity savings, avoided emissions, predictive accuracy or autonomous pipeline control.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The report’s named tool matches the implementation partner’s account of operational inputs and human control-centre decisions.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The report’s named tool matches the implementation partner’s account of operational inputs and human control-centre decisions. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXWAS0004",
+      "symbol": "WCN",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "AMP Robotics Partners with Waste Connections to Deploy AI-Guided Recycling Robots",
+          "url": "https://www.globenewswire.com/news-release/2020/11/16/2127629/0/en/AMP-Robotics-Partners-with-Waste-Connections-to-Deploy-AI-Guided-Recycling-Robots.html",
+          "source_type": "Supplier announcement with customer statement",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Waste Connections Case Study - AI Robotics Across National MRF Network",
+          "url": "https://ampsortation.com/case-studies/waste-connections",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Waste Connections announced plans to deploy AMP’s AI-guided sorters on container, fiber and residue lines.",
+        "evidence": "A later AMP deployment account describes installations at several recovery facilities and identifies these same three material streams.",
+        "reasoning": "The customer executive’s original plan is consistent with the implementer’s subsequent facility account. Only occurrence of deployment is credited.",
+        "limitations": "AMP is the vendor and published both records. The second describes installation rather than repeating the plan. Neither all 24 units nor processing gains or fleet safety are verified.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The customer executive’s original plan is consistent with the implementer’s subsequent facility account. Only occurrence of deployment is credited.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The customer executive’s original plan is consistent with the implementer’s subsequent facility account. Only occurrence of deployment is credited. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXING0001",
+      "symbol": "IFC",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Unlocking insights and enhancing customer service: Intact’s transformative AI journey with AWS | Artificial Intelligence",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unlocking-insights-and-enhancing-customer-service-intacts-transformative-ai-journey-with-aws/",
+          "source_type": "Supplier article coauthored by Intact architect",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Intact Financial accelerates the call auditing process by 15x with Amazon Transcribe | Case Study | AWS",
+          "url": "https://aws.amazon.com/cn/solutions/case-studies/case-study-intact-financial/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "An Intact AI architect describes a Call Quality workflow using automatic transcription and machine learning to analyze service calls.",
+        "evidence": "AWS’s implementation case describes transcription, dashboard searches and integration across business lines with different call-centre systems.",
+        "reasoning": "The technical account and production case align on the service, purpose and deployment. The evidence concerns use of call analytics only.",
+        "limitations": "Both publications are hosted by the supplier and involve the customer. They do not independently establish a 15-fold improvement or any earnings contribution.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The technical account and production case align on the service, purpose and deployment. The evidence concerns use of call analytics only.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The technical account and production case align on the service, purpose and deployment. The evidence concerns use of call analytics only. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXROG0003",
+      "symbol": "RCI.A",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "FAQs about Advanced Security with the Rogers Xfinity app - Rogers",
+          "url": "https://www.rogers.com/support/internet/fa-qs-about-advanced-security-with-the-rogers-xfinity-app",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Comcast Launches Digital Security To Protect Wifi Connected Devices In The Home | Comcast Corporation",
+          "url": "https://corporate.comcast.com/press/releases/comcast-launches-digital-security-to-protect-wifi-devices",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_3",
+          "title": "Rogers Xfinity Suite of Services Now in Canada - About Rogers",
+          "url": "https://about.rogers.com/news/rogers-xfinity-suite-of-services-now-in-canada/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_4",
+          "title": "Rogers to Deploy Comcast’s World-Class Connectivity and Entertainment Products In Canada as Rogers Xfinity | Comcast Corporation",
+          "url": "https://corporate.comcast.com/press/releases/rogers-comcast-connectivity-entertainment-products-canada-rogers-xfinity",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Rogers describes Xfinity Advanced Security as using machine learning to monitor home Wi-Fi traffic and block identified suspicious activity.",
+        "evidence": "Comcast’s technical description assigns traffic analysis and blocking to Advanced Security. Separate rollout statements from both firms connect the Xfinity platform to Rogers in Canada.",
+        "reasoning": "The platform developer documents the named function and the Canadian provider describes it in the same terms, supporting feature availability.",
+        "limitations": "No security effectiveness test was performed. Regional defaults, the fraction of threats blocked and individual subscriber protection remain unverified.",
+        "source_ids": [
+          "C20_1",
+          "C20_3"
+        ],
+        "evidence_source_ids": [
+          "C20_2",
+          "C20_4"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The platform developer documents the named function and the Canadian provider describes it in the same terms, supporting feature availability.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The platform developer documents the named function and the Canadian provider describes it in the same terms, supporting feature availability. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0000796343",
+      "symbol": "ADBE",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Adobe Learn - Learn Photoshop - How to remove objects with generative AI in Photoshop",
+          "url": "https://www.adobe.com/learn/photoshop/web/remove-unwanted-objects-generative-fill",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Generative Fill in Photoshop (Beta) Hands-On | DPReview",
+          "url": "https://www.dpreview.com/articles/generative-fill-in-photoshop-beta-hands-on/",
+          "source_type": "Hands-on testing",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Adobe demonstrates generative object removal using Photoshop’s Generative Fill.",
+        "evidence": "DPReview used the beta on photographs and documented removing tourists and filling the area. Other generated edits had mixed quality.",
+        "reasoning": "The reviewer demonstrated the same operation and provided an observable result. The assessment concerns the ability to remove objects, without guaranteeing quality.",
+        "limitations": "The test concerns the documented version. It cannot resolve the licensing, training-source or commercial-safety questions in the earlier record.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The reviewer demonstrated the same operation and provided an observable result. The assessment concerns the ability to remove objects, without guaranteeing quality.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The reviewer demonstrated the same operation and provided an observable result. The assessment concerns the ability to remove objects, without guaranteeing quality. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0001467373",
+      "symbol": "ACN",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Tech Debt report | Accenture",
+          "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-3/Accenture-Build-Your-Tech-and-Manage-Your-Debt-2024.pdf#page=10",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "GitHub Copilot Enterprise is now generally available - The GitHub Blog",
+          "url": "https://github.blog/news-insights/product-news/github-copilot-enterprise-is-now-generally-available/",
+          "source_type": "Joint evaluation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Accenture reports that its developers use GitHub Copilot suggestions when writing software.",
+        "evidence": "GitHub describes a six-month collaboration with 450 Accenture developers and reports observed retention of suggestions and self-reported commits.",
+        "reasoning": "The documented evaluation substantiates actual use in the development process. Acceptance and retention have different denominators and are not compared numerically.",
+        "limitations": "The provider participated. The review cannot isolate an effect on build success, quality or marketing campaign speed.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The documented evaluation substantiates actual use in the development process. Acceptance and retention have different denominators and are not compared numerically.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The documented evaluation substantiates actual use in the development process. Acceptance and retention have different denominators and are not compared numerically. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0000895421",
+      "symbol": "MS",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Launch of AI @ Morgan Stanley Debrief | Morgan Stanley",
+          "url": "https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Morgan Stanley uses AI evals to shape the future of financial services | OpenAI",
+          "url": "https://openai.com/index/morgan-stanley/?trk=article-ssr-frontend-pulse_little-text-block",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Morgan Stanley says it rolled out a generative assistant for financial advisers to retrieve internal material.",
+        "evidence": "OpenAI describes adviser access to the firm’s knowledge base using AI @ Morgan Stanley Assistant and discusses evaluations and use by adviser teams.",
+        "reasoning": "The model provider documents a functioning named retrieval system for the same professional users.",
+        "limitations": "Deployment is corroborated. Neither completeness across all internal materials nor the accuracy or suitability of financial advice has been tested.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The model provider documents a functioning named retrieval system for the same professional users.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The model provider documents a functioning named retrieval system for the same professional users. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0000886982",
+      "symbol": "GS",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "How AI Is Reshaping the Workplace at Goldman Sachs | Goldman Sachs",
+          "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Goldman Sachs launches AI assistant firmwide, memo shows By Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-launches-ai-assistant-firmwide-memo-shows-4106144",
+          "source_type": "Reuters reporting on internal memo",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Goldman Sachs describes making GS AI Assistant available across the firm.",
+        "evidence": "Reuters reviewed the internal rollout memo and reported the firm-wide launch and existing usage by staff.",
+        "reasoning": "The internal memo reviewed by a separate newsroom supports the access milestone described by the firm.",
+        "limitations": "The newsroom did not audit logins. Availability is distinct from regular use, productivity or the quality of generated output.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "moderate",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The internal memo reviewed by a separate newsroom supports the access milestone described by the firm.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The internal memo reviewed by a separate newsroom supports the access milestone described by the firm. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0001141391",
+      "symbol": "MA",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Mastercard transforms the fight against scams with latest AI tech | Mastercard UK",
+          "url": "https://www.mastercard.com/gb/en/news-and-trends/press/2024/april/mastercard-transforms-the-fight-against-scams-with-latest-ai-tech.html",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Mastercard AI tool helps UK banks take on real-time payment scams",
+          "url": "https://www.finextra.com/newsarticle/42602/mastercard-ai-tool-helps-uk-banks-take-on-real-time-payment-scams",
+          "source_type": "Reporting with bank customer statement",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Mastercard describes banks using Consumer Fraud Risk to flag potentially fraudulent transfers in the UK.",
+        "evidence": "Finextra identifies participating institutions and quotes TSB’s fraud-prevention director about using the system.",
+        "reasoning": "The named bank’s account corroborates deployment of the risk tool in the payments workflow.",
+        "limitations": "Bank and network participants have commercial interests. Sector-wide prevented-loss projections and model performance remain unverified.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The named bank’s account corroborates deployment of the risk tool in the payments workflow.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The named bank’s account corroborates deployment of the risk tool in the payments workflow. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "SP0001403161",
+      "symbol": "V",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Visa, BILL, and Billtrust launch pilot for AI payments | Visa",
+          "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-bill-billtrust-launch-pilot.html",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "BILL Reports First Quarter Fiscal Year 2027 Financial Results | BILL",
+          "url": "https://www.bill.com/press-release/bill-reports-first-quarter-fiscal-year-2027-financial-results",
+          "source_type": "Counterparty financial results",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Visa announced a live agent-payment pilot involving BILL and Billtrust for approved invoice payments.",
+        "evidence": "BILL’s separate financial-results release identifies its pilot with Visa and describes building it in four weeks.",
+        "reasoning": "The counterparty confirms a pilot, consistent with the stage of development described by Visa. Only the pilot’s existence is assessed.",
+        "limitations": "This does not demonstrate transaction completion rates, commercial availability, safety at scale or elimination of human approval.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The counterparty confirms a pilot, consistent with the stage of development described by Visa. Only the pilot’s existence is assessed.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The counterparty confirms a pilot, consistent with the stage of development described by Visa. Only the pilot’s existence is assessed. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXNAT0002",
+      "symbol": "NA",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Legal information | Online banking services for business",
+          "url": "https://www.nbc.ca/en/business/everyday-banking/online-banking/legal.html",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "National Bank of Canada Success Story",
+          "url": "https://aws.amazon.com/solutions/case-studies/nbc-bedrock/",
+          "source_type": "Technology or implementation partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "National Bank’s business banking disclosures describe a generative virtual assistant for answering questions.",
+        "evidence": "AWS describes a public conversational agent on the bank’s website for businesses, separate from adviser support for home financing.",
+        "reasoning": "The provider confirms the public business audience and assistant function identified in the service conditions. This supports deployment of that service.",
+        "limitations": "The evidence does not test the correctness of individual financial answers. The personal online banking assistant may have a different design.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in this specific comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The provider confirms the public business audience and assistant function identified in the service conditions. This supports deployment of that service.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The provider confirms the public business audience and assistant function identified in the service conditions. This supports deployment of that service. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXV-04001",
+      "symbol": "XTRA",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "SmartGateway Weapons Screening Solution | Xtract One",
+          "url": "https://xtractone.com/products/smartgateway/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Protecting Major Sporting Events · Bamberger, slide 6",
+          "url": "https://sentry.northeastern.edu/wp-content/uploads/2024/12/07_Bamberger.pdf#page=6",
+          "source_type": "Field evaluation slides",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Xtract One advertises a SmartGateway screening rate of up to 4,000 people per hour per lane.",
+        "evidence": "A presentation hosted by Northeastern’s SENTRY center documents SmartGateway trials at two venues. Its nearby transit throughput numbers cover Evolv Express, a different system.",
+        "reasoning": "Trial participation cannot validate this speed or detection rate. Substituting a competing device’s measurements would create a false comparison.",
+        "limitations": "Require comparable lane timing, belongings rules and missed-threat results for SmartGateway.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCAN0125",
+      "symbol": "CP",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "CPKC · Train Inspection Portal System",
+          "url": "https://www.cpkcr.com/content/dam/cpkc/safety/innovation/CPKC-Technology-Inn_factsheet_Final.pdf#page=1",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Assessing the Effectiveness of Vision technologies for Railcar Inspection",
+          "url": "https://tc.canada.ca/en/innovation-centre/priority-reports/assessing-effectiveness-vision-technologies-railcar-inspection",
+          "source_type": "Transport Canada project results",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        }
+      ],
+      "item": {
+        "claim": "CPKC describes portal inspection imaging at track speed. The review asks whether AI itself performs defect identification in regular operations.",
+        "evidence": "Transport Canada reports strong real-time imaging and tests of automated detection, describing AI models as promising for further integration.",
+        "reasoning": "Hardware operation and experimental computer vision do not establish autonomous AI defect decisions in service. The distinct stages cannot be scored as a contradiction.",
+        "limitations": "Obtain production model logs and human sign-off rates before evaluating the operational AI claim.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXNEO0002",
+      "symbol": "NEO",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Neo · Management discussion, first quarter 2026",
+          "url": "https://www.neomaterials.com/wp-content/uploads/2026/05/NPM-Q126-MDA.pdf#page=9",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "TalTech and Neo Performance Materials Conclude a Strategic Cooperation Agreement in Sillamäe | TalTech",
+          "url": "https://taltech.ee/en/news/taltech-and-neo-performance-materials-conclude-strategic-cooperation-agreement-sillamae",
+          "source_type": "University partner",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Neo reports a TalTech research partnership to apply machine learning in product development and manufacturing.",
+        "evidence": "TalTech documents agreements with Neo operations and research support, but the reviewed text does not identify a deployed machine-learning model or matching outcomes.",
+        "reasoning": "The university confirms cooperation. It does not establish commercial AI performance and no delivery failure is demonstrated.",
+        "limitations": "The reported partnership and a product deployment have different scopes. Seek matched project milestones.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCAN0192",
+      "symbol": "GOOS",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Canada Goose transforms global finance and builds an agentic future with Dynamics 365 and Microsoft Copilot Studio | Microsoft Customer Stories",
+          "url": "https://www.microsoft.com/en/customers/story/27526-canada-goose-dynamics-365-finance",
+          "source_type": "Supplier customer story",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Microsoft helped Canada Goose cut its close from eight business days…",
+          "url": "https://www.erp-leaders.com/news/microsoft-helped-canada-goose-cut-its-close-from-eight-business-days/",
+          "source_type": "Secondary coverage of same story",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "A Microsoft case describes a Canada Goose reconciliation agent and a separate procurement agent rollout.",
+        "evidence": "The provider describes an enabled reconciliation workflow and procurement testing. Secondary coverage refers back to Microsoft’s account.",
+        "reasoning": "Repeating one implementation story cannot independently substantiate close-time attribution or full procurement deployment.",
+        "limitations": "Obtain customer implementation dates and comparable close-cycle records. Do not treat the AI policy as performance evidence.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXCAE0001",
+      "symbol": "CAE",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Second Quarter",
+          "url": "https://www.cae.com/media/documents/CAE_Q2FY23_Financial_Results_Press_Release_EN.pdf#page=24",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        },
+        {
+          "id": "C20_2",
+          "title": "First Airline in India to Use CAE Rise | Halldale Group",
+          "url": "https://www.halldale.com/civil-aviation/20179-cat-first-airline-in-india-to-use-cae-rise",
+          "source_type": "Industry reporting",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_3",
+          "title": "2021 ANNUAL INFORMATION FORM",
+          "url": "https://www.cae.com/media/documents/CAE_AIF_2021_Eng.pdf#page=19",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Indexed passage reviewed for this claim only. Full source text was not verified."
+        }
+      ],
+      "item": {
+        "claim": "CAE describes integrating the Rise training system with AirAsia India and has described AI enhancements to the product family.",
+        "evidence": "Industry reporting identifies a simulator collaboration. It does not specify the AI build used at that airline or independently measure learning or safety outcomes.",
+        "reasoning": "Adopting a training suite does not prove that a specific AI capability was active in those simulators.",
+        "limitations": "Verify the enabled modules and matched assessments before rating the deployment. The earlier engineering efficiency figure is also unresolved.",
+        "source_ids": [
+          "C20_1",
+          "C20_3"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    },
+    {
+      "id": "TSXLOB0001",
+      "symbol": "L",
+      "sources": [
+        {
+          "id": "C20_1",
+          "title": "Loblaw advances AI in Canadian retail with first-of-its-kind shopping app in ChatGPT",
+          "url": "https://www.loblaw.ca/en/loblaw-advances-ai-in-canadian-retail-with-first-of-its-kind-shopping-app-in-chatgpt/",
+          "source_type": "Company statement or documentation",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        },
+        {
+          "id": "C20_2",
+          "title": "Loblaw and OpenAI partner to integrate PC Express into ChatGPT | Canadian Grocer",
+          "url": "https://canadiangrocer.com/loblaw-and-openai-partner-integrate-pc-express-chatgpt",
+          "source_type": "Reporting attributed to company",
+          "accessed_on": "2026-12-20",
+          "review_basis": "Opened the source and reviewed relevant passages for this comparison."
+        }
+      ],
+      "item": {
+        "claim": "Loblaw describes the PC Express grocery shopping integration within ChatGPT.",
+        "evidence": "Canadian Grocer describes making a list and completing purchases in PC Express, attributing the information to the company.",
+        "reasoning": "Coverage of the announcement does not give an independent completed shopping test. A handoff alone does not establish misleading automation.",
+        "limitations": "Test a dated basket, store location, final approval and checkout flow. Do not attribute Loblaw’s statements to a second parent-company entry.",
+        "source_ids": [
+          "C20_1"
+        ],
+        "evidence_source_ids": [
+          "C20_2"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Comparison insufficient for a score",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "coverage-2026-12-20"
+      }
+    }
+  ]
+}

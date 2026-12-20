@@ -33,3 +33,9 @@ Thomson Reuters retains the existing AW046 historical assessment, including its 
 5. Run the existing tests plus tsx-directory-tests.html and scripts/validate-site-pages.ps1.
 
 PowerShell commands may require the per-process invocation: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-tsx-data.ps1. No backend or paid API is required for the site.
+
+## December 20, 2026 follow-up
+
+The [supplemental review file](coverage-2026-12-20.json) includes 33 TSX issuers. For each comparison, read the claim source, the matching evidence and its access notes together. Supplier documentation, shared announcements and indexed passages have limited scope. An AI maturity ranking can verify placement only. A deployment can establish availability without establishing savings or accuracy. Six comparisons remain unscored.
+
+The TSX progress file counts 28 issuers with a direct score. The directory also includes a linked historical assessment for Thomson Reuters. Prior discovery failures and unresolved claims remain in the records.

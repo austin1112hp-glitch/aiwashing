@@ -12,7 +12,7 @@ function runDirectoryV2Tests(D,C,P,Q,T,S){
  test('Cumulative deduction never passes zero',()=>D.aggregate([{score:1,incident_id:'a'},{score:10,incident_id:'b'}]).score===0);
  test('Invalid or unknown scores cannot become numerical',()=>D.aggregate([{score:null},{score:101},{score:-1},{score:0.1}]).score===null);
  test('V2 source IDs, justification, factor arithmetic and independence required',()=>{const r=find('SP0001065088').review,c=r.claims.find(c=>c.original_score);return D.validClaim(c,r)&&!D.validClaim({...c,score:98},r)&&!D.validClaim({...c,factor_basis:''},r)&&!D.validClaim({...c,source_ids:['missing']},r)&&!D.validClaim({...c,incident_id:'test'},r);});
- test('Three reassessments retain original scores',()=>[['SP0001065088',97,80],['SP0000046080',84,80],['SP0001069183',50,40]].every(([id,n,old])=>find(id).score===n&&find(id).originalScore===old&&companies.find(c=>c.id===id).company_review.overall_score===old));
+ test('Original three migrations retain prior scores',()=>[['SP0001065088',97,80],['SP0000046080',84,80],['SP0001069183',50,40]].every(([id,n,old])=>find(id).score===n&&find(id).originalScore===old&&companies.find(c=>c.id===id).company_review.original_overall_score===old));
  test('All supported concerns have a mechanism, time and specific control',()=>{const concerns=rows.filter(a=>a.score!==null&&a.score<100);return concerns.length>0&&concerns.every(a=>a.types.length&&a.scope.length&&a.recommendation)&&new Set(concerns.map(a=>a.recommendation)).size===concerns.length;});
  test('Unscored and clean records have no concern categories',()=>rows.every(a=>a.score!==100&&a.score!==null||!a.types.length&&!a.recommendation));
  test('No change to linked historical claims or separate Watson charge',()=>find('SP0000051143').calculation.incidents.length===1&&rows.filter(a=>a.historical).every(a=>a.score<=a.historical.score));
@@ -22,5 +22,11 @@ function runDirectoryV2Tests(D,C,P,Q,T,S){
  test('Confidence and date sort respect metadata',()=>{const recent=D.filter(companies,'all','date').map(get),conf=D.filter(companies,'all','confidence').map(get);return recent.every((x,i)=>!i||x.reviewedOn<=recent[i-1].reviewedOn)&&conf.at(-1).confidence==='unrated';});
  test('Blank query and region-only headquarters do not infer matches',()=>!D.search(companies,'').length&&D.country({company:'Canada',headquarters:'Asia'})==='Unknown');
  test('CSI issuer remains searchable using Chinese and six digits',()=>D.search(companies,'平安银行')[0]?.id==='CSI000001'&&D.search(companies,'000001')[0]?.id==='CSI000001');
+ test('Every market concern has versioned evidence and point-by-point reasoning',()=>rows.every(a=>a.review.claims.every(c=>c.score===null||c.score===100||c.rubric_version===2&&c.factor_notes?.length===4&&c.factor_notes.every(note=>note.trim())&&D.calculate(c.deductions)===c.score&&D.validClaim(c,a.review))));
+ test('All scored history links use revised factors',()=>rows.every(a=>a.histories.every(h=>h.rubric_version===2&&D.calculate(h.deductions)===h.score)));
+ test('Watson records retain one 55-point deduction',()=>find('SP0000051143').score===45&&find('SP0000051143').calculation.extra===0);
+ test('TSX scope expansion does not assign a prior clean score',()=>find('TSXROY0003').score===100&&find('TSXROY0003').originalScore===null&&find('TSXROY0003').review.claims.some(c=>c.score===null));
+ test('Unmatched screening speed remains unscored',()=>find('TSXV-04001').score===null&&find('TSXV-04001').screeningStatus==='insufficient_evidence');
+ test('Contested pilot retains response and historical status',()=>{const a=find('TSXRES0014');return a.conditional&&a.scope.includes('historical')&&a.score===65&&a.review.claims.some(c=>c.company_response);});
  return out;
 }

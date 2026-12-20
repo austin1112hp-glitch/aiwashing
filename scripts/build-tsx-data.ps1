@@ -1,5 +1,6 @@
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'score-rules.ps1')
+. (Join-Path $PSScriptRoot 'extend-coverage.ps1')
 $root=Split-Path $PSScriptRoot -Parent
 $roster=Get-Content (Join-Path $root 'tsx-roster.json') -Raw -Encoding UTF8|ConvertFrom-Json
 $reviews=@{}
@@ -20,6 +21,7 @@ foreach($file in Get-ChildItem $root -Filter 'tsx-reviews-*.json'){
   $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
   if($scores.Count){if($r.overall_score -ne (Get-ReviewScore $r.claims)){throw 'Aggregate mismatch'}}
   elseif($null -ne $r.overall_score){throw 'Missing evidence cannot produce a score'}
+  Add-CoveragePass $r
   $reviews[$r.id]=$r
  }
 }
@@ -53,6 +55,9 @@ $coverage.web_search_with_leads=@($webDiscovery.Values|Where-Object {$_.status -
 $coverage.web_search_errors=@($webDiscovery.Values|Where-Object {$_.status -eq 'error'}).Count
 $progress=[ordered]@{roster_as_of=$roster.as_of;reviewed=$reviews.Count;remaining=$pending.Count;scored=$coverage.review_scored;collection_complete=$coverage.collected;collection_attempted=$coverage.collection_attempted;collection_errors=$coverage.with_errors;collection_blocked=$coverage.collection_blocked;interpretation='Directory inclusion and discovery attempts are not completed evidence reviews. Rate-limited or missing records stay pending; no numerical score or no-AI conclusion is inferred.';remaining_companies=$pending;follow_up_count=$followup.Count;follow_up_companies=$followup}
 $utf8=New-Object Text.UTF8Encoding($false)
+$progress.directory_scored=@($records|Where-Object {$_.historical_case_ids.Count -or $null -ne $_.company_review.overall_score}).Count
+$progress.interpretation+=' The scored count covers direct market reviews. Directory coverage also includes scored historical matches.'
+$progress.coverage_pass=@($coveragePass.updates | Where-Object {$_.id -like 'TSX*'}|ForEach-Object{[ordered]@{id=$_.id;symbol=$_.symbol;score=$_.item.score;scope=$_.item.claim;limitations=$_.item.limitations}})
 $progress.web_search=[ordered]@{attempted=$coverage.web_search_attempted;with_unverified_leads=$coverage.web_search_with_leads;errors=$coverage.web_search_errors;interpretation='Search candidates do not count as completed reviews. See tsx-web-discovery.json for requests and failures.'}
 [IO.File]::WriteAllText((Join-Path $root 'tsx-screening-data.json'),($data|ConvertTo-Json -Depth 25),$utf8)
 [IO.File]::WriteAllText((Join-Path $root 'tsx-screening-data.js'),('globalThis.TSXData = '+($data|ConvertTo-Json -Depth 25 -Compress)+';'),$utf8)

@@ -3894,17 +3894,35 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "DX2"
                                                                                             ],
-                                                                    "score":  80,
                                                                     "types":  [
                                                                                   "Overstated availability",
                                                                                   "Missing material qualifications"
                                                                               ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
-                                                                    "reasoning":  "80, conditional: the channel-specific qualification gap supports a limited availability/disclosure concern. Acknowledging the regulatory footnote and prototype explanation makes a claim of wholly fictitious AI or an unconditional L3 delivery promise unjustified on this record.",
+                                                                    "reasoning":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability. Vehicle configuration can influence a substantial purchase. Parking and assisted-driving options are a subset of the vehicle’s functions. Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue.",
                                                                     "confidence":  "moderate",
                                                                     "limitations":  "Reported complaints and reproduced promotion, not adjudicated findings or an archived purchase contract. The company\u0027s prototype explanation is retained; no current vehicle performance conclusion follows. Excludes unrelated engine, lighting and sales complaints.",
-                                                                    "research_pass_id":  "expansion-2026-12-09"
+                                                                    "research_pass_id":  "expansion-2026-12-09",
+                                                                    "original_reasoning":  "80, conditional: the channel-specific qualification gap supports a limited availability/disclosure concern. Acknowledging the regulatory footnote and prototype explanation makes a claim of wholly fictitious AI or an unconditional L3 delivery promise unjustified on this record.",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "score":  65,
+                                                                    "original_score":  80,
+                                                                    "deductions":  [
+                                                                                       10,
+                                                                                       15,
+                                                                                       5,
+                                                                                       5
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "Customer service reportedly distinguished engineering vehicles from the promoted customer capability.",
+                                                                                         "Vehicle configuration can influence a substantial purchase.",
+                                                                                         "Parking and assisted-driving options are a subset of the vehicle’s functions.",
+                                                                                         "Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue."
+                                                                                     ],
+                                                                    "factor_basis":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability. Vehicle configuration can influence a substantial purchase. Parking and assisted-driving options are a subset of the vehicle’s functions. Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue.",
+                                                                    "abstention":  null
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -3936,8 +3954,8 @@
                                                                      "review_basis":  "Opened source and reviewed the relevant claim, method, outcome or response passages on 2026-12-09. "
                                                                  }
                                                              ],
-                                                 "overall_score":  80,
-                                                 "overall_reasoning":  "80, conditional: the channel-specific qualification gap supports a limited availability/disclosure concern. Acknowledging the regulatory footnote and prototype explanation makes a claim of wholly fictitious AI or an unconditional L3 delivery promise unjustified on this record. Other previously reviewed claims remain unscored where evidence is insufficient.",
+                                                 "overall_score":  65,
+                                                 "overall_reasoning":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability. Vehicle configuration can influence a substantial purchase. Parking and assisted-driving options are a subset of the vehicle’s functions. Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue.",
                                                  "limitations":  "Obtain operational design domains, disengagements, incident rates, driver obligations and consumer marketing comparisons. Additional pass: Reported complaints and reproduced promotion, not adjudicated findings or an archived purchase contract. The company\u0027s prototype explanation is retained; no current vehicle performance conclusion follows. Excludes unrelated engine, lighting and sales complaints.",
                                                  "sector":  "Automotive",
                                                  "follow_up":  {
@@ -3988,7 +4006,9 @@
                                                                                                          "Earlier unscored claims remain open: Obtain operational design domains, disengagements, incident rates, driver obligations and consumer marketing comparisons."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  80,
+                                                 "original_overall_reasoning":  "80, conditional: the channel-specific qualification gap supports a limited availability/disclosure concern. Acknowledging the regulatory footnote and prototype explanation makes a claim of wholly fictitious AI or an unconditional L3 delivery promise unjustified on this record. Other previously reviewed claims remain unscored where evidence is insufficient."
                                              },
                           "research":  {
                                            "id":  "CSI000625",
@@ -6943,17 +6963,35 @@
                                                                                                 "DX1",
                                                                                                 "DX2"
                                                                                             ],
-                                                                    "score":  80,
                                                                     "types":  [
                                                                                   "Misleading validation/benchmarks",
                                                                                   "Missing material qualifications"
                                                                               ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
-                                                                    "reasoning":  "80, conditional interpretive concern: omitting the reference-relative denominator can overstate what the benchmark establishes. This is a qualification issue, not evidence the server or neural network is fictitious, nor a finding that the submitted throughput is false.",
+                                                                    "reasoning":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible. Benchmark interpretation can affect hardware procurement. No clinical use is assumed. One benchmark description is at issue. The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "The rules page is a living document, and the archived 2022 rule/submission files were not fully verified here. The wording may be benchmark shorthand for technical readers. No H3C response to this specific interpretation was located; current 95% alert-reduction claims remain unscored.",
-                                                                    "research_pass_id":  "expansion-2026-12-09"
+                                                                    "research_pass_id":  "expansion-2026-12-09",
+                                                                    "original_reasoning":  "80, conditional interpretive concern: omitting the reference-relative denominator can overstate what the benchmark establishes. This is a qualification issue, not evidence the server or neural network is fictitious, nor a finding that the submitted throughput is false.",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "score":  82,
+                                                                    "original_score":  80,
+                                                                    "deductions":  [
+                                                                                       2,
+                                                                                       15,
+                                                                                       1,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible.",
+                                                                                         "Benchmark interpretation can affect hardware procurement. No clinical use is assumed.",
+                                                                                         "One benchmark description is at issue.",
+                                                                                         "The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit."
+                                                                                     ],
+                                                                    "factor_basis":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible. Benchmark interpretation can affect hardware procurement. No clinical use is assumed. One benchmark description is at issue. The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit.",
+                                                                    "abstention":  null
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -6985,8 +7023,8 @@
                                                                      "review_basis":  "Opened source and reviewed the relevant claim, method, outcome or response passages on 2026-12-09. Publication date was not established from the retrieved text; see source type and claim limitations for any displayed update date."
                                                                  }
                                                              ],
-                                                 "overall_score":  80,
-                                                 "overall_reasoning":  "80, conditional interpretive concern: omitting the reference-relative denominator can overstate what the benchmark establishes. This is a qualification issue, not evidence the server or neural network is fictitious, nor a finding that the submitted throughput is false. Other previously reviewed claims remain unscored where evidence is insufficient.",
+                                                 "overall_score":  82,
+                                                 "overall_reasoning":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible. Benchmark interpretation can affect hardware procurement. No clinical use is assumed. One benchmark description is at issue. The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit.",
                                                  "limitations":  "Obtain labeled security tests, missed-attack rates, comparison periods and infrastructure workload benchmarks. Additional pass: The rules page is a living document, and the archived 2022 rule/submission files were not fully verified here. The wording may be benchmark shorthand for technical readers. No H3C response to this specific interpretation was located; current 95% alert-reduction claims remain unscored.",
                                                  "sector":  "IT infrastructure",
                                                  "follow_up":  {
@@ -7037,7 +7075,9 @@
                                                                                                          "Earlier unscored claims remain open: Obtain labeled security tests, missed-attack rates, comparison periods and infrastructure workload benchmarks."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  80,
+                                                 "original_overall_reasoning":  "80, conditional interpretive concern: omitting the reference-relative denominator can overstate what the benchmark establishes. This is a qualification issue, not evidence the server or neural network is fictitious, nor a finding that the submitted throughput is false. Other previously reviewed claims remain unscored where evidence is insufficient."
                                              },
                           "research":  {
                                            "id":  "CSI000938",
@@ -20564,17 +20604,35 @@
                                                                                                 "D10A_CSI300033_1",
                                                                                                 "D10A_CSI300033_2"
                                                                                             ],
-                                                                    "score":  80,
                                                                     "types":  [
                                                                                   "disclosure",
                                                                                   "provenance"
                                                                               ],
                                                                     "evidence_status":  "Historical independent reporter test; current UI not retested",
                                                                     "conditional":  true,
-                                                                    "reasoning":  "The historical reporter-observed provenance-label gap supports a bounded disclosure concern (80), not fabricated AI or a legal finding. Current agreement safeguards are preserved as later context; present UI compliance was not retested.",
+                                                                    "reasoning":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied. Readers could rely on these recommendations when committing capital. Only recommendation labeling was examined. The absence of a label is the sole concern. No additional charge rests on newer policies.",
                                                                     "confidence":  "moderate",
                                                                     "limitations":  "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established.",
-                                                                    "company_response":  "Public issuer position is summarized in the claim; no direct response was requested."
+                                                                    "company_response":  "Public issuer position is summarized in the claim; no direct response was requested.",
+                                                                    "original_reasoning":  "The historical reporter-observed provenance-label gap supports a bounded disclosure concern (80), not fabricated AI or a legal finding. Current agreement safeguards are preserved as later context; present UI compliance was not retested.",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "score":  65,
+                                                                    "original_score":  80,
+                                                                    "deductions":  [
+                                                                                       10,
+                                                                                       20,
+                                                                                       5,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied.",
+                                                                                         "Readers could rely on these recommendations when committing capital.",
+                                                                                         "Only recommendation labeling was examined.",
+                                                                                         "The absence of a label is the sole concern. No additional charge rests on newer policies."
+                                                                                     ],
+                                                                    "factor_basis":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied. Readers could rely on these recommendations when committing capital. Only recommendation labeling was examined. The absence of a label is the sole concern. No additional charge rests on newer policies.",
+                                                                    "abstention":  null
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -20615,8 +20673,8 @@
                                                                      "review_basis":  "Opened and read relevant source passages; not a full-document audit."
                                                                  }
                                                              ],
-                                                 "overall_score":  80,
-                                                 "overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved.",
+                                                 "overall_score":  65,
+                                                 "overall_reasoning":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied. Readers could rely on these recommendations when committing capital. Only recommendation labeling was examined. The absence of a label is the sole concern. No additional charge rests on newer policies.",
                                                  "limitations":  "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established.",
                                                  "sector":  "Financial information",
                                                  "follow_up":  {
@@ -20682,7 +20740,9 @@
                                                                            "remaining_questions":  [
                                                                                                        "Historical June2025 behavior only. Agreement language may be newer; no claim it existed at test date or that the omission persists. No investment-return guarantee or regulatory violation is independently established."
                                                                                                    ]
-                                                                       }
+                                                                       },
+                                                 "original_overall_score":  80,
+                                                 "original_overall_reasoning":  "Minimum of scored claims; score applies only to specified functionality and leaves other unverified claims unresolved."
                                              },
                           "research":  {
                                            "id":  "CSI300033",
@@ -22879,17 +22939,35 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "DX1"
                                                                                             ],
-                                                                    "score":  80,
                                                                     "types":  [
                                                                                   "Missing material qualifications",
                                                                                   "Overstated performance"
                                                                               ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
-                                                                    "reasoning":  "80, conditional: the reported example and unclear detailed charging rules support a bounded output-value disclosure concern. The explicit estimate qualification and variable task complexity prevent treating four to nine presentations as an unconditional guarantee or proving the AI absent.",
+                                                                    "reasoning":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone. The estimate informs a routine credit purchase. Only one presentation and failed parsing attempt are documented. Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy.",
                                                                     "confidence":  "moderate",
                                                                     "limitations":  "One reported transaction; no representative task-cost distribution or independently reproduced file failure. Refund is not an admission of deceptive marketing. The article reports no formal written response to all questions. Does not assess all Kunlun model families.",
-                                                                    "research_pass_id":  "expansion-2026-12-09"
+                                                                    "research_pass_id":  "expansion-2026-12-09",
+                                                                    "original_reasoning":  "80, conditional: the reported example and unclear detailed charging rules support a bounded output-value disclosure concern. The explicit estimate qualification and variable task complexity prevent treating four to nine presentations as an unconditional guarantee or proving the AI absent.",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "score":  79,
+                                                                    "original_score":  80,
+                                                                    "deductions":  [
+                                                                                       10,
+                                                                                       10,
+                                                                                       1,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone.",
+                                                                                         "The estimate informs a routine credit purchase.",
+                                                                                         "Only one presentation and failed parsing attempt are documented.",
+                                                                                         "Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy."
+                                                                                     ],
+                                                                    "factor_basis":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone. The estimate informs a routine credit purchase. Only one presentation and failed parsing attempt are documented. Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy.",
+                                                                    "abstention":  null
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -22912,8 +22990,8 @@
                                                                      "review_basis":  "Opened source and reviewed the relevant claim, method, outcome or response passages on 2026-12-09. "
                                                                  }
                                                              ],
-                                                 "overall_score":  80,
-                                                 "overall_reasoning":  "80, conditional: the reported example and unclear detailed charging rules support a bounded output-value disclosure concern. The explicit estimate qualification and variable task complexity prevent treating four to nine presentations as an unconditional guarantee or proving the AI absent. Other previously reviewed claims remain unscored where evidence is insufficient.",
+                                                 "overall_score":  79,
+                                                 "overall_reasoning":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone. The estimate informs a routine credit purchase. Only one presentation and failed parsing attempt are documented. Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy.",
                                                  "limitations":  "Need independent benchmark protocols, model cards, user retention and revenue allocation excluding non-AI businesses. Additional pass: One reported transaction; no representative task-cost distribution or independently reproduced file failure. Refund is not an admission of deceptive marketing. The article reports no formal written response to all questions. Does not assess all Kunlun model families.",
                                                  "sector":  "Generative AI and internet platforms",
                                                  "follow_up":  {
@@ -22958,7 +23036,9 @@
                                                                                                          "Earlier unscored claims remain open: Need independent benchmark protocols, model cards, user retention and revenue allocation excluding non-AI businesses."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  80,
+                                                 "original_overall_reasoning":  "80, conditional: the reported example and unclear detailed charging rules support a bounded output-value disclosure concern. The explicit estimate qualification and variable task complexity prevent treating four to nine presentations as an unconditional guarantee or proving the AI absent. Other previously reviewed claims remain unscored where evidence is insufficient."
                                              },
                           "research":  {
                                            "id":  "CSI300418",
@@ -49215,15 +49295,34 @@
                                                                                                 "D10B601211A",
                                                                                                 "D10B601211B"
                                                                                             ],
-                                                                    "score":  80,
                                                                     "types":  [
                                                                                   "disclosure"
                                                                               ],
                                                                     "evidence_status":  "Independent test reports a bounded disclosure-presentation concern.",
                                                                     "conditional":  true,
-                                                                    "reasoning":  "The rubric\u0027s 80 anchor applies to the documented prominence issue, while the same benchmark supports substantive answer capability. No numerical accuracy mismatch or fabricated AI is inferred.",
+                                                                    "reasoning":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy. Retail investors may rely on the recommendations in capital decisions. One notice treatment in the tested interface is implicated. The notices were present. Reduced visibility cannot also be scored as complete omission.",
                                                                     "confidence":  "moderate",
-                                                                    "limitations":  "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
+                                                                    "limitations":  "This assessment addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed.",
+                                                                    "original_reasoning":  "The rubric\u0027s 80 anchor applies to the documented prominence issue, while the same benchmark supports substantive answer capability. No numerical accuracy mismatch or fabricated AI is inferred.",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "score":  77,
+                                                                    "original_score":  80,
+                                                                    "deductions":  [
+                                                                                       2,
+                                                                                       20,
+                                                                                       1,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy.",
+                                                                                         "Retail investors may rely on the recommendations in capital decisions.",
+                                                                                         "One notice treatment in the tested interface is implicated.",
+                                                                                         "The notices were present. Reduced visibility cannot also be scored as complete omission."
+                                                                                     ],
+                                                                    "factor_basis":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy. Retail investors may rely on the recommendations in capital decisions. One notice treatment in the tested interface is implicated. The notices were present. Reduced visibility cannot also be scored as complete omission.",
+                                                                    "abstention":  null,
+                                                                    "original_limitations":  "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -49255,8 +49354,8 @@
                                                                      "review_basis":  "Opened and read the relevant supporting account. Repeated company assertions are not treated as independent validation."
                                                                  }
                                                              ],
-                                                 "overall_score":  80,
-                                                 "overall_reasoning":  "Minimum of supported claim scores only; other claims remain unscored. 80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed.",
+                                                 "overall_score":  77,
+                                                 "overall_reasoning":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy. Retail investors may rely on the recommendations in capital decisions. One notice treatment in the tested interface is implicated. The notices were present. Reduced visibility cannot also be scored as complete omission.",
                                                  "limitations":  "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed. Earlier unresolved claims remain unresolved.",
                                                  "eligibility":  {
                                                                      "status":  "eligible",
@@ -49284,7 +49383,9 @@
                                                                            "remaining_questions":  [
                                                                                                        "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
                                                                                                    ]
-                                                                       }
+                                                                       },
+                                                 "original_overall_score":  80,
+                                                 "original_overall_reasoning":  "Minimum of supported claim scores only; other claims remain unscored. 80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
                                              },
                           "research":  {
                                            "id":  "CSI601211",

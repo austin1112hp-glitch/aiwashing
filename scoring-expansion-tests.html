@@ -22,12 +22,12 @@ const [ur,br]=await Promise.all([fetch('aiwashing-company.js'),fetch('scoring-ex
 if(!ur.ok||!br.ok)throw Error('Could not load UI or batch. Serve the repository over HTTP.');
 const [source,batch]=await Promise.all([ur.text(),br.json()]);
 const D=ScreeningDirectory,C=AICompanyData,P=SP500Data,Q=CSI300Data,T=TSXData,S=AICompanyScreening;
-const targets=batch.updates.filter(u=>u.record.overall_score!==null).map(u=>({id:u.id,company:u.record.company,symbols:u.record.symbols,score:u.record.overall_score,conditional:!!u.record.claims.find(c=>c.research_pass_id===batch.pass_id).conditional}));
+const targets=batch.updates.filter(u=>u.record.overall_score!==null).map(u=>({id:u.id,company:u.record.company,symbols:u.record.symbols,score:D.assess([...P.companies,...Q.companies].find(c=>c.id===u.id),C,S).score,conditional:!!u.record.claims.find(c=>c.research_pass_id===batch.pass_id).conditional}));
 for(const c of [...P.companies,...Q.companies]){if(!c.company_review?.research_protocol)continue;const a=D.assess(c,C,S);if(a.score===null)continue;const claim=c.company_review.claims.filter(x=>x.score!==null).at(-1);if(claim)targets.push({id:c.id,company:c.company,symbols:c.symbols,score:a.score,conditional:a.conditional,claim:claim.claim});}
 for(const status of ['not_applicable','pending_review','insufficient_evidence']){const c=[...P.companies,...Q.companies].find(c=>D.classification(c)===status&&c.company_review?.claims?.length&&c.eligibility?.reason);if(c){const a=D.assess(c,C,S);targets.push({id:c.id,company:c.company,symbols:c.symbols,score:null,conditional:false,claim:c.company_review.claims[0].claim,status});}}
-for(const c of P.companies){
- const a=D.assess(c,C,S),claim=a.review?.claims.find(x=>x.original_score!=null);
- if(claim)targets.push({id:c.id,company:c.company,symbols:c.symbols,score:a.score,conditional:a.conditional,claim:claim.claim,migrated:true});
+for(const c of [...P.companies,...Q.companies,...T.companies]){
+ const a=D.assess(c,C,S),claim=a.review?.claims.find(x=>x.rubric_version===2);
+ if(claim)targets.push({id:c.id,company:c.company,symbols:c.symbols,score:a.score,conditional:a.conditional,claim:claim.claim,migrated:claim.original_score!=null});
 }
 const env={ScreeningDirectory:D,AICompanyData:C,SP500Data:P,CSI300Data:Q,TSXData:T,AICompanyScreening:S,AIReview,ResearchVisuals,CompanyLogos:{html:()=>'',mount:()=>{}}};
 const results=[...runDirectoryV2Tests(D,C,P,Q,T,S),...runEligibilityTests(D),...runAICompanyTests(S,C),...runDirectoryTests(D,C,P,S),...runCSI300Tests(D,C,P,Q,S),...runTSXTests(D,C,P,Q,T,S),...runResearchVisualTests(ResearchVisuals),...runAIReviewTests(AIReview),...runScoringExpansionUITests(env,source,targets)];

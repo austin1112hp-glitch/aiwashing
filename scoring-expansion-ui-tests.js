@@ -10,7 +10,9 @@ function run(env,uiSource,targets){
     env,document,{print(){}},{search:""},class{get(){return null;}},
     {createObjectURL(v){blob=v;return"blob:test";},revokeObjectURL(){}},
     class{constructor(parts){this.content=parts.join("");}},()=>{});
-   el("company-choice").value=t.symbols[0];el("company-choice").events.input();
+   // One ticker can identify issuers on both exchanges (e.g. T).
+   const sameTicker=[...env.SP500Data.companies,...env.CSI300Data.companies,...env.TSXData.companies].filter(x=>x.symbols.includes(t.symbols[0]));
+   el("company-choice").value=sameTicker.length>1?t.company:t.symbols[0];el("company-choice").events.input();
    if(!el("company-suggestions").innerHTML.includes(env.AIReview.escapeHTML(t.company)))throw Error("Expected issuer absent from suggestions");
    el("company-choice").events.keydown({key:"Enter",preventDefault(){}});
    if(t.score!==null&&!el("company-status").textContent.includes(t.score+" out of 100"))throw Error("Displayed score mismatch");

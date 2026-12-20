@@ -1,5 +1,7 @@
 # AI Claim Review implementation report
 
+> This report records the initial interface release. Its totals and three pilot reassessments predate the [full concern migration and coverage update](reassessment-report.md).
+
 December 20, 2026 · Directory rubric v2
 
 [Company screening](aiwashingdetector.html) · [Scoring and method](methodology.html) · [Policy and regulation](policy.html) · [Case library](aiwashingcases.html)

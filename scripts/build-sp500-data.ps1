@@ -1,6 +1,7 @@
 param([string]$AsOf='2026-11-22')
 $ErrorActionPreference='Stop'
-. (Join-Path $PSScriptRoot 'score-rules.ps1')
+. (Join-Path $PSScriptRoot 'reassess-concerns.ps1')
+. (Join-Path $PSScriptRoot 'extend-coverage.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $eligibility=@{}
 if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
@@ -17,6 +18,8 @@ foreach($a in $assessments) {
     if($null -ne $claim.score -and !(Test-ClaimScore $claim)){throw "Unsupported claim score $($a.id)"}
   }
   if((Get-ReviewScore $a.claims) -ne $a.overall_score){throw "Aggregate mismatch $($a.id)"}
+  Update-ConcernReview $a
+  Add-CoveragePass $a
   $assessmentMap[$a.id]=$a
 }
 function Is-AINews([string]$Title) {

@@ -2,17 +2,19 @@
 function run(S,D){
 const results=[],test=(name,f)=>{try{f();results.push({name,pass:true});}catch(e){results.push({name,pass:false,error:e.message});}},ok=(v,m="Assertion failed")=>{if(!v)throw Error(m);},get=id=>D.companies.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x)),throws=f=>{let yes=false;try{f();}catch(_){yes=true;}ok(yes);};
 test("100 unique selectable records",()=>ok(D.companies.length===100&&new Set(D.companies.map(c=>c.id)).size===100));
-test("Every profile produces an integer score within 0–100",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(Number.isInteger(a.score)&&a.score>=0&&a.score<=100);}));
-test("Every score equals 100 minus the published deduction",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(a.score===100-S.LEVELS[a.extentLevel].deduction);}));
+test("A numeric assessment requires four justified deductions, otherwise abstain",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(a.score===null?a.deductions===null&&a.abstention:Number.isInteger(a.score)&&a.score>=0&&a.score<=100&&a.factor_notes.length===4);}));
+test("Every historical decision retains its v1 anchor and reconciles v2",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(a.original_score===100-S.LEVELS[a.legacyExtentLevel].deduction);if(a.score!==null)ok(a.score===100-a.deductions.reduce((sum,x)=>sum+x,0));}));
+test("An investment registration order alone gets no numerical finding",()=>ok(S.assess(get("AW065")).score===null));
 test("Every record has valid type labels",()=>D.companies.forEach(c=>ok(S.assess(c).types.every(t=>!!S.TYPES[t.id]))));
 test("All source URLs and limitations survive assessment",()=>D.companies.forEach(c=>{const a=S.assess(c);ok(JSON.stringify(a.sources)===JSON.stringify(c.sources)&&a.limitations===c.limitations&&a.evidenceStatus===c.evidence_status);}));
-test("Historical and scoring dates stay separate",()=>{const a=S.assess(get("AW001"));ok(a.sourceDate==="2024-03-18"&&a.scoringReviewDate==="2026-10-31");});
+test("Historical and scoring dates stay separate",()=>{const a=S.assess(get("AW001"));ok(a.sourceDate==="2024-03-18"&&a.originalReviewDate==="2026-10-31"&&a.scoringReviewDate==="2026-12-20");});
 test("Missing profile never defaults to 100",()=>{const c=clone(get("AW001"));delete c.screening;throws(()=>S.assess(c));});
 test("Missing evidence never defaults to 100",()=>{const c=clone(get("AW001"));c.sources=[];throws(()=>S.assess(c));});
 test("Invalid extent is rejected",()=>{const c=clone(get("AW001"));c.screening.extentLevel=6;throws(()=>S.assess(c));});
 test("Unknown type is rejected",()=>{const c=clone(get("AW001"));c.screening.types=["unknown"];throws(()=>S.assess(c));});
-test("100 means assessed no-concern scope, not missing evidence",()=>{const c=clone(get("AW001"));c.screening.extentLevel=0;c.screening.types=[];const a=S.assess(c);ok(a.score===100&&a.evidence.key==="none");});
-test("Greater extent never produces a higher score",()=>{const c=clone(get("AW001"));let previous=101;for(let level=0;level<=5;level++){c.screening.extentLevel=level;const n=S.assess(c).score;ok(n<previous);previous=n;}});
+test("Corrupted factor arithmetic is rejected",()=>{const c=clone(get("AW001"));c.screening.reassessment.deductions[0]--;throws(()=>S.assess(c));});
+test("An unexplained missing score is rejected",()=>{const c=clone(get("AW065"));delete c.screening.reassessment.abstention;throws(()=>S.assess(c));});
+test("Greater discrepancy cannot produce a higher score",()=>{for(let n=1;n<=50;n++)ok(S.calculate([n,0,0,0])===100-n);});
 test("Raw AI keyword repetition cannot change a score",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.ai_claim+=" AI ".repeat(500);ok(S.assess(c).score===before);});
 test("Renaming a company cannot change a score",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.company="Other name";ok(S.assess(c).score===before);});
 test("Overlapping pattern types do not multiply deductions",()=>{const c=clone(get("AW073"));const before=S.assess(c).score;c.screening.types.push("disclosure","automation");ok(S.assess(c).score===before);});

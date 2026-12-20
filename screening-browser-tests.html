@@ -34,6 +34,12 @@ frame.onload=()=>{
  const icon=d.querySelector('#company-result .company-logo img');
  check(icon?.getAttribute('src')==='assets/logos/apple.svg','local mark');
  icon.dispatchEvent(new w.Event('error'));check(!icon.isConnected&&d.querySelector('#company-result .company-logo').textContent.trim(),'fallback');
+ $('why-open').click();
+ check($('report-body').textContent.includes('100 − (10 + 15 + 5 + 0) = 70')&&$('report-body').textContent.includes('A phone upgrade'),'historical factors');
+ $('close-why').click();
+ choose('QSR');$('why-open').click();
+ check($('report-body').textContent.includes('100 − (10 + 20 + 5 + 0) = 65')&&$('report-body').textContent.includes('timestamps'),'TSX factor reasons');
+ $('close-why').click();
  const all=w.ScreeningDirectory.entries('all',w.AICompanyData,w.SP500Data,w.CSI300Data,w.TSXData),rows=all.map(c=>w.ScreeningDirectory.assess(c,w.AICompanyData,w.AICompanyScreening));
  const withMarks=all.filter(c=>w.CompanyLogos.html(c.id,c.company).includes('<img'));
  check(withMarks.every(c=>c.id in w.CompanyLogos.mapping||w.CompanyMarks[c.id]),'mapped ids');

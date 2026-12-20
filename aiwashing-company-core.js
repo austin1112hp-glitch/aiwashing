@@ -1,6 +1,6 @@
 (function(root){
 "use strict";
-const VERSION="1.0.0";
+const VERSION="2.0.0";
 const TYPES={
 use:{name:"Misrepresented AI use",description:"The marketed AI function was absent or not used as described."},
 automation:{name:"Overstated automation",description:"Human work or supervision exceeded the impression conveyed."},
@@ -31,20 +31,29 @@ if(/settlement/i.test(s))return {key:"settled",label:"Settled AI-washing allegat
 if(/allegations|warning|Police investigation|cease-and-desist/i.test(s))return {key:"alleged",label:"Alleged or suspected AI-washing pattern",conditional:true,explanation:"The cited record does not establish a final AI-specific liability finding. The extent score is conditional on the described gap being accurate."};
 return {key:"contested",label:"Reported or contested AI-washing concern",conditional:true,explanation:"Reporting, methodological criticism or a complaint supports scrutiny, with the response and limitations retained."};
 }
+function calculate(parts){
+ if(!Array.isArray(parts)||parts.length!==4||![50,20,15,15].every((max,i)=>Number.isInteger(parts[i])&&parts[i]>=0&&parts[i]<=max))return null;
+ const total=parts.reduce((n,x)=>n+x,0);
+ return total&&!parts[0]?null:100-total;
+}
 function assess(c){
 if(!c||!c.screening||!Number.isInteger(c.screening.extentLevel)||!LEVELS[c.screening.extentLevel])throw Error("Company has no reviewed scoring profile. Do not assign 100 to missing evidence.");
 if(!Array.isArray(c.screening.types)||(c.screening.extentLevel>0&&!c.screening.types.length)||c.screening.types.some(t=>!TYPES[t]))throw Error("Invalid reviewed type profile.");
 if(!c.sources?.length||!c.chart?.documented_outcome||!c.ai_claim)throw Error("Insufficient source material for a company score.");
-const level=LEVELS[c.screening.extentLevel], evidence=evidenceClass(c);
-return {schema:"ai-company-assessment/1",rubricVersion:VERSION,company:c.company,caseId:c.id,score:100-level.deduction,extent:level.name,extentLevel:c.screening.extentLevel,extentDefinition:level.definition,deduction:level.deduction,
-types:c.screening.types.map(id=>({id,...TYPES[id]})),rationale:c.screening.rationale,evidence,claim:c.ai_claim,outcome:c.chart.documented_outcome,limitations:c.limitations,sources:c.sources,
-industry:c.industry,market:c.market_category,country:c.country||"Not assessed in this record",evidenceStatus:c.evidence_status,sourceDate:c.source_event_date,dateBasis:c.date_basis||"Date of the cited event/publication; not necessarily the conduct or claim date.",sourceReviewDate:c.reviewed_on,scoringReviewDate:c.screening.reviewedOn,
+const legacy=LEVELS[c.screening.extentLevel], evidence=evidenceClass(c),review=c.screening.reassessment;
+if(!review||review.rubric_version!==2||review.original_score!==100-legacy.deduction)throw Error("Missing or stale factor assessment.");
+const score=calculate(review.deductions);
+if(score!==review.score||(score===null?(!review.abstention||review.deductions!==null):(!review.factor_notes||review.factor_notes.length!==4||review.factor_notes.some(s=>!s.trim()))))throw Error("Invalid historical assessment.");
+const band=score===null?null:LEVELS[5-Math.floor(score/20)];
+return {...review,schema:"ai-company-assessment/2",rubricVersion:VERSION,company:c.company,caseId:c.id,score,extent:band?.name||"Unscored",legacyExtentLevel:c.screening.extentLevel,extentDefinition:score===null?review.abstention:review.factor_basis,deduction:score===null?null:100-score,
+types:c.screening.types.map(id=>({id,...TYPES[id]})),rationale:review.factor_basis||review.abstention,originalRationale:c.screening.rationale,evidence,claim:c.ai_claim,outcome:c.chart.documented_outcome,limitations:c.limitations,sources:c.sources,
+industry:c.industry,market:c.market_category,country:c.country||"Not assessed in this record",evidenceStatus:c.evidence_status,sourceDate:c.source_event_date,dateBasis:c.date_basis||"Date of the cited event/publication; not necessarily the conduct or claim date.",sourceReviewDate:c.reviewed_on,originalReviewDate:c.screening.reviewedOn,scoringReviewDate:review.scored_on,
 interpretation:"100 means no AI-washing concern identified in the reviewed evidence, not proof of no AI washing. This is a historical claim-level screening score, not a percentage of AI washing, probability of innocence, measured accuracy or current company-wide audit.",
-conditionalScore:evidence.conditional,calculation:"100 − "+level.deduction+" extent points = "+(100-level.deduction)+". Types, company size, penalties and number of articles do not add extra deductions."};
+conditionalScore:score!==null&&evidence.conditional,calculation:score===null?review.abstention:"100 − ("+review.deductions.join(" + ")+") = "+score+"."};
 }
 function selectCompanies(data,market=""){
 return data.companies.filter(c=>!market||c.market_category===market).slice().sort((a,b)=>a.company.localeCompare(b.company));
 }
-const api={VERSION,TYPES,LEVELS,assess,evidenceClass,selectCompanies};
+const api={VERSION,calculate,TYPES,LEVELS,assess,evidenceClass,selectCompanies};
 root.AICompanyScreening=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

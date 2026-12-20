@@ -2,12 +2,12 @@
     "roster_as_of":  "2026-11-27",
     "reviewed":  664,
     "remaining":  0,
-    "scored":  1,
+    "scored":  28,
     "collection_complete":  0,
     "collection_attempted":  12,
     "collection_errors":  653,
     "collection_blocked":  652,
-    "interpretation":  "Directory inclusion and discovery attempts are not completed evidence reviews. Rate-limited or missing records stay pending; no numerical score or no-AI conclusion is inferred.",
+    "interpretation":  "Directory inclusion and discovery attempts are not completed evidence reviews. Rate-limited or missing records stay pending; no numerical score or no-AI conclusion is inferred. The scored count covers direct market reviews. Directory coverage also includes scored historical matches.",
     "remaining_companies":  [
 
                             ],
@@ -4976,6 +4976,240 @@
                                                 ]
                                 }
                             ],
+    "directory_scored":  29,
+    "coverage_pass":  [
+                          {
+                              "id":  "TSXSHO0004",
+                              "symbol":  "SHOP",
+                              "score":  100,
+                              "scope":  "Sidekick can draft a Shopify Flow workflow from a merchant’s natural-language instructions.",
+                              "limitations":  "Do not generalize this result to other actions or a guarantee of correct analytics. Earlier approval and store-data questions remain open."
+                          },
+                          {
+                              "id":  "TSXCOV0004",
+                              "symbol":  "CVO",
+                              "score":  100,
+                              "scope":  "Coveo’s generative answers were deployed in the Xero Central support service.",
+                              "limitations":  "The customer is a commercial partner. This does not test answer correctness, deflection or leadership claims."
+                          },
+                          {
+                              "id":  "TSXDTW0001",
+                              "symbol":  "DTOL",
+                              "score":  100,
+                              "scope":  "D2L Lumi can generate quiz questions and optional answer feedback for instructor review in Brightspace.",
+                              "limitations":  "Teaching instructions provide no controlled evidence of learning gains, completion rates or question quality."
+                          },
+                          {
+                              "id":  "TSXX-1475",
+                              "symbol":  "XNDU",
+                              "score":  100,
+                              "scope":  "Xanadu’s PennyLane framework supports differentiable training of quantum circuits for machine learning.",
+                              "limitations":  "No inference about superiority over classical methods, practical speed or commercial adoption."
+                          },
+                          {
+                              "id":  "TSXV-04085",
+                              "symbol":  "WELL",
+                              "score":  100,
+                              "scope":  "WELL’s Nexus AI was offered as a clinical documentation tool through the Canadian AI Scribe initiative.",
+                              "limitations":  "The program’s funding ceiling is not a count of active clinicians. Prequalification does not prove accuracy, privacy compliance or time savings."
+                          },
+                          {
+                              "id":  "TSXCAN0041",
+                              "symbol":  "CTC",
+                              "score":  100,
+                              "scope":  "Canadian Tire offers CeeTee, a conversational tire-selection assistant built using Azure OpenAI.",
+                              "limitations":  "Microsoft supplies the technology. Purchase suitability, safety of each recommendation and increased conversion remain outside the test."
+                          },
+                          {
+                              "id":  "TSXMET0007",
+                              "symbol":  "MRU",
+                              "score":  100,
+                              "scope":  "METRO uses AI demand forecasts to support inventory planning for fresh food.",
+                              "limitations":  "The developer is commercially involved. No matched waste, sales or forecast-error series was available. National rollout remains untested."
+                          },
+                          {
+                              "id":  "TSXBAN0006",
+                              "symbol":  "BNS",
+                              "score":  100,
+                              "scope":  "Scotiabank prototyped Copilot agents for transforming payment data and preparing its Client Insight Report.",
+                              "limitations":  "A partner account cannot substantiate organization-wide automation, production coverage, labor savings or the original employee-count claim."
+                          },
+                          {
+                              "id":  "TSXCAN0023",
+                              "symbol":  "CM",
+                              "score":  100,
+                              "scope":  "CIBC deployed GitHub Copilot to software developers for assisted coding.",
+                              "limitations":  "The supplier cites bank experience. The deployment check does not establish a 20% productivity effect or a change in code quality."
+                          },
+                          {
+                              "id":  "TSXBAN0005",
+                              "symbol":  "BMO",
+                              "score":  100,
+                              "scope":  "BMO has introduced Azure OpenAI digital assistance for its advisers.",
+                              "limitations":  "The comparison does not verify individual underwriting decisions, the separate credit-card agent’s speed or BMO’s financial targets."
+                          },
+                          {
+                              "id":  "TSXSUN0014",
+                              "symbol":  "SLF",
+                              "score":  100,
+                              "scope":  "Sun Life deployed its Sun Life Asks generative chatbot for employee questions.",
+                              "limitations":  "AWS is the supplier. Neither benefits adjudication accuracy nor independently measured productivity or security follows."
+                          },
+                          {
+                              "id":  "TSXBCE0001",
+                              "symbol":  "BCE",
+                              "score":  100,
+                              "scope":  "Bell uses AI-based Agent Assist to support contact-centre staff during customer interactions.",
+                              "limitations":  "The investor-day excerpt and provider account support deployment only. Revenue attribution, cost savings and response quality lack matched verification."
+                          },
+                          {
+                              "id":  "TSXTEL0021",
+                              "symbol":  "T",
+                              "score":  100,
+                              "scope":  "TELUS deployed Fuel iX as a generative AI platform for its teams.",
+                              "limitations":  "The cited average minutes saved and aggregate hours are not independently reproduced. The supplier has a commercial relationship."
+                          },
+                          {
+                              "id":  "TSXGEN0026",
+                              "symbol":  "WSP",
+                              "score":  100,
+                              "scope":  "WSP began expanding Microsoft 365 Copilot use among engineers and scientists.",
+                              "limitations":  "User reports are not causal productivity tests. No company-wide adoption rate or engineering validation benefit is scored."
+                          },
+                          {
+                              "id":  "TSXALI0002",
+                              "symbol":  "ATD",
+                              "score":  100,
+                              "scope":  "Couche-Tard’s Circle K introduced Standard AI camera-based checkout at an Arizona store.",
+                              "limitations":  "The reporting draws partly on launch material. No independent intervention rate, checkout speed or billing accuracy was established."
+                          },
+                          {
+                              "id":  "TSXRES0002",
+                              "symbol":  "BB",
+                              "score":  100,
+                              "scope":  "BlackBerry QNX supplied operating-system technology for NVIDIA’s AI self-driving development platform.",
+                              "limitations":  "QNX supplies a component. This does not demonstrate that it supplies the driving model, that a vehicle is autonomous or that current versions use the same stack."
+                          },
+                          {
+                              "id":  "TSXCEL0003",
+                              "symbol":  "CLS",
+                              "score":  100,
+                              "scope":  "Celestica is co-developing networking switches for AMD’s Helios AI infrastructure.",
+                              "limitations":  "No production volumes, deployment dates, achieved bandwidth or proprietary model capabilities are inferred."
+                          },
+                          {
+                              "id":  "TSXV-01553",
+                              "symbol":  "HIVE",
+                              "score":  100,
+                              "scope":  "HIVE presents its BUZZ HPC subsidiary as an NVIDIA cloud partner for AI computing.",
+                              "limitations":  "The NVIDIA directory was reviewed through an indexed passage. Bell hosts a shared announcement. Neither verifies utilized GPU capacity, contractual revenue or completed installations."
+                          },
+                          {
+                              "id":  "TSXROY0003",
+                              "symbol":  "RY",
+                              "score":  100,
+                              "scope":  "RBC reports a top-three position in the 2026 Evident bank AI maturity index.",
+                              "limitations":  "Only the ranking is scored. Index methodology does not establish deployed model accuracy, realized savings or effectiveness of particular services."
+                          },
+                          {
+                              "id":  "TSXTOR0001",
+                              "symbol":  "TD",
+                              "score":  100,
+                              "scope":  "TD reports tenth place among 50 banks in the 2026 Evident AI maturity ranking.",
+                              "limitations":  "This does not resolve mortgage-memo time savings, client impact or the separate responsible-innovation distinction."
+                          },
+                          {
+                              "id":  "TSXMAN0013",
+                              "symbol":  "MFC",
+                              "score":  100,
+                              "scope":  "Manulife reports a top-three place overall in the 2026 Evident insurance AI index.",
+                              "limitations":  "A relative maturity ranking does not measure investment returns from AI. The claimed realized value and future value target remain unverified."
+                          },
+                          {
+                              "id":  "TSXRES0014",
+                              "symbol":  "QSR",
+                              "score":  65,
+                              "scope":  "Burger King described its Patty headset system as coaching staff using anonymized information, without grading individual employees.",
+                              "limitations":  "Conditional historical assessment of Burger King’s US deployment within Restaurant Brands International. Identifiability by a manager is different from software assigning an employee name. No company-wide finding of bias, discipline, intent or legal liability follows."
+                          },
+                          {
+                              "id":  "TSXENB0001",
+                              "symbol":  "ENB",
+                              "score":  100,
+                              "scope":  "Enbridge describes Energy Optimizer as using machine learning to help operators choose efficient pumping configurations.",
+                              "limitations":  "No inference about exact electricity savings, avoided emissions, predictive accuracy or autonomous pipeline control."
+                          },
+                          {
+                              "id":  "TSXWAS0004",
+                              "symbol":  "WCN",
+                              "score":  100,
+                              "scope":  "Waste Connections announced plans to deploy AMP’s AI-guided sorters on container, fiber and residue lines.",
+                              "limitations":  "AMP is the vendor and published both records. The second describes installation rather than repeating the plan. Neither all 24 units nor processing gains or fleet safety are verified."
+                          },
+                          {
+                              "id":  "TSXING0001",
+                              "symbol":  "IFC",
+                              "score":  100,
+                              "scope":  "An Intact AI architect describes a Call Quality workflow using automatic transcription and machine learning to analyze service calls.",
+                              "limitations":  "Both publications are hosted by the supplier and involve the customer. They do not independently establish a 15-fold improvement or any earnings contribution."
+                          },
+                          {
+                              "id":  "TSXROG0003",
+                              "symbol":  "RCI.A",
+                              "score":  100,
+                              "scope":  "Rogers describes Xfinity Advanced Security as using machine learning to monitor home Wi-Fi traffic and block identified suspicious activity.",
+                              "limitations":  "No security effectiveness test was performed. Regional defaults, the fraction of threats blocked and individual subscriber protection remain unverified."
+                          },
+                          {
+                              "id":  "TSXNAT0002",
+                              "symbol":  "NA",
+                              "score":  100,
+                              "scope":  "National Bank’s business banking disclosures describe a generative virtual assistant for answering questions.",
+                              "limitations":  "The evidence does not test the correctness of individual financial answers. The personal online banking assistant may have a different design."
+                          },
+                          {
+                              "id":  "TSXV-04001",
+                              "symbol":  "XTRA",
+                              "score":  null,
+                              "scope":  "Xtract One advertises a SmartGateway screening rate of up to 4,000 people per hour per lane.",
+                              "limitations":  "Require comparable lane timing, belongings rules and missed-threat results for SmartGateway."
+                          },
+                          {
+                              "id":  "TSXCAN0125",
+                              "symbol":  "CP",
+                              "score":  null,
+                              "scope":  "CPKC describes portal inspection imaging at track speed. The review asks whether AI itself performs defect identification in regular operations.",
+                              "limitations":  "Obtain production model logs and human sign-off rates before evaluating the operational AI claim."
+                          },
+                          {
+                              "id":  "TSXNEO0002",
+                              "symbol":  "NEO",
+                              "score":  null,
+                              "scope":  "Neo reports a TalTech research partnership to apply machine learning in product development and manufacturing.",
+                              "limitations":  "The reported partnership and a product deployment have different scopes. Seek matched project milestones."
+                          },
+                          {
+                              "id":  "TSXCAN0192",
+                              "symbol":  "GOOS",
+                              "score":  null,
+                              "scope":  "A Microsoft case describes a Canada Goose reconciliation agent and a separate procurement agent rollout.",
+                              "limitations":  "Obtain customer implementation dates and comparable close-cycle records. Do not treat the AI policy as performance evidence."
+                          },
+                          {
+                              "id":  "TSXCAE0001",
+                              "symbol":  "CAE",
+                              "score":  null,
+                              "scope":  "CAE describes integrating the Rise training system with AirAsia India and has described AI enhancements to the product family.",
+                              "limitations":  "Verify the enabled modules and matched assessments before rating the deployment. The earlier engineering efficiency figure is also unresolved."
+                          },
+                          {
+                              "id":  "TSXLOB0001",
+                              "symbol":  "L",
+                              "score":  null,
+                              "scope":  "Loblaw describes the PC Express grocery shopping integration within ChatGPT.",
+                              "limitations":  "Test a dated basket, store location, final approval and checkout flow. Do not attribute Loblaw’s statements to a second parent-company entry."
+                          }
+                      ],
     "web_search":  {
                        "attempted":  280,
                        "with_unverified_leads":  151,

@@ -6,12 +6,7 @@ function entries(collection,cases,sp500,csi300,tsx){
  if(collection==="sp500")return sp500.companies.slice().sort((a,b)=>a.company.localeCompare(b.company));
  return [];
 }
-// Version 2 preserves the original research. These overrides match a single reviewed claim.
-const migrations={
- SP0001065088:[80,"eBay promoted an AI listing experience as new, then described it as enhanced; it says sellers review drafts before publication.",[2,0,1,0],"One novelty adjective changed. The underlying mobile flow existed, seller approval remained and no change to purchasing or workflow decisions is established.","Firsthand reporting compares the original November announcement with revised wording and earlier functionality. Current company text acknowledges the prior simplified mobile flow."],
- SP0000046080:[80,"Wizards initially said a January 2024 marketing image was human-made without AI, then corrected that statement.",[10,5,1,0],"A categorical origin statement was wrong for one asset. Attribution matters to audience trust. The same vendor-origin error receives no second omission charge.","Reporting reproduces Wizards' acknowledgment of AI components from a vendor; Hasbro's 2026 principles separately promise human final decisions and AI disclosure."],
- SP0001069183:[40,"Axon's demo page advertises a 50% reduction in report writing with Draft One.",[25,15,10,0],"A field trial did not reproduce a named benefit. Staffing and procurement can depend on it. The result concerns the report-writing workflow in one department. No separate omission is scored.","A preregistered trial of 85 officers and 755 reports found no statistically significant time-saving effect; alternate analyses supported that result. Axon describes mandatory review, optional editing requirements and its own favorable quality studies."]
-};
+// Versioned decisions are joined to the cited records by the data builders.
 const categories={
  use:["Fabricated AI capability","A named function is absent. Calling ordinary processing AI can induce payment for a capability users never receive. Trace a real input to a model decision."],
  automation:["Exaggerated autonomy","A supervised process is sold as self-running. Buyers can underestimate labor or supervision. Specify the steps that require oversight."],
@@ -27,6 +22,7 @@ const categories={
 };
 // Time refers to the cited observation, never an inference about today's version.
 const actions={
+ TSXRES0014:["historical","For Burger King’s Patty pilot, test whether timestamps and playback allow a manager to identify a worker. Restrict individual-level access and document which metrics can affect scheduling before promising anonymous coaching."],
  SP0000315293:["undated","Publish ADEPT-15 validation by job and protected group, with an alternative interview route and a process for challenging results."],
  SP0001751008:["undated","Separate incremental AXON conversions from attributed installs using advertiser-controlled holdouts and disclose the contested attribution rules."],
  SP0001069183:["current","Report Draft One median time through officer edits and sign-off against a matched manual baseline, broken down by department.","returns"],
@@ -58,14 +54,10 @@ const actions={
 };
 const integer=n=>Number.isInteger(n)&&n>=0&&n<=100;
 function calculate(parts){
+ if(root.AICompanyScreening?.calculate)return root.AICompanyScreening.calculate(parts);
  if(!Array.isArray(parts)||parts.length!==4||![50,20,15,15].every((max,i)=>integer(parts[i])&&parts[i]<=max))return null;
  const total=parts.reduce((n,x)=>n+x,0);
  return total&&!parts[0]?null:100-total;
-}
-function migrate(id,c){
- const m=migrations[id];
- if(!m||c.score!==m[0]||c.claim!==m[1]||c.deductions||c.conditional||c.evidence!==m[4]||!c.reasoning)return c;
- return {...c,scored_on:"2026-12-20",original_score:c.score,deductions:m[2],score:calculate(m[2]),factor_basis:m[3],rubric_version:2};
 }
 function aggregate(rows){
  const valid=rows.filter(x=>integer(x.score));
@@ -94,25 +86,25 @@ function country(c){
 }
 const confidenceRank={unrated:0,limited:1,moderate:2,high:3};
 function assess(entry,cases,scoring){
- const histories=(entry.historical_case_ids||[]).map(id=>cases?.companies.find(c=>c.id===id)).filter(Boolean).map(c=>scoring.assess(c)).sort((a,b)=>a.score-b.score);
- const historical=histories[0]||null,raw=entry.company_review;
- const review=raw?{...raw,claims:(raw.claims||[]).map(c=>migrate(entry.id,c))}:null;
+ const histories=(entry.historical_case_ids||[]).map(id=>cases?.companies.find(c=>c.id===id)).filter(Boolean).map(c=>scoring.assess(c)).sort((a,b)=>(a.score??101)-(b.score??101));
+ const historical=histories.find(h=>integer(h.score))||null,raw=entry.company_review;
+ const review=raw?{...raw,claims:(raw.claims||[]).slice()}:null;
  const assessed=(review?.claims||[]).filter(c=>validClaim(c,review));
- const candidates=[...assessed,...histories.map(h=>({score:h.score,conditional:h.conditionalScore,incident_id:h.incident_id,types:h.types.map(t=>t.id)}))];
+ const candidates=[...assessed,...histories.map(h=>({score:h.score,original_score:h.original_score,conditional:h.conditionalScore,incident_id:h.incident_id,types:h.types.map(t=>t.id)}))];
  const calculation=aggregate(candidates),{score,conditional}=calculation;
  if(review){
-  review.original_overall_score=raw.overall_score;
+  if(!Object.hasOwn(raw,"original_overall_score"))review.original_overall_score=raw.overall_score;
   review.overall_score=aggregate(assessed).score;
  }
- const action=actions[entry.id],concerns=candidates.filter(c=>c.score<100);
+ const action=actions[entry.id],concerns=candidates.filter(c=>integer(c.score)&&c.score<100);
  const types=[...new Set([...concerns.flatMap(c=>c.types||[]).map(t=>aliases[t]||t),...(concerns.length&&action?action.slice(2):[])].filter(t=>Object.hasOwn(categories,t)))];
  const scope=concerns.length?[...new Set([...assessed.filter(c=>c.score<100).map(c=>c.period||action?.[0]||'undated'),...(historical?['historical']:[])])]:[];
  const confidence=(score===null?review?.claims||[]:concerns.length?concerns:assessed).map(c=>c.confidence?.toLowerCase()||'unrated').sort((a,b)=>confidenceRank[a]-confidenceRank[b])[0]||'unrated';
- const reviewedOn=[review?.research_protocol?.reviewed_on,review?.reviewed_on,review?.follow_up?.reviewed_on,...histories.map(h=>h.scoringReviewDate)].filter(Boolean).sort().pop()||'';
+ const reviewedOn=[...assessed.map(c=>c.scored_on),review?.research_protocol?.reviewed_on,review?.reviewed_on,review?.follow_up?.reviewed_on,...histories.map(h=>h.scoringReviewDate)].filter(Boolean).sort().pop()||'';
  const state=classification(entry),eligibility=entry.eligibility||review?.eligibility||null;
  const research=entry.research||null;
  const hasCollected=!!(research&&(research.annual_filing||research.filing_ai_search?.status==="collected"||research.news_status==="collected"))||(entry.primary_claims||[]).length>0||(entry.related_evidence||[]).length>0;
- return {schema:"ai-screening-directory/2",rubricVersion:2,calculation,types,scope,confidence,reviewedOn,country:country(entry),recommendation:concerns.length?action?.[1]||null:null,histories,originalScore:aggregate(candidates.map(c=>({...c,score:c.original_score??c.score,incident_id:null}))).score,id:entry.id,company:entry.company,symbols:entry.symbols,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":entry.kind==="tsx"?"TSX":"Historical cases",nameZh:entry.name_zh||null,
+ return {schema:"ai-screening-directory/2",rubricVersion:2,calculation,types,scope,confidence,reviewedOn,country:country(entry),recommendation:concerns.length?action?.[1]||null:null,histories,originalScore:aggregate(candidates.map(c=>({...c,score:Object.hasOwn(c,"original_score")?c.original_score:c.score,incident_id:null}))).score,id:entry.id,company:entry.company,symbols:entry.symbols,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":entry.kind==="tsx"?"TSX":"Historical cases",nameZh:entry.name_zh||null,
  score,conditional,review,assessedClaims:assessed.length,screeningStatus:state,eligibility,protocolStatus:entry.eligibility?.protocol_status||review?.research_protocol?.status||'not_started',assessment:score!==null?(conditional?'Conditional assessment of reviewed claims':'Assessment of reviewed claims'):state==='not_applicable'?'Not applicable · no meaningful AI claim found in reviewed scope':state==='insufficient_evidence'?'Insufficient evidence · identifiable AI claims':state==='pending_review'?'Pending eligibility review':'Evidence collected · not assessed',
  historical,linkedCases:histories.map(c=>({id:c.caseId,company:c.company})),research,primaryClaims:entry.primary_claims||[],relatedEvidence:entry.related_evidence||[],
  explanation:review?.claims.find(c=>c.original_score!=null)?.factor_basis|| (historical&&historical.score===calculation.base?historical.rationale:review?(review.overall_reasoning+(historical?" The aggregate also retains the linked historical concern; newer supported claims do not erase it.":"")):historical?"This score concerns a specific historical claim. New discovery results do not change it automatically.":hasCollected?"Sources and discovery leads are available, but a claim-versus-outcome assessment has not established a score.":"No sufficient source collection is available for this company yet. Missing evidence is not a clean result."),

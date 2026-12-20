@@ -26,7 +26,7 @@ This makes the process reproducible and inspectable, but not an independently va
 
 **Claim score = 100 − gap (0–50) − stakes (0–20) − reach (0–15) − separate omission (0–15).**
 
-See the [version 2 point rules and worked comparisons](methodology.html#rubric). Original v1 records retain these anchors unless a specific reassessment is documented in screening-directory.js. Original and revised scores are available in the company JSON report.
+See the [version 2 point rules and worked comparisons](methodology.html#rubric). The [reassessment ledger](concern-reassessments.json) contains a v2 decision for every historical scenario and each previously identified company concern. The [coverage pass](coverage-2026-12-20.json) records additional comparisons. Legacy scores of 100 with no identified discrepancy are unchanged. Original and revised scores are available in the company JSON report.
 
 | Level | Extent | Deduction | Score |
 | --- | --- | --- | --- |

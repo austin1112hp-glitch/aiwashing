@@ -1,0 +1,2145 @@
+{
+  "version": 2,
+  "reviewed_on": "2026-12-20",
+  "order": [
+    "Gap",
+    "Stakes",
+    "Reach",
+    "Omission"
+  ],
+  "records": {
+    "SP0000315293": {
+      "claim": "Aon says its speech-to-text/NLP interview scoring reduces human bias and ensures a fair, transparent process.",
+      "evidence": "The ACLU's FTC complaint and model analysis allege disability/racial discrimination risks, inadequate validation and inappropriate reliance on ADEPT-15 constructs. These directly challenge fairness assurances, but are advocacy allegations, not FTC findings. Follow-up: The original ACLU complaint alleges unfair and deceptive marketing and discrimination; its request for investigation is not a regulator finding.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The ACLU challenges the fairness attribute of real NLP scoring, without establishing a measured disparity.",
+        "Selection can affect equal access to work.",
+        "The complaint targets interview scoring, one hiring workflow.",
+        "Validation concerns support that same challenge. No separate withheld condition is established."
+      ],
+      "score": 60
+    },
+    "SP0001751008": {
+      "claim": "AppLovin attributed advertising improvements to AXON 2.0 AI; the reviewed dispute concerns whether claimed AI-driven performance instead reflected installation and attribution practices.",
+      "evidence": "Culper's February 26, 2025 report describes decompiling AppHub, inspecting app permissions and comparing installation data; it argues those practices confound the claimed AI contribution. Culper held a short position. The CEO rejected the reports as inaccurate and defended the company's AI models in a response reported by The Fly.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "If the short seller is right, install attribution confounds the explanation for ad gains. No matched uplift test failed.",
+        "Advertisers allocate campaign budgets on incrementality.",
+        "The dispute concerns AXON conversion attribution.",
+        "AppHub installation practices are the alleged confound itself. The CEO disputes the report."
+      ],
+      "score": 65
+    },
+    "SP0001069183": {
+      "claim": "Axon's demo page advertises a 50% reduction in report writing with Draft One.",
+      "evidence": "A preregistered trial of 85 officers and 755 reports found no statistically significant time-saving effect; alternate analyses supported that result. Axon describes mandatory review, optional editing requirements and its own favorable quality studies.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "A preregistered trial did not reproduce the advertised time saving. Non-significance cannot be treated as a measured zero.",
+        "Staffing and procurement can depend on writing time.",
+        "The trial covers the reporting workflow in one department.",
+        "The review and editing steps were described. No separate omission was shown."
+      ],
+      "score": 50
+    },
+    "SP0000021665": {
+      "claim": "Colgate marketed an AI learning algorithm that gives personalized brushing recommendations.",
+      "evidence": "WIRED found useful session grading but did not find the promised longer-term recommendations.",
+      "original_score": 80,
+      "deductions": [
+        25,
+        10,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "WIRED saw useful session grading but could not reproduce the promised longer-term advice.",
+        "Personalization can influence a toothbrush purchase.",
+        "The unobserved feature is coaching, separate from session grading.",
+        "The same missing recommendation earns no additional points. One historical test limits generalization."
+      ],
+      "score": 60
+    },
+    "SP0000064803": {
+      "claim": "Aetna says it does not use AI to deny prior-authorization claims; CVS's historical AI contribution to Medicare Advantage profitability is challenged in investor litigation.",
+      "evidence": "A 2025 Senate inquiry cites increasing post-acute denials alongside predictive-technology investment. Bloomberg Law reports that investors sufficiently pleaded misleading half-truths about past AI use, its financial impact and phaseout. Allowing litigation to proceed is not a merits finding. Aetna's current policy remains its stated response.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The pleaded issue is the description of past predictive technology use and phaseout. Present automated denials were not proved.",
+        "Profitability disclosures matter to investors committing capital.",
+        "The allegation is bounded to Medicare Advantage authorization practices.",
+        "The allegedly incomplete timeline is the discrepancy itself. A procedural order does not prove a second omission."
+      ],
+      "score": 60
+    },
+    "SP0001065088": {
+      "claim": "eBay promoted an AI listing experience as new, then described it as enhanced; it says sellers review drafts before publication.",
+      "evidence": "Firsthand reporting compares the original November announcement with revised wording and earlier functionality. Current company text acknowledges the prior simplified mobile flow.",
+      "original_score": 80,
+      "deductions": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Firsthand reporting documents a change from new to enhanced for an existing listing flow.",
+        "No supported change in workflow or buyer decisions follows from this wording.",
+        "One novelty description changed.",
+        "Seller approval remained explicit. No separate restriction was concealed."
+      ],
+      "score": 97
+    },
+    "SP0001467858": {
+      "claim": "Cruise submitted a crash report that omitted the vehicle's secondary movement and pedestrian dragging.",
+      "evidence": "DOJ's November 2024 resolution says Cruise admitted responsibility for a false report and agreed to a $500,000 criminal fine under a deferred-prosecution agreement.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Cruise acknowledged a false written account that left out post-impact movement, not a nonexistent driving system.",
+        "Pedestrian dragging directly affects safety oversight.",
+        "The admission concerns one crash report.",
+        "The missing movement is the entire reporting error. The separately supplied video provides context."
+      ],
+      "score": 69
+    },
+    "SP0000046080": {
+      "claim": "Wizards initially said a January 2024 marketing image was human-made without AI, then corrected that statement.",
+      "evidence": "Reporting reproduces Wizards' acknowledgment of AI components from a vendor; Hasbro's 2026 principles separately promise human final decisions and AI disclosure.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        5,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Wizards corrected the human-only attribution after identifying vendor AI components.",
+        "Attribution can matter to audience preference and trust.",
+        "The record concerns one promotional image.",
+        "The undisclosed component is the same provenance error. No further penalty follows from vendor involvement."
+      ],
+      "score": 84
+    },
+    "SP0000773840": {
+      "claim": "Honeywell Technologies' launch says customers can select manual, semi-autonomous or autonomous modes, with operator override.",
+      "evidence": "Fortune reports the CTO said autonomy was not enabled; the company release advertises selectable autonomous operation.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "The CTO described autonomous operation as disabled despite selectable-mode launch language.",
+        "An industrial buyer could procure equipment based on staffing needs.",
+        "Only one advertised mode is at issue. Manual operation and pilot development remain credible.",
+        "The activation mismatch is counted once. Override controls were disclosed."
+      ],
+      "score": 70
+    },
+    "SP0000047217": {
+      "claim": "HP's AI Companion FAQ describes downloading and using the assistant; an end-of-life notice says support and store availability ended October 31, 2026.",
+      "evidence": "The two official pages provide inconsistent current availability guidance; the retirement notice also says successor HP IQ is not compatible with every HP AI PC.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        10,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Download guidance conflicts with the dated retirement notice. The application did exist.",
+        "Assistant access could affect an ordinary PC purchase.",
+        "The documented contradiction concerns one FAQ instruction.",
+        "The successor compatibility caveat appears in the retirement notice. No second concealment is shown."
+      ],
+      "score": 79
+    },
+    "SP0000049071": {
+      "claim": "Humana maintains that clinicians retain judgment and denies using nH Predict to make adverse coverage determinations.",
+      "evidence": "A Senate investigation quotes Humana's human-in-the-loop standards while examining incentives and denial practices. The parties' filed status report describes surviving contract/fraud claims alleging substituted algorithmic decisions; Humana expressly calls that allegation false.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "If the surviving allegations hold, predictions substituted for the promised clinical judgment. Humana expressly denies this.",
+        "Care coverage affects health and contractual rights.",
+        "Only the contested post-acute coverage workflow is in scope.",
+        "The alleged displacement is already the gap. Denial patterns cannot independently prove a hidden rule."
+      ],
+      "score": 30
+    },
+    "SP0000051143": {
+      "claim": "IBM promoted Watson for Oncology as treatment-decision support while internal material reportedly identified unsafe and incorrect recommendations.",
+      "evidence": "STAT's examination of 2017 internal slide decks reported synthetic-case training and documented customer/medical-specialist concerns; IBM pointed to continuing updates and disputed the portrayal of current performance.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Reported internal examples of unsafe recommendations challenge Watson’s clinical decision-support benefit in the examined setting.",
+        "Treatment advice can affect patient safety.",
+        "The evidence covers oncology recommendations, not IBM’s other products.",
+        "Synthetic-case reliance informs this same reliability concern. A distinct withheld operating condition is not established."
+      ],
+      "score": 45
+    },
+    "SP0000896878": {
+      "claim": "Intuit promotes personalized intelligent recommendations helping customers make financial decisions with confidence.",
+      "evidence": "A 2024 test found frequent irrelevant answers; Intuit changed answer retrieval and emphasized the assistant was supplementary.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The 2024 test repeatedly encountered irrelevant answers despite the promise of personalized financial guidance.",
+        "Users may rely on recommendations in tax and financial decisions.",
+        "The finding covers the tested question-answering workflow before retrieval changes.",
+        "Intuit described the assistant as supplementary. No additional hidden dependency is established."
+      ],
+      "score": 45
+    },
+    "SP0000200406": {
+      "claim": "While part of J&J in 2021, Acclarent promoted AI-enhanced TruDi navigation as reliable, efficient and consistently accurate.",
+      "evidence": "Reuters reports lawsuits alleging misleading instrument locations and post-upgrade adverse events, while stressing that reports do not prove AI causation and allegations were not independently verified. Integra, which acquired Acclarent in 2024, denies a causal link. Current J&J surgical-AI initiatives are separately framed as development.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "Reported allegations question navigation reliability. No matched study establishes AI causation or a quantified error rate.",
+        "Instrument location affects surgical safety.",
+        "The concern is confined to an AI-enhanced navigation feature under former ownership.",
+        "An adverse event does not establish a separate concealed operating restriction. The successor disputes causation."
+      ],
+      "score": 65
+    },
+    "SP0001108524": {
+      "claim": "Salesforce's Trusted URL guidance says unapproved generated URLs are prevented, protecting sensitive data from external requests after prompt injection.",
+      "evidence": "Zenity reports bypassing the URL controls in an Agentforce proof of concept and extracting account data through DNS. The researchers say Salesforce remediated the issue. Their separate Slack report describes changes to insecure defaults. These are research demonstrations, not established real-world breaches.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "A reported proof of concept bypassed the promised URL safeguard in a tested configuration.",
+        "Exposure of sensitive account information puts privacy rights at stake.",
+        "The bypass concerns URL enforcement in an agent workflow.",
+        "No independent hidden dependency was demonstrated. Reported remediation limits the finding in time."
+      ],
+      "score": 45
+    },
+    "SP0000829224": {
+      "claim": "Starbucks described its deployed computer-vision inventory system as delivering fast and accurate counts.",
+      "evidence": "Reuters reviewed the retirement newsletter and interviewed employees; it documented miscounts and product confusion. Starbucks discontinued the program in May 2026, saying it was standardizing counting, while previously saying availability had improved.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Employee accounts of miscounts and item confusion contradict the accuracy benefit in observed stores. Closure alone would not support a gap.",
+        "Inventory decisions determine store purchasing and staff effort.",
+        "The evidence concerns the counting workflow, not unrelated assistants.",
+        "The reported errors do not establish an additional undisclosed condition."
+      ],
+      "score": 50
+    },
+    "SP0000731766": {
+      "claim": "Coverage documents promise clinical-staff/physician decisions; Optum says nH Predict supports care planning and does not make adverse coverage decisions.",
+      "evidence": "Plaintiffs allege AI displaced physician judgment. The court allowed contract-based claims and broader discovery, not a finding that the allegations were proved. Optum disputes use for denials. Follow-up: The November 5 order coordinates common-witness depositions in Lokken and Barrows. The September order sets a trial-ready date in February 2028. These procedural developments do not adjudicate whether the alleged physician displacement occurred.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "If plaintiffs are correct, the model replaced promised physician judgment. Optum disputes that use.",
+        "Adverse coverage decisions directly affect access to care.",
+        "The allegation concerns a specific coverage decision workflow.",
+        "Disputed substitution accounts for the whole concern. Discovery orders add no separate deduction."
+      ],
+      "score": 30
+    },
+    "CSI000625": {
+      "claim": "Reported UNI-K promotion listed APA6.0 parking and L3 driving, while the availability and prototype qualifications reportedly differed across promotional channels.",
+      "evidence": "China.org.cn's March 15, 2022 reporting describes owner complaints, a regulatory-availability footnote on one app promotion but not a same-day WeChat post, and customer service's explanation that some demonstrations concerned engineering vehicles.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        5,
+        5
+      ],
+      "factor_notes": [
+        "Customer service reportedly distinguished engineering vehicles from the promoted customer capability.",
+        "Vehicle configuration can influence a substantial purchase.",
+        "Parking and assisted-driving options are a subset of the vehicle’s functions.",
+        "Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue."
+      ],
+      "score": 65
+    },
+    "CSI000938": {
+      "claim": "H3C's benchmark announcement describes 3D U-Net throughput of 13.04 images per second with 99.9% accuracy and discusses medical-image analysis.",
+      "evidence": "The opened H3C article uses that accuracy wording. MLCommons' published inference rules describe the 3D U-Net high-accuracy constraint relative to a floating-point reference model, using mean Dice, rather than 99.9% clinical diagnostic accuracy.",
+      "original_score": 80,
+      "deductions": [
+        2,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible.",
+        "Benchmark interpretation can affect hardware procurement. No clinical use is assumed.",
+        "One benchmark description is at issue.",
+        "The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit."
+      ],
+      "score": 82
+    },
+    "CSI300033": {
+      "claim": "Wencai is marketed as an AI investment assistant; the user agreement describes HithinkGPT-generated answers and labeling safeguards.",
+      "evidence": "Southern Metropolis reporters tested Wencai in June2025 and observed stock recommendations without an AI-generated label, while another tested app displayed one. The currently accessible Wencai agreement explicitly requires visible/implicit labels and warns that generated answers can be wrong.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        20,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied.",
+        "Readers could rely on these recommendations when committing capital.",
+        "Only recommendation labeling was examined.",
+        "The absence of a label is the sole concern. No additional charge rests on newer policies."
+      ],
+      "score": 65
+    },
+    "CSI300418": {
+      "claim": "Tiangong's checkout reportedly estimated four to nine PPTs per 10,000 credits, with a notice that actual consumption could differ.",
+      "evidence": "Shandong Business Daily checked the displayed estimate and qualification after a customer reported spending about 11,000 credits on one presentation with an unsuccessful reference-file parse. Staff apologized and refunded the customer; a platform notice explained that reasoning, parsing and search each consume credits.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        10,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone.",
+        "The estimate informs a routine credit purchase.",
+        "Only one presentation and failed parsing attempt are documented.",
+        "Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy."
+      ],
+      "score": 79
+    },
+    "CSI601211": {
+      "claim": "Guotai Haitong markets personalized AI investment-service functions and reports high answer accuracy.",
+      "evidence": "Its sustainability report describes Lingxi/Junhong AI question answering and investor education. Southern Weekly's February 3–9, 2026 retail-chatbot test found substantial market-answer capability, but AI-generated/not-investment-advice notices were lighter and less prominent than the recommendations. Its 85-point market-answer result is a publisher metric, not the company's accuracy denominator.",
+      "original_score": 80,
+      "deductions": [
+        2,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy.",
+        "Retail investors may rely on the recommendations in capital decisions.",
+        "One notice treatment in the tested interface is implicated.",
+        "The notices were present. Reduced visibility cannot also be scored as complete omission."
+      ],
+      "score": 77
+    },
+    "AW001": {
+      "claim": "Claimed AI and machine learning used client data in investment decisions.",
+      "evidence": "The SEC found that the advertised AI capabilities did not exist.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The SEC found the claimed client-data capability absent.",
+        "Portfolio choices put client capital at risk.",
+        "The finding concerns the investment decision pipeline.",
+        "Absence of the pipeline accounts for the whole discrepancy."
+      ],
+      "score": 20
+    },
+    "AW002": {
+      "claim": "Promoted expert AI-driven forecasts and claimed to be the first regulated AI financial adviser.",
+      "evidence": "The SEC found the AI forecasting and regulatory-positioning claims false or misleading; the cited release gives no comparable forecasting-accuracy result.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The SEC challenged the expert AI description without measuring forecast errors.",
+        "Investors could rely on forecasts when allocating funds.",
+        "The finding concerns the advisory forecast workflow.",
+        "The positioning claims identify the same service. No independent hidden restriction was found."
+      ],
+      "score": 60
+    },
+    "AW003": {
+      "claim": "Claimed an AI platform performed automated securities trading.",
+      "evidence": "The SEC found that the advertised AI trading platform did not exist as represented.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The SEC found the advertised trading platform did not exist as presented.",
+        "Purchasers committed investment capital.",
+        "The platform was the entire promoted trading service.",
+        "Missing execution is already counted in the platform gap."
+      ],
+      "score": 15
+    },
+    "AW004": {
+      "claim": "Claimed its AI removed human order-taking and reported misleading non-intervention rates.",
+      "evidence": "The SEC reported human intervention on 100% of orders using the original proprietary version and approximately 70% using the later pilot version in June–December 2023.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "SEC intervention rates of 100% and about 70% show predominantly assisted delivery in the cited versions.",
+        "Restaurants plan staffing around unattended ordering.",
+        "The affected workflow is taking orders.",
+        "Counting staff intervention again as an omission would repeat the automation gap."
+      ],
+      "score": 35
+    },
+    "AW005": {
+      "claim": "Touted successful KAI tests and associated revenue in stock-offering materials.",
+      "evidence": "The former CEO's guilty plea and sentencing concerned fabricated KAI test reports and revenue; those reports did not establish the claimed product validation.",
+      "original_score": 20,
+      "deductions": [
+        50,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The plea concerns fabricated test reports. The supposed validation itself was absent.",
+        "Stock offering decisions expose investor capital.",
+        "The reports underpin the KAI validation workflow.",
+        "Associated revenue rested on the same fabricated tests."
+      ],
+      "score": 20
+    },
+    "AW006": {
+      "claim": "Claimed proprietary AI fully automated trading and eliminated downside risk.",
+      "evidence": "The SEC alleges the described AI software was not used for the trades and clients lost money despite assurances against loss.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "The SEC alleges the software was not used for the trades.",
+        "Clients entrusted trading capital.",
+        "The claim covers automated execution.",
+        "Separately, the alleged no-downside promise excluded the possibility of losses that clients experienced."
+      ],
+      "score": 10
+    },
+    "AW007": {
+      "claim": "Promoted a robot lawyer able to substitute for professional legal expertise.",
+      "evidence": "The FTC alleged that DoNotPay had not tested whether its output matched a human lawyer's expertise.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC challenged equivalence to legal expertise because the promised comparison had not been tested.",
+        "Reliance can affect legal rights.",
+        "The claim concerns substitution for professional legal work.",
+        "The testing gap is the basis for the equivalence concern itself."
+      ],
+      "score": 60
+    },
+    "AW008": {
+      "claim": "Presented checkout as autonomously completed by proprietary AI.",
+      "evidence": "DOJ alleges contractors secretly completed purchases and automation was effectively zero; the source does not supply an exact measured percentage.",
+      "original_score": 0,
+      "deductions": [
+        40,
+        10,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Prosecutors allege contractors actually performed automated purchases. No precise rate is assumed.",
+        "Shoppers chose a paid checkout service.",
+        "The issue is transaction completion.",
+        "Contractor involvement already accounts for substituted execution."
+      ],
+      "score": 40
+    },
+    "AW009": {
+      "claim": "Claimed high accuracy, no gender or racial bias, and spoof resistance.",
+      "evidence": "The FTC alleged inadequate support for accuracy, bias, and anti-spoofing claims. Its complaint describes training images from about 100,000 unique individuals, with augmented variants.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC questioned support for accuracy and bias assurances and identified training population issues.",
+        "Identification errors can affect equal access and security.",
+        "The reviewed workflow is facial matching.",
+        "The related accuracy and spoofing assertions do not establish a separate withheld condition."
+      ],
+      "score": 60
+    },
+    "AW010": {
+      "claim": "Claimed the tool could make any website WCAG-compliant.",
+      "evidence": "The FTC alleged that the tool did not substantiate the advertised assurance that it could make any website WCAG-compliant.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The FTC challenged the blanket assurance of WCAG conformance.",
+        "Accessibility affects disabled users’ ability to exercise rights.",
+        "The guarantee purported to cover every website served.",
+        "Universality is the challenged attribute itself."
+      ],
+      "score": 55
+    },
+    "AW011": {
+      "claim": "Advertised 98% detection accuracy across content.",
+      "evidence": "The FTC reported approximately 53% accuracy in testing on general-purpose content.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC’s roughly 53% general-content result did not reproduce the advertised 98%. The populations are not matched for proportional scoring.",
+        "Organizations may procure detection software on this result.",
+        "The evidence covers detection on general-purpose content.",
+        "Content mix explains the performance concern and is not charged twice."
+      ],
+      "score": 50
+    },
+    "AW012": {
+      "claim": "Promoted AI screening as detecting weapons while ignoring harmless items, with superior performance.",
+      "evidence": "The FTC described missed weapons and harmless items triggering alerts. At one school, a sensitivity increase after a missed knife produced a 50% false-alarm rate.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "FTC evidence of misses and false alarms contradicts the combined detection promise.",
+        "Missed weapons can directly endanger people.",
+        "The evidence covers screening at tested settings.",
+        "Changing sensitivity explains the error trade-off already scored."
+      ],
+      "score": 45
+    },
+    "AW013": {
+      "claim": "Claimed AI moderation would protect users from cyberbullying.",
+      "evidence": "The FTC alleged that the advertised AI safeguards failed to filter harmful messages as represented.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC alleged that harmful messages passed the advertised filters.",
+        "Young users face direct harassment risks.",
+        "The comparison targets message moderation.",
+        "Failure to block messages is the safety gap itself."
+      ],
+      "score": 45
+    },
+    "AW014": {
+      "claim": "Promised business growth, substantial earnings, and refund protection.",
+      "evidence": "The FTC challenged the promised earnings, business results, and refund protection as misleading or unsupported.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        5
+      ],
+      "factor_notes": [
+        "The FTC challenged the claimed business growth without establishing a matched earnings shortfall.",
+        "Purchasers put business capital at stake.",
+        "The pitch concerned revenue generation.",
+        "Separate refund assurances could obscure conditions for recovering fees."
+      ],
+      "score": 55
+    },
+    "AW015": {
+      "claim": "Advertised AI tools for rapidly generating passive income.",
+      "evidence": "The FTC alleged that promised earnings generally failed to materialize.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC alleges that promoted passive earnings generally failed to materialize.",
+        "Customers invested in operating stores.",
+        "The tested promise concerns store income.",
+        "No additional condition beyond the income mismatch is scored."
+      ],
+      "score": 45
+    },
+    "AW016": {
+      "claim": "Promised guaranteed income from storefronts using AI software.",
+      "evidence": "The FTC alleged that the guaranteed earnings from the AI-branded storefronts failed to materialize.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC describes missing earnings despite an income guarantee.",
+        "Participants committed startup funds.",
+        "The guarantee concerns storefront earnings.",
+        "Calling the same earnings guaranteed is not a second loss."
+      ],
+      "score": 45
+    },
+    "AW017": {
+      "claim": "Marketed an AI-powered e-commerce business capable of substantial profits.",
+      "evidence": "The FTC alleged that promised profits did not materialize; consumer complaints described stores making little or no money.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Consumer complaints cited in the FTC matter describe little or no promised profit.",
+        "Store owners risked invested funds.",
+        "The discrepancy concerns operating profit.",
+        "Complaints about the same earnings result do not add an omission."
+      ],
+      "score": 45
+    },
+    "AW018": {
+      "claim": "Claimed AI could help ensure store profitability and high passive earnings.",
+      "evidence": "The FTC challenged unfounded passive-income and profitability claims; the cited record does not provide a comparable typical net-return figure.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC challenged substantiation for profitability. There is no comparable typical return measure.",
+        "Buyers risk venture capital.",
+        "The representation concerns managed-store earnings.",
+        "No second operating restriction is established in the comparison."
+      ],
+      "score": 60
+    },
+    "AW019": {
+      "claim": "Promised high passive earnings through a proprietary AI-powered system.",
+      "evidence": "The FTC alleged that few customers saw a return on their investment and most could not recoup startup costs. Store suspension figures are not a profit rate.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC alleged most customers failed to recoup costs despite a passive income pitch.",
+        "Startup payments put principal at risk.",
+        "The reviewed benefit is the return from store operation.",
+        "Suspensions cannot be converted into another earnings deficit."
+      ],
+      "score": 45
+    },
+    "AW020": {
+      "claim": "Marketed AI-assisted app creation as fast and simple.",
+      "evidence": "Former employees told Rest of World that humans performed the vast majority of development work. The article gives no comparable measured automation percentage.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Former employees describe humans doing most development advertised as AI-assisted.",
+        "Buyers budget engineering labor and contract delivery.",
+        "The evidence concerns app construction.",
+        "Manual implementation is already counted as substitution."
+      ],
+      "score": 35
+    },
+    "AW021": {
+      "claim": "Marketed an advanced AI robot for delivery in 2023.",
+      "evidence": "The SEC alleged that the robot was much less capable than described and there was no realistic prospect of delivering the promised robot by 2023.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "The SEC alleged that demonstrated robot capabilities fell short of the portrayal.",
+        "Prospective investors committed capital on development prospects.",
+        "The evidence concerns the planned robot’s functional readiness.",
+        "The separate 2023 delivery promise allegedly omitted realistic production constraints."
+      ],
+      "score": 50
+    },
+    "AW022": {
+      "claim": "Promoted passive income from an ecosystem of AI applications.",
+      "evidence": "The SEC alleged that no applications had commercially launched and no commissions had been paid as of June 2023.",
+      "original_score": 40,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The SEC alleged no commercial applications had launched by June 2023.",
+        "Participants paid for expected commissions.",
+        "The missing launch covered the advertised application ecosystem.",
+        "Absent commissions follow from the same lack of launch."
+      ],
+      "score": 15
+    },
+    "AW023": {
+      "claim": "Promised extraordinary returns and full capital protection through proprietary AI.",
+      "evidence": "The SEC alleged false investment promises and misappropriation of funds; it does not provide a matched portfolio-return series.",
+      "original_score": 20,
+      "deductions": [
+        10,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The SEC alleges false return promises without a matched portfolio series.",
+        "Investors put principal at risk.",
+        "The claim concerns investment performance.",
+        "Alleged diversion of assets independently defeats the stated capital protection."
+      ],
+      "score": 45
+    },
+    "AW024": {
+      "claim": "Claimed AI could generate daily returns of up to 2.2%.",
+      "evidence": "Montana alleged unsubstantiated trading-profit claims and reliance on new deposits. No verified daily trading return is established in the cited order.",
+      "original_score": 20,
+      "deductions": [
+        10,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "Montana challenged the daily yield attribution without verifying an actual rate.",
+        "Depositors risked principal.",
+        "The representation covers bot trading profits.",
+        "Alleged dependence on later deposits separately affects the ability to pay."
+      ],
+      "score": 45
+    },
+    "AW025": {
+      "claim": "Promoted a proprietary automated trading bot; the CFTC identifies the scheme in its AI-bot advisory.",
+      "evidence": "The court found the proprietary-bot representation false and investor bitcoin misappropriated; this does not supply a realized AI trading-return series.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The court rejected the proprietary bot representation.",
+        "Customers committed bitcoin.",
+        "The function is automated trading.",
+        "Separate misappropriation meant investors lacked the assumed custody protections."
+      ],
+      "score": 5
+    },
+    "AW026": {
+      "claim": "Advertised Apple Intelligence features as available at the iPhone 16 launch.",
+      "evidence": "NAD found that availability messaging was not adequately qualified: features rolled out between October 2024 and March 2025, and the additional Siri capabilities were delayed.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "NAD identified launch messaging that preceded delivery of advertised Apple Intelligence features.",
+        "A phone upgrade can be a significant purchase.",
+        "The staged functions are a subset of the phone’s capabilities.",
+        "Delayed Siri availability supports the timing gap and does not create a separate penalty."
+      ],
+      "score": 70
+    },
+    "AW027": {
+      "claim": "Presented AI automation as a replacement for substantial accounting work.",
+      "evidence": "Forbes reported that employees and outsourced accountants performed much of the work marketed as automated; it provided no measured automation percentage.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Forbes reported extensive employee and outsourced bookkeeping in place of automation.",
+        "Businesses plan accounting staffing and outsourced services.",
+        "Only accounting delivery is at issue.",
+        "The human work is already counted in substitution."
+      ],
+      "score": 35
+    },
+    "AW028": {
+      "claim": "Claimed to provide AI trading signals.",
+      "evidence": "The SEC alleges that no trading occurred and the displayed profits were fictitious.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The SEC alleged the represented trading never occurred.",
+        "Investors deposited funds.",
+        "The allegation covers the entire purported trading operation.",
+        "The displayed gains are evidence of the same missing trades."
+      ],
+      "score": 15
+    },
+    "AW029": {
+      "claim": "Promised guaranteed returns from AI bots.",
+      "evidence": "The SEC alleges that no AI trading bots existed and deposits were not used to generate returns.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The SEC alleges the trading bots did not exist.",
+        "Participants committed investment funds.",
+        "The bots were the advertised investment service.",
+        "No second deduction is needed for gains attributed to nonexistent bots."
+      ],
+      "score": 15
+    },
+    "AW030": {
+      "claim": "Claimed an AI bot would recover losses and repay participants.",
+      "evidence": "The CFTC alleged false AI recovery assurances after prior forex losses; the source does not establish a measured recovery achieved by an AI bot.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The CFTC alleged false bot-based recovery assurances. No measured recovery or verified bot absence is supplied.",
+        "Participants depended on recovery of lost capital.",
+        "The representation concerns repayment after forex losses.",
+        "Prior losses define the claim context rather than a separate omission."
+      ],
+      "score": 60
+    },
+    "AW031": {
+      "claim": "AI trading would produce daily returns of at least 0.6%.",
+      "evidence": "DFPI said investor deposits funded payments to other investors.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DFPI describes investor deposits substituting for trading proceeds.",
+        "Participants exposed their principal.",
+        "The discrepancy concerns daily payout generation.",
+        "The source of payouts is the substitution itself."
+      ],
+      "score": 30
+    },
+    "AW032": {
+      "claim": "AI trading with fixed daily returns of 4.81% and protection from losses.",
+      "evidence": "DFPI identified false loss-protection and fund-access guarantees.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "DFPI identified false loss protection without establishing the actual daily yield.",
+        "Depositors risk principal.",
+        "The challenged safeguard covers investment losses.",
+        "DFPI separately questioned guaranteed access to funds, a withdrawal restriction."
+      ],
+      "score": 50
+    },
+    "AW033": {
+      "claim": "AI trading producing at least 2% daily.",
+      "evidence": "DFPI said deposits paid other investors and profits and risks were misrepresented.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DFPI describes new deposits funding the promoted profits.",
+        "Customers put trading funds at risk.",
+        "The finding concerns the source of returns.",
+        "Risk language alone supplies no further specific restriction to score."
+      ],
+      "score": 30
+    },
+    "AW034": {
+      "claim": "AI trading producing at least 1.5% daily.",
+      "evidence": "DFPI identified misrepresented profits and risks and investor-funded payouts.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DFPI identified investor-funded payouts in place of promoted trading gains.",
+        "Participants risked deposited capital.",
+        "The discrepancy concerns funding the daily return.",
+        "The same funding mechanism is counted once."
+      ],
+      "score": 30
+    },
+    "AW035": {
+      "claim": "AI trading producing at least 1% daily, backed by loss protection.",
+      "evidence": "DFPI identified false assurances of insurance against losses.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DFPI identified false loss insurance assurances. No actual yield estimate follows.",
+        "Investors relied on protection of principal.",
+        "Only the advertised insurance protection is evaluated.",
+        "Lack of coverage is the discrepancy already scored."
+      ],
+      "score": 60
+    },
+    "AW036": {
+      "claim": "A secret AI robo-adviser would generate at least 5% weekly.",
+      "evidence": "DOJ's sentencing account says the promised technology did not exist and reported returns were fabricated.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The sentencing record described nonexistent robo-adviser technology.",
+        "Participants committed investment capital.",
+        "The purported adviser was the investment service.",
+        "Fictitious statements support the same missing execution finding."
+      ],
+      "score": 15
+    },
+    "AW037": {
+      "claim": "A bot combining AI and human intelligence would deliver guaranteed returns.",
+      "evidence": "Head trader Joshua Nicholas admitted fraudulent promotion; DOJ described payouts funded by later investors.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DOJ described later deposits replacing bot-generated earnings in payouts.",
+        "Investors risked principal.",
+        "The claim is about funding trading returns.",
+        "The guarantee is not counted separately from the source of the payout."
+      ],
+      "score": 30
+    },
+    "AW038": {
+      "claim": "An AI model would predict crypto markets; promotions invoked Elon Musk's endorsement.",
+      "evidence": "Texas alleged deceptive endorsements and material omissions about the model and offering.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Texas alleged a misleading endorsement. No model accuracy finding is inferred.",
+        "The endorsement could influence an investment.",
+        "The identified representation concerns one purported endorser.",
+        "The record does not quantify a distinct model restriction sufficiently for an extra deduction."
+      ],
+      "score": 69
+    },
+    "AW039": {
+      "claim": "Cryp-Spider AI would generate daily returns of 0.3%–6%.",
+      "evidence": "Texas alleged concealment of information about the AI, personnel and finances.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "Texas alleged the trading representation obscured the AI’s actual role. No daily rate was measured.",
+        "Buyers committed trading capital.",
+        "The concern covers Cryp-Spider’s trading process.",
+        "Separate alleged omissions about financial backing and personnel limit operational due diligence."
+      ],
+      "score": 50
+    },
+    "AW040": {
+      "claim": "AI would generate profitable sports trades; marketers claimed all team members profited without losses.",
+      "evidence": "Texas challenged the offering and its risk disclosures; the operation also reported a loss-causing cyberattack.",
+      "original_score": 60,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "The challenge to offering disclosures and a reported cyberattack do not establish whether AI sports trades delivered profits. Matched trade results or evidence of the actual process are needed."
+    },
+    "AW041": {
+      "claim": "AI trading would support fixed returns of up to 1.5% daily with a zero-risk policy and money-back guarantee.",
+      "evidence": "Texas alleged the promoters concealed trading risks and financial information needed to support the promised fixed returns.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Texas alleged a zero-risk portrayal despite concealed trading exposure.",
+        "Participants relied on protection of capital.",
+        "The claim covers risk on fixed payouts.",
+        "Lack of risk disclosure is the same challenged assurance."
+      ],
+      "score": 60
+    },
+    "AW042": {
+      "claim": "Its algorithm would produce superior ancestry detail, tracing more than 50 generations at over 90% accuracy.",
+      "evidence": "FTC and California alleged deceptive accuracy, superiority and patent claims and announced a settlement.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        10,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC and California challenged ancestry superiority and accuracy without a matched error statistic.",
+        "Consumers could buy a test based on added detail.",
+        "The comparison covers ancestry estimation.",
+        "Related patent positioning does not establish a separate test condition."
+      ],
+      "score": 70
+    },
+    "AW043": {
+      "claim": "Autopilot and Full Self-Driving marketing conveyed greater autonomous capability than drivers actually received.",
+      "evidence": "California DMV adopted findings of misleading marketing; the systems required driver supervision. In February 2026 DMV said corrective action avoided suspension.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "California DMV found that marketing overstated self-driving ability while supervision remained essential.",
+        "Driver attention directly affects road safety.",
+        "The issue concerns assisted driving in the cited modes.",
+        "Supervision is the central discrepancy. The later correction limits its period."
+      ],
+      "score": 60
+    },
+    "AW044": {
+      "claim": "Social posts suggested AI could assess non-verbal cues to detect fraud.",
+      "evidence": "Lemonade said its wording was misleading: it used facial recognition to flag repeat identities for human review, not emotion-based fraud assessment.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        20,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "Lemonade clarified that duplicate identity checks replaced the impression of emotion analysis.",
+        "Insurance claim handling affects access to benefits and privacy.",
+        "The statement concerned one fraud-screening signal.",
+        "Human review was part of the clarification, with no additional undisclosed restriction established."
+      ],
+      "score": 65
+    },
+    "AW045": {
+      "claim": "Promoted hallucination-free legal citations.",
+      "evidence": "Stanford researchers found incorrect or unsupported responses in more than 17% of tested queries.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Stanford observed unsupported answers in more than 17% of tested queries despite the categorical citation claim.",
+        "Legal research can affect litigants’ rights.",
+        "The test concerned citation-backed answers.",
+        "Errors and unsupported references are manifestations of the same reliability gap."
+      ],
+      "score": 45
+    },
+    "AW046": {
+      "claim": "Promoted retrieval-based systems as avoiding hallucinations.",
+      "evidence": "Stanford reported errors in more than 34% of Westlaw queries and more than 17% for Ask Practical Law.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Stanford reported errors above 34% for Westlaw and 17% for Ask Practical Law despite avoidance language.",
+        "Professionals may rely on answers affecting legal rights.",
+        "The comparison concerns legal retrieval and answering in the tested products.",
+        "These rates probe one assurance. Neither is counted again as a hidden condition."
+      ],
+      "score": 45
+    },
+    "AW047": {
+      "claim": "AI analysis of facial and vocal signals could support objective assessments of job candidates.",
+      "evidence": "EPIC challenged the scientific basis and transparency in a 2019 FTC complaint; HireVue later discontinued facial analysis.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "EPIC challenged the basis for treating facial and vocal assessments as objective. Discontinuation alone proves no defect.",
+        "Screening may affect fair access to jobs.",
+        "The challenge covers video-based selection.",
+        "The same validity concern cannot also count as withheld validation."
+      ],
+      "score": 60
+    },
+    "AW048": {
+      "claim": "AI high-frequency trading would guarantee annual returns up to 30%.",
+      "evidence": "DOJ's sentencing record says there was no promised AI trading; less than 1% of investor funds went to legitimate investments.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DOJ described no promised AI trading. The small amount invested is not an automation percentage.",
+        "Investors risked principal.",
+        "The missing function is high-frequency execution.",
+        "Fund allocation corroborates missing trading and is not charged again."
+      ],
+      "score": 20
+    },
+    "AW049": {
+      "claim": "An automated AI trading bot would generate high returns with safeguards for investors.",
+      "evidence": "DOJ described diverted funds and a Ponzi scheme; attorney David Kagel pleaded guilty to promoting the fraud.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DOJ described diverted funds and a Ponzi scheme in place of represented bot earnings. The plea does not independently measure the bot.",
+        "Participants entrusted investment capital.",
+        "The disputed workflow is generating investment profits.",
+        "Fund diversion is already the basis of the substitution."
+      ],
+      "score": 30
+    },
+    "AW050": {
+      "claim": "Service presentation could imply more reliable answers without sufficiently prominent warnings about hallucinations, according to AGCM's investigation.",
+      "evidence": "DeepSeek committed to clearer Italian warnings and efforts to mitigate hallucinations.",
+      "original_score": 80,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "Commitments to clarify Italian hallucination warnings do not establish how prominently the earlier interface warned users. A dated screen or equivalent comparison is needed."
+    },
+    "AW051": {
+      "claim": "AGCM questioned whether presentation adequately disclosed the risk of incorrect or invented answers.",
+      "evidence": "Mistral agreed to more prominent Italian disclosures while defending its existing approach.",
+      "original_score": 80,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "The agreement to adjust Italian notices does not resolve the dispute about earlier warnings. Recover the earlier interface before assigning a deduction."
+    },
+    "AW052": {
+      "claim": "The offering did not clearly explain its model access, answer reliability or whether it combined chatbot responses, according to AGCM.",
+      "evidence": "Commitments clarified that NOVA provides access to chatbots rather than aggregating their answers, and strengthened error warnings.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        10,
+        5,
+        5
+      ],
+      "factor_notes": [
+        "The commitments clarify chatbot access rather than answer aggregation.",
+        "Users choose whether to pay for a multi-model app.",
+        "The question is limited to the combined-answer feature.",
+        "Separate commitments addressed visibility of answer-error warnings. This is conditional on the regulator’s presentation concern."
+      ],
+      "score": 70
+    },
+    "AW053": {
+      "claim": "The December 2023 video presented fluid interactions that could be read as live visual and spoken reasoning.",
+      "evidence": "Google's technical explanation showed image-and-text prompting behind the demonstration.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The technical explanation used frames and text instead of the apparent live exchange.",
+        "Buyers may select a multimodal platform for integration.",
+        "The evidence concerns one launch video.",
+        "Input editing and pacing support the same demo discrepancy."
+      ],
+      "score": 74
+    },
+    "AW054": {
+      "claim": "Executives described recommendations as drawing on historical patient data and results.",
+      "evidence": "STAT reported internal documents showing reliance on synthetic cases and examples of unsafe or incorrect recommendations.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "STAT reported unsafe examples in the cited oncology evaluation, challenging the clinical decision-support benefit.",
+        "Recommendations could influence patient treatment.",
+        "The record covers the historical oncology workflow.",
+        "Synthetic case selection supports the same reliability concern already captured by the issuer review."
+      ],
+      "score": 45
+    },
+    "AW055": {
+      "claim": "Promoted AI-based personality assessment as a scientific aid to candidate evaluation.",
+      "evidence": "BR's investigation found that appearance changes, including glasses and headwear, changed scores for the same candidate.",
+      "original_score": 60,
+      "deductions": [
+        25,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "BR observed changing scores for the same candidate after appearance changes, challenging stable personality assessment.",
+        "Employment selection affects equal opportunity.",
+        "The tested process is video personality scoring.",
+        "Appearance sensitivity is the observed performance gap."
+      ],
+      "score": 45
+    },
+    "AW056": {
+      "claim": "The launch demonstration claimed Devin could complete real Upwork jobs.",
+      "evidence": "A developer's review challenged whether the demonstrated task matched the job and noted that some repaired bugs were introduced by the agent.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "A developer challenged whether the demo solved the commissioned task and traced some bugs to the agent.",
+        "Technical teams may budget for outsourced coding.",
+        "The evidence addresses a specific job demonstration.",
+        "Agent-created bugs inform that comparison rather than a separate restriction."
+      ],
+      "score": 74
+    },
+    "AW057": {
+      "claim": "Messages were primarily transcribed automatically, with human assistance when needed.",
+      "evidence": "BBC reporting, summarized by ITPro, alleged much more extensive human transcription than the positioning suggested.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        10,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "BBC reporting alleged extensive human substitution for automatic transcription.",
+        "Subscribers could choose a service based on how messages are handled.",
+        "The claim concerns voicemail transcription.",
+        "The operator role is already scored as substitution."
+      ],
+      "score": 40
+    },
+    "AW058": {
+      "claim": "Promoted predictions as avoiding human bias.",
+      "evidence": "The Markup and Gizmodo found predictions concentrated in poorer, Black and Latino neighborhoods.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Investigators observed concentrated predictions that challenge a blanket bias assurance. Concentration alone cannot establish causation.",
+        "Police allocation can affect civil rights.",
+        "The claim concerns location prediction in studied jurisdictions.",
+        "No additional withheld restriction is established by geographic concentration."
+      ],
+      "score": 60
+    },
+    "AW059": {
+      "claim": "AI trading supposedly generated 4%–11% average monthly returns with minimal risk.",
+      "evidence": "Default judgments found fraudulent solicitation and misappropriation; the identified customers received no return of principal.",
+      "original_score": 20,
+      "deductions": [
+        25,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The default judgments describe customers not recovering principal despite the profit pitch.",
+        "Trading participants exposed their savings.",
+        "The comparison covers investment proceeds for the identified customers.",
+        "The record separately describes misappropriation affecting custody of investor assets."
+      ],
+      "score": 30
+    },
+    "AW060": {
+      "claim": "AI-generated investment tips and platform profits suggested successful technology-driven trading.",
+      "evidence": "The SEC alleged fake platforms, fictitious trading and withdrawal demands in a coordinated scheme.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        10
+      ],
+      "factor_notes": [
+        "The SEC alleged fictitious trading through fake platforms.",
+        "Members committed investment capital.",
+        "The alleged absence spans the marketed trading service.",
+        "Additional withdrawal demands imposed a distinct access barrier."
+      ],
+      "score": 5
+    },
+    "AW061": {
+      "claim": "Texas alleges marketing conveyed that ChatGPT was safe, accurate and reliable, including for younger users.",
+      "evidence": "Texas filed a consumer-protection lawsuit alleging inadequate safeguards and risk disclosures. The cited record contains allegations, not a judicial test of safety.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Texas specifically alleges safety assurances exceeded safeguards. No adjudicated failure rate is available.",
+        "The alleged risk affects user safety.",
+        "The discrepancy concerns conversational safeguards in the complaint.",
+        "Inadequate warnings are part of the same safety impression. No separate condition is established."
+      ],
+      "score": 60
+    },
+    "AW062": {
+      "claim": "An April 2026 ad claimed 97% prediction accuracy and implied that its AI recommendations made betting profits very likely.",
+      "evidence": "The ASA upheld its complaint on 14 October 2026: emphasizing success without explaining losing tips or financial risk made the ad misleading and irresponsible.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The ASA challenged one-sided presentation of betting success. It did not determine a replacement accuracy rate.",
+        "Bettors put money at risk.",
+        "The cited decision concerns one advertisement.",
+        "Omitted losing tips explain the same misleading success presentation."
+      ],
+      "score": 69
+    },
+    "AW063": {
+      "claim": "Marketing portrayed AI trading as providing stable passive income and effortless profits with minimal risk.",
+      "evidence": "On 12 October 2026 the FMA warned that the language could understate crypto risk, recorded a blocked-withdrawal report, and cited overseas pyramid/Ponzi indicators and authorization warnings.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "The FMA questioned presentation of risky crypto activity as stable passive income.",
+        "Customers exposed investment funds.",
+        "The pitch concerned generating investment income.",
+        "A separate blocked-withdrawal report indicates a possible access restriction, conditional on that account."
+      ],
+      "score": 50
+    },
+    "AW064": {
+      "claim": "Expert traders, proprietary algorithms and AI generated returns up to 15% weekly.",
+      "evidence": "The CFTC alleged minimal forex trading, diversion of nearly all participant funds, fabricated statements and deposit-funded payouts.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The CFTC alleged later deposits funded distributions while actual forex activity was minimal.",
+        "Participants invested capital.",
+        "The comparison covers the source of payouts.",
+        "Alleged diversion of most funds independently undermines custody of principal."
+      ],
+      "score": 15
+    },
+    "AW065": {
+      "claim": "Guaranteed AI-assisted returns, including 150% over 30 days.",
+      "evidence": "The Philippine SEC ordered a stop to unregistered investment solicitation and asset transfers.",
+      "original_score": 60,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "The Philippine order addresses registration and solicitation. It does not test AI execution or establish what customers earned. Both questions remain open."
+    },
+    "AW066": {
+      "claim": "Seven AI algorithms and machine-learning processes enabled automated candidate matching.",
+      "evidence": "The SEC alleged Joonko lacked the described processes and capabilities. A related securities-fraud guilty plea followed in September 2026.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The SEC alleged the described matching processes were absent. The related plea does not independently prove that technical allegation.",
+        "Organizations purchase recruiting systems for staffing operations.",
+        "The alleged gap concerns automated candidate matching.",
+        "The seven algorithm descriptions support one capability claim."
+      ],
+      "score": 25
+    },
+    "AW067": {
+      "claim": "Advertising presented its monitor as the smartest and implied broad protective alerts.",
+      "evidence": "NAD found inadequate support for comparative superiority and required narrower safety and alert claims.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "NAD called for narrower protective claims and questioned comparative support.",
+        "Parents make safety decisions about infant monitoring.",
+        "Only the alert and protective functions are evaluated.",
+        "The support issue is already counted in the scope of the assurance."
+      ],
+      "score": 65
+    },
+    "AW068": {
+      "claim": "AI identified conversations captured by smart devices to target nearby customers.",
+      "evidence": "The FTC alleged no voice data was used: the service resold brokered email lists, with faulty geographic targeting. Consent orders were finalized.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The FTC alleged brokered lists replaced voice-based targeting entirely.",
+        "Advertisers allocate campaign budgets using the proposed targeting method.",
+        "The finding concerns audience selection.",
+        "The actual source of the lists explains the missing voice process. Geographic shortcomings are not scored as a second omission."
+      ],
+      "score": 25
+    },
+    "AW069": {
+      "claim": "AI strategies allegedly offered 99.6% success, protected principal and at least 60% monthly returns.",
+      "evidence": "Texas's emergency order found materially misleading return, risk and platform claims and inadequate disclosure of trading and custody; it described additional withdrawal demands.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The Texas order challenged success and protection assurances without giving a matched alternative win rate.",
+        "Depositors depended on principal protection.",
+        "The representation concerns investment performance.",
+        "The order separately describes undisclosed custody arrangements and additional withdrawal demands affecting fund access."
+      ],
+      "score": 45
+    },
+    "AW070": {
+      "claim": "Proprietary AI bots would generate rapid trading profits; some pitches promised 40–50% in 30–45 days.",
+      "evidence": "The SEC alleged bots did not work as represented, money was misappropriated and new deposits funded Ponzi-like payments.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "The SEC alleged later deposits funded payments in place of represented bot profits.",
+        "Investors risked principal.",
+        "The challenged workflow is production of returns.",
+        "Alleged misappropriation separately threatens custody of deposited funds."
+      ],
+      "score": 15
+    },
+    "AW071": {
+      "claim": "The work was easy to learn and could be done with an ordinary smartphone.",
+      "evidence": "A consumer reported a later requirement to buy a special phone and difficulty using the course. Authorities mediated a refund and warned the firm about marketing.",
+      "original_score": 60,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "A mediated phone-purchase complaint bears on course cost. It does not compare a specific advertised AI function or AI-driven result with delivery."
+    },
+    "AW072": {
+      "claim": "AI stock selection and predictive models were marketed as effective or accurate.",
+      "evidence": "China's CAC identified exaggerated or false promotion and reported action against the accounts.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "China’s CAC identified exaggerated stock-prediction promotions without supplying a comparable hit rate.",
+        "Retail investors may commit capital based on picks.",
+        "The claims concern paid stock selection.",
+        "The predictive descriptions support one performance concern."
+      ],
+      "score": 60
+    },
+    "AW073": {
+      "claim": "Model 22 was presented as improving risk separation and loan approvals.",
+      "evidence": "An April 2026 investor complaint alleged that the model overreacted to macroeconomic signals and that accuracy and approval-growth representations were overstated.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Investors allege sensitivity to economic signals undermined the accuracy presentation. No matched approval test is established.",
+        "Credit and investment decisions expose capital.",
+        "The allegation concerns Model 22 risk separation.",
+        "Macroeconomic sensitivity is the asserted error mechanism itself."
+      ],
+      "score": 60
+    },
+    "AW074": {
+      "claim": "AI-generated trading gains required little effort and involved low risk.",
+      "evidence": "After the 2023 collapse, Bangladesh CID's March 2026 recovery update described fabricated balances and profits and funds transferred abroad.",
+      "original_score": 20,
+      "deductions": [
+        50,
+        20,
+        10,
+        15
+      ],
+      "factor_notes": [
+        "CID described fabricated gains rather than demonstrated AI trading profits.",
+        "Members entrusted funds to the operation.",
+        "The evidence concerns the investment earnings function.",
+        "Reported transfers abroad separately affected custody and recovery of principal."
+      ],
+      "score": 5
+    },
+    "AW075": {
+      "claim": "A representative presented the Orion robot dog as a university-developed innovation.",
+      "evidence": "The robot was identified as a commercial Unitree Go2; the university apologized for incorrect information.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        5,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The commercial robot’s origin differed from the university-development statement, later corrected.",
+        "Attribution affects perceptions of research capability.",
+        "The statement concerns one displayed robot.",
+        "The supplier identity is the same attribution issue."
+      ],
+      "score": 84
+    },
+    "AW076": {
+      "claim": "Marketing promoted AI auto-trading and daily returns of 0.5–3%.",
+      "evidence": "DOJ described insufficient trading, repayments financed with investor deposits and fictitious gains. Palafox received a 20-year sentence.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "DOJ described deposits substituting for trading in customer repayments.",
+        "Participants risked principal.",
+        "The discrepancy concerns the daily payout mechanism.",
+        "Fictitious gains document the same substitution."
+      ],
+      "score": 30
+    },
+    "AW077": {
+      "claim": "DeepSeek branding suggested official affiliation.",
+      "evidence": "The regulator found no affiliation and ordered cessation and a fine.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        5,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The regulator found the suggested official DeepSeek affiliation absent.",
+        "Brand association could influence user preference.",
+        "The record addresses one branded listing.",
+        "The use of the brand is the affiliation discrepancy itself."
+      ],
+      "score": 84
+    },
+    "AW078": {
+      "claim": "Its account presented the service as Chinese-language ChatGPT.",
+      "evidence": "The regulator identified an independent API wrapper and imposed a fine.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        10,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "The regulator identified an independent API wrapper behind the apparent service identity.",
+        "Users could choose a chatbot service based on who provides it.",
+        "The finding concerns the access interface, not the underlying model.",
+        "The wrapper’s identity accounts for the attribution gap."
+      ],
+      "score": 75
+    },
+    "AW079": {
+      "claim": "Copied DeepSeek presentation suggested official affiliation.",
+      "evidence": "The regulator found misleading affiliation and ordered cessation and a fine.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        5,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The regulator found the copied presentation misleading as to affiliation.",
+        "App users could prefer an official provider.",
+        "One imitative presentation is documented.",
+        "Omitting the actual operator is part of that same impression."
+      ],
+      "score": 84
+    },
+    "AW080": {
+      "claim": "GrowthBox AI would automate nearly the entire course-creation and operating process.",
+      "evidence": "The FTC complaint described manual ad uploads, appointment arrangements and message entry; a settlement was announced in January 2026.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "FTC allegations identify manual ad, appointment and messaging tasks within a supposedly near-automatic process. Their overall share is unknown.",
+        "Course operators budget staff time for those tasks.",
+        "The concern covers course operations.",
+        "The listed manual tasks are the automation discrepancy."
+      ],
+      "score": 65
+    },
+    "AW081": {
+      "claim": "AI quantum trading could deliver 3–8% monthly returns with low or no risk.",
+      "evidence": "Hong Kong's SFC received withdrawal-difficulty reports and listed the arrangement as suspicious.",
+      "original_score": 60,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "A suspicious-list entry and withdrawal complaints do not establish how the claimed trading technology worked or whether it produced the advertised range. Independent trade records are needed."
+    },
+    "AW082": {
+      "claim": "Its program entry was presented as an independently developed sovereign foundation model; Naver defended external encoders as compatible with that independence.",
+      "evidence": "On 15 January 2026 MSIT excluded Naver Cloud because its entry failed the program's sovereignty requirements. The dispute concerned use of an externally pretrained Qwen vision encoder.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "The program excluded the entry over an externally pretrained vision encoder, challenging the claimed development origin.",
+        "Public program selection allocates significant development resources.",
+        "The disputed component is the vision encoder.",
+        "The external source is the sole provenance issue. This does not imply all development was external."
+      ],
+      "score": 70
+    },
+    "AW083": {
+      "claim": "Its AI pricing system could adapt rapidly to changing markets and price homes reliably.",
+      "evidence": "Investors alleged substantial human adjustments and weaker adaptability than represented. A securities settlement received approval in January 2026.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Investors alleged human adjustments undermined the portrayal of adaptive pricing. No majority substitution rate is established.",
+        "Home pricing affects substantial capital exposure.",
+        "The allegation concerns offer pricing under market shifts.",
+        "Human adjustments explain the same alleged adaptability gap."
+      ],
+      "score": 60
+    },
+    "AW084": {
+      "claim": "Improved neural pricing models drove stronger offers, conversion and purchasing growth.",
+      "evidence": "Investors alleged undisclosed price overlays, rather than model improvements, drove the growth. A January 2026 appellate procedural development appears in Zillow's filing.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        20,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Investors disputed attribution of purchasing growth to model improvements instead of price overlays.",
+        "Growth explanations inform investor capital allocation.",
+        "The allegation concerns the offer-setting workflow.",
+        "The price overlay is the alleged confound. Procedural developments add no points."
+      ],
+      "score": 60
+    },
+    "AW085": {
+      "claim": "Advertising implied its AI monitoring could ensure infant safety.",
+      "evidence": "NAD/CARU found the broad safety assurance unsupported and required clearer limits on detection and use conditions.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        5,
+        10
+      ],
+      "factor_notes": [
+        "NAD and CARU challenged the breadth of infant protection claims.",
+        "Caregiver reliance directly affects safety.",
+        "The assurance concerns detection and alert features.",
+        "The decision separately sought clearer conditions for proper operation, beyond the breadth of detectable events."
+      ],
+      "score": 55
+    },
+    "AW086": {
+      "claim": "Success stories purported to show substantial earnings enabled by the training.",
+      "evidence": "Beijing's regulator found the displayed success stories false and earnings screenshots fabricated or taken online; it imposed a RMB500,000 fine.",
+      "original_score": 20,
+      "deductions": [
+        50,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The regulator found the promoted success evidence fabricated or sourced online. The claimed validation was absent.",
+        "Trainees could commit capital in expectation of earnings.",
+        "The evidence concerns a set of testimonial materials in the cited promotion.",
+        "The copied screenshots demonstrate the same false validation."
+      ],
+      "score": 29
+    },
+    "AW087": {
+      "claim": "Marketing conveyed broad AI feature availability and capability across the product offering.",
+      "evidence": "During NAD review, Samsung voluntarily modified AI-related language and was advised to clarify device, app and feature requirements.",
+      "original_score": 80,
+      "deductions": [
+        2,
+        10,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "NAD’s clarification request supports a conditional wording concern about broad feature access, without an adverse merits ruling.",
+        "App and device requirements can influence a consumer purchase.",
+        "Only the challenged AI language is considered.",
+        "Requirements explain that wording issue. Supported energy savings attract no deduction."
+      ],
+      "score": 87
+    },
+    "AW088": {
+      "claim": "Advertising suggested seamless cross-app assistance and productivity gains.",
+      "evidence": "NAD recommended clarifying manual steps and distinguishing users' perceived productivity from objectively measured gains.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        10,
+        5
+      ],
+      "factor_notes": [
+        "NAD distinguished perceived productivity from objectively demonstrated time savings.",
+        "Enterprise buyers budget licenses and staff capacity.",
+        "The advertised benefit concerns cross-app work.",
+        "NAD separately identified manual steps needing clarification in the advertised flow."
+      ],
+      "score": 60
+    },
+    "AW089": {
+      "claim": "Its February 2024 launch release reported human-level customer satisfaction, more accurate resolution and work equivalent to 700 agents.",
+      "evidence": "In May 2025 its CEO acknowledged lower quality in some AI services. SEC staff requested revised IPO disclosure explaining how experience had changed its AI approach; Klarna subsequently confirmed revisions.",
+      "original_score": 80,
+      "deductions": null,
+      "factor_notes": [],
+      "score": null,
+      "abstention": "Later service-quality comments and first-month satisfaction figures are not matched tests. A request to revise disclosure cannot by itself falsify the launch metrics."
+    },
+    "AW090": {
+      "claim": "A neural-network search engine analyzed videos and predicted marketing outcomes.",
+      "evidence": "The founder admitted the AI was not fully operational; employees in India watched videos and prepared marketing studies manually.",
+      "original_score": 20,
+      "deductions": [
+        40,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The founder acknowledged incomplete automation and analysts doing the video work.",
+        "Clients procure marketing research and analyst capacity.",
+        "The discrepancy covers production of video studies.",
+        "Manual research is already counted as substitution."
+      ],
+      "score": 35
+    },
+    "AW091": {
+      "claim": "Launch material highlighted an experimental Maverick variant's strong Arena performance.",
+      "evidence": "Arena said Meta should have explained more clearly that the submitted model was customized for human preference and differed from the released version.",
+      "original_score": 80,
+      "deductions": [
+        10,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Arena identified a preference-tuned submission differing from the released weights.",
+        "Model buyers may commit substantial integration resources.",
+        "The evidence concerns a specific Arena result.",
+        "Variant identification accounts for the whole benchmark concern."
+      ],
+      "score": 74
+    },
+    "AW092": {
+      "claim": "Its initial AI CUDA Engineer publication promoted unusually large GPU-code speedups.",
+      "evidence": "In a 3 March 2025 explanation, CEO David Ha acknowledged inflated maximum speeds: generated code could access benchmark memory or skip required computations, and internal checks missed the problem.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "The correction identified skipped computation or benchmark memory access, defeating the claimed speed comparison.",
+        "Engineering teams allocate compute budgets on speedups.",
+        "The issue concerns the evaluated kernel-optimization workflow.",
+        "The benchmark shortcuts explain the inflated speeds and are not separately penalized."
+      ],
+      "score": 50
+    },
+    "AW093": {
+      "claim": "Promoted severe-hallucination frequencies below one in 100,000.",
+      "evidence": "Texas's AG challenged substantiation and secured requirements for metric definitions, calculation methods and use disclosures.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "Texas challenged support for the severe-error metric. No replacement frequency is inferred and Pieces disputes wrongdoing.",
+        "Clinical users may rely on the metric in patient care.",
+        "The comparison is limited to one published frequency.",
+        "Definitions and calculation disclosures concern that metric itself."
+      ],
+      "score": 69
+    },
+    "AW094": {
+      "claim": "Launch promotion described reliable navigation across apps using a Large Action Model.",
+      "evidence": "A launch-period hands-on review found four integrations and failed attempts at some promoted tasks.",
+      "original_score": 40,
+      "deductions": [
+        25,
+        10,
+        5,
+        0
+      ],
+      "factor_notes": [
+        "A hands-on reviewer could not complete some marketed app tasks in the launch version.",
+        "Buyers could purchase a consumer device for those functions.",
+        "Only the tested integrations are covered.",
+        "The limited integration count describes the same launch constraint."
+      ],
+      "score": 60
+    },
+    "AW095": {
+      "claim": "A proposed hedge fund would use proprietary AI and machine learning to generate returns.",
+      "evidence": "The SEC alleged the fund and technology were never launched; funds were held in bitcoin that was later stolen.",
+      "original_score": 0,
+      "deductions": [
+        50,
+        20,
+        15,
+        0
+      ],
+      "factor_notes": [
+        "The SEC alleges neither the fund nor its technology launched.",
+        "Participants entrusted capital.",
+        "The entire proposed investment service was allegedly absent.",
+        "Subsequent theft does not itself establish a separate advertising omission."
+      ],
+      "score": 15
+    },
+    "AW096": {
+      "claim": "Historical promotion described automatically creating 3D geometry using machine learning.",
+      "evidence": "404 Media reported in September 2023 that artists often produced models, sometimes entirely from scratch. Kaedim's documentation now explicitly describes AI generation followed by artist refinement.",
+      "original_score": 40,
+      "deductions": [
+        40,
+        15,
+        10,
+        0
+      ],
+      "factor_notes": [
+        "Reporting describes artists sometimes building meshes from scratch in place of advertised generation.",
+        "Studios budget labor for producing 3D assets.",
+        "The comparison concerns geometry creation during the cited period.",
+        "Artist input is the substitution already counted. Later disclosure limits the period."
+      ],
+      "score": 35
+    },
+    "AW097": {
+      "claim": "Customers were promised high returns from a company AI investment program, supported by supposed technology partnerships.",
+      "evidence": "BBC reporting found frozen withdrawals, further withdrawal-fee demands and denied partnerships. Elliptic's blockchain investigation independently identified related deposit infrastructure and discussed the suspected scam.",
+      "original_score": 20,
+      "deductions": [
+        10,
+        20,
+        10,
+        10
+      ],
+      "factor_notes": [
+        "Reported partnership denials challenge the credibility presented for the investment service without measuring actual returns.",
+        "Participants put deposits at risk.",
+        "The issue concerns the credibility of the investment program.",
+        "Frozen withdrawals and new fee demands indicate separate restrictions on accessing money."
+      ],
+      "score": 50
+    },
+    "AW098": {
+      "claim": "A conference presentation allegedly attributed human interpretation to automated AI.",
+      "evidence": "An interpreter challenged the attribution; iFlytek acknowledged a human-machine combination but denied misleading the audience.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "The acknowledged human-machine combination differs from the alleged automation impression. The issuer disputes misleading anyone.",
+        "Conference organizers could procure interpretation services based on this capability.",
+        "One presentation is in question.",
+        "The interpreter’s role is the same disputed attribution."
+      ],
+      "score": 74
+    },
+    "AW099": {
+      "claim": "The company promoted physician-comparable diagnostic performance, supported by its 2018 comparison study.",
+      "evidence": "Independent researcher Enrico Coiera identified artificial scenarios, human input translation, selectively included exam cases and weak statistical support; these limited what the study established about real patient use.",
+      "original_score": 60,
+      "deductions": [
+        10,
+        20,
+        10,
+        5
+      ],
+      "factor_notes": [
+        "Independent analysis challenged whether selected scenarios support physician equivalence, without establishing a clinical failure rate.",
+        "Diagnostic reliance affects health.",
+        "The comparison concerns the diagnostic evaluation workflow.",
+        "Human translation of inputs is a separate qualification on reproducing the comparison unaided."
+      ],
+      "score": 55
+    },
+    "AW100": {
+      "claim": "Promoted leading image-recognition benchmark performance.",
+      "evidence": "ImageNet organizers found excessive submissions through multiple accounts, making results incomparable; the paper was later withdrawn.",
+      "original_score": 40,
+      "deductions": [
+        10,
+        15,
+        1,
+        0
+      ],
+      "factor_notes": [
+        "ImageNet organizers found the submission pattern made the result incomparable. Raw recognition accuracy was not independently replaced.",
+        "Engineering teams can use leaderboard results in procurement.",
+        "One benchmark ranking is at issue.",
+        "Extra submissions explain the comparability problem. Withdrawal limits its historical reach."
+      ],
+      "score": 74
+    }
+  }
+}

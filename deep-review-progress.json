@@ -2,23 +2,23 @@
     "schema":  "deep-review-progress/1",
     "updated_on":  "2026-12-20",
     "complete":  false,
-    "interpretation":  "review_score preserves the original market review before directory reassessments or linked history. Use the company export for the current calculation. Scores apply only to sufficiently substantiated claims. Legacy eligibility is a source-record audit, not a fresh external investigation. Completed protocols may retain unresolved evidence gaps. Active queue excludes N/A. Historical-linked scores are retained in display coverage.",
+    "interpretation":  "review_score uses current claim factors before linked history. Market records retain previous scores. Use the company export for the current calculation. Scores apply only to sufficiently substantiated claims. Legacy eligibility is a source-record audit, not a fresh external investigation. Completed protocols may retain unresolved evidence gaps. Active queue excludes N/A. Historical-linked scores are retained in display coverage.",
     "metrics":  [
                     {
                         "market":  "sp500",
                         "companies":  500,
                         "scored_before":  117,
-                        "scored_after":  155,
-                        "overall_coverage":  31,
+                        "scored_after":  161,
+                        "overall_coverage":  32.2,
                         "eligible":  492,
-                        "eligible_coverage":  31.5,
+                        "eligible_coverage":  32.72,
                         "not_applicable":  1,
                         "pending_eligibility":  7,
                         "eligibility_review_coverage":  98.6,
                         "protocol_complete":  100,
                         "protocol_completion_coverage":  20,
                         "new_protocol_started":  117,
-                        "remaining_active":  344
+                        "remaining_active":  338
                     },
                     {
                         "market":  "csi300",
@@ -40,17 +40,17 @@
                         "market":  "combined",
                         "companies":  800,
                         "scored_before":  127,
-                        "scored_after":  222,
-                        "overall_coverage":  27.75,
+                        "scored_after":  228,
+                        "overall_coverage":  28.5,
                         "eligible":  770,
-                        "eligible_coverage":  28.83,
+                        "eligible_coverage":  29.61,
                         "not_applicable":  2,
                         "pending_eligibility":  28,
                         "eligibility_review_coverage":  96.5,
                         "protocol_complete":  249,
                         "protocol_completion_coverage":  31.12,
                         "new_protocol_started":  297,
-                        "remaining_active":  576
+                        "remaining_active":  570
                     }
                 ],
     "companies":  [
@@ -118,31 +118,31 @@
                           "id":  "SP0001467373",
                           "company":  "Accenture",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "complete",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "Need realized campaign measurements and a comparable non-agent workflow. Additional evidence request: Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation."
+                          "remaining_questions":  "The provider participated. The review cannot isolate an effect on build success, quality or marketing campaign speed. Earlier review limitations follow. Need realized campaign measurements and a comparable non-agent workflow. Additional evidence request: Obtain realized campaign timing and costs against comparable non-agent work; a planned paid partnership is not outcome validation."
                       },
                       {
                           "id":  "SP0000796343",
                           "company":  "Adobe Inc.",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "complete",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "Need model-specific training-rights substantiation and adjudication of disputed allegations. Additional evidence request: Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models."
+                          "remaining_questions":  "The test concerns the documented version. It cannot resolve the licensing, training-source or commercial-safety questions in the earlier record. Earlier review limitations follow. Need model-specific training-rights substantiation and adjudication of disputed allegations. Additional evidence request: Obtain accessible model-specific rights analysis and the actual assurance wording; distinguish Adobe models from partner models."
                       },
                       {
                           "id":  "SP0000002488",
@@ -644,7 +644,7 @@
                           "company":  "AppLovin",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  60,
+                          "review_score":  65,
                           "historical_case_ids":  [
 
                                                   ],
@@ -854,7 +854,7 @@
                           "company":  "Axon Enterprise",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  50,
                           "historical_case_ids":  [
 
                                                   ],
@@ -1799,7 +1799,7 @@
                           "company":  "Colgate-Palmolive",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  60,
                           "historical_case_ids":  [
 
                                                   ],
@@ -2444,7 +2444,7 @@
                           "company":  "eBay Inc.",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  97,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3269,7 +3269,7 @@
                           "company":  "General Motors",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  69,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3358,16 +3358,16 @@
                           "id":  "SP0000886982",
                           "company":  "Goldman Sachs",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need role-level task timing, rework and defect rates, adoption denominators and independent verification."
+                          "remaining_questions":  "The newsroom did not audit logins. Availability is distinct from regular use, productivity or the quality of generated output. Earlier review limitations follow. Need role-level task timing, rework and defect rates, adoption denominators and independent verification."
                       },
                       {
                           "id":  "SP0000045012",
@@ -3404,7 +3404,7 @@
                           "company":  "Hasbro",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  84,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3539,7 +3539,7 @@
                           "company":  "Honeywell Technologies",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  70,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3599,7 +3599,7 @@
                           "company":  "HP Inc.",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  79,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3629,7 +3629,7 @@
                           "company":  "Humana",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  30,
                           "historical_case_ids":  [
 
                                                   ],
@@ -3674,7 +3674,7 @@
                           "company":  "IBM",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  45,
                           "historical_case_ids":  [
                                                       "AW054"
                                                   ],
@@ -3869,7 +3869,7 @@
                           "company":  "Intuit",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  60,
+                          "review_score":  45,
                           "historical_case_ids":  [
 
                                                   ],
@@ -4019,7 +4019,7 @@
                           "company":  "Johnson \u0026 Johnson",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  65,
                           "historical_case_ids":  [
 
                                                   ],
@@ -4558,16 +4558,16 @@
                           "id":  "SP0001141391",
                           "company":  "Mastercard",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need transaction-level evaluation, intervention controls, prevalence, false-decline cost and deployment-specific results; the existing scope does not establish a universal AI performance score. Additional evidence request: Obtain identifiable deployment outcomes and a matched fraud baseline; do not treat a disclosed composite model as an undisclosed empirical guarantee."
+                          "remaining_questions":  "Bank and network participants have commercial interests. Sector-wide prevented-loss projections and model performance remain unverified. Earlier review limitations follow. Need transaction-level evaluation, intervention controls, prevalence, false-decline cost and deployment-specific results; the existing scope does not establish a universal AI performance score. Additional evidence request: Obtain identifiable deployment outcomes and a matched fraud baseline; do not treat a disclosed composite model as an undisclosed empirical guarantee."
                       },
                       {
                           "id":  "SP0000063754",
@@ -4843,16 +4843,16 @@
                           "id":  "SP0000895421",
                           "company":  "Morgan Stanley",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Need evaluation datasets, grading agreement, failure rates, production drift and time saved including corrections. Partner testimony is not independent verification."
+                          "remaining_questions":  "Deployment is corroborated. Neither completeness across all internal materials nor the accuracy or suitability of financial advice has been tested. Earlier review limitations follow. Need evaluation datasets, grading agreement, failure rates, production drift and time saved including corrections. Partner testimony is not independent verification."
                       },
                       {
                           "id":  "SP0001285785",
@@ -6029,7 +6029,7 @@
                           "company":  "Salesforce",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  60,
+                          "review_score":  45,
                           "historical_case_ids":  [
 
                                                   ],
@@ -6299,7 +6299,7 @@
                           "company":  "Starbucks",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  60,
+                          "review_score":  50,
                           "historical_case_ids":  [
 
                                                   ],
@@ -6929,7 +6929,7 @@
                           "company":  "UnitedHealth Group",
                           "market":  "sp500",
                           "scored":  true,
-                          "review_score":  40,
+                          "review_score":  30,
                           "historical_case_ids":  [
 
                                                   ],
@@ -7123,16 +7123,16 @@
                           "id":  "SP0001403161",
                           "company":  "Visa Inc.",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent. Additional evidence request: Obtain pilot transaction outcomes and authorization/failure controls; a pilot announcement is not a promise of unrestricted production availability."
+                          "remaining_questions":  "This does not demonstrate transaction completion rates, commercial availability, safety at scale or elimination of human approval. Earlier review limitations follow. Request pilot transaction counts, failed/incorrect execution, disputed authorization and recovery tests. Tokenization and agent identification do not alone validate the agent\u0027s understanding of consumer intent. Additional evidence request: Obtain pilot transaction outcomes and authorization/failure controls; a pilot announcement is not a promise of unrestricted production availability."
                       },
                       {
                           "id":  "SP0001692819",
@@ -7784,7 +7784,7 @@
                           "company":  "Chongqing Changan Automobile Co Ltd",
                           "market":  "csi300",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  65,
                           "historical_case_ids":  [
 
                                                   ],
@@ -7964,7 +7964,7 @@
                           "company":  "Unisplendour Co., Ltd.",
                           "market":  "csi300",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  82,
                           "historical_case_ids":  [
 
                                                   ],
@@ -8759,7 +8759,7 @@
                           "company":  "Hithink Royalflush Information Network Co.,Ltd.",
                           "market":  "csi300",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  65,
                           "historical_case_ids":  [
 
                                                   ],
@@ -8924,7 +8924,7 @@
                           "company":  "Beijing Kunlun Tech Co., Ltd.",
                           "market":  "csi300",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  79,
                           "historical_case_ids":  [
 
                                                   ],
@@ -10769,7 +10769,7 @@
                           "company":  "GUOTAI HAITONG SECURITIES CO., LTD.",
                           "market":  "csi300",
                           "scored":  true,
-                          "review_score":  80,
+                          "review_score":  77,
                           "historical_case_ids":  [
 
                                                   ],
