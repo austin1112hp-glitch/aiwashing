@@ -13,9 +13,9 @@ $method=Join-Path $root 'methodology.html'
 $body=Get-Content -Raw -Encoding UTF8 $method
 if(!$body.Contains('<!-- coverage-start -->')){throw 'Missing methodology statistic markers'}
 [IO.File]::WriteAllText($method,[regex]::Replace($body,'(?s)<!-- coverage-start -->.*?<!-- coverage-end -->','<!-- coverage-start -->'+$coverage+'<!-- coverage-end -->'))
-$stats = @(@($total,'Company directory entries'),@($cases.cases.Count,'Historical case records'),@($indices.Count,'Market universes'))
-$cards = foreach ($stat in $stats) { '<div class="stat"><strong data-count="'+$stat[0]+'">'+$stat[0]+'</strong><span>'+$stat[1]+'</span></div>' }
-$content = '<!-- research-stats-start --><section class="stats-strip" aria-label="Research collection size">'+($cards -join '')+'</section><p class="stats-note">'+$count+' entries have a numerical assessment including linked history. Saved snapshots  S&amp;P 500 &#183; '+$us.as_of+' / CSI 300 &#183; '+$cn.as_of+' / TSX &#183; '+$ca.as_of+'. TSX is an exchange universe, not an index. Directory coverage is not completed evidence review. <a href="methodology.html">Scope and limitations</a></p><!-- research-stats-end -->'
+$stats = @(@($total,'Company directory entries'),@($cases.cases.Count,'Historical case records'),@($indices.Count,'Markets covered'))
+$cards = foreach ($stat in $stats) { '<div class="stat"><strong>'+$stat[0].ToString("N0",[Globalization.CultureInfo]::InvariantCulture)+'</strong><span>'+$stat[1]+'</span></div>' }
+$content = '<!-- research-stats-start --><section class="stats-strip" aria-label="Research collection size">'+($cards -join '')+'</section><p class="stats-note">'+$count+' entries have a numerical assessment, including linked cases. Roster dates · S&amp;P 500 &#183; '+$us.as_of+' / CSI 300 &#183; '+$cn.as_of+' / TSX &#183; '+$ca.as_of+'. TSX covers the exchange. <a href="methodology.html">Scope and limitations</a></p><!-- research-stats-end -->'
 $path=Join-Path $root 'index.html'
 $html=Get-Content $path -Raw -Encoding UTF8
 if (-not $html.Contains('<!-- research-stats-start -->')) {throw 'Missing homepage statistic markers'}

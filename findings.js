@@ -33,20 +33,39 @@ function plot(title,subtitle,groups){
  return '<text x="12" y="'+y+'" font-size="'+(Math.min(14,590/v.name.length))+'">'+esc(v.name)+'</text><rect x="382" y="'+(y-14)+'" width="326" height="17" fill="#edf2f4"/><rect x="382" y="'+(y-14)+'" width="'+(326*v.rows.length/(v.n||1))+'" height="17" fill="#11776e"/><text x="720" y="'+y+'" font-size="15">'+v.rows.length+' / '+v.n+' · '+pct(v.rows.length,v.n)+'</text>';
  }).join('')+'</g></svg>';
 }
-function bars(groups){
- return '<ul class="study-bars">'+groups.map(v=>'<li><span>'+esc(v.name)+'</span><b>'+v.rows.length+' / '+v.n+' · '+pct(v.rows.length,v.n)+'</b><div><i style="width:'+100*v.rows.length/(v.n||1)+'%"></i></div></li>').join('')+'</ul>';
+function bars(groups,interactive=false){
+ return '<ul class="study-bars">'+groups.map((v,i)=>'<li>'+(interactive?'<button type="button" data-group="'+i+'" aria-controls="links">'+esc(v.name)+'</button>':'<span>'+esc(v.name)+'</span>')+'<b>'+v.rows.length+' / '+v.n+' · '+pct(v.rows.length,v.n)+'</b><div><i style="width:'+100*v.rows.length/(v.n||1)+'%"></i></div></li>').join('')+'</ul>';
 }
 function links(){
  const v=current[2][+$('group').value];
- $('links').innerHTML=v.rows.map(a=>'<a href="'+(a.caseId?'aiwashingcases.html#'+a.caseId:'aiwashingdetector.html?company='+encodeURIComponent(a.company))+'">'+esc(a.company)+' · '+(a.score??'Unscored')+'</a>').join('')||'No scored records.';
+ $('links').innerHTML=(current[1]===cases?'':'<div class="confidence compare-key">Evidence confidence '+ResearchVisuals.confidenceHelp()+'</div>')+(v.rows.map(a=>'<a href="'+(a.caseId?'aiwashingcases.html#'+a.caseId:'aiwashingdetector.html?company='+encodeURIComponent(a.company))+'"><span>'+esc(a.company)+' · '+(a.score??'Unscored')+'</span>'+(a.caseId?'':ResearchVisuals.confidence(a.confidence,'',true))+'</a>').join('')||'No scored records.');
 }
 function render(){
  current=views[+$('view').value];const [title,pop,groups,note]=current;
  const caption=date+' · '+(pop===cases?'Historical scenarios':'Directory entries')+' · n = '+pop.length+' · '+note;
  svg=plot(title,caption,groups);
- $('chart').innerHTML='<p>'+esc(caption)+'</p>'+bars(groups)+'<p>Each bar shows its count and denominator. '+(title.includes('Mechanisms')?'The most frequent label in this sample is '+esc(groups[0].name)+'. Counts include conditional assessments.':'Select a group below to inspect its records.')+'</p>';
+ const observations=[
+  scored.length+' of '+all.length+' directory entries have a score ('+pct(scored.length,all.length)+').',
+  (eligible.length-scored.length)+' known eligible entries lack sufficient evidence for a score.',
+  'A score of 100 describes support for the claims reviewed. Other claims may remain untested.',
+  'The most frequent label among these '+flag.length+' entries is “'+groups[0].name+'”.',
+  flag.filter(a=>a.conditional).length+' of the '+flag.length+' concerns depend on conditional evidence.',
+  'Confidence describes the strength of the sources behind each assessment.',
+  'The share of entries reviewed differs across sectors. Compare the denominators before drawing conclusions.',
+  'A historical concern does not establish that the current product has the same issue.',
+  'A change in rubric can move a score even when the evidence stays the same.',
+  'The library contains '+cases.length+' selected examples for training. One case can illustrate several mechanisms.',
+  'A single scored company can account for all the coverage in a small industry.'
+ ];
+ $('chart').innerHTML='<p class="reading">'+esc(observations[+$('view').value])+'</p><p class="chart-note">'+esc(caption)+'</p>'+bars(groups,true)+'<p class="caption">Select a label to inspect the records behind its count.</p>';
  $('group').replaceChildren(...groups.map((x,i)=>opt(i,x.name+' · '+x.rows.length)));links();
 }
+$('chart').onclick=event=>{
+ const control=event.target.closest('button[data-group]');
+ if(!control)return;
+ $('group').value=control.dataset.group;links();
+ $('group').closest('details').open=true;$('group').focus();
+};
 $('view').onchange=render;$('group').onchange=links;render();
 $('svg').onclick=()=>save('figure.svg',svg,'image/svg+xml');
 $('csv').onclick=()=>save('chart.csv','"Population","Group","Count","Denominator","Date"\r\n'+current[2].map(x=>[current[0],x.name,x.rows.length,x.n,date].map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv');
@@ -59,7 +78,7 @@ function stability(){
  const groups=group(changes,x=>x.change===0?'Unchanged':(x.change>0?'Higher by ':'Lower by ')+(Math.abs(x.change)>5?'over 5':'1–5'));
  const caption=date+' · Directory concerns · n = '+n+' · '+weights.join(' / ')+' · '+rule;
  $('stability').innerHTML='<p><strong>Rank correlation '+(r?.toFixed(2)??'unavailable')+'</strong> · '+changes.filter(x=>Math.abs(x.change)<=5).length+' of '+n+' remain within five points. '+multiple+' entries have multiple independently coded incidents.'+(!multiple?' This sample cannot distinguish the aggregation rules.':'')+'</p><p>'+esc(caption)+'</p>'+bars(groups)+'<p>Mean absolute change after adding five weight points to one factor at a time, across '+n+' concerns</p>'+shifts.map(x=>'<div>'+x.factor+' · '+x.mean.toFixed(1)+' points <meter min="0" max="5" value="'+x.mean+'"></meter></div>').join('');
- $('changes').innerHTML='<div class="scroll" tabindex="0"><table><tr>'+['Issuer','Published','Scenario','Change','Integrity','Impact /20','Confidence'].map(x=>'<th>'+x+'</th>').join('')+'</tr>'+changes.map(x=>'<tr>'+Object.values(x).map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</table></div>';
+ $('changes').innerHTML='<div class="scroll" tabindex="0"><table><tr>'+['Issuer','Published','Scenario','Change','Integrity','Impact /20','Confidence'].map(x=>'<th>'+x+(x==='Confidence'?'<span class="confidence">'+ResearchVisuals.confidenceHelp()+'</span>':'')+'</th>').join('')+'</tr>'+changes.map(x=>'<tr>'+Object.entries(x).map(([key,v])=>'<td>'+(key==='confidence'?ResearchVisuals.confidence(v,'',true):esc(v))+'</td>').join('')+'</tr>').join('')+'</table></div>';
 }
 $('export-changes').onclick=()=>save('sensitivity.json',JSON.stringify({date,weights:$('scheme').value,aggregation:$('combine').value,changes,perturbations:S.perturb(flag)}));
 $('scheme').onchange=$('combine').onchange=stability;stability();

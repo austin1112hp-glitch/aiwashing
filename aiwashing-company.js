@@ -32,7 +32,7 @@ function coverageMetrics(data,label){const x=D.coverage(data),pct=n=>n===null?'N
 function categoryLabels(a){
  if(a.score===null)return '<p>No conclusion established</p>';
  if(a.score===100)return '<p>No identified concern in reviewed scope</p>';
- return '<div class="mechanisms">'+a.types.map(k=>'<details><summary>'+e(D.categories[k][0])+'</summary><p>'+e(D.categories[k][1])+'</p></details>').join('')+'</div>';
+ return '<div class="mechanisms">'+a.types.map(k=>'<details><summary>'+e(D.categories[k][0])+'</summary><p>'+e(D.categories[k][1])+'</p><a href="aiwashinginfo.html?mechanism='+e(k)+'#behind">Illustrated guide</a> · <a href="aiwashingcases.html?mechanism='+e(k)+'#dataset-controls">Related cases</a></details>').join('')+'</div>';
 }
 function math(c){
  if(c.score===null)return 'No numerical deduction established.';
@@ -47,18 +47,29 @@ function calculation(a){
  x.incidents.map(i=>'<p>'+e(i.incident==='unseparated'?'One group without independent incident coding':i.incident)+' · '+i.deduction+' points'+(i.conditional?' · Conditional':'')+'</p>').join(''))+
  (a.recommendation?'<p><strong>Prevention proposal</strong> · '+e(a.recommendation)+'</p>':'')+'<a href="methodology.html#rubric">Scoring rules and examples</a></section>';
 }
+function measure(a){
+ const history=a.histories.find(h=>h.score===a.calculation.base&&(h.conditionalScore?'limited':'moderate')===a.confidence);
+ const claim=a.review?.claims.find(c=>c.score===a.calculation.base&&c.confidence?.toLowerCase()===a.confidence);
+ let reason='';
+ if(a.score!==null){
+  if(history?.caseId==='AW026')reason='Apple’s rating rests on an industry self-regulatory decision by NAD. Apple disputed some findings and agreed to follow the recommendations.';
+  else if(history)reason=(history.conditionalScore?'This historical concern is conditional. ':'This rating comes from a documented historical record. ')+(history.limitations||'');
+  else if(claim?.limitations)reason='Scope of this review · '+claim.limitations;
+ }
+ return '<div class="evidence-pair"><div><span class="measure-label">Reviewed evidence score</span><strong class="score-number">'+(a.score===null?'<span>Unscored</span>':a.score+'<small> / 100</small>')+'</strong></div>'+V.confidence(a.confidence,reason)+'</div>';
+}
 function headlineMath(a){
  if(a.score===null)return '';
  const c=[...(a.review?.claims||[]),...a.histories].find(x=>x.score===a.calculation.base);
  const labels=['Claim discrepancy','Decision significance','Affected functions','Separate omission'];
  return '<section class="factor-sheet"><h3>Starting score · 100</h3>'+
- (c?.deductions?c.deductions.map((n,i)=>'<div><b>'+labels[i]+'</b><strong>−'+n+'</strong><span>'+e(c.factor_notes[i])+'</span></div>').join(''):'<p>No discrepancy identified within the checked scope. No points deducted.</p>')+
+ (c?.deductions?c.deductions.map((n,i)=>'<div><b>'+labels[i]+'</b><strong>'+(n?'−'+n:'0')+'</strong><span>'+e(c.factor_notes[i])+'</span></div>').join(''):'<p>No discrepancy identified within the checked scope. No points deducted.</p>')+
  (a.calculation.extra?'<p>Additional independent incidents · −'+a.calculation.extra+'</p>':'')+
  '<h3>Final score · '+a.score+'/100'+(a.conditional?' · Conditional':'')+'</h3></section>';
 }
 function report(a){
  const older=a.histories.slice(1).map(h=>'<details><summary>Additional historical concern · '+e(h.caseId)+'</summary><p>'+e(h.claim)+'</p><p>'+e(h.outcome)+'</p><p>'+math(h)+'</p><p>'+e(h.evidenceStatus)+' · '+e(h.sourceDate)+'</p><p>'+e(h.limitations)+'</p>'+sources(h.sources)+'</details>').join('');
- return headlineMath(a)+fullReport(a).replace('id="result-title"','id="report-title"').replace('</article>',older+'</article>');
+ return fullReport(a).replace('</article>',older+'</article>');
 }
 function render(a){
  const h=a.historical,r=a.review,claims=r?.claims||[];
@@ -72,13 +83,13 @@ function render(a){
  const status=a.score===null?a.assessment:history?h.evidence.label:claim?.evidence_status||a.assessment;
  const period=a.scope.map(p=>({current:'Reviewed version',historical:'Historical concern',undated:'Continuity unknown'})[p]).join(' · ');
  return '<article class="result-card"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+'</h2><p class="meta">'+e([a.symbols.join(' / '),a.collection,a.country,a.industry,a.reviewedOn?'Reviewed '+a.reviewedOn:''].filter(Boolean).join(' · '))+'</p></div></div>'+
- '<div class="quick-review"><div>'+V.gauge(a.score,a.conditional,a.screeningStatus)+categoryLabels(a)+'<button type="button" id="why-open" class="action" aria-haspopup="dialog">'+(a.score===null?'Review evidence':'Why this score?')+'</button></div>'+
+ '<div class="quick-review"><div>'+measure(a)+categoryLabels(a)+'<button type="button" id="why-open" class="action" aria-haspopup="dialog">'+(a.score===null?'Review evidence':'Why this score?')+'</button></div>'+
  '<div><span class="verdict '+(a.conditional?'uncertain':'')+'">'+e(a.conditional?'Conditional · disputed or alleged':a.score===100?'Supported only in the checked scope':a.score===null?'Unscored':'Documented discrepancy')+'</span><br><strong>'+e([period,status].filter(Boolean).join(' · '))+'</strong>'+
  (a.conditional?'<p class="warning">Conditional on the reported discrepancy. The evidence may be contested.</p>':'')+
  (partial?'<p class="meta"><strong>Partial assessment</strong> · Other claims remain unscored. This number applies only to the supported comparison.</p>':'')+
- '<p>'+short(history?h.claim:claim?.claim||r?.scope)+'</p><p><strong>Evidence</strong> · '+short(evidence)+'</p>'+
+ '<p class="profile-claim"><strong>'+(a.score===null?'Review scope':'The claim')+'</strong>'+short(history?h.claim:claim?.claim||r?.scope)+'</p><p><strong>Evidence</strong> · '+short(evidence)+'</p>'+
  (a.score!==null&&a.score<100?'<p><strong>Why points were deducted</strong> '+short((history?h:claim)?.factor_notes?.[0])+'</p>':'')+
- '<p class="meta"><strong>Confidence · '+e(a.confidence)+'</strong> · '+short(note)+'</p>'+
+ (note?'<details class="scope-note"><summary>Scope and limitations</summary><p>'+e(note)+'</p></details>':'')+
  '<div class="principal">'+refs.slice(0,3).map((s,i)=>link('Source '+(i+1)+' · '+(H.safeURL(s.url)?s.url.split('/')[2].replace(/^www\./,''):'Reference'),s.url)).join(' &nbsp; ')+'</div></div></div>'+
  (a.recommendation?'<p class="evidence-callout"><a href="policy.html#policy-'+e(a.types[0])+'">Prevention proposal</a> · '+e(a.recommendation)+'</p>':'')+'</article>';
 }
@@ -91,11 +102,14 @@ function openReport(){
 }
 $('close-why').addEventListener('click',()=>$('why').close());
 $('why').addEventListener('close',()=>{$('report-body').innerHTML='';$('why-open')?.focus();});
+function reportHead(a,status){
+ return '<article class="result-card"><div class="report-lead"><div><h2 id="report-title">'+e(a.company)+'</h2><p class="meta">'+e([a.collection,a.symbols.join(' / '),a.sector||a.industry,status].filter(Boolean).join(' · '))+'</p></div>'+measure(a)+'</div>'+headlineMath(a);
+}
 function fullReport(a){
 if(a.review)return renderReview(a);
 const h=a.historical;
-let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+(a.symbols.length?" · ":"")+e(a.sector||a.industry)+'</p></div></div><span class="status-tag">'+(h?"Historical assessment":"Research pending")+'</span></div>';
-html+=V.dashboard(a)+calculation(a)+eligibilityNote(a);
+let html=reportHead(a,h?'Historical assessment':'Research pending');
+html+=V.dashboard(a,{showGauge:false})+calculation(a)+eligibilityNote(a);
 if(h)html+='<details><summary>Claim, evidence and company response</summary><div><div class="compare"><div><h4>Claim</h4><p>'+e(h.claim)+'</p></div><div><h4>Documented evidence</h4><p>'+e(h.outcome)+'</p></div></div><h3>Qualifications and response</h3><p>'+e(h.limitations)+'</p><p class="meta">'+e(h.evidenceStatus)+' · Source event '+e(h.sourceDate)+'<br>'+e(h.dateBasis)+'</p>'+sources(h.sources)+'<p><a href="aiwashingcases.html#'+e(h.caseId)+'">Full historical case</a></p></div></details>';
 if(a.research||a.primaryClaims.length||a.relatedEvidence.length)html+='<details><summary>Collected sources and research leads</summary><div>'+discovery(a)+'</div></details>';
 if(h)html+='<details><summary>Why this score?</summary><div><p>'+e(h.calculation)+'</p><p>'+e(h.extentDefinition)+'</p><p class="meta">'+e(h.interpretation)+'</p><p><a href="aiwashinginfo.html#scores">Score guide</a> · <a href="aiwashing-company-methodology.md">Full methodology</a></p></div></details>';
@@ -104,8 +118,8 @@ return html+'</article>';
 function renderReview(a){
 const r=a.review,h=a.historical;
 const cited=ids=>sources((r.sources||[]).filter(s=>(ids||[]).includes(s.id)));
-let html='<article class="result-card"><div class="result-heading"><div class="company-identity">'+L.html(a.id,a.company)+'<div><h2 id="result-title" tabindex="-1">'+e(a.company)+'</h2><p class="meta">'+e(a.collection)+" · "+e(a.symbols.join(" / "))+' · '+e(a.sector)+'</p></div></div><span class="status-tag">Reviewed '+e(r.reviewed_on)+'</span></div>';
-html+=V.dashboard(a)+calculation(a)+eligibilityNote(a);
+let html=reportHead(a,'Company review '+r.reviewed_on);
+html+=V.dashboard(a,{showGauge:false})+calculation(a)+eligibilityNote(a);
 if(r.business_summary)html+='<p><strong>What the company does:</strong> '+e(r.business_summary)+'</p>';
 html+='<p><strong>Review scope:</strong> '+e(r.scope)+'</p>';
 if(r.exclusion_note)html+='<p class="evidence-callout">'+e(r.exclusion_note)+' This does not establish that the company never uses AI.</p>';
@@ -118,7 +132,7 @@ html+=cited(f.source_ids)+'</div></details>';
 const selectedClaim=r.claims.findIndex(x=>a.score===null?!!x.research_pass_id:x.score!==null&&x.score===a.calculation.base);
 const openClaim=selectedClaim>=0?selectedClaim:r.claims.length-1;
 for(const [i,c] of (r.claims||[]).entries()){
-html+='<details id="review-claim-'+i+'"'+(i===openClaim?' open':'')+'><summary>Claim '+(i+1)+' · '+(c.score===null?'Unscored':e(c.score)+'/100')+' · '+e(c.confidence)+' confidence</summary><div><div class="compare"><div><h4>Public claim</h4><p>'+e(c.claim)+'</p>'+cited(c.source_ids)+'</div><div><h4>Evidence and outcome</h4><p>'+e(c.evidence)+'</p>'+cited(c.evidence_source_ids)+'</div></div><h4>Score reasoning</h4><p>'+math(c)+'</p><p>'+e(c.original_reasoning?'Original rationale · '+c.original_reasoning:c.factor_notes?.length?'':c.reasoning)+'</p><p><strong>Company response or qualification</strong> · '+e(c.company_response||'No separate response recorded. See the comparison and limitations.')+'</p><p><strong>Concern types:</strong> '+e(c.score===100?'No identified concern in reviewed scope':c.score===null?'No conclusion established':c.types?.length?c.types.map(k=>D.categories[k]?.[0]||k).join(', '):'No labels recorded')+'</p><p class="meta">'+e(c.evidence_status)+(c.conditional?' · Conditional allegation':'')+'</p><p class="meta">'+e(c.limitations)+'</p></div></details>';
+html+='<details id="review-claim-'+i+'"'+(i===openClaim?' open':'')+'><summary>Claim '+(i+1)+' · '+(c.score===null?'Unscored':e(c.score)+'/100')+' · '+V.confidence(c.confidence,'',true)+'</summary><div><div class="compare"><div><h4>Public claim</h4><p>'+e(c.claim)+'</p>'+cited(c.source_ids)+'</div><div><h4>Evidence and outcome</h4><p>'+e(c.evidence)+'</p>'+cited(c.evidence_source_ids)+'</div></div><h4>Score reasoning</h4><p>'+math(c)+'</p><p>'+e(c.original_reasoning?'Original rationale · '+c.original_reasoning:c.factor_notes?.length?'':c.reasoning)+'</p><p><strong>Company response or qualification</strong> · '+e(c.company_response||'No separate response recorded. See the comparison and limitations.')+'</p><p><strong>Concern types:</strong> '+e(c.score===100?'No identified concern in reviewed scope':c.score===null?'No conclusion established':c.types?.length?c.types.map(k=>D.categories[k]?.[0]||k).join(', '):'No labels recorded')+'</p><p class="meta">'+e(c.evidence_status)+(c.conditional?' · Conditional allegation':'')+'</p><p class="meta">'+e(c.limitations)+'</p></div></details>';
 }
 if(h)html+='<details><summary>Retained historical concern · '+h.score+'/100</summary><div><p>'+e(h.claim)+'</p><p>'+e(h.outcome)+'</p><p>'+math(h)+'</p><p class="meta">'+e(h.evidenceStatus)+' · '+e(h.sourceDate)+'</p><p>'+e(h.limitations)+'</p>'+sources(h.sources)+'</div></details>';
 html+='<details><summary>Coverage, limitations and search record</summary><div><p>'+e(r.limitations)+'</p><p><strong>Original review rationale</strong> · '+e(r.original_overall_reasoning||r.overall_reasoning)+'</p><p>'+a.assessedClaims+' of '+r.claims.length+' reviewed claims have scores. Unreviewed products and internal systems remain outside this assessment.</p><ul>'+r.searches.map(q=>'<li>'+original(q)+'</li>').join('')+'</ul>'+sources(r.sources)+'<p><a href="'+(a.collection==='CSI 300'?'csi300-research-methodology.md':a.collection==='TSX'?'tsx-research-methodology.md':'sp500-research-methodology.md')+'">Research and scoring method</a></p></div></details>';
@@ -136,7 +150,7 @@ if(!entry){clear();$("company-status").textContent="";return;}
 $("filter-panel").open=false;
 current={...D.assess(entry,C,S),membershipAsOf:entry.kind==="sp500"?P.as_of:entry.kind==="tsx"?T?.as_of:Q?.as_of,generatedAt:new Date().toISOString()};
 $("company-result").innerHTML=render(current);L.mount($("company-result"));$("why-open").addEventListener("click",openReport);$("company-result-section").hidden=false;$("empty-state").hidden=true;
-$("company-status").textContent=current.company+" selected. "+(current.score===null?current.assessment:"Reviewed evidence score "+current.score+" out of 100.");
+$("company-status").textContent=current.company+" selected. "+(current.score===null?current.assessment:"Reviewed evidence score "+current.score+" out of 100.")+" Evidence confidence "+current.confidence+".";
 $("result-title").focus({preventScroll:true});
 $("company-result-section").scrollIntoView({block:"start",behavior:"instant"});
 }
@@ -165,6 +179,7 @@ function initializeFilters(){
  options('confidence',['high','moderate','limited','unrated'].map(x=>[x,x]));
  options('period',[['current','Current at review'],['historical','Historical'],['undated','Continuity unknown']]);
  for(const id of [...keys,'company-status-filter','company-sort'])$(id).addEventListener(id==='min'||id==='max'?'input':'change',()=>{clear();closeSuggestions();page=0;results();});
+ $('browse-help').innerHTML='Evidence confidence '+V.confidenceHelp();
  $('browse').addEventListener('click',()=>{$('browse-list').hidden=!$('browse-list').hidden;page=0;results();});
  $('reset-filters').addEventListener('click',()=>{
   for(const k of keys)$(k).value='';
@@ -173,7 +188,7 @@ function initializeFilters(){
  });
  $('browse-list').addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
-  if(b.dataset.step){page+=Number(b.dataset.step);results();$('browse-list').querySelector('button')?.focus();return;}
+  if(b.dataset.step){page+=Number(b.dataset.step);results();$('browse-list').querySelector('button[data-company]')?.focus();return;}
   const c=visible.find(c=>c.id===b.dataset.company);
   if(c){search.value=c.company;$('browse-list').hidden=true;results();analyze(c);}
  });
@@ -187,10 +202,11 @@ function results(){
  $('match-count').textContent=invalid?'Use whole numbers from 0 to 100, minimum first.':found.length+(found.length===1?' matching entry':' matching entries');
  const list=$('browse-list');
  $('browse').textContent=list.hidden?'Browse matches':'Hide matches';
+ $('browse-help').hidden=list.hidden;
  if(!list.hidden){
   list.innerHTML=found.slice(page*12,page*12+12).map(c=>{
    const a=D.assess(c,C,S);
-   return '<button type="button" data-company="'+e(c.id)+'">'+L.html(c.id,c.company)+'<span>'+e(c.company)+'<small>'+e(c.symbols.join(' / '))+' · '+e(a.collection)+'</small></span><strong>'+e(a.score===null?'Unscored':a.score+'/100'+(a.conditional?' · conditional':''))+'</strong></button>';
+   return '<button type="button" data-company="'+e(c.id)+'">'+L.html(c.id,c.company)+'<span>'+e(c.company)+'<small>'+e(c.symbols.join(' / '))+' · '+e(a.collection)+'</small></span><strong>'+e(a.score===null?'Unscored':a.score+'/100'+(a.conditional?' · conditional':''))+'</strong>'+V.confidence(a.confidence,'',true)+'</button>';
   }).join('')+(page?'<button type="button" data-step="-1">Previous</button>':'')+((page+1)*12<found.length?'<button type="button" data-step="1">Next</button>':'');
   L.mount(list);
  }
@@ -237,7 +253,7 @@ function download(value,type,extension){const url=URL.createObjectURL(new Blob([
 if(T?.coverage.web_search_attempted){const t=T.coverage;$("coverage-content").innerHTML+='<p><strong>Additional TSX web discovery:</strong> '+e(t.web_search_attempted)+' issuer queries attempted; '+e(t.web_search_with_leads)+' returned unverified candidates; '+e(t.web_search_errors)+' failed. These searches do not complete company reviews or change scores. <a href="tsx-web-discovery.json" download>Download search checkpoint</a>.</p>';}
 $("company-json").addEventListener("click",()=>{if(current)download(JSON.stringify(current,null,2),"application/json","json");});
 $("company-html").addEventListener("click",()=>{if(!current)return;const style='body{max-width:1000px;margin:30px auto;padding:20px;font:16px/1.6 system-ui;color:#172b3a}h2{font-size:28px}a{color:#155c8b}.score-tile strong{font-size:42px}.score-tile small{font-size:18px}.score-caption{display:block}.type-chip{display:inline-block;padding:5px 9px;background:#edf3f8;margin:5px}.meta{color:#526473;font-size:14px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}details{border-top:1px solid #ddd;padding:15px 0}li{margin-bottom:12px}p,li{overflow-wrap:anywhere}.source-list small{display:block}@media(max-width:650px){.compare{display:block}}';
-download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+V.reportStyle+'</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+report(current).replace(/<details(?![^>]*(?:\bopen\b|original-source))([^>]*)>/g,"<details$1 open>").replace(/<img\b[^>]*>/g,"")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});
+download('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(current.company)+' · AI screening</title><style>'+style+V.reportStyle+'.evidence-pair{display:flex;gap:2em;flex-wrap:wrap}.score-dashboard.text-only{display:block}.factor-sheet strong{margin:0 1em}.inline-rating span{display:inline;margin-right:.3em}.rating-name,.measure-label,.rating-value,.score-number{display:block}.rating-value,.score-number{font-weight:bold;font-size:1.4em}</style></head><body><h1>AI Claim Review</h1><p>Generated '+e(current.generatedAt)+'</p>'+report(current).replace(/<button type="button" class="confidence-help"[^>]*>.*?<\/button>/g,'').replace(/<details(?![^>]*(?:\bopen\b|original-source))([^>]*)>/g,"<details$1 open>").replace(/<img\b[^>]*>/g,"")+'<p>Historical scores and unverified discovery leads are distinct. No live company audit was performed. Relative links require the companion project files.</p></body></html>',"text/html","html");});
 $("company-print").addEventListener("click",()=>{if(!current)return;const node=$("company-result"),previous=[...node.childNodes];node.innerHTML=report(current);node.querySelectorAll('details').forEach(d=>d.open=true);try{window.print();}finally{node.replaceChildren(...previous);}});
 $("coverage-content").innerHTML+='<p><a href="scoring-expansion-report.html">December scoring expansion report</a> · <a href="deep-review-progress.json" download>Current research queue</a></p>';
 $("coverage-content").innerHTML+=coverageMetrics(P,'S&P 500')+(T?coverageMetrics(T,'TSX'):'')+(Q?coverageMetrics(Q,'CSI 300')+coverageMetrics({companies:[...P.companies,...Q.companies]},'Combined indices'):'')+'<p class="meta"><a href="deep-review-report.html">Extended research report and queue</a>. Eligibility records an attributable AI claim, not proof it is true. N/A is scoped to the sources searched. Research completion counts the documented December protocol, not every older saved screen. Unknown or missing evidence never becomes 100. Market reviews preserve prior scores alongside reassessments. The selected company’s JSON and HTML reports include the version 2 calculation.</p>';

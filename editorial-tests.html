@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Editorial interface checks</title>
+<body><pre id="out">Starting</pre><iframe title="Site under test" height="820" style="border:0"></iframe>
+<script>
+(async()=>{
+ const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+ frame.width=Number(new URLSearchParams(location.search).get('width'))||1260;
+ const errors=[];
+ let count=0,w,d,page;
+ const $=s=>d.querySelector(s),all=s=>[...d.querySelectorAll(s)];
+ const check=(ok,label)=>{count++;if(!ok)errors.push(page+' / '+label)};
+ const fit=(label='layout')=>{
+  const limit=d.documentElement.clientWidth;
+  const wide=d.documentElement.scrollWidth-limit;
+  check(wide<=1,label+' width +'+wide+' '+(wide>1?all('main *').filter(n=>n.getBoundingClientRect().right>limit+1).slice(0,3).map(n=>n.id||n.className||n.tagName).join(','):''));
+ };
+ async function visit(url){
+  page=url;
+  await new Promise(resolve=>{frame.onload=resolve;frame.src=url});
+  w=frame.contentWindow;d=frame.contentDocument;
+  check($('h1')&&$('main')&&$('.app-nav').querySelectorAll('a').length>=7,'navigation');
+  fit();
+  check(!all('img:not([loading=lazy])').some(i=>i.src.includes('assets/')&&!i.naturalWidth),'local images');
+  if(w.matchMedia('(prefers-reduced-motion: reduce)').matches)check(w.getComputedStyle($('main a')||$('main')).transitionDuration==='0s','reduced motion');
+ }
+ function change(el,value){el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}));}
+ function help(root){
+  const button=$(root+' .confidence-help');
+  button.focus();button.click();
+  const tip=$('#confidence-panel'),r=tip.getBoundingClientRect();
+  check(button.getAttribute('aria-expanded')==='true'&&button.getAttribute('aria-controls')===tip.id,'expanded');
+  check(tip.getAttribute('role')==='dialog'&&tip.contains(d.activeElement)&&tip.querySelectorAll('dt').length===4,'definitions and focus');
+  check(tip.querySelector('a').hash==='#confidence','method link');
+  check(r.left>=0&&r.right<=w.innerWidth&&r.top>=0&&r.bottom<=w.innerHeight&&tip.scrollWidth<=tip.clientWidth+1,'popover bounds '+JSON.stringify(r));
+  if(root==='#company-result')check(tip.textContent.includes('NAD')&&tip.textContent.includes('Apple'),'source context');
+  d.activeElement.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',cancelable:true,bubbles:true}));
+  check(!$('#confidence-panel')&&d.activeElement===button&&button.getAttribute('aria-expanded')==='false','Escape');
+  button.click();button.closest('dialog,main').click();
+  check(!$('#confidence-panel'),'click away');
+ }
+ try{
+  await visit('index.html');
+  const copy=new Set();
+  for(const b of all('[data-remark]')){b.click();copy.add($('#remark').textContent);fit('ad');}
+  check(copy.size===3&&$('img[src$="dispatch.svg"]').naturalWidth>0,'annotated ad');
+  await visit('aiwashingdetector.html?company=AAPL');
+  check($('#company-result .score-number').textContent.includes('70')&&$('#company-result .rating-value').textContent==='Moderate','Apple');
+  for(const [n,level] of ['Unrated','Limited','Moderate','High'].entries()){
+   const span=d.createElement('span');
+   span.innerHTML=w.ResearchVisuals.confidence(level.toLowerCase());
+   check(span.textContent.includes(level)&&span.querySelectorAll('.strength i.on').length===n,'segments '+level);
+  }
+  check(w.ResearchVisuals.confidence(undefined).includes('Unrated'),'missing confidence');
+  help('#company-result');$('#why-open').click();help('#report-body');
+  check($('#why').open&&!$('.factor-sheet').textContent.includes('−0')&&$('#report-body .source-list a'),'deductions and sources');
+  check($('#why').scrollWidth<=$('#why').clientWidth+1,'modal width');
+  $('#close-why').click();$('#reset-filters').click();$('#browse').click();fit('browse');
+  help('#browse-help');
+  check(all('#browse-list [data-company]').every(row=>{
+   const score=row.querySelector('strong').getBoundingClientRect(),rating=row.querySelector('.inline-rating').getBoundingClientRect();
+   return score.right<=rating.left||score.bottom<=rating.top;
+  }),'score and confidence do not overlap');
+  check(all('#browse-list [data-company] .rating-value').length===12,'comparison ratings');
+  change($('#confidence'),'unrated');
+  const unrated=$('#browse-list [data-company]');
+  check(unrated&&unrated.querySelector('.rating-value').textContent==='Unrated','unrated filter');
+  if(unrated){
+   unrated.click();
+   check($('#company-result .rating-value').textContent==='Unrated'&&!$('#company-result .strength i.on'),'unrated profile');
+   fit('unrated');
+  }
+  await visit('aiwashinginfo.html?mechanism=returns#behind');
+  const modes=$('#lesson-modes select');
+  check(modes.value==='returns','linked mechanism');
+  const examine=key=>{
+   const first=$('#end-step').textContent;
+   $('#demonstration .switches button:last-child').click();
+   check($('#end-step').textContent!==first&&$('.story-note a').href.includes('mechanism='+key+'#')&&$('.story-note a:last-child').hash==='#policy-'+key,'reveal '+key);
+   fit(key);
+  };
+  for(const b of all('[data-scene]')){b.click();examine(b.dataset.scene)}
+  for(const o of [...modes.options].slice(1)){change(modes,o.value);examine(o.value)}
+  await visit('aiwashingcases.html?mechanism=availability#dataset-controls');
+  const visible=()=>all('.case-record:not([hidden])');
+  check(visible().some(e=>e.id==='AW026')&&visible().every(e=>e.mechanisms.includes('availability')),'filtered cases');
+  for(const b of all('[data-case]')){
+   b.click();
+   check($('#case-spread a').hash==='#'+b.dataset.case&&$('#case-spread a:last-of-type').href.startsWith('https:')&&!$('#case-spread').textContent.includes('undefined'),'feature '+b.dataset.case);
+   fit('case feature');
+  }
+  change($('#mechanism-filter'),'');
+  check(visible().length===100,'all cases');
+  for(const el of visible())el.open=true;
+  fit('open collection');
+  for(const o of [...$('#mechanism-filter').options].slice(1)){
+   change($('#mechanism-filter'),o.value);
+   check(visible().length>0&&visible().every(e=>e.mechanisms.includes(o.value)),'library filter '+o.value);
+  }
+  await visit('methodology.html');help('#worked-confidence');
+  all('.worked details').forEach(el=>el.open=true);
+  check(all('.worked details[open]').length===4,'worked example');fit('factors');
+  await visit('policy.html#policy-performance');
+  check($('#policy-performance').open&&all('details[id^="policy-"] .case-links').length===11,'proposal links');
+  $('#revision').click();check(all('.copy-proof ins').length===2,'proposed copy');fit('proposal');
+  $('#revision').click();check(!$('.copy-proof ins'),'original copy');
+  await visit('findings.html');
+  check($('#chart .reading').textContent.includes('270 of 1464'),'denominator');
+  for(const o of [...$('#view').options]){
+   change($('#view'),o.value);
+   const row=$('#chart [data-group]');
+   row.click();
+   check($('#group').closest('details').open&&$('#group').value===row.dataset.group&&$('#links a'),'chart links '+o.value);
+   check(!!$('#links .rating-value')===(o.value!=='9'),'confidence scope '+o.value);
+   fit('chart '+o.value);
+  }
+  help('#links');
+  await visit('claims.html');$('#example').click();fit('sample form');
+  await visit('practice.html');$('#choices button').click();
+  check($('#choices [aria-pressed=true]')&&$('#feedback').textContent,'feedback');$('#next').click();fit('next');
+  await visit('validation.html');
+  await visit('aiwashingreview.html');
+ }catch(e){errors.push(page+' '+e.message+' '+e.stack);}
+ out.textContent=count+' checks at '+frame.width+'px. '+(errors.length?errors.join('\n'):'Passed.');
+})();
+</script></body></html>

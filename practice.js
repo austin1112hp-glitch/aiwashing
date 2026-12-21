@@ -14,7 +14,9 @@ function show(){
  $('choices').replaceChildren();$('feedback').replaceChildren();$('next').hidden=true;
  labels.forEach((label,j)=>{
  const b=document.createElement('button');b.textContent=label;
+ b.setAttribute('aria-pressed','false');
  b.onclick=()=>{
+ for(const choice of $('choices').children)choice.setAttribute('aria-pressed',String(choice===b));
  $('feedback').innerHTML='<h3>'+(answer===j?'Yes. ':'Review the evidence again. ')+labels[answer]+'</h3><p>'+explain+'</p>'+(url?'<p><a href="'+url+'">'+title+'</a></p>':'');
  $('next').hidden=false;$('next').textContent=i===examples.length-1?'Start again':'Next example';
  };
