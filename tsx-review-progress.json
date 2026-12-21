@@ -2,7 +2,7 @@
     "roster_as_of":  "2026-11-27",
     "reviewed":  664,
     "remaining":  0,
-    "scored":  28,
+    "scored":  35,
     "collection_complete":  0,
     "collection_attempted":  12,
     "collection_errors":  653,
@@ -4976,7 +4976,7 @@
                                                 ]
                                 }
                             ],
-    "directory_scored":  29,
+    "directory_scored":  36,
     "coverage_pass":  [
                           {
                               "id":  "TSXSHO0004",
@@ -5208,8 +5208,1322 @@
                               "score":  null,
                               "scope":  "Loblaw describes the PC Express grocery shopping integration within ChatGPT.",
                               "limitations":  "Test a dated basket, store location, final approval and checkout flow. Do not attribute Loblaw’s statements to a second parent-company entry."
+                          },
+                          {
+                              "id":  "TSXAIR0001",
+                              "symbol":  "AC",
+                              "score":  100,
+                              "scope":  "Air Canada offers facial matching for boarding on eligible flights.",
+                              "limitations":  "No inference about biometric error, retention compliance or availability on every route."
+                          },
+                          {
+                              "id":  "TSXCAN0003",
+                              "symbol":  "CNR",
+                              "score":  100,
+                              "scope":  "CN and Duos describe deploying AI machine vision at wayside inspection portals.",
+                              "limitations":  "Vendor descriptions inform the article. No comparative defect detection rate was measured."
+                          },
+                          {
+                              "id":  "TSXV-04063",
+                              "symbol":  "HUT",
+                              "score":  100,
+                              "scope":  "Hut 8 reports that Highrise AI operated 1,000 H100 GPUs in 2025.",
+                              "limitations":  "Reporting may rely on corporate disclosures. It does not independently establish year-end uptime, occupancy or returns."
+                          },
+                          {
+                              "id":  "TSXLIG0001",
+                              "symbol":  "LSPD",
+                              "score":  100,
+                              "scope":  "Lightspeed AI offers a conversational interface to query sales data.",
+                              "limitations":  "No data-quality audit, accuracy test or verification of autonomous purchases is implied."
+                          },
+                          {
+                              "id":  "TSXMDA0001",
+                              "symbol":  "MDA",
+                              "score":  100,
+                              "scope":  "MDA describes developing Canadarm3 with AI and partly autonomous operation.",
+                              "limitations":  "The design is the scope. Operational readiness, lunar deployment and unattended safety remain unverified."
+                          },
+                          {
+                              "id":  "TSXOPE0001",
+                              "symbol":  "OTEX",
+                              "score":  100,
+                              "scope":  "OpenText offers AI document summarization as part of Content Aviator.",
+                              "limitations":  "This is a feature check. The paper does not independently measure factuality or time saved and may rely on vendor materials."
+                          },
+                          {
+                              "id":  "TSXMAG0003",
+                              "symbol":  "MG",
+                              "score":  100,
+                              "scope":  "Magna describes integrating camera-based driver attention monitoring into an interior mirror.",
+                              "limitations":  "No evidence of a particular crash reduction or universal distraction detection."
+                          },
+                          {
+                              "id":  "TSXDES0001",
+                              "symbol":  "DSG",
+                              "score":  null,
+                              "scope":  "Descartes describes machine learning to update arrival estimates as conditions change.",
+                              "limitations":  "Obtain a matched deployment record and a comparison with a non-ML estimate."
+                          },
+                          {
+                              "id":  "TSXKIN0019",
+                              "symbol":  "KXS",
+                              "score":  null,
+                              "scope":  "Kinaxis describes a no-code environment for composing AI agents in Maestro.",
+                              "limitations":  "Inspect a dated configuration and deployment of the specific builder."
+                          },
+                          {
+                              "id":  "TSXTEC0009",
+                              "symbol":  "TECK.A",
+                              "score":  null,
+                              "scope":  "Teck describes machine-learning recommendations for mill operations at Highland Valley Copper.",
+                              "limitations":  "Seek mill-specific implementation logs and a baseline controlling for ore characteristics."
                           }
                       ],
+    "compare_next":  [
+                         {
+                             "id":  "TSXACL0001",
+                             "company":  "Aclara Resources Inc.",
+                             "symbols":  [
+                                             "ARA"
+                                         ],
+                             "reason":  "Aclara describes developing AI models and digital twins for exploration and rare-earth separation.",
+                             "needed":  "Separate exploration models from separation-process models; obtain pilot results, out-of-sample validation and stage-specific availability records.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04500",
+                             "company":  "Adcore Inc.",
+                             "symbols":  [
+                                             "ADCO"
+                                         ],
+                             "reason":  "Adcore markets multiple AI agents for creative generation, sales workflows and media buying.",
+                             "needed":  "Match each agent and release date to its exact marketing claim; obtain workflow completion, human intervention and advertising-return evaluations.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXADF0001",
+                             "company":  "ADF Group Inc.",
+                             "symbols":  [
+                                             "DRX"
+                                         ],
+                             "reason":  "The fiscal 2026 accounts describe AI integration in an ERP project for supply-chain optimization.",
+                             "needed":  "Obtain project acceptance tests, deployment date and measured supply-chain results before evaluating performance representations.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXAGN0001",
+                             "company":  "Agnico Eagle Mines Limited",
+                             "symbols":  [
+                                             "AEM",
+                                             "AEM.CV"
+                                         ],
+                             "reason":  "Agnico describes AI and machine learning supporting operational data analysis and geological work.",
+                             "needed":  "Obtain site-specific baseline comparisons, geological prediction validation and current deployment status; the source is from 2024.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXALI0007",
+                             "company":  "Alithya Group inc.",
+                             "symbols":  [
+                                             "ALYA"
+                                         ],
+                             "reason":  "The 2026 AIF describes AI and machine learning underlying modernization, analytics and document-processing services.",
+                             "needed":  "Inspect product-level promises, model ownership, reliance on third-party systems, human work and independent customer validation.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXALT0022",
+                             "company":  "Altus Group Limited",
+                             "symbols":  [
+                                             "AIF"
+                                         ],
+                             "reason":  "Altus announced ISO/IEC 42001 certification and describes trusted AI governance supporting its analytics.",
+                             "needed":  "Verify certificate status with the issuer of the certificate, compare marketing with its scope, and obtain product accuracy and customer-outcome validation.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04422",
+                             "company":  "Arizona Metals Corp.",
+                             "symbols":  [
+                                             "AMC"
+                                         ],
+                             "reason":  "The March 2026 MD\u0026A includes AI studies in comprehensive drill targeting.",
+                             "needed":  "Obtain target rankings fixed before drilling, blind validation and comparisons with geologist-only targeting; separate resource drilling from exploration predictions.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXATS0001",
+                             "company":  "ATS Corporation",
+                             "symbols":  [
+                                             "ATS"
+                                         ],
+                             "reason":  "The 2026 AIF describes acquired Yazzoom AI and machine-learning tools for industrial production.",
+                             "needed":  "Inspect current Yazzoom product promises, customer baselines, deployment results and human intervention.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXAVI0002",
+                             "company":  "Avino Silver \u0026 Gold Mines Ltd.",
+                             "symbols":  [
+                                             "ASM"
+                                         ],
+                             "reason":  "Avino\u0027s February 2026 outlook lists using AI to integrate data for resource expansion and exploration discoveries.",
+                             "needed":  "Obtain deployment dates, prediction records fixed before drilling, and exploration results compared with conventional targeting.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBAR0007",
+                             "company":  "Barrick Mining Corporation",
+                             "symbols":  [
+                                             "ABX"
+                                         ],
+                             "reason":  "Avathon\u0027s September 2026 announcement describes an AI-enabled operating model for Barrick\u0027s North American business.",
+                             "needed":  "Confirm issuer disclosures, contracted milestones, deployment scope, validation and subsequent realized outcomes; distinguish ambitions from delivered capability.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBAU0002",
+                             "company":  "Bausch + Lomb Corporation",
+                             "symbols":  [
+                                             "BLCO"
+                                         ],
+                             "reason":  "The issuer describes developing Orphia AI agents to reduce physician administrative burden, initially through cataract education.",
+                             "needed":  "Obtain launch status, intended-use boundaries, workflow trials, error monitoring and appropriate patient-safety validation. The full sustainability PDF exceeded the retrieval size limit.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBIR0007",
+                             "company":  "Bird Construction Inc.",
+                             "symbols":  [
+                                             "BDT"
+                                         ],
+                             "reason":  "The November 2026 deck labels estimating, scheduling, safety monitoring and supply-chain forecasting as proven AI applications, while separating scaling and emerging uses.",
+                             "needed":  "Request named deployments, definition of proven, safety false-positive/negative rates, schedule-error baselines and human oversight; distinguish construction revenue from AI software revenue.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-00075",
+                             "company":  "Blackrock Silver Corp.",
+                             "symbols":  [
+                                             "BRC"
+                                         ],
+                             "reason":  "A technical report describes GoldSpot\u0027s AI-assisted identification and ranking of 36 exploration targets.",
+                             "needed":  "Compare pre-registered target ranks with later drilling, unsuccessful holes and non-AI targeting baselines; refresh the 2023 evidence.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBOA0002",
+                             "company":  "Blue Ant Media Corporation",
+                             "symbols":  [
+                                             "BAMI"
+                                         ],
+                             "reason":  "Blue Ant discloses exploration and some implementation of AI in content, production and analytics.",
+                             "needed":  "Obtain title-specific deployment, rights clearance, human review and time/quality benchmarks; separate acquired-studio practices from group-wide rollout.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBOM0001",
+                             "company":  "Bombardier Inc.",
+                             "symbols":  [
+                                             "BBD.A",
+                                             "BBD.B",
+                                             "BBD.PR.B",
+                                             "BBD.PR.C",
+                                             "BBD.PR.D"
+                                         ],
+                             "reason":  "An April 2026 CoLab agreement promises faster development using AI-supported engineering decisions.",
+                             "needed":  "Obtain deployment scope, engineering change-cycle benchmarks, defect/rework rates, approval controls and independent acceptance results.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXROY0007",
+                             "company":  "Bridgemarq Real Estate Services Inc.",
+                             "symbols":  [
+                                             "BRE"
+                                         ],
+                             "reason":  "Bridgemarq describes AI broker insights, virtual staging and administrative assistance.",
+                             "needed":  "Review current brand-specific deployments, staging disclosure, listing accuracy, lead conversion and human review.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXBRP0001",
+                             "company":  "BRP Inc.",
+                             "symbols":  [
+                                             "DOO"
+                                         ],
+                             "reason":  "CIO describes AI-assisted laser cutting and faster natural-language analytics.",
+                             "needed":  "Request scrap rates, costs, baseline periods and analytics accuracy; internal finance review is not external validation.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXX-1622",
+                             "company":  "Cadillac Mines Corporation",
+                             "symbols":  [
+                                             "CADY"
+                                         ],
+                             "reason":  "Cadillac reports contracting Geologic AI to scan more than 40,000 metres of historical core.",
+                             "needed":  "Obtain completed metres, interpretation validation and assay reconciliation; separate drill results from AI attribution.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCAE0001",
+                             "company":  "CAE Inc.",
+                             "symbols":  [
+                                             "CAE"
+                                         ],
+                             "reason":  "CAE describes integrating the Rise training system with AirAsia India and has described AI enhancements to the product family.",
+                             "needed":  "Verify the enabled modules and matched assessments before rating the deployment. The earlier engineering efficiency figure is also unresolved.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXCAL0005",
+                             "company":  "Caldwell Partners International Inc. (The)",
+                             "symbols":  [
+                                             "CWL"
+                                         ],
+                             "reason":  "FY2026 report identifies AI-tool adoption within search processes.",
+                             "needed":  "Validate placement quality, bias and time-to-fill; separate current Caldwell operations from historical IQTalent claims.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCAL0008",
+                             "company":  "Calian Group Ltd.",
+                             "symbols":  [
+                                             "CGY"
+                                         ],
+                             "reason":  "MaestroEDE brochure claims faster scenario development and better situational awareness through an AI Copilot.",
+                             "needed":  "Request controlled exercise comparisons, human review workload, security scope and error rates; network accreditation is not AI efficacy validation.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCAN0192",
+                             "company":  "Canada Goose Holdings Inc.",
+                             "symbols":  [
+                                             "GOOS"
+                                         ],
+                             "reason":  "A Microsoft case describes a Canada Goose reconciliation agent and a separate procurement agent rollout.",
+                             "needed":  "Obtain customer implementation dates and comparable close-cycle records. Do not treat the AI policy as performance evidence.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXCAN0125",
+                             "company":  "Canadian Pacific Kansas City Limited",
+                             "symbols":  [
+                                             "CP"
+                                         ],
+                             "reason":  "CPKC describes portal inspection imaging at track speed. The review asks whether AI itself performs defect identification in regular operations.",
+                             "needed":  "Obtain production model logs and human sign-off rates before evaluating the operational AI claim.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXCAR0006",
+                             "company":  "Caribbean Utilities Company, Ltd.",
+                             "symbols":  [
+                                             "CUP.U"
+                                         ],
+                             "reason":  "Annual report identifies launch of an AI customer chat agent.",
+                             "needed":  "Request chatbot resolution, escalation and error metrics and survey sampling; separate reliability indicators from chatbot outcomes.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCCL0001",
+                             "company":  "CCL Industries Inc.",
+                             "symbols":  [
+                                             "CCL.A",
+                                             "CCL.B"
+                                         ],
+                             "reason":  "Avery offers optional generative-AI design features with limitations.",
+                             "needed":  "Review feature marketing against actual outputs, originality and editing burden; restrict conclusions to Avery\u0027s feature.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCEN0020",
+                             "company":  "Cenovus Energy Inc.",
+                             "symbols":  [
+                                             "CVE"
+                                         ],
+                             "reason":  "Sustainability report claims AI improves efficiency and operational decisions.",
+                             "needed":  "Request steam/production optimization baselines, control periods, costs and safety constraints.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCHA0029",
+                             "company":  "Champion Iron Limited",
+                             "symbols":  [
+                                             "CIA"
+                                         ],
+                             "reason":  "Historical collaboration aimed to develop AI-assisted drilling.",
+                             "needed":  "Obtain current commissioning status, controlled drilling metrics and human intervention data.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCHA0020",
+                             "company":  "Chartwell Retirement Residences",
+                             "symbols":  [
+                                             "CSH.UN"
+                                         ],
+                             "reason":  "Website identifies an AI chatbot for general information.",
+                             "needed":  "Test answers against residence records, check visible in-chat notices and measure escalation; disclaimers do not prove safe operation.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCIN0006",
+                             "company":  "Cineplex Inc.",
+                             "symbols":  [
+                                             "CGX",
+                                             "CGX.DB.B"
+                                         ],
+                             "reason":  "Vendor case study reports time savings from combined automation and AI.",
+                             "needed":  "Obtain current refund logs, baseline task mix, error/rework rates and AI-versus-RPA contributions. Verify whether the projected email saving materialized.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXFIR0031",
+                             "company":  "Colliers International Group Inc.",
+                             "symbols":  [
+                                             "CIGI"
+                                         ],
+                             "reason":  "Investor deck presents in-market AI tools and operating-leverage benefits.",
+                             "needed":  "Obtain product-level adoption, controlled productivity and quality results, and the basis for the industry-first partnership description.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCOM0018",
+                             "company":  "Computer Modelling Group Ltd.",
+                             "symbols":  [
+                                             "CMG"
+                                         ],
+                             "reason":  "Existing machine learning and human-supervised AI are distinguished from future workflow ambitions.",
+                             "needed":  "Request version-specific benchmarks, physics constraints, expert correction time and client deployment coverage; distinguish existing products from initiatives under development.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCOR0003",
+                             "company":  "Corby Spirit and Wine Limited",
+                             "symbols":  [
+                                             "CSW.A",
+                                             "CSW.B"
+                                         ],
+                             "reason":  "Internal AI tool is promoted for improving promotional-spend efficiency.",
+                             "needed":  "Obtain 2026 campaign tests, spend and sales baselines, attribution windows, and evidence that optimization improves incremental profit.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCOR0021",
+                             "company":  "Corus Entertainment Holdings Inc.",
+                             "symbols":  [
+                                             "CORS"
+                                         ],
+                             "reason":  "Advertising page offers AI contextual targeting.",
+                             "needed":  "Obtain the current offering and corporate-successor scope for CORS, matching error rates, brand-safety review and controlled campaign outcomes.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXCUR0007",
+                             "company":  "Currency Exchange International, Corp.",
+                             "symbols":  [
+                                             "CXI"
+                                         ],
+                             "reason":  "Management reports an internal CXI FX AI reporting tool.",
+                             "needed":  "Check the original call recording, deployed functions, report accuracy, access controls and analyst time saved.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDBO0001",
+                             "company":  "D-Box Technologies Inc.",
+                             "symbols":  [
+                                             "DBO"
+                                         ],
+                             "reason":  "Research collaboration demonstrates AI-assisted haptic creation, with future development continuing.",
+                             "needed":  "Obtain current production coverage, coding-time comparisons, comfort/safety evaluation and expert rework. Separate subsequent development funding from completed capabilities.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDAT0009",
+                             "company":  "Data Communications Management Corp.",
+                             "symbols":  [
+                                             "DCM"
+                                         ],
+                             "reason":  "Acquired Octacom platform is promoted for AI-enabled document processing.",
+                             "needed":  "Confirm go-live status, document-level extraction tests, exceptions, human validation and costs against the bank\u0027s prior process.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDES0001",
+                             "company":  "Descartes Systems Group Inc. (The)",
+                             "symbols":  [
+                                             "DSG"
+                                         ],
+                             "reason":  "Descartes describes machine learning to update arrival estimates as conditions change.",
+                             "needed":  "Obtain a matched deployment record and a comparison with a non-ML estimate.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "platform-2.1"
+                         },
+                         {
+                             "id":  "TSXDOC0001",
+                             "company":  "Docebo Inc.",
+                             "symbols":  [
+                                             "DCBO"
+                                         ],
+                             "reason":  "Product documentation names AI functionality, models and configuration limits.",
+                             "needed":  "Obtain feature/version-specific error and outcome tests, privacy assessments and agent action logs; distinguish beta and optional capabilities.",
+                             "checked":  "2026-11-29",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-00280",
+                             "company":  "Dominion Lending Centres Inc.",
+                             "symbols":  [
+                                             "DLCG"
+                                         ],
+                             "reason":  "DLC joined the AI-enabled Pinch mortgage qualification platform under a licensing agreement.",
+                             "needed":  "Request current deployment coverage, validation and error rates, fairness tests and broker/lender decision responsibilities.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDRI0005",
+                             "company":  "DRI Healthcare Trust",
+                             "symbols":  [
+                                             "DHT.U",
+                                             "DHT.UN"
+                                         ],
+                             "reason":  "Management describes internal AI models, two dedicated staff and faster deal processes.",
+                             "needed":  "Request task-level validation, error handling, security approvals and before/after timings net of review effort; verify transcript against issuer audio.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDYE0001",
+                             "company":  "Dye \u0026 Durham Limited",
+                             "symbols":  [
+                                             "DND"
+                                         ],
+                             "reason":  "Dye \u0026 Durham announced AI-native legal platforms, with additional AI and international workflows planned for 2027.",
+                             "needed":  "Check actual release dates, adoption, feature availability, audit trails and independent accuracy/time comparisons including human correction.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04580",
+                             "company":  "East Side Games Group Inc.",
+                             "symbols":  [
+                                             "EAGR"
+                                         ],
+                             "reason":  "East Side Games reports AI-assisted player targeting, advertising iteration and coding efficiency; future games are expected to cost less and arrive faster.",
+                             "needed":  "Request controlled campaign returns, development-cycle comparisons, quality/rework rates, human effort and actual launch outcomes.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-00622",
+                             "company":  "Eloro Resources Ltd.",
+                             "symbols":  [
+                                             "ELO"
+                                         ],
+                             "reason":  "A historical DIAGNOS report for Eloro used AI/pattern recognition to generate exploration targets.",
+                             "needed":  "Trace field validation and drill outcomes for the historical targets; obtain current project-specific AI claims and methods before evaluating current performance.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXEMP0003",
+                             "company":  "Empire Company Limited",
+                             "symbols":  [
+                                             "EMP.A"
+                                         ],
+                             "reason":  "Empire discloses AI and advanced-analytics use; Sobeys management describes faster data-platform delivery.",
+                             "needed":  "Obtain use-case inventory, actual matched project baselines, AI attribution, production adoption and net business outcomes.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXEND0004",
+                             "company":  "Endeavour Mining plc",
+                             "symbols":  [
+                                             "EDV"
+                                         ],
+                             "reason":  "Endeavour Mining describes AI-enhanced geological target prioritization using more than 50 data layers.",
+                             "needed":  "Obtain holdout target validation, drilling hit rates, human-only comparators and deployment dates; separate prospects from verified resources.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXENE0021",
+                             "company":  "Enerflex Ltd.",
+                             "symbols":  [
+                                             "EFX"
+                                         ],
+                             "reason":  "Enerflex markets ReliaCore analytics/AI and separately reports power-generation backlog serving digital infrastructure.",
+                             "needed":  "Obtain accessible product documentation, deployment counts and independently checked uptime/maintenance comparisons; track backlog conversion separately.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXENG0001",
+                             "company":  "Enghouse Systems Limited",
+                             "symbols":  [
+                                             "ENGH"
+                                         ],
+                             "reason":  "Enghouse markets AI summaries, interaction scoring and customer analytics; its page also presents industry-average AI returns.",
+                             "needed":  "Request error rates, demographic/language subgroup tests, human-review procedures and customer ROI baselines. Do not treat 100% coverage as 100% correct.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-02583",
+                             "company":  "Equinox Gold Corp.",
+                             "symbols":  [
+                                             "EQX"
+                                         ],
+                             "reason":  "Equinox describes AI-supported identification of the Minotaur exploration target near Valentine.",
+                             "needed":  "Need all tested targets including failures, a human-only baseline and resource validation. Selected grab samples and core lengths cannot represent average deposit grade or true width.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXERO0001",
+                             "company":  "Ero Copper Corp.",
+                             "symbols":  [
+                                             "ERO"
+                                         ],
+                             "reason":  "Management says AI models at Tucuma guide on-site decisions and contribute operational gains.",
+                             "needed":  "Obtain baseline periods, recovery/throughput results, operating-condition adjustments and model-versus-operator comparisons. Transcript reproduction was not checked against audio.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXEVE0007",
+                             "company":  "Evertz Technologies Limited",
+                             "symbols":  [
+                                             "ET"
+                                         ],
+                             "reason":  "BRAVO tools are marketed as AI-assisted production that accelerates content creation while maintaining quality.",
+                             "needed":  "Request assisted-versus-manual production comparisons, clip-selection errors, supported content types and operator intervention rates.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXEXC0001",
+                             "company":  "Exco Technologies Limited",
+                             "symbols":  [
+                                             "XTC"
+                                         ],
+                             "reason":  "The 2024 annual report says AI and machine learning improve production decisions and responsiveness.",
+                             "needed":  "Request plant/model details, deployment dates, scrap rates and matched production baselines; assess later results before scoring.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXEXT0001",
+                             "company":  "Extendicare Inc.",
+                             "symbols":  [
+                                             "EXE"
+                                         ],
+                             "reason":  "Starwood planned an AI-monitoring trial targeting a 30% fall reduction among monitored residents by December 2024.",
+                             "needed":  "Need trial evaluation criteria, denominators and any subsequent results. The report does not give a measured AI failure rate; no clinical efficacy conclusion or company-wide score follows.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSX-FWZ",
+                             "company":  "Fireweed Metals Corp.",
+                             "symbols":  [
+                                             "FWZ"
+                                         ],
+                             "reason":  "Fireweed reports successful density-target testing with Ideon\u0027s muon-imaging technology; the vendor describes AI-powered services.",
+                             "needed":  "Obtain target-selection denominators, costs without subsidies and a conventional-drilling baseline. Geological assay validation does not isolate the AI component.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXFIR0059",
+                             "company":  "First Majestic Silver Corp.",
+                             "symbols":  [
+                                             "AG"
+                                         ],
+                             "reason":  "First Majestic lists predictive AI among San Dimas exploration techniques.",
+                             "needed":  "Request target-level prospectivity tests, false-positive rates and results versus conventional geological methods. The large sustainability PDF could not be fully retrieved.",
+                             "checked":  "2026-11-30",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXFIR0109",
+                             "company":  "FirstService Corporation",
+                             "symbols":  [
+                                             "FSV"
+                                         ],
+                             "reason":  "FirstService attributes residential margin improvement partly to AI and process transformation; its partner describes the HODA resident assistant.",
+                             "needed":  "Request HODA error and escalation rates, comparison periods, resident outcomes, and a bridge isolating AI\u0027s contribution to margin.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXFOR0011",
+                             "company":  "Fortis Inc.",
+                             "symbols":  [
+                                             "FTS",
+                                             "FTS.PR.F",
+                                             "FTS.PR.G",
+                                             "FTS.PR.H",
+                                             "FTS.PR.I",
+                                             "FTS.PR.J",
+                                             "FTS.PR.K",
+                                             "FTS.PR.M"
+                                         ],
+                             "reason":  "Fortis reports AI-supported vegetation management, customer service and regulatory research.",
+                             "needed":  "Request the utility, period, outage denominator, weather and vegetation-program controls, and research-task quality and review-time measurements.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXPAC0027",
+                             "company":  "Frontera Energy Corporation",
+                             "symbols":  [
+                                             "FEC"
+                                         ],
+                             "reason":  "Frontera describes machine learning and AI combined with human experts for cyberattack monitoring and prevention.",
+                             "needed":  "Obtain the accessible 2025/2026 security disclosure, tool inventory, false-positive rates, threat coverage and incident-response outcomes.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGEN0033",
+                             "company":  "Generation Mining Limited",
+                             "symbols":  [
+                                             "GENM"
+                                         ],
+                             "reason":  "Generation Mining describes ALS Goldspot AI-assisted exploration targeting.",
+                             "needed":  "Trace subsequent work on all targets, including misses; request out-of-sample validation and comparison with conventional targeting.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGFL0001",
+                             "company":  "GFL Environmental Inc.",
+                             "symbols":  [
+                                             "GFL"
+                                         ],
+                             "reason":  "GFL describes employee AI tools and claims that FleetOps Insight AI improves maintenance efficiency.",
+                             "needed":  "Request before/after downtime, maintenance costs, fleet coverage, measurement periods and controls. Verify the original report; separate contest participation from deployed tools.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGIL0001",
+                             "company":  "Gildan Activewear Inc.",
+                             "symbols":  [
+                                             "GIL"
+                                         ],
+                             "reason":  "Gildan\u0027s ALIGN project aims to improve inventory allocation and truck-load building using AI.",
+                             "needed":  "Request go-live status, fill rates, delivery time, inventory and cost baselines, and a controlled comparison.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGOG0001",
+                             "company":  "GoGold Resources Inc.",
+                             "symbols":  [
+                                             "GGD",
+                                             "GGD.WT"
+                                         ],
+                             "reason":  "GoGold includes a VRIFY AI program in its December 2025 investor presentation.",
+                             "needed":  "Obtain model scope, input data, target validation and current results. A VRIFY presentation platform alone would not prove use of its predictive AI product.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGRE0007",
+                             "company":  "Great-West Lifeco Inc.",
+                             "symbols":  [
+                                             "GWO",
+                                             "GWO.PF.A",
+                                             "GWO.PR.G",
+                                             "GWO.PR.H",
+                                             "GWO.PR.I",
+                                             "GWO.PR.L",
+                                             "GWO.PR.M",
+                                             "GWO.PR.N",
+                                             "GWO.PR.P",
+                                             "GWO.PR.Q",
+                                             "GWO.PR.R",
+                                             "GWO.PR.S",
+                                             "GWO.PR.T",
+                                             "GWO.PR.Y",
+                                             "GWO.PR.Z"
+                                         ],
+                             "reason":  "Lifeco describes CaLi, contact-centre generative AI and Irish Life\u0027s CARA claims agent.",
+                             "needed":  "Request case eligibility, before/after end-to-end times, human review, errors, complaints and customer measures. Do not label the report\u0027s capital optimization benefits AI savings.",
+                             "checked":  "2026-12-01",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXHAI0001",
+                             "company":  "Haivision Systems Inc.",
+                             "symbols":  [
+                                             "HAI"
+                                         ],
+                             "reason":  "Promotes Hub 360 AI-assisted configuration demonstrations and Kraken X1 AI-capable edge processing.",
+                             "needed":  "Verify release status, supported models, representative task benchmarks, latency and failure rates under field conditions.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXHLS0001",
+                             "company":  "HLS Therapeutics Inc.",
+                             "symbols":  [
+                                             "HLS"
+                                         ],
+                             "reason":  "Describes CSAN Pronto using imaging and AI to count white blood cells and neutrophils, with potential to reduce monitoring barriers.",
+                             "needed":  "Check device version, affected lots, corrective actions and actual promotional accuracy claims. Validate adherence and treatment benefits separately from analytical performance.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXHYD0008",
+                             "company":  "Hydro One Limited",
+                             "symbols":  [
+                                             "H"
+                                         ],
+                             "reason":  "Says adopted AI and an internal chatbot improve productivity, support accuracy and first-call resolution.",
+                             "needed":  "Need baseline and post-deployment first-call resolution, measured answer errors, workforce time savings and independent attribution. The Chartwell page links to a 2024 agenda and must not be treated as a new 2026 evaluation.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04034",
+                             "company":  "illumin Holdings Inc.",
+                             "symbols":  [
+                                             "ILLM"
+                                         ],
+                             "reason":  "Reports AI-enabled campaign capabilities and early audience-integration performance gains.",
+                             "needed":  "Obtain campaign counts, matched spend/audiences, attribution windows, independent measurement and general-release status; preserve early-campaign qualifiers.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXIMP0005",
+                             "company":  "Imperial Oil Limited",
+                             "symbols":  [
+                                             "IMO"
+                                         ],
+                             "reason":  "Describes machine-learning operations tools, AI-enabled pump sensors and expanding generative AI.",
+                             "needed":  "Obtain current deployment milestones, matched productivity and safety measurements, sensor error rates and net savings by use case.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXINT0017",
+                             "company":  "Intermap Technologies Corporation",
+                             "symbols":  [
+                                             "IMP"
+                                         ],
+                             "reason":  "Promotes AI-supported geospatial workflows and automated orthorectification.",
+                             "needed":  "Request independent positional-error benchmarks, terrain/sensor coverage, processing-time comparisons and AI-specific contribution. Verify claimed government audit scope separately.",
+                             "checked":  "2026-12-02",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXIVA0003",
+                             "company":  "Ivanhoe Mines Ltd.",
+                             "symbols":  [
+                                             "IVN"
+                                         ],
+                             "reason":  "Ivanhoe Mines and GeoIntelX describe AI-assisted digitization and faster geological target evaluation in Angola.",
+                             "needed":  "Need deployment acceptance, extraction accuracy, time baselines and drill outcomes. Partner promotion is not independent validation.",
+                             "checked":  "2026-12-03",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXKIN0019",
+                             "company":  "Kinaxis Inc.",
+                             "symbols":  [
+                                             "KXS"
+                                         ],
+                             "reason":  "Kinaxis describes a no-code environment for composing AI agents in Maestro.",
+                             "needed":  "Inspect a dated configuration and deployment of the specific builder.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "platform-2.1"
+                         },
+                         {
+                             "id":  "TSXKPT0001",
+                             "company":  "KP Tissue Inc.",
+                             "symbols":  [
+                                             "KPT"
+                                         ],
+                             "reason":  "Kruger Products implemented a Sherbrooke supply-chain digital twin with predictive and prescriptive AI.",
+                             "needed":  "Need current deployment coverage, measured baseline and results, and independent validation. Older implementation evidence does not establish 2026 outcomes.",
+                             "checked":  "2026-12-04",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXLAR0005",
+                             "company":  "Largo Inc.",
+                             "symbols":  [
+                                             "LGO"
+                                         ],
+                             "reason":  "Largo reports using Neoway data analytics and AI for supplier due diligence.",
+                             "needed":  "Need current deployment confirmation, false-match/missed-risk rates and independent supplier-screening validation.",
+                             "checked":  "2026-12-04",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXLOB0001",
+                             "company":  "Loblaw Companies Limited",
+                             "symbols":  [
+                                             "L"
+                                         ],
+                             "reason":  "Loblaw describes the PC Express grocery shopping integration within ChatGPT.",
+                             "needed":  "Test a dated basket, store location, final approval and checkout flow. Do not attribute Loblaw’s statements to a second parent-company entry.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXMAJ0001",
+                             "company":  "Major Drilling Group International Inc.",
+                             "symbols":  [
+                                             "MDI"
+                                         ],
+                             "reason":  "RockLens uses KORE AI for rapid core logging and rock-quality measurements.",
+                             "needed":  "Need core-type validation, geologist reference labels, error rates, time comparisons and deployment coverage. Partnership investment is not independent validation.",
+                             "checked":  "2026-12-05",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXMAP0001",
+                             "company":  "Maple Leaf Foods Inc.",
+                             "symbols":  [
+                                             "MFI"
+                                         ],
+                             "reason":  "Announces Planner Coach AI and expects lower food-waste costs.",
+                             "needed":  "Need waste volumes and costs, control period, plant coverage, forecast errors and attribution separate from process and automation changes.",
+                             "checked":  "2026-12-05",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXROY0006",
+                             "company":  "Martinrea International Inc.",
+                             "symbols":  [
+                                             "MRE"
+                                         ],
+                             "reason":  "Uses and evaluates AI for manufacturing, quality control and predictive maintenance.",
+                             "needed":  "Need plant-level baselines, inspection errors, downtime comparisons and deployment inventory; equity participation is not independent validation.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXMED0027",
+                             "company":  "Medicenna Therapeutics Corp.",
+                             "symbols":  [
+                                             "MDNA"
+                                         ],
+                             "reason":  "Medicenna and IAG announced AI-assisted imaging methods to distinguish pseudo-progression and assess MDNA55 in recurrent glioblastoma.",
+                             "needed":  "Need blinded image-level validation, reference standards, cohort and scan protocol, prospective performance and current program status. Distinguish drug efficacy from AI readout accuracy.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXX-1470",
+                             "company":  "Metatek-Group Ltd.",
+                             "symbols":  [
+                                             "MTEK"
+                                         ],
+                             "reason":  "Metatek promotes faster, more accurate subsurface insights through combining geophysical data and machine learning.",
+                             "needed":  "Obtain model/version, held-out geological ground truth, baseline comparisons and delivery dates. R\u0026D and prospectus endpoints were inaccessible; their indexed leads need full-text review.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXMET0004",
+                             "company":  "Methanex Corporation",
+                             "symbols":  [
+                                             "MX"
+                                         ],
+                             "reason":  "Methanex reports AI-based operational-technology threat monitoring with human review.",
+                             "needed":  "Recover full reports and obtain false-positive/negative rates, escalation outcomes and tool-specific controls. Indexed passages are not independent validation.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXMIC0003",
+                             "company":  "Microbix Biosystems Inc.",
+                             "symbols":  [
+                                             "MBX"
+                                         ],
+                             "reason":  "Microbix management describes AI tools assisting system integration with staff developers and third parties.",
+                             "needed":  "Obtain issuer recording, current tool inventory, confidentiality controls, integration-error measures and measured savings; no product-efficacy or company-wide score is supported.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXNEO0002",
+                             "company":  "Neo Performance Materials Inc.",
+                             "symbols":  [
+                                             "NEO"
+                                         ],
+                             "reason":  "Neo reports a TalTech research partnership to apply machine learning in product development and manufacturing.",
+                             "needed":  "The reported partnership and a product deployment have different scopes. Seek matched project milestones.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXV-04593",
+                             "company":  "NGEx Minerals Ltd.",
+                             "symbols":  [
+                                             "NGEX"
+                                         ],
+                             "reason":  "NGEx describes implementing AI-assisted core scanning to support logging and geological interpretation.",
+                             "needed":  "Obtain deployment dates, geologist review requirements, labelled validation samples and time/error comparisons. The filename\u0027s January 21 date differs from the January 22 release header.",
+                             "checked":  "2026-12-06",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXNUT0003",
+                             "company":  "Nutrien Ltd.",
+                             "symbols":  [
+                                             "NTR"
+                                         ],
+                             "reason":  "Nutrien reports using BeltVision AI to recognize conveyor-belt splice damage.",
+                             "needed":  "Obtain all-event detection and false-alarm rates, repair logs, matched downtime baselines and deployment coverage. Do not treat automated mining output as an AI accuracy metric.",
+                             "checked":  "2026-12-07",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXORV0001",
+                             "company":  "Orvana Minerals Corp.",
+                             "symbols":  [
+                                             "ORV"
+                                         ],
+                             "reason":  "Orvana historically reported 17 AI-generated Taguas gold targets with 96% similarity to known mineralization.",
+                             "needed":  "Obtain target-by-target drilling outcomes, training/test separation, conventional-target comparisons and current deployment status. This is historical evidence, not a 2026 performance claim.",
+                             "checked":  "2026-12-07",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXPAN0020",
+                             "company":  "Ovintiv Inc.",
+                             "symbols":  [
+                                             "OVV"
+                                         ],
+                             "reason":  "Ovintiv attributes faster drilling/completions and lower costs to proprietary AI in drilling, fracturing and its operations control centre.",
+                             "needed":  "Obtain well-level matched comparisons, model versions, interventions, downtime records and audited savings attribution. Regulatory filing does not independently validate technical outcomes.",
+                             "checked":  "2026-12-07",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXPRE0001",
+                             "company":  "Precision Drilling Corporation",
+                             "symbols":  [
+                                             "PD"
+                                         ],
+                             "reason":  "AlphaApps uses algorithms and machine learning to improve drilling efficiency; broader automation deployment is documented.",
+                             "needed":  "Historical self-report needs current corroboration, app-specific benchmarks, comparable wells, geology controls and cost/safety outcomes. No present company-wide score follows.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXPRO0048",
+                             "company":  "Profound Medical Corp.",
+                             "symbols":  [
+                                             "PRN"
+                                         ],
+                             "reason":  "Machine learning supports prostate segmentation, applicator alignment and treatment-time prediction.",
+                             "needed":  "Small observational sample, subjective ratings, incomplete log coverage and disclosed interests limit generalization. Obtain independent prospective validation, subgroup error rates, human corrections and current product-version comparisons; no company-wide score is warranted.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXPRO0049",
+                             "company":  "Propel Holdings Inc.",
+                             "symbols":  [
+                                             "PRL"
+                                         ],
+                             "reason":  "AI underwriting and staff assistance are claimed to expand access and improve efficiency.",
+                             "needed":  "Request vintage-matched defaults, approval denominators, subgroup outcomes, manual overrides, workload controls and code-quality data. Loan-loss provisions divided by revenue are not a model accuracy rate. Evidence does not justify a company-wide score.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-01742",
+                             "company":  "Sangoma Technologies Corporation",
+                             "symbols":  [
+                                             "STC"
+                                         ],
+                             "reason":  "Sonella is marketed as agentic voice AI for business communications.",
+                             "needed":  "Request pilot denominators, call-task completion, incorrect actions, transfers to humans, latency and total operating costs against existing workflows.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-02400",
+                             "company":  "Satellos Bioscience Inc.",
+                             "symbols":  [
+                                             "MSCL"
+                                         ],
+                             "reason":  "AI-assisted chemical discovery is described alongside laboratory development.",
+                             "needed":  "Request model contribution records, comparative discovery costs and timelines, and current clinical evidence separately from computational performance.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXSEA0011",
+                             "company":  "Seabridge Gold Inc.",
+                             "symbols":  [
+                                             "SEA"
+                                         ],
+                             "reason":  "AI-assisted exploration targeting is described in project reporting.",
+                             "needed":  "Request project-specific target rankings, contemporaneous model versions, held-out drilling results and false targets; resource totals cannot substitute for AI validation.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXSTI0005",
+                             "company":  "Stingray Group Inc.",
+                             "symbols":  [
+                                             "RAY"
+                                         ],
+                             "reason":  "AI tools are described as improving productivity and innovation.",
+                             "needed":  "Request workflow-level time and quality data, tool/vendor attribution, rights controls and evidence distinguishing AI effects from other operational changes.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXMON0004",
+                             "company":  "STLLR Gold Inc.",
+                             "symbols":  [
+                                             "STLR"
+                                         ],
+                             "reason":  "AI-assisted infill drilling is linked to reported Tower Gold assays.",
+                             "needed":  "Request the complete hole population, unsuccessful targets, pre-drill predictions and a comparable non-AI plan; avoid converting one intersection into a success rate.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXSUN0008",
+                             "company":  "Suncor Energy Inc.",
+                             "symbols":  [
+                                             "SU"
+                                         ],
+                             "reason":  "A funded demonstration combines process control, machine learning and analytics.",
+                             "needed":  "Request the final project report, normalized steam/gas and emissions results, control periods and implementation costs rather than using grant dollars as benefits.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04519",
+                             "company":  "Tantalus Systems Holding Inc.",
+                             "symbols":  [
+                                             "GRID"
+                                         ],
+                             "reason":  "TRUGrid Automation is marketed as AI-enabled utility analytics.",
+                             "needed":  "Request utility-level evaluations, failure-prediction precision/recall, false alarms, outage baselines and deployment coverage.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXTEC0009",
+                             "company":  "Teck Resources Limited",
+                             "symbols":  [
+                                             "TECK.A",
+                                             "TECK.B"
+                                         ],
+                             "reason":  "Teck describes machine-learning recommendations for mill operations at Highland Valley Copper.",
+                             "needed":  "Seek mill-specific implementation logs and a baseline controlling for ore characteristics.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "platform-2.1"
+                         },
+                         {
+                             "id":  "TSXTEL0025",
+                             "company":  "Telesat Corporation",
+                             "symbols":  [
+                                             "TSAT"
+                                         ],
+                             "reason":  "A public grant record identifies AI/ML research into rain-fade mitigation.",
+                             "needed":  "Request project deliverables, deployment status, outage reduction and false-prediction measurements across weather conditions.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04614",
+                             "company":  "Tiny Ltd.",
+                             "symbols":  [
+                                             "TINY",
+                                             "TINY.WT"
+                                         ],
+                             "reason":  "The group reports incorporating generative AI into some products.",
+                             "needed":  "Request current product names, versions, ownership boundaries, vendor attribution and customer task-quality/cost comparisons.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXTRA0010",
+                             "company":  "TransAlta Corporation",
+                             "symbols":  [
+                                             "TA",
+                                             "TA.PR.D",
+                                             "TA.PR.E",
+                                             "TA.PR.F",
+                                             "TA.PR.G",
+                                             "TA.PR.H",
+                                             "TA.PR.J"
+                                         ],
+                             "reason":  "Performance analytics using machine learning are described for fleet optimization.",
+                             "needed":  "Request current deployment coverage, asset-level availability and maintenance outcomes, baseline periods and total implementation costs.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXTRA0012",
+                             "company":  "Transat A.T. Inc.",
+                             "symbols":  [
+                                             "TRZ"
+                                         ],
+                             "reason":  "AI is linked to contact-centre efficiency and passenger revenue management.",
+                             "needed":  "Request realized AI-specific savings, call-resolution/error measures, pricing comparisons and controls for route, capacity and demand changes.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXGTC0001",
+                             "company":  "Transcontinental Inc.",
+                             "symbols":  [
+                                             "TCL.A",
+                                             "TCL.B"
+                                         ],
+                             "reason":  "AI is described as automating flyer content and supporting educational publishing.",
+                             "needed":  "Request production-time baselines, editing burden, factual and rights checks, educational review and net costs for each workflow.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXTUC0002",
+                             "company":  "Tucows Inc.",
+                             "symbols":  [
+                                             "TC"
+                                         ],
+                             "reason":  "Management describes internal AI use in code development and operational workflows.",
+                             "needed":  "Request current delivery, defect and support-resolution metrics, implementation costs and task controls; distinguish domain demand from internal productivity.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSX-VRSA",
+                             "company":  "Versa Bancorp",
+                             "symbols":  [
+                                             "VRSA"
+                                         ],
+                             "reason":  "The bank reports internally developed AI in core banking credit monitoring.",
+                             "needed":  "Request alert precision, missed deterioration, manual review and loan-cohort outcomes, with current ownership and technology scope.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04258",
+                             "company":  "Vitalhub Corp.",
+                             "symbols":  [
+                                             "VHI"
+                                         ],
+                             "reason":  "AI Scribe is marketed to generate clinical documentation from conversations.",
+                             "needed":  "Request omission/hallucination rates, clinician correction time, consent/security controls and independent evaluations in representative care settings.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04390",
+                             "company":  "Volatus Aerospace Inc.",
+                             "symbols":  [
+                                             "FLT"
+                                         ],
+                             "reason":  "The company describes machine learning within inspection and mapping analytics.",
+                             "needed":  "Request model/version details, false negatives and positives, human review, flight authorization scope and customer inspection comparisons.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXRIV0002",
+                             "company":  "Wesdome Gold Mines Ltd.",
+                             "symbols":  [
+                                             "WDO"
+                                         ],
+                             "reason":  "The issuer reports vendor-assisted AI exploration prospectivity work.",
+                             "needed":  "Request contemporaneous target rankings, failed targets, prospective drilling and cost comparisons, preserving the distinction between exploration plans and results.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXDHX0001",
+                             "company":  "WildBrain Ltd.",
+                             "symbols":  [
+                                             "WILD"
+                                         ],
+                             "reason":  "The issuer describes acquired generative-AI character capabilities as child-safe and scalable.",
+                             "needed":  "Request age-specific safety testing, adversarial results, privacy/parental controls, incidents, human escalation and actual product availability.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         },
+                         {
+                             "id":  "TSXV-04001",
+                             "company":  "Xtract One Technologies Inc.",
+                             "symbols":  [
+                                             "XTRA",
+                                             "XTRA.WT"
+                                         ],
+                             "reason":  "Xtract One advertises a SmartGateway screening rate of up to 4,000 people per hour per lane.",
+                             "needed":  "Require comparable lane timing, belongings rules and missed-threat results for SmartGateway.",
+                             "checked":  "2026-12-20",
+                             "additional_pass":  "coverage-2026-12-20"
+                         },
+                         {
+                             "id":  "TSXYEL0001",
+                             "company":  "Yellow Pages Limited",
+                             "symbols":  [
+                                             "Y"
+                                         ],
+                             "reason":  "AI Receptionist is marketed for around-the-clock customer response and lead capture.",
+                             "needed":  "Request incorrect-answer and booking rates, human transfers, actual uptime, conversion baselines and customer consent/data controls.",
+                             "checked":  "2026-12-08",
+                             "additional_pass":  null
+                         }
+                     ],
+    "eligible":  145,
+    "pending_eligibility":  519,
     "web_search":  {
                        "attempted":  280,
                        "with_unverified_leads":  151,

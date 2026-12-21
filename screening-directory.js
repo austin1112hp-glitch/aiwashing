@@ -1,5 +1,31 @@
 (function(root){"use strict";
-function entries(collection,cases,sp500,csi300,tsx){
+// Analytical crosswalk. Keep the original provider terms for audit and export.
+const sectorRules=[
+ ['Industrials',/toll roads|industrial equipment|electrical equipment|thermal|batteries|wind energy|bus manufacturing|shipbuilding|marine power|energy equipment|industrial manufacturing|solar|wholesale markets/i],
+ ['Communication Services',/business communications|satellite communications/i],
+ ['Information Technology',/video surveillance|silicon wafers|polysilicon/i],
+ ['Real Estate',/property development|real estate/i],
+ ['Financials',/bank|securities|insurance|financial information|financial services|investment services|SPAC/i],
+ ['Health Care',/health|medical|pharma|traditional medicine|vaccines|life sciences|eye care|diagnostic|drug |biotech|hospital/i],
+ ['Consumer Staples',/food|livestock|pig farming|agriculture|beverage|dairy|distilled|brewing|tobacco|feed and/i],
+ ['Energy',/oil|natural gas|coal|energy services/i],
+ ['Utilities',/power generation|electricity|electric power|hydropower|renewable power|nuclear power|utilities|renewable energy/i],
+ ['Materials',/mining|metal|steel|chemical|lithium|cement|glass|alumin|materials|forestry|forest products|copper|paper/i],
+ ['Communication Services',/communication services|telecom|media|film|gaming|advertising|internet platforms|comm\. &/i],
+ ['Consumer Discretionary',/appliance|consumer products|automobile|tire manufacturing|automotive|apparel|retail|restaurant|tourism|hotel|car manufacturing|textile/i],
+ ['Industrials',/industrial products|airport|aircraft|airlines|air transportation|air cargo|aerospace|aviation|logistics|equipment manufacturing|rail|construction|engineering|shipping|machinery|industrial automation|freight|ports|satellite manufacturing|hydraulic|transport|power systems|power-grid/i],
+ ['Information Technology',/technology|electronic|software|comput|AI |processor|semiconductor|optic|data cent|sensor|hardware|PCBs|display|IT |memory|network|mobile device|circuit|communication equipment|server/i]
+];
+const synonyms={Aluminium:'Aluminum',Automotive:'Automobile Manufacturers',Automobiles:'Automobile Manufacturers','Application software':'Application Software','Life insurance':'Life & Health Insurance','Air transportation':'Airlines','Engineering and construction':'Construction and engineering','Energy and coal mining':'Coal mining','Oil and gas':'Oil & Gas','Comm. & Media':'Communications and media','Home appliances':'Appliances','Data centres':'Data centers','Securities brokerage':'Securities','Securities and investment services':'Securities','Food processing':'Food manufacturing','Oil and gas exploration':'Oil & Gas Exploration & Production','Oil and Gas':'Oil & Gas','Banking':'Banks','IT services':'IT Services','Semiconductor':'Semiconductors','Financial Services':'Financial services','Not classified':'Unclassified'};
+
+function standardize(c){
+ if(c.sourceSector!==undefined)return c;
+ const industry=c.industry||c.sector||'Unclassified',label=(synonyms[industry]||industry).replace(/\s+/g,' ').trim();
+ const sector=c.kind==='sp500'?c.sector:sectorRules.find(([,rx])=>rx.test(c.sector||industry))?.[0]||'Unclassified';
+ return {...c,sourceSector:c.sector||'',sourceIndustry:c.industry||'',sector:sector||'Unclassified',industry:label};
+}
+function entries(collection,cases,sp500,csi300,tsx){return originals(collection,cases,sp500,csi300,tsx).map(standardize);}
+function originals(collection,cases,sp500,csi300,tsx){
  if(collection==="all")return [...sp500.companies,...(csi300?.companies||[]),...(tsx?.companies||[])].sort((a,b)=>a.company.localeCompare(b.company));
  if(collection==="tsx")return (tsx?.companies||[]).slice().sort((a,b)=>a.company.localeCompare(b.company));
  if(collection==="csi300")return (csi300?.companies||[]).slice().sort((a,b)=>a.company.localeCompare(b.company));
@@ -14,7 +40,7 @@ const categories={
  performance:["Inflated performance","A narrow result is generalized to other tasks or users. Buyers may expect the wrong accuracy. Release representative tests and failure rates."],
  expertise:["Misrepresented AI expertise","Credentials or specialist capability are overstated. Customers may rely on unsupported advice. Verify qualifications and professional oversight."],
  availability:["Overstated availability","A prototype or phased release looks ready for everyone. Buyers can pay too early. Date feature access by device, region and tier."],
- provenance:["Misrepresented provenance","A vendor, model or creative contribution is misattributed. Buyers can misjudge ownership and accountability. Record each component and supplier."],
+ provenance:["Misrepresented origin or novelty","The origin, prior existence or authorship of a feature or asset is misstated. Buyers can misjudge ownership and accountability. Record each component and supplier."],
  returns:["Unsupported financial or productivity benefit","Projected gains appear measured or typical. This can distort investment or staffing decisions. Show net outcomes, baselines and distributions."],
  disclosure:["Omitted limitations","A decision-relevant condition is obscured. Users may rely on an unsuitable product. Place the qualification alongside the promise."],
  safety:["Misleading safety or reliability","Assurances obscure failure modes or uneven protection. People may skip safeguards. Disclose residual risks, subgroup tests and escalation routes."],
@@ -86,25 +112,26 @@ function country(c){
 }
 const confidenceRank={unrated:0,limited:1,moderate:2,high:3};
 function assess(entry,cases,scoring){
+ entry=standardize(entry);
  const histories=(entry.historical_case_ids||[]).map(id=>cases?.companies.find(c=>c.id===id)).filter(Boolean).map(c=>scoring.assess(c)).sort((a,b)=>(a.score??101)-(b.score??101));
  const historical=histories.find(h=>integer(h.score))||null,raw=entry.company_review;
  const review=raw?{...raw,claims:(raw.claims||[]).slice()}:null;
  const assessed=(review?.claims||[]).filter(c=>validClaim(c,review));
- const candidates=[...assessed,...histories.map(h=>({score:h.score,original_score:h.original_score,conditional:h.conditionalScore,incident_id:h.incident_id,types:h.types.map(t=>t.id)}))];
+ const candidates=[...assessed,...histories.map(h=>({score:h.score,original_score:h.original_score,conditional:h.conditionalScore,confidence:h.conditionalScore?"limited":"moderate",incident_id:h.incident_id,types:h.types.map(t=>t.id)}))];
  const calculation=aggregate(candidates),{score,conditional}=calculation;
  if(review){
   if(!Object.hasOwn(raw,"original_overall_score"))review.original_overall_score=raw.overall_score;
   review.overall_score=aggregate(assessed).score;
  }
  const action=actions[entry.id],concerns=candidates.filter(c=>integer(c.score)&&c.score<100);
- const types=[...new Set([...concerns.flatMap(c=>c.types||[]).map(t=>aliases[t]||t),...(concerns.length&&action?action.slice(2):[])].filter(t=>Object.hasOwn(categories,t)))];
+ const types=[...new Set(concerns.flatMap(c=>c.types||[]).map(t=>aliases[t]||t).filter(t=>Object.hasOwn(categories,t)))];
  const scope=concerns.length?[...new Set([...assessed.filter(c=>c.score<100).map(c=>c.period||action?.[0]||'undated'),...(historical?['historical']:[])])]:[];
  const confidence=(score===null?review?.claims||[]:concerns.length?concerns:assessed).map(c=>c.confidence?.toLowerCase()||'unrated').sort((a,b)=>confidenceRank[a]-confidenceRank[b])[0]||'unrated';
  const reviewedOn=[...assessed.map(c=>c.scored_on),review?.research_protocol?.reviewed_on,review?.reviewed_on,review?.follow_up?.reviewed_on,...histories.map(h=>h.scoringReviewDate)].filter(Boolean).sort().pop()||'';
  const state=classification(entry),eligibility=entry.eligibility||review?.eligibility||null;
  const research=entry.research||null;
  const hasCollected=!!(research&&(research.annual_filing||research.filing_ai_search?.status==="collected"||research.news_status==="collected"))||(entry.primary_claims||[]).length>0||(entry.related_evidence||[]).length>0;
- return {schema:"ai-screening-directory/2",rubricVersion:2,calculation,types,scope,confidence,reviewedOn,country:country(entry),recommendation:concerns.length?action?.[1]||null:null,histories,originalScore:aggregate(candidates.map(c=>({...c,score:Object.hasOwn(c,"original_score")?c.original_score:c.score,incident_id:null}))).score,id:entry.id,company:entry.company,symbols:entry.symbols,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":entry.kind==="tsx"?"TSX":"Historical cases",nameZh:entry.name_zh||null,
+ return {schema:"ai-screening-directory/2",rubricVersion:2,calculation,types,scope,confidence,reviewedOn,country:country(entry),recommendation:concerns.length?action?.[1]||null:null,histories,originalScore:aggregate(candidates.map(c=>({...c,score:Object.hasOwn(c,"original_score")?c.original_score:c.score,incident_id:null}))).score,id:entry.id,company:entry.company,symbols:entry.symbols,sourceSector:entry.sourceSector,sourceIndustry:entry.sourceIndustry,sector:entry.sector,industry:entry.industry,collection:entry.kind==="sp500"?"S&P 500":entry.kind==="csi300"?"CSI 300":entry.kind==="tsx"?"TSX":"Historical cases",nameZh:entry.name_zh||null,
  score,conditional,review,assessedClaims:assessed.length,screeningStatus:state,eligibility,protocolStatus:entry.eligibility?.protocol_status||review?.research_protocol?.status||'not_started',assessment:score!==null?(conditional?'Conditional assessment of reviewed claims':'Assessment of reviewed claims'):state==='not_applicable'?'Not applicable · no meaningful AI claim found in reviewed scope':state==='insufficient_evidence'?'Insufficient evidence · identifiable AI claims':state==='pending_review'?'Pending eligibility review':'Evidence collected · not assessed',
  historical,linkedCases:histories.map(c=>({id:c.caseId,company:c.company})),research,primaryClaims:entry.primary_claims||[],relatedEvidence:entry.related_evidence||[],
  explanation:review?.claims.find(c=>c.original_score!=null)?.factor_basis|| (historical&&historical.score===calculation.base?historical.rationale:review?(review.overall_reasoning+(historical?" The aggregate also retains the linked historical concern; newer supported claims do not erase it.":"")):historical?"This score concerns a specific historical claim. New discovery results do not change it automatically.":hasCollected?"Sources and discovery leads are available, but a claim-versus-outcome assessment has not established a score.":"No sufficient source collection is available for this company yet. Missing evidence is not a clean result."),
@@ -151,7 +178,7 @@ function validClaim(c,r){
  if(r?.review_status==='excluded')return false;
  const ids=new Set((r?.sources||[]).filter(s=>/^https?:\/\//.test(s.url)&&s.title).map(s=>s.id));
  if(c.incident_id!=null&&(typeof c.incident_id!=='string'||!c.incident_id.trim()||typeof c.independence_basis!=='string'||!c.independence_basis.trim()))return false;
- return integer(c.score)&&(c.deductions?calculate(c.deductions)===c.score&&!!c.factor_basis:c.score%20===0&&c.rubric_version!==2)&&!!c.reasoning&&!!c.evidence&&!!c.source_ids?.length&&!!c.evidence_source_ids?.length&&[...c.source_ids,...c.evidence_source_ids].every(id=>ids.has(id));
+ return integer(c.score)&&(c.deductions?calculate(c.deductions)===c.score&&!!c.factor_basis&&c.factor_notes?.length===4&&c.factor_notes.every(n=>typeof n==='string'&&n.trim()):c.score%20===0&&c.rubric_version!==2)&&!!c.reasoning&&!!c.evidence&&!!c.source_ids?.length&&!!c.evidence_source_ids?.length&&[...c.source_ids,...c.evidence_source_ids].every(id=>ids.has(id));
 }
 function search(companies,query){
  const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -160,5 +187,5 @@ function search(companies,query){
  const rank=c=>c.symbols.some(s=>normalize(s)===q)||c.aliases?.some(a=>normalize(a)===q)?0:normalize(c.company)===q||normalize(c.name_zh)===q?1:normalize(c.company).startsWith(q)||normalize(c.name_zh).startsWith(q)?2:3;
  return companies.filter(c=>words.every(w=>normalize([c.company,c.name_zh,...(c.aliases||[]),...c.symbols].filter(Boolean).join(' ')).includes(w))).sort((a,b)=>rank(a)-rank(b)||a.company.localeCompare(b.company));
 }
-const api={aggregate,calculate,country,categories,validClaim,entries,assess,coverage,search,classification,filter};root.ScreeningDirectory=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
+const api={standardize,aggregate,calculate,country,categories,validClaim,entries,assess,coverage,search,classification,filter};root.ScreeningDirectory=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

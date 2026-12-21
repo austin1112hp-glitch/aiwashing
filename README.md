@@ -1,5 +1,9 @@
 # AI Claim Review
 
+## Current platform
+
+Use [new claim analysis](claims.html), [interactive findings](findings.html), [validation and reproducible experiments](validation.html) or [guided practice](practice.html). See the [current implementation report](platform-report.md) for the latest counts, queue, verification limits and rebuild steps. The older implementation and reassessment reports describe previous snapshots.
+
 The [December 20 reassessment report](reassessment-report.md) covers all 28 earlier directory concerns, 100 historical scenarios and 39 additional claim reviews. It includes the prior and revised scores, evidence links and build instructions.
 
 Start with [screening](aiwashingdetector.html), the [v2 rubric and generated three-market counts](methodology.html), and [policy and regulation](policy.html). Company exports include the current calculation and retain the legacy score. The source snapshots preserve the original reviewed values. After rebuilding market data run `scripts/update-home-stats.ps1` and `scripts/validate-site-pages.ps1`. See the [implementation report](implementation-report.md).

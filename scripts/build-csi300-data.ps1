@@ -1,5 +1,6 @@
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'reassess-concerns.ps1')
+. (Join-Path $PSScriptRoot 'extend-coverage.ps1')
 $root=Split-Path -Parent $PSScriptRoot
 $eligibility=@{}
 if(Test-Path (Join-Path $root 'company-eligibility.json')){foreach($e in ((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'company-eligibility.json')|ConvertFrom-Json).companies)){$eligibility[$e.id]=$e}}
@@ -25,6 +26,7 @@ foreach($file in Get-ChildItem -LiteralPath $root -Filter 'csi300-reviews-*.json
   elseif($null -ne $r.overall_score){throw "Unsupported score $($r.id)"}
   if($r.review_status -eq 'excluded' -and (!$r.exclusion_note -or $null -ne $r.overall_score)){throw "Invalid exclusion $($r.id)"}
   Update-ConcernReview $r
+  Add-CoveragePass $r
   $reviews[$r.id]=$r
  }
 }

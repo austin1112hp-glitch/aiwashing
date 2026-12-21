@@ -12,6 +12,7 @@ $history=$profiles.Substring($offset).Trim().TrimEnd(';')|ConvertFrom-Json
 $index=@{}
 foreach($profile in $history.companies){
  $review=Get-ReviewedFactors $profile.id $profile.ai_claim $profile.chart.documented_outcome (100-20*$profile.screening.extentLevel)
+ Set-Mechanisms $review $profile.id
  $profile.screening|Add-Member -NotePropertyName reassessment -NotePropertyValue $review -Force
  $index[$profile.id]=$profile
 }
@@ -60,6 +61,7 @@ foreach($c in $dataset.cases){
   for($i=0;$i -lt 4;$i++){$body+='<li><strong>'+$factorReview.order[$i]+' ('+$review.deductions[$i]+')</strong> &middot; '+(Encode $review.factor_notes[$i])+'</li>'}
   $body+='</ol>'
  }
+ if($review.types.Count){$body+='<p>Mechanisms under review &middot; '+(Encode ($review.types -join ', '))+'</p>'}
  $factorPanel='<details class="case-factors"><summary>'+$heading+' &middot; Review the reasoning</summary><p>Applies only to the cited historical representation. Contested or alleged gaps are conditional on the account above. The evidence status and company response still apply.</p>'+$body+'<p class="sources"><a href="methodology.html#rubric">Version 2</a> &middot; '+$review.scored_on+' &middot; Original v1 score '+$review.original_score+'/100</p></details>'
  $control=$proposals.($c.id)
  if(!$control){throw "Missing prevention control $($c.id)"}

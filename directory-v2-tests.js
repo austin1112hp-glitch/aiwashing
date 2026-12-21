@@ -17,7 +17,7 @@ function runDirectoryV2Tests(D,C,P,Q,T,S){
  test('Unscored and clean records have no concern categories',()=>rows.every(a=>a.score!==100&&a.score!==null||!a.types.length&&!a.recommendation));
  test('No change to linked historical claims or separate Watson charge',()=>find('SP0000051143').calculation.incidents.length===1&&rows.filter(a=>a.historical).every(a=>a.score<=a.historical.score));
  test('Every company calculation reconciles',()=>rows.every(a=>a.score===null||100-a.calculation.incidents.reduce((n,i)=>n+i.deduction,0)===a.score));
- test('Multi-filter match and independent category membership',()=>{const a=find('SP0000046080'),f={market:'sp500',country:a.country,sector:a.sector,industry:a.industry,period:'historical',confidence:'moderate',min:'84',max:'84'};return ['disclosure','provenance'].every(type=>D.filter(companies,'assessed','name',{...f,type}).filter(c=>c.id===a.id).length===1);});
+ test('Multi-filter match and independent category membership',()=>{const a=find('SP0000046080'),f={market:'sp500',country:a.country,sector:a.sector,industry:a.industry,period:'historical',confidence:'moderate',min:'84',max:'84'};return !a.types.includes('disclosure')&&['provenance'].every(type=>D.filter(companies,'assessed','name',{...f,type}).filter(c=>c.id===a.id).length===1);});
  test('Score sort keeps unscored at end in both directions',()=>['low','high'].every(sort=>{const result=D.filter(companies,'all',sort).map(get);return result.at(-1).score===null&&result[0].score!==null&&result.every((x,i)=>!i||x.score===null||result[i-1].score!==null&&(sort==='high'?x.score<=result[i-1].score:x.score>=result[i-1].score));}));
  test('Confidence and date sort respect metadata',()=>{const recent=D.filter(companies,'all','date').map(get),conf=D.filter(companies,'all','confidence').map(get);return recent.every((x,i)=>!i||x.reviewedOn<=recent[i-1].reviewedOn)&&conf.at(-1).confidence==='unrated';});
  test('Blank query and region-only headquarters do not infer matches',()=>!D.search(companies,'').length&&D.country({company:'Canada',headquarters:'Asia'})==='Unknown');
@@ -28,5 +28,7 @@ function runDirectoryV2Tests(D,C,P,Q,T,S){
  test('TSX scope expansion does not assign a prior clean score',()=>find('TSXROY0003').score===100&&find('TSXROY0003').originalScore===null&&find('TSXROY0003').review.claims.some(c=>c.score===null));
  test('Unmatched screening speed remains unscored',()=>find('TSXV-04001').score===null&&find('TSXV-04001').screeningStatus==='insufficient_evidence');
  test('Contested pilot retains response and historical status',()=>{const a=find('TSXRES0014');return a.conditional&&a.scope.includes('historical')&&a.score===65&&a.review.claims.some(c=>c.company_response);});
+ test('Novelty and authorship are provenance questions',()=>['SP0001065088','SP0000046080'].every(id=>find(id).types.join()==='provenance'));
+ test('Every concern maps to a recorded decision and control',()=>rows.filter(a=>a.score!==null&&a.score<100).every(a=>[...a.review.claims,...a.histories].filter(c=>c.score!==null&&c.score<100).every(c=>c.classification_basis&&c.classification_version==='2.1'&&c.types.every(t=>a.types.includes(t.id||t)))));
  return out;
 }

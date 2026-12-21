@@ -1,0 +1,981 @@
+{
+  "reviewed_on": "2026-12-20",
+  "updates": [
+    {
+      "id": "TSXAIR0001",
+      "symbol": "AC",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Air Canada's digital identification system",
+          "url": "https://www.aircanada.com/ca/en/ado/home/fly/at-the-airport/digital-identification.html",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Biometrics | YVR",
+          "url": "https://www.yvr.ca/en/passengers/travel-planning/biometrics",
+          "accessed_on": "2026-12-20",
+          "source_type": "Airport operator",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Air Canada offers facial matching for boarding on eligible flights.",
+        "evidence": "Vancouver International Airport describes eligible Air Canada passengers using a facial recognition camera at the boarding gate.",
+        "reasoning": "The operating airport confirms the same optional identity check at a named location.",
+        "limitations": "No inference about biometric error, retention compliance or availability on every route.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The operating airport confirms the same optional identity check at a named location.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The operating airport confirms the same optional identity check at a named location. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXCAN0003",
+      "symbol": "CNR",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "CN and Duos Technologies Sign Five Year Strategic Agreement :: Duos Technologies Group, Inc. (DUOT)",
+          "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/783/cn-and-duos-technologies-sign-five-year-strategic-agreement",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Next-Level Safety and Efficiency - Railway Age",
+          "url": "https://www.railwayage.com/freight/class-i/next-level-safety-and-efficiency/?RAchannel=home",
+          "accessed_on": "2026-12-20",
+          "source_type": "Railway trade reporting",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "CN and Duos describe deploying AI machine vision at wayside inspection portals.",
+        "evidence": "Railway Age describes defect alerts on CN equipment, followed by qualified mechanics deciding what to do.",
+        "reasoning": "The portal and human decision process match the operating account. This supports assisted inspection only.",
+        "limitations": "Vendor descriptions inform the article. No comparative defect detection rate was measured.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The portal and human decision process match the operating account. This supports assisted inspection only.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The portal and human decision process match the operating account. This supports assisted inspection only. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXV-04063",
+      "symbol": "HUT",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Hut 8 annual report · Highrise AI operations",
+          "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926049721/tm2534221d3_ars.pdf#page=9",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Hut 8 reports $134m Q1 loss amid Trump-backed American Bitcoin focus - DCD",
+          "url": "https://www.datacenterdynamics.com/en/news/hut-8-reports-134m-q1-loss-amid-trump-backed-american-bitcoin-focus/",
+          "accessed_on": "2026-12-20",
+          "source_type": "Data center reporting",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Hut 8 reports that Highrise AI operated 1,000 H100 GPUs in 2025.",
+        "evidence": "Data Center Dynamics describes a Chicago HPE Cray cluster with 1,000 H100s launched in September 2024 for a cloud customer.",
+        "reasoning": "Both sources identify the same cluster scale and service. Only the existence of the deployment is supported.",
+        "limitations": "Reporting may rely on corporate disclosures. It does not independently establish year-end uptime, occupancy or returns.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "Both sources identify the same cluster scale and service. Only the existence of the deployment is supported.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "Both sources identify the same cluster scale and service. Only the existence of the deployment is supported. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXLIG0001",
+      "symbol": "LSPD",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Lightspeed AI | Built-in Business Intelligence - Lightspeed",
+          "url": "https://www.lightspeedhq.com/pos/retail/ai/",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Lightspeed POS Review and Pricing in 2026",
+          "url": "https://www.business.com/reviews/lightspeed-pro/",
+          "accessed_on": "2026-12-20",
+          "source_type": "Product review",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Lightspeed AI offers a conversational interface to query sales data.",
+        "evidence": "A business.com review describes asking which items sell best using the business’s own data in Lightspeed products.",
+        "reasoning": "The reviewer describes the same sales question and interface.",
+        "limitations": "No data-quality audit, accuracy test or verification of autonomous purchases is implied.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The reviewer describes the same sales question and interface.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The reviewer describes the same sales question and interface. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXMDA0001",
+      "symbol": "MDA",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Space Exploration & Infrastructure | MDA Space",
+          "url": "https://mda.space/space-exploration-and-infrastructure",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "About Canadarm3 | Canadian Space Agency",
+          "url": "https://www.asc-csa.gc.ca/eng/canadarm3/about.asp",
+          "accessed_on": "2026-12-20",
+          "source_type": "Public agency customer",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "MDA describes developing Canadarm3 with AI and partly autonomous operation.",
+        "evidence": "The Canadian Space Agency identifies MDA as the developer and describes planned autonomous tasks alongside ground and crew control.",
+        "reasoning": "The named customer confirms the development role and limited autonomy design.",
+        "limitations": "The design is the scope. Operational readiness, lunar deployment and unattended safety remain unverified.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The named customer confirms the development role and limited autonomy design.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The named customer confirms the development role and limited autonomy design. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXOPE0001",
+      "symbol": "OTEX",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "OpenText Content Aviator | Microsoft Marketplace",
+          "url": "https://marketplace.microsoft.com/en-us/product/opentextglobal.opentext_aviator?tab=Overview",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Adopting OpenText Aviator in Life Science Organizations_White Paper",
+          "url": "https://www.procellarx.co/hubfs/Adopting_OpenText_Aviator_in_Life_Science_Organizations_White_Paper%20%281%29.pdf?hsLang=en#page=12",
+          "accessed_on": "2026-12-20",
+          "source_type": "Technical consulting paper",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "OpenText offers AI document summarization as part of Content Aviator.",
+        "evidence": "A Procella Rx paper on validation workflows identifies enterprise document summarization as an existing feature on page 12.",
+        "reasoning": "The named feature is documented separately from the proposed testing applications in the paper.",
+        "limitations": "This is a feature check. The paper does not independently measure factuality or time saved and may rely on vendor materials.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The named feature is documented separately from the proposed testing applications in the paper.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The named feature is documented separately from the proposed testing applications in the paper. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXMAG0003",
+      "symbol": "MG",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "MAGNA RAMPS UP DRIVER AND OCCUPANT MONITORING SYSTEM DEPLOYMENT IN CHINA WITH GERMANY-BASED OEM",
+          "url": "https://www.magna.com/docs/default-source/2025-news---press-releases/magna-news-release_magna-ramps-up-driver-and-occupant-monitoring-system-deployment-in-china-with-germany-based-oem_final.pdf#page=1",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Occupant monitoring through rear-view mirror-mounted camera | Seeing Machines",
+          "url": "https://seeingmachines.com/monitoring-vehicle-occupants-through-rear-view-mirror-mounted-camera/",
+          "accessed_on": "2026-12-20",
+          "source_type": "Technology partner",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Magna describes integrating camera-based driver attention monitoring into an interior mirror.",
+        "evidence": "Seeing Machines identifies a collaboration with Magna on driver and occupant monitoring through the rear-view mirror.",
+        "reasoning": "The partner corroborates integration work on a computer vision system. This does not attribute all algorithms to Magna.",
+        "limitations": "No evidence of a particular crash reduction or universal distraction detection.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The partner corroborates integration work on a computer vision system. This does not attribute all algorithms to Magna.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The partner corroborates integration work on a computer vision system. This does not attribute all algorithms to Magna. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXDES0001",
+      "symbol": "DSG",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Fleet Innovations: Continually Advancing State-of-the-Art Solutions",
+          "url": "https://engage.descartes.com/fleet-expert-insights/white-papers--ebooks/fleet-innovations-continually-advancing-state-of-the-art-solutions",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Sun-Glo of Idaho: Real-time Freight Visibility Drives Customer Satisfaction - Descartes MacroPoint",
+          "url": "https://macropoint.com/success-story/drive-customer-satisfaction/",
+          "accessed_on": "2026-12-20",
+          "source_type": "Vendor-hosted customer account",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Descartes describes machine learning to update arrival estimates as conditions change.",
+        "evidence": "Sun-Glo describes viewing updated shipment ETAs through MacroPoint.",
+        "reasoning": "Seeing an updated estimate cannot identify the prediction method or establish that the routing and tracking modules are equivalent.",
+        "limitations": "Obtain a matched deployment record and a comparison with a non-ML estimate.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Insufficient matching evidence",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXKIN0019",
+      "symbol": "KXS",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Kinaxis Introduces Maestro Agent Studio, Unlocking Next Level Decision Making Through Composable AI Agents, Kinaxis Inc.",
+          "url": "https://investors.kinaxis.com/news-releases/news-release-details/2026/Kinaxis-Introduces-Maestro-Agent-Studio-Unlocking-Next-Level-Decision-Making-Through-Composable-AI-Agents/default.aspx",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Accelerating supply chain AI with Kinaxis MCP on Amazon Bedrock AgentCore | AWS Partner Network (APN) Blog",
+          "url": "https://aws.amazon.com/blogs/apn/accelerating-supply-chain-ai-with-kinaxis-mcp-on-amazon-bedrock-agentcore/?trk=article-ssr-frontend-pulse_little-text-block",
+          "accessed_on": "2026-12-20",
+          "source_type": "Technology provider",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Kinaxis describes a no-code environment for composing AI agents in Maestro.",
+        "evidence": "AWS describes a Genpact integration for agent access to Kinaxis planning information.",
+        "reasoning": "An external connector does not establish that Maestro Agent Studio users can configure those agents without writing code.",
+        "limitations": "Inspect a dated configuration and deployment of the specific builder.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Insufficient matching evidence",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "TSXTEC0009",
+      "symbol": "TECK.A",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "RACE Impact: Improving Mill Analytics at Highland Valley Copper",
+          "url": "https://www.teck.com/news/stories/2022/race-impact-improving-mill-analytics-at-highland-valley-copper",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Teck automates data extraction with Power Automate and AI Builder - Power Platform | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/teck-automates-data-extraction",
+          "accessed_on": "2026-12-20",
+          "source_type": "Supplier case study",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Teck describes machine-learning recommendations for mill operations at Highland Valley Copper.",
+        "evidence": "Microsoft describes a separate data-extraction automation project at Teck.",
+        "reasoning": "Data extraction does not test a mill-control recommendation or a throughput gain.",
+        "limitations": "Seek mill-specific implementation logs and a baseline controlling for ore characteristics.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Insufficient matching evidence",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "SP0000769397",
+      "symbol": "ADSK",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Data Processing for Markup Import and Markup Assist",
+          "url": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Platform/files/GUID-46693B8E-FDC8-41F2-8E11-C96B718D815D.htm",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Markup Assist | Robotech CAD Solutions",
+          "url": "https://robotechcad.com/blog/markup-assist/",
+          "accessed_on": "2026-12-20",
+          "source_type": "CAD implementation guide",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Autodesk describes AI recognition of imported markup in AutoCAD.",
+        "evidence": "Robotech CAD describes machine-learning identification of markups and a workflow for applying text changes.",
+        "reasoning": "The implementation guide corroborates the assisted recognition workflow.",
+        "limitations": "A reseller guide may use vendor materials. Recognition accuracy and labor savings remain outside this assessment.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The implementation guide corroborates the assisted recognition workflow.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The implementation guide corroborates the assisted recognition workflow. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "SP0000723125",
+      "symbol": "MU",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Micron Technology, Inc. - Micron Innovates From the Data Center to the Edge With NVIDIA",
+          "url": "https://investors.micron.com/news/press-release/2025/Micron-Innovates-From-the-Data-Center-to-the-Edge-With-NVIDIA-03-18-2025/default.aspx",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "High Bandwidth Memory Package in NVIDIA HGX B300 | TechInsights",
+          "url": "https://www.techinsights.com/ko/node/61897",
+          "accessed_on": "2026-12-20",
+          "source_type": "Hardware teardown",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Micron reports a 12-high HBM3E design for NVIDIA HGX B300 AI hardware.",
+        "evidence": "TechInsights examined a Micron 12-high HBM3E package taken from an HGX B300 accelerator.",
+        "reasoning": "Physical inspection matches the claimed component and target platform.",
+        "limitations": "One sample cannot establish market share, model performance or energy savings.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "Physical inspection matches the claimed component and target platform.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "Physical inspection matches the claimed component and target platform. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "SP0001373715",
+      "symbol": "NOW",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Record summarization",
+          "url": "https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/now-assist-case-summary.html?contentId=Z7MMU0RY7SLldQ1lXtlTyg",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Now Assist OOTB Skills: What's Available Out-of-the-Box and How It Works on Screen｜ServiceNow観察日記",
+          "url": "https://note.com/u_sn_notes/n/nd5a4e05f2dbe?hl=en",
+          "accessed_on": "2026-12-20",
+          "source_type": "Practitioner demonstration",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "ServiceNow documents generating incident summaries with Now Assist.",
+        "evidence": "A practitioner tested incident summarization in a demo instance and described its on-screen behavior.",
+        "reasoning": "A named workflow in a demonstration corroborates the presence of that skill.",
+        "limitations": "This single account has limited provenance. It does not test production permissions, completeness or time savings.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "A named workflow in a demonstration corroborates the presence of that skill.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "A named workflow in a demonstration corroborates the presence of that skill. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "SP0001327811",
+      "symbol": "WDAY",
+      "name_zh": null,
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Set Up Job Description Generation on Job Requisitions",
+          "url": "https://doc.workday.com/admin-guide/en-us/human-capital-management/recruiting/job-requisitions-for-recruiting/steps--set-up-generate-job-description-for-job-req.html?toc=3.1.3",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        },
+        {
+          "id": "P21_1",
+          "title": "Workday 2024R2 Release Notes - Albida Customer",
+          "url": "https://www.albida.com/wp-content/uploads/2024/08/Workday-2024R2-Release-Notes-Albida-Customer.pdf#page=8",
+          "accessed_on": "2026-12-20",
+          "source_type": "Implementation partner release notes",
+          "review_basis": "Reviewed relevant passages of the linked document. "
+        }
+      ],
+      "item": {
+        "claim": "Workday offers AI job-description generation within job requisitions.",
+        "evidence": "Albida’s 2024R2 release notes describe generative drafting on requisitions, distinct from job profiles.",
+        "reasoning": "The configured object and function match across both sets of documentation.",
+        "limitations": "Release notes support availability only. No claim about completeness, hiring fairness or saved time was verified.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The configured object and function match across both sets of documentation.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The configured object and function match across both sets of documentation. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "CSI002594",
+      "symbol": "002594.SZ",
+      "name_zh": "比亚迪",
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "2025款宋L EV",
+          "url": "https://prod2.byd.com/cn/dynasty-home/models/song/2025song-l-ev",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        },
+        {
+          "id": "P21_1",
+          "title": "“全民智驾”实测：宋L EV智驾版的四大“聪明”时刻",
+          "url": "https://huacheng.gz-cmc.com/pages/2025/02/17/SF13385947cf44232797904a2dab2c4b.html",
+          "accessed_on": "2026-12-20",
+          "source_type": "Guangzhou Daily road test",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        }
+      ],
+      "item": {
+        "claim": "BYD lists highway navigation assistance on the 2025 Song L EV.",
+        "evidence": "A Guangzhou Daily journalist tested a 662 km variant, describing highway navigation and a request for the driver to take over near an exit.",
+        "reasoning": "The field account supports the listed assistance feature and describes the boundary of driver responsibility.",
+        "limitations": "One variant and route cannot establish autonomous driving or fleet-wide safety.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "The field account supports the listed assistance feature and describes the boundary of driver responsibility.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "The field account supports the listed assistance feature and describes the boundary of driver responsibility. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "CSI603893",
+      "symbol": "603893.SS",
+      "name_zh": "瑞芯微",
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "Rockchip-瑞芯微电子股份有限公司",
+          "url": "https://www.rock-chips.com/a/cn/product/RK35xilie/2022/0926/1656.html",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        },
+        {
+          "id": "P21_1",
+          "title": "产品介绍 | Radxa Docs",
+          "url": "https://docs.radxa.com/rock5/rock5b/getting-started/introduction",
+          "accessed_on": "2026-12-20",
+          "source_type": "Board manufacturer documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        }
+      ],
+      "item": {
+        "claim": "Rockchip specifies a neural processing unit rated at 6 TOPS in the RK3588.",
+        "evidence": "Radxa documents a ROCK 5B board using RK3588 and identifies the same peak neural processing specification.",
+        "reasoning": "A downstream board maker corroborates the AI accelerator and its rated specification.",
+        "limitations": "Peak operations are not application throughput. The board document may reproduce chip specifications.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": 100,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Supported in the limited comparison",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor_notes": [
+          "A downstream board maker corroborates the AI accelerator and its rated specification.",
+          "No supported discrepancy to weight by decision impact.",
+          "No supported mismatch within this bounded comparison.",
+          "No additional material omission established in this comparison."
+        ],
+        "factor_basis": "A downstream board maker corroborates the AI accelerator and its rated specification. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "CSI000063",
+      "symbol": "000063.SZ",
+      "name_zh": "中兴通讯",
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "AI FOR ALL 努比亚“三机齐发” 迈向全民AI时代",
+          "url": "https://www.zte.com.cn/china/about/news/20240409c3.html",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        },
+        {
+          "id": "P21_1",
+          "title": "努比亚 Z60 Ultra 摄影师版手机支持双向通话 AI 实时翻译 - IT之家",
+          "url": "https://www.ithome.com/0/757/953.htm",
+          "accessed_on": "2026-12-20",
+          "source_type": "Launch reporting",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        }
+      ],
+      "item": {
+        "claim": "ZTE describes two-way live AI call translation on the nubia Z60 Ultra Photographer Edition.",
+        "evidence": "IT Home identifies the same model and translation announcement, attributing the details to the manufacturer.",
+        "reasoning": "The article relays a preview. It provides no observed call or independently demonstrated language pair.",
+        "limitations": "Obtain a dated call test on the correct firmware, with translation errors and latency.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Insufficient matching evidence",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "platform-2.1"
+      }
+    },
+    {
+      "id": "CSI600690",
+      "symbol": "600690.SS",
+      "name_zh": "海尔智家",
+      "sources": [
+        {
+          "id": "P21_0",
+          "title": "海尔智家 AI：管吃、管住、管家务-海尔官网",
+          "url": "https://www.haier.com/about_haier/xinwen/20260904_294671.shtml",
+          "accessed_on": "2026-12-20",
+          "source_type": "Company or named partner documentation",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        },
+        {
+          "id": "P21_1",
+          "title": "当世界名画遇上AI科技，海尔Seeker为您分担家务_厂商动态-中关村在线",
+          "url": "https://news.zol.com.cn/1187/11877300.html",
+          "accessed_on": "2026-12-20",
+          "source_type": "Manufacturer news channel",
+          "review_basis": "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+        }
+      ],
+      "item": {
+        "claim": "Haier describes automatic food recognition on a Seeker refrigerator.",
+        "evidence": "A ZOL manufacturer-news item describes the food recognition feature in a demonstration setting.",
+        "reasoning": "Both descriptions appear promotional. No observer reports a controlled recognition attempt.",
+        "limitations": "Seek a demonstration on unseen items and partially obscured foods.",
+        "source_ids": [
+          "P21_0"
+        ],
+        "evidence_source_ids": [
+          "P21_1"
+        ],
+        "score": null,
+        "original_score": null,
+        "types": [],
+        "conditional": false,
+        "confidence": "limited",
+        "evidence_status": "Insufficient matching evidence",
+        "rubric_version": 2,
+        "scored_on": "2026-12-20",
+        "deductions": null,
+        "factor_notes": [],
+        "factor_basis": "",
+        "research_pass_id": "platform-2.1"
+      }
+    }
+  ]
+}

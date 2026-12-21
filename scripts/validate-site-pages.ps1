@@ -1,6 +1,6 @@
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
-$pages=@('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','policy.html','aiwashingreview.html')
+$pages=@('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','policy.html','aiwashingreview.html','claims.html','findings.html','validation.html','practice.html')
 $errors=New-Object 'System.Collections.Generic.List[string]'
 $checked=0
 foreach($page in $pages){
@@ -22,6 +22,7 @@ foreach($page in $pages){
 . (Join-Path $PSScriptRoot 'score-rules.ps1')
 $pass=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'coverage-2026-12-20.json')|ConvertFrom-Json
 $decisions=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'concern-reassessments.json')|ConvertFrom-Json
+$pass.updates+=@((Get-Content -Raw -Encoding UTF8 (Join-Path $root 'coverage-platform.json')|ConvertFrom-Json).updates)
 $expected=@{}
 foreach($row in $pass.updates){$expected.Add($row.id,$row.item)}
 foreach($key in $decisions.records.psobject.Properties.Name){

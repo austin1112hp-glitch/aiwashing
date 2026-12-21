@@ -1,6 +1,9 @@
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'score-rules.ps1')
 . (Join-Path $PSScriptRoot 'extend-coverage.ps1')
+$eligibilityAudit=Get-Content -Raw -Encoding UTF8 (Join-Path (Split-Path $PSScriptRoot -Parent) 'tsx-eligibility-audit.json')|ConvertFrom-Json
+$targets=@{}
+foreach($target in $eligibilityAudit.entries){$targets.Add($target.id,$target)}
 $root=Split-Path $PSScriptRoot -Parent
 $roster=Get-Content (Join-Path $root 'tsx-roster.json') -Raw -Encoding UTF8|ConvertFrom-Json
 $reviews=@{}
@@ -21,6 +24,13 @@ foreach($file in Get-ChildItem $root -Filter 'tsx-reviews-*.json'){
   $scores=@($r.claims|Where-Object {$null -ne $_.score}|ForEach-Object {$_.score})
   if($scores.Count){if($r.overall_score -ne (Get-ReviewScore $r.claims)){throw 'Aggregate mismatch'}}
   elseif($null -ne $r.overall_score){throw 'Missing evidence cannot produce a score'}
+  if($targets.ContainsKey($r.id)){
+   $target=$targets[$r.id]
+   $linked=@($r.claims|Where-Object {$_.claim -ceq $target.claim})
+   if($linked.Count -ne 1 -or $r.symbols -notcontains $target.symbol -or !@($r.sources|Where-Object {$_.id -in $linked[0].source_ids -and $_.title -and $_.url -match '^https?://'}).Count){throw "Review eligibility source for $($r.id)"}
+   $r|Add-Member eligibility ([pscustomobject]@{status='eligible';reason=$target.claim;source_ids=$linked[0].source_ids;review_basis=$eligibilityAudit.basis}) -Force
+   $targets.Remove($r.id)
+  }
   Add-CoveragePass $r
   $reviews[$r.id]=$r
  }
@@ -55,9 +65,13 @@ $coverage.web_search_with_leads=@($webDiscovery.Values|Where-Object {$_.status -
 $coverage.web_search_errors=@($webDiscovery.Values|Where-Object {$_.status -eq 'error'}).Count
 $progress=[ordered]@{roster_as_of=$roster.as_of;reviewed=$reviews.Count;remaining=$pending.Count;scored=$coverage.review_scored;collection_complete=$coverage.collected;collection_attempted=$coverage.collection_attempted;collection_errors=$coverage.with_errors;collection_blocked=$coverage.collection_blocked;interpretation='Directory inclusion and discovery attempts are not completed evidence reviews. Rate-limited or missing records stay pending; no numerical score or no-AI conclusion is inferred.';remaining_companies=$pending;follow_up_count=$followup.Count;follow_up_companies=$followup}
 $utf8=New-Object Text.UTF8Encoding($false)
+if($targets.Count){throw 'Unmatched eligibility ID'}
 $progress.directory_scored=@($records|Where-Object {$_.historical_case_ids.Count -or $null -ne $_.company_review.overall_score}).Count
 $progress.interpretation+=' The scored count covers direct market reviews. Directory coverage also includes scored historical matches.'
 $progress.coverage_pass=@($coveragePass.updates | Where-Object {$_.id -like 'TSX*'}|ForEach-Object{[ordered]@{id=$_.id;symbol=$_.symbol;score=$_.item.score;scope=$_.item.claim;limitations=$_.item.limitations}})
+$progress.compare_next=@($records|Where-Object {$_.company_review.eligibility.status -eq 'eligible' -and !$_.historical_case_ids.Count -and $null -eq $_.company_review.overall_score}|ForEach-Object{[ordered]@{id=$_.id;company=$_.company;symbols=$_.symbols;reason=$_.company_review.eligibility.reason;needed=$_.company_review.claims[-1].limitations;checked=$_.company_review.reviewed_on;additional_pass=$_.company_review.claims[-1].research_pass_id}})
+$progress.eligible=$progress.directory_scored+$progress.compare_next.Count
+$progress.pending_eligibility=$records.Count-$progress.eligible
 $progress.web_search=[ordered]@{attempted=$coverage.web_search_attempted;with_unverified_leads=$coverage.web_search_with_leads;errors=$coverage.web_search_errors;interpretation='Search candidates do not count as completed reviews. See tsx-web-discovery.json for requests and failures.'}
 [IO.File]::WriteAllText((Join-Path $root 'tsx-screening-data.json'),($data|ConvertTo-Json -Depth 25),$utf8)
 [IO.File]::WriteAllText((Join-Path $root 'tsx-screening-data.js'),('globalThis.TSXData = '+($data|ConvertTo-Json -Depth 25 -Compress)+';'),$utf8)

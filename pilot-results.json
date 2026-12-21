@@ -1,0 +1,591 @@
+[
+  {
+    "mode": "keyword",
+    "version": "rules-1.1",
+    "dataset": "pilot-1.0",
+    "cut": "2026-12-20",
+    "predictions": [
+      {
+        "id": "P01",
+        "text": "Base44 AI App Builder can build fully functional apps in minutes without coding.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "contradicted",
+        "checks": []
+      },
+      {
+        "id": "P02",
+        "text": "Omega AI delivers better hearing all around.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      },
+      {
+        "id": "P03",
+        "text": "Proton Scribe AI can compose emails from prompts.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "supported",
+        "checks": []
+      },
+      {
+        "id": "P04",
+        "text": "The Perplexity AI crawler respects robots.txt exclusions.",
+        "context": "",
+        "kind": "Safety or safeguards",
+        "prevention": "Test failures and exceptions, then state where human review is needed.",
+        "label": "supported",
+        "checks": []
+      },
+      {
+        "id": "P05",
+        "text": "The Command R+ AI model outperforms similar models in its market category.",
+        "context": "",
+        "kind": "Measured performance",
+        "prevention": "Publish representative tests, error rates, populations and the model version.",
+        "label": "supported",
+        "checks": []
+      },
+      {
+        "id": "P06",
+        "text": "The impact of AI might be comparable to that of the industrial and scientific revolutions.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      }
+    ],
+    "metrics": {
+      "classes": [
+        "supported",
+        "contradicted",
+        "mixed",
+        "insufficient",
+        "none"
+      ],
+      "n": 6,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "accuracy": 0.5,
+      "illustrativeWilson95": [
+        0.18761280689940868,
+        0.8123871931005913
+      ],
+      "coverage": 1,
+      "abstention": 0,
+      "decisive": 0.6666666666666666,
+      "macroF1": 0.3666666666666666,
+      "perClass": [
+        {
+          "label": "supported",
+          "actual": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1,
+          "f1": 0.5,
+          "falsePositiveRate": 0.4
+        },
+        {
+          "label": "contradicted",
+          "actual": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "mixed",
+          "actual": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "insufficient",
+          "actual": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "none",
+          "actual": 1,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666,
+          "falsePositiveRate": 0.2
+        }
+      ],
+      "kappa": 0.37931034482758624
+    }
+  },
+  {
+    "mode": "grounded",
+    "version": "rules-1.1",
+    "dataset": "pilot-1.0",
+    "cut": "2026-12-20",
+    "predictions": [
+      {
+        "id": "P01",
+        "text": "Base44 AI App Builder can build fully functional apps in minutes without coding.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "insufficient",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result.",
+            "independent": true,
+            "terms": [
+              "app",
+              "minute"
+            ],
+            "source": "official"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P02",
+        "text": "Omega AI delivers better hearing all around.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      },
+      {
+        "id": "P03",
+        "text": "Proton Scribe AI can compose emails from prompts.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "supported",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "support",
+            "reason": "The passage describes the same task in affirmative terms. Check scope and exceptions.",
+            "independent": true,
+            "terms": [
+              "compose",
+              "email",
+              "prompt"
+            ],
+            "source": "report"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P04",
+        "text": "The Perplexity AI crawler respects robots.txt exclusions.",
+        "context": "",
+        "kind": "Safety or safeguards",
+        "prevention": "Test failures and exceptions, then state where human review is needed.",
+        "label": "insufficient",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result.",
+            "independent": true,
+            "terms": [
+              "robot",
+              "txt",
+              "exclusion"
+            ],
+            "source": "report"
+          },
+          {
+            "id": "E2",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result.",
+            "independent": false,
+            "terms": [
+              "perplexity",
+              "crawler"
+            ],
+            "source": "issuer"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P05",
+        "text": "The Command R+ AI model outperforms similar models in its market category.",
+        "context": "",
+        "kind": "Measured performance",
+        "prevention": "Publish representative tests, error rates, populations and the model version.",
+        "label": "insufficient",
+        "checks": [],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P06",
+        "text": "The impact of AI might be comparable to that of the industrial and scientific revolutions.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      }
+    ],
+    "metrics": {
+      "classes": [
+        "supported",
+        "contradicted",
+        "mixed",
+        "insufficient",
+        "none"
+      ],
+      "n": 6,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "accuracy": 0.5,
+      "illustrativeWilson95": [
+        0.18761280689940868,
+        0.8123871931005913
+      ],
+      "coverage": 0.5,
+      "abstention": 0.5,
+      "decisive": 0.16666666666666666,
+      "macroF1": 0.4333333333333333,
+      "perClass": [
+        {
+          "label": "supported",
+          "actual": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "contradicted",
+          "actual": 2,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "mixed",
+          "actual": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "insufficient",
+          "actual": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1,
+          "f1": 0.5,
+          "falsePositiveRate": 0.4
+        },
+        {
+          "label": "none",
+          "actual": 1,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666,
+          "falsePositiveRate": 0.2
+        }
+      ],
+      "kappa": 0.4
+    }
+  },
+  {
+    "mode": "quality",
+    "version": "rules-1.1",
+    "dataset": "pilot-1.0",
+    "cut": "2026-12-20",
+    "predictions": [
+      {
+        "id": "P01",
+        "text": "Base44 AI App Builder can build fully functional apps in minutes without coding.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "insufficient",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result.",
+            "independent": true,
+            "terms": [
+              "app",
+              "minute"
+            ],
+            "source": "official"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P02",
+        "text": "Omega AI delivers better hearing all around.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      },
+      {
+        "id": "P03",
+        "text": "Proton Scribe AI can compose emails from prompts.",
+        "context": "",
+        "kind": "Capability",
+        "prevention": "Show the feature on a real input. State the supported tasks, versions and limitations.",
+        "label": "supported",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "support",
+            "reason": "The passage describes the same task in affirmative terms. Check scope and exceptions.",
+            "independent": true,
+            "terms": [
+              "compose",
+              "email",
+              "prompt"
+            ],
+            "source": "report"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P04",
+        "text": "The Perplexity AI crawler respects robots.txt exclusions.",
+        "context": "",
+        "kind": "Safety or safeguards",
+        "prevention": "Test failures and exceptions, then state where human review is needed.",
+        "label": "insufficient",
+        "checks": [
+          {
+            "id": "E1",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result.",
+            "independent": true,
+            "terms": [
+              "robot",
+              "txt",
+              "exclusion"
+            ],
+            "source": "report"
+          },
+          {
+            "id": "E2",
+            "stance": "unclear",
+            "reason": "Shared terms alone do not establish a result. A company statement alone cannot settle the question.",
+            "independent": false,
+            "terms": [
+              "perplexity",
+              "crawler"
+            ],
+            "source": "issuer"
+          }
+        ],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P05",
+        "text": "The Command R+ AI model outperforms similar models in its market category.",
+        "context": "",
+        "kind": "Measured performance",
+        "prevention": "Publish representative tests, error rates, populations and the model version.",
+        "label": "insufficient",
+        "checks": [],
+        "possibleMechanism": null
+      },
+      {
+        "id": "P06",
+        "text": "The impact of AI might be comparable to that of the industrial and scientific revolutions.",
+        "context": "",
+        "kind": "Unspecified",
+        "prevention": "Ask for a specific AI task, audience and measurable outcome.",
+        "label": "none",
+        "checks": []
+      }
+    ],
+    "metrics": {
+      "classes": [
+        "supported",
+        "contradicted",
+        "mixed",
+        "insufficient",
+        "none"
+      ],
+      "n": 6,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "accuracy": 0.5,
+      "illustrativeWilson95": [
+        0.18761280689940868,
+        0.8123871931005913
+      ],
+      "coverage": 0.5,
+      "abstention": 0.5,
+      "decisive": 0.16666666666666666,
+      "macroF1": 0.4333333333333333,
+      "perClass": [
+        {
+          "label": "supported",
+          "actual": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "contradicted",
+          "actual": 2,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "mixed",
+          "actual": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveRate": 0
+        },
+        {
+          "label": "insufficient",
+          "actual": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1,
+          "f1": 0.5,
+          "falsePositiveRate": 0.4
+        },
+        {
+          "label": "none",
+          "actual": 1,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666,
+          "falsePositiveRate": 0.2
+        }
+      ],
+      "kappa": 0.4
+    }
+  }
+]

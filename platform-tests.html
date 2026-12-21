@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Platform tests</title><body>
+<pre id="out">Starting</pre><iframe title="test page" style="border:0;height:820px"></iframe>
+<script>
+(async()=>{
+let n=0,notes=[];
+const f=document.querySelector('iframe'),out=document.querySelector('pre'),check=(v,msg)=>{if(!v)throw Error(msg);n++};
+f.width=location.search.includes('mobile')?375:1280;
+async function load(page){
+ await new Promise(resolve=>{f.onload=resolve;f.src=page+'.html'});
+ const d=f.contentDocument;
+ check(d.documentElement.scrollWidth<=d.documentElement.clientWidth+1,page+' overflow '+d.documentElement.scrollWidth);
+ return [f.contentWindow,id=>d.getElementById(id)];
+}
+try{
+let [w,$]=await load('claims');
+let download;
+function capture(){
+ const Native=w.Blob;
+ w.Blob=class extends Native{constructor(parts,options){super(parts,options);download=parts.join('');}};
+ w.URL.createObjectURL=blob=>{return 'blob:local';};
+ w.HTMLAnchorElement.prototype.click=function(){};
+}
+function accessible(){
+ const doc=w.document;
+ check(doc.querySelector('a.skip')&&doc.querySelector('main')&&doc.querySelector('h1')&&doc.querySelector('nav[aria-label]'),'landmarks');
+ check([...doc.querySelectorAll('input,textarea,select')].every(el=>el.labels.length||el.hasAttribute('aria-label')),'missing field label');
+}
+accessible();capture();$('example').click();$('checker').requestSubmit();check($('answer').textContent.includes('Contradicted'),'negative comparison');
+$('download').click();check(JSON.parse(download).results[0].label==='contradicted','export analysis');
+$('saved').click();$('checker').requestSubmit();check($('answer').textContent.includes('Insufficient'),'different populations');
+const E=w.ClaimEngine,ev={id:'t',date:'2025-01-01',source:'test',text:'Reviewed AI detector achieved 98% accuracy',url:'https://example.org',matched:true,metric:true};
+const outcome=(...ev)=>E.analyze('An AI detector offers 98% accuracy',ev,'2026-01-01')[0].label;
+check(outcome({...ev,text:'The detector measured 55% precision'})==='insufficient','metric mismatch');check(outcome(ev)==='supported','supported');check(outcome({...ev,date:'2027-01-01'})==='insufficient','future');
+check(outcome({...ev,source:'issuer'})==='insufficient','promotion');
+check(outcome(ev,{...ev,text:ev.text.replace('98','72')})==='mixed','mixed');
+check(E.analyze('Better together with AI')[0].label==='none','none');
+check(E.analyze('AI generates reports and saves hours.')[1].kind==='Financial or productivity benefit','split');
+$('claim').value='<img src=x onerror=alert(1)> AI tests';$('checker').requestSubmit();check(!$('answer').querySelector('img'),'untrusted input');
+[w,$]=await load('validation');accessible();capture();$('blind').click();const blinded=JSON.parse(download);
+check(blinded.records.every(r=>!r.label&&!r.reference&&!r.predictions&&!r.reason),'blind export');
+check($('metrics').querySelectorAll('table').length===7,'metrics');
+const repeated=JSON.parse(JSON.stringify(w.EvaluationData));repeated.records[1].incident=repeated.records[0].incident;
+let caught=false;try{w.Evaluation.run(repeated);}catch{caught=true;}
+check(caught,'pilot incident guard');
+check(w.Evaluation.metrics(['none','mixed'],['none','mixed']).kappa===1,'kappa');
+check(w.Evaluation.run(w.EvaluationData,'2024-01-01')[0].metrics.n===1,'cutoff');
+[w,$]=await load('findings');
+accessible();capture();$('svg').click();const xml=new w.DOMParser().parseFromString(download,'image/svg+xml');check(!xml.querySelector('parsererror')&&xml.querySelectorAll('rect').length===7,'SVG export');
+$('csv').click();check((download).split('\n').length===4,'CSV export');
+$('data').click();check(JSON.parse(download).records.length===1464,'full export');
+const S=w.Sensitivity,D=w.ScreeningDirectory,C=w.AICompanyData,all=D.entries('all',C,w.SP500Data,w.CSI300Data,w.TSXData).map(c=>D.assess(c,C,w.AICompanyScreening));
+check(!C.companies.some(c=>['Base44','Starkey Laboratories','Perplexity','Proton','Cohere','Anthropic'].some(x=>c.company.toLowerCase().startsWith(x.toLowerCase()))),'pilot company isolation');
+check(all.every(a=>S.score(a)===a.score),'baseline reproduction');
+const pair={score:71,histories:[],review:{claims:[{score:80,deductions:[10,5,5,0],incident_id:'a'},{score:75,deductions:[10,10,5,0],incident_id:'b'}]}};
+check(S.score(pair)===70&&S.score(pair,S.caps,'sum')===55&&S.score(pair,S.caps,'worst')===75,'independent scenario');
+check(S.rho([2,2,3],[2,2,3])===1,'tie rank');
+for(let i=0;i<11;i++){$('view').selectedIndex=i;$('view').onchange();check($('chart').querySelector('.study-bars li')&&$('group').options.length,'chart '+i);}
+check($('stability').textContent.includes('1.00'),'published correlation');
+$('scheme').selectedIndex=1;$('scheme').onchange();check($('changes').querySelectorAll('tr').length>28,'sensitivity');
+notes.push($('stability').textContent.slice(0,90));
+notes.push(['sp500','csi300','tsx'].map(k=>{const x=D.coverage(w[{sp500:'SP500Data',csi300:'CSI300Data',tsx:'TSXData'}[k]]);return k+' '+x.scored+'/'+x.eligible;}));
+notes.push(all.filter(x=>x.types.length).length+' concerns');
+notes.push(['insufficient_evidence','not_applicable','pending_review'].map(k=>k+' '+all.filter(a=>a.screeningStatus===k).length).join(', '));
+[w,$]=await load('practice');
+accessible();for(let i=0;i<5;i++){$('choices').children[i%4].click();check($('feedback').textContent.length>60&&!$('next').hidden,'feedback');$('next').click();}
+check(w.document.querySelectorAll('input[type=checkbox]').length===7,'checklist');
+[w,$]=await load('policy');check(w.document.querySelectorAll('[data-frequency]').length===11&&$('policy-counts').textContent.includes('100 selected'),'policy statistics');check(w.document.querySelectorAll('.info-card>details').length>=14,'policy disclosure');
+out.textContent=n+' passed at '+w.innerWidth+'px. '+notes.join(' · ');
+}catch(e){out.textContent='Failed after '+n+' '+e.message+' '+e.stack.slice(0,150);}
+})();
+</script></body></html>

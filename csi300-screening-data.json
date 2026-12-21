@@ -11,7 +11,7 @@
                      "with_errors":  0,
                      "reviewed":  300,
                      "review_pending":  0,
-                     "review_scored":  67,
+                     "review_scored":  69,
                      "excluded":  1,
                      "follow_up":  300
                  },
@@ -579,17 +579,19 @@
                                                  "symbols":  [
                                                                  "000063.SZ"
                                                              ],
-                                                 "reviewed_on":  "2026-12-10",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS. Additional December review: ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. ZTE describes two-way live AI call translation on the nubia Z60 Ultra Photographer Edition. Earlier review scope follows. ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS. Additional December review: ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
                                                  "searches":  [
                                                                   "中兴通讯 000063 人工智能 AI 2026 应用 成效",
                                                                   "\"中兴通讯\" 000063 人工智能 独立 测评 AI 夸大 宣传 实测",
                                                                   "\"ZTE\" \"MLPerf\" inference results",
                                                                   "中兴通讯 000063 人工智能 AI 落地 客户 应用 实测",
                                                                   "中兴通讯 人工智能 独立 评测 效果 质疑 宣传",
-                                                                  "中兴 ZIS 推理 测试 独立 MLPerf"
+                                                                  "中兴 ZIS 推理 测试 独立 MLPerf",
+                                                                  "https://www.zte.com.cn/china/about/news/20240409c3.html",
+                                                                  "https://www.ithome.com/0/757/953.htm"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -631,6 +633,34 @@
                                                                     "reasoning":  "A test announcement about different product categories cannot independently validate the existing precisely quantified ZIS claim. No negative score is inferred from unavailable reports.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
+                                                                },
+                                                                {
+                                                                    "claim":  "ZTE describes two-way live AI call translation on the nubia Z60 Ultra Photographer Edition.",
+                                                                    "evidence":  "IT Home identifies the same model and translation announcement, attributing the details to the manufacturer.",
+                                                                    "reasoning":  "The article relays a preview. It provides no observed call or independently demonstrated language pair.",
+                                                                    "limitations":  "Obtain a dated call test on the correct firmware, with translation errors and latency.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Insufficient matching evidence",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  null,
+                                                                    "factor_notes":  [
+
+                                                                                     ],
+                                                                    "factor_basis":  "",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -669,11 +699,27 @@
                                                                      "published_on":  "2026-03-19",
                                                                      "accessed_on":  "2026-12-10",
                                                                      "review_basis":  "Opened and read relevant returned passages; distinctions between issuer assertions, reporting and source-access limitations are stated in the claim."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "AI FOR ALL 努比亚“三机齐发” 迈向全民AI时代",
+                                                                     "url":  "https://www.zte.com.cn/china/about/news/20240409c3.html",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "努比亚 Z60 Ultra 摄影师版手机支持双向通话 AI 实时翻译 - IT之家",
+                                                                     "url":  "https://www.ithome.com/0/757/953.htm",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Launch reporting",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
                                                                  }
                                                              ],
                                                  "overall_score":  null,
-                                                 "overall_reasoning":  "A test announcement about different product categories cannot independently validate the existing precisely quantified ZIS claim. No negative score is inferred from unavailable reports.",
-                                                 "limitations":  "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions.",
+                                                 "overall_reasoning":  "The article relays a preview. It provides no observed call or independently demonstrated language pair.",
+                                                 "limitations":  "Obtain a dated call test on the correct firmware, with translation errors and latency. Earlier review limitations follow. Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions.",
                                                  "sector":  "Telecommunications equipment",
                                                  "follow_up":  {
                                                                    "reviewed_on":  "2026-12-09",
@@ -734,15 +780,6 @@
                                                                                                      ]
                                                                          }
                                                                      ],
-                                                 "eligibility":  {
-                                                                     "status":  "eligible",
-                                                                     "reviewed_on":  "2026-12-10",
-                                                                     "reason":  "ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
-                                                                     "source_ids":  [
-                                                                                        "D10A_CSI000063_1",
-                                                                                        "D10A_CSI000063_2"
-                                                                                    ]
-                                                                 },
                                                  "research_protocol":  {
                                                                            "version":  "deep-review-2026-12",
                                                                            "status":  "complete",
@@ -760,7 +797,20 @@
                                                                            "remaining_questions":  [
                                                                                                        "Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
                                                                                                    ]
-                                                                       }
+                                                                       },
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "A test announcement about different product categories cannot independently validate the existing precisely quantified ZIS claim. No negative score is inferred from unavailable reports.",
+                                                 "original_reviewed_on":  "2026-12-10",
+                                                 "original_scope":  "ZTE reports up to approximately 7.6-fold per-card inference throughput improvement with ZIS. Additional December review: ZTE says its AI Studio toolchain supports training, deployment and agent workflows, and separately says three computing products passed Taier laboratory tests.",
+                                                 "prior_limitations":  "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "ZTE describes two-way live AI call translation on the nubia Z60 Ultra Photographer Edition.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "research":  {
                                            "id":  "CSI000063",
@@ -3894,10 +3944,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "DX2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "Overstated availability",
-                                                                                  "Missing material qualifications"
-                                                                              ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
                                                                     "reasoning":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability. Vehicle configuration can influence a substantial purchase. Parking and assisted-driving options are a subset of the vehicle’s functions. Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue.",
@@ -3922,7 +3968,18 @@
                                                                                          "Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue."
                                                                                      ],
                                                                     "factor_basis":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability. Vehicle configuration can influence a substantial purchase. Parking and assisted-driving options are a subset of the vehicle’s functions. Separately, the reported app regulatory qualification was missing from a same-day social post. This differs from the prototype issue.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "Overstated availability",
+                                                                                           "Missing material qualifications"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "availability",
+                                                                                  "disclosure"
+                                                                              ],
+                                                                    "classification_basis":  "Customer service reportedly distinguished engineering vehicles from the promoted customer capability.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -6963,10 +7020,6 @@
                                                                                                 "DX1",
                                                                                                 "DX2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "Misleading validation/benchmarks",
-                                                                                  "Missing material qualifications"
-                                                                              ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
                                                                     "reasoning":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible. Benchmark interpretation can affect hardware procurement. No clinical use is assumed. One benchmark description is at issue. The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit.",
@@ -6991,7 +7044,17 @@
                                                                                          "The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit."
                                                                                      ],
                                                                     "factor_basis":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible. Benchmark interpretation can affect hardware procurement. No clinical use is assumed. One benchmark description is at issue. The denominator ambiguity is already counted. The record does not support an independent clinical performance deficit.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "Misleading validation/benchmarks",
+                                                                                           "Missing material qualifications"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "validation"
+                                                                              ],
+                                                                    "classification_basis":  "The 99.9% wording can suggest absolute accuracy where the benchmark uses a reference-relative Dice constraint. Technical shorthand remains possible.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -16752,10 +16815,10 @@
                                                  "symbols":  [
                                                                  "002594.SZ"
                                                              ],
-                                                 "reviewed_on":  "2026-12-14",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "BYD promotes physical-AI driving improvements; independently tested ATTO3 assistance has version-specific strengths and past serious weaknesses.",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. BYD lists highway navigation assistance on the 2025 Song L EV. Earlier review scope follows. BYD promotes physical-AI driving improvements; independently tested ATTO3 assistance has version-specific strengths and past serious weaknesses.",
                                                  "searches":  [
                                                                   "比亚迪 002594 人工智能 AI 2026 应用 成效",
                                                                   "\"比亚迪\" 002594 人工智能 独立 测评 AI 夸大 宣传 实测",
@@ -16763,7 +16826,9 @@
                                                                   "\"BYD ATTO 3\" \"assisted driving\" \"2024\" Euro NCAP",
                                                                   "比亚迪 人工智能 AI 应用 2026",
                                                                   "比亚迪 AI 实测 记者 独立 评测",
-                                                                  "比亚迪 天神之眼 Euro NCAP assisted driving test 2026"
+                                                                  "比亚迪 天神之眼 Euro NCAP assisted driving test 2026",
+                                                                  "https://prod2.byd.com/cn/dynasty-home/models/song/2025song-l-ev",
+                                                                  "https://huacheng.gz-cmc.com/pages/2025/02/17/SF13385947cf44232797904a2dab2c4b.html"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -16806,6 +16871,42 @@
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased.",
                                                                     "company_response":  "BYD promotes physical-AI driving improvements; independently tested ATTO3 assistance has version-specific strengths and past serious weaknesses."
+                                                                },
+                                                                {
+                                                                    "claim":  "BYD lists highway navigation assistance on the 2025 Song L EV.",
+                                                                    "evidence":  "A Guangzhou Daily journalist tested a 662 km variant, describing highway navigation and a request for the driver to take over near an exit.",
+                                                                    "reasoning":  "The field account supports the listed assistance feature and describes the boundary of driver responsibility.",
+                                                                    "limitations":  "One variant and route cannot establish autonomous driving or fleet-wide safety.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "The field account supports the listed assistance feature and describes the boundary of driver responsibility.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "The field account supports the listed assistance feature and describes the boundary of driver responsibility. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -16844,11 +16945,27 @@
                                                                      "id":  "D10A_CSI002594_2",
                                                                      "accessed_on":  "2026-12-14",
                                                                      "review_basis":  "Opened source and read relevant full-text passages; no claim of reviewing every page."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "2025款宋L EV",
+                                                                     "url":  "https://prod2.byd.com/cn/dynasty-home/models/song/2025song-l-ev",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "“全民智驾”实测：宋L EV智驾版的四大“聪明”时刻",
+                                                                     "url":  "https://huacheng.gz-cmc.com/pages/2025/02/17/SF13385947cf44232797904a2dab2c4b.html",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Guangzhou Daily road test",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
                                                                  }
                                                              ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "The independent evidence documents real assistance and meaningful remediation, but cannot validate a different2026 Chinese-market physical-AI model claim. Nor does a safety-rating shortfall alone establish misleading AI advertising.",
-                                                 "limitations":  "Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "The field account supports the listed assistance feature and describes the boundary of driver responsibility.",
+                                                 "limitations":  "One variant and route cannot establish autonomous driving or fleet-wide safety. Earlier review limitations follow. Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased.",
                                                  "sector":  "Automotive",
                                                  "follow_up":  {
                                                                    "reviewed_on":  "2026-12-09",
@@ -16891,15 +17008,6 @@
                                                                                                      ]
                                                                          }
                                                                      ],
-                                                 "eligibility":  {
-                                                                     "status":  "eligible",
-                                                                     "reviewed_on":  "2026-12-14",
-                                                                     "reason":  "BYD promotes physical-AI driving improvements; independently tested ATTO3 assistance has version-specific strengths and past serious weaknesses.",
-                                                                     "source_ids":  [
-                                                                                        "D10A_CSI002594_1",
-                                                                                        "D10A_CSI002594_2"
-                                                                                    ]
-                                                                 },
                                                  "research_protocol":  {
                                                                            "version":  "deep-review-2026-12",
                                                                            "status":  "complete",
@@ -16917,7 +17025,20 @@
                                                                            "remaining_questions":  [
                                                                                                        "Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased."
                                                                                                    ]
-                                                                       }
+                                                                       },
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "The independent evidence documents real assistance and meaningful remediation, but cannot validate a different2026 Chinese-market physical-AI model claim. Nor does a safety-rating shortfall alone establish misleading AI advertising.",
+                                                 "original_reviewed_on":  "2026-12-14",
+                                                 "original_scope":  "BYD promotes physical-AI driving improvements; independently tested ATTO3 assistance has version-specific strengths and past serious weaknesses.",
+                                                 "prior_limitations":  "Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "BYD lists highway navigation assistance on the 2025 Song L EV.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "research":  {
                                            "id":  "CSI002594",
@@ -20604,10 +20725,6 @@
                                                                                                 "D10A_CSI300033_1",
                                                                                                 "D10A_CSI300033_2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure",
-                                                                                  "provenance"
-                                                                              ],
                                                                     "evidence_status":  "Historical independent reporter test; current UI not retested",
                                                                     "conditional":  true,
                                                                     "reasoning":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied. Readers could rely on these recommendations when committing capital. Only recommendation labeling was examined. The absence of a label is the sole concern. No additional charge rests on newer policies.",
@@ -20632,7 +20749,17 @@
                                                                                          "The absence of a label is the sole concern. No additional charge rests on newer policies."
                                                                                      ],
                                                                     "factor_basis":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied. Readers could rely on these recommendations when committing capital. Only recommendation labeling was examined. The absence of a label is the sole concern. No additional charge rests on newer policies.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "disclosure",
+                                                                                           "provenance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "provenance"
+                                                                              ],
+                                                                    "classification_basis":  "A reporter saw unlabeled stock recommendations. This conditional assessment concerns attribution at the time, without assuming the later agreement applied.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -22939,10 +23066,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "DX1"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "Missing material qualifications",
-                                                                                  "Overstated performance"
-                                                                              ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
                                                                     "reasoning":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone. The estimate informs a routine credit purchase. Only one presentation and failed parsing attempt are documented. Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy.",
@@ -22967,7 +23090,17 @@
                                                                                          "Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy."
                                                                                      ],
                                                                     "factor_basis":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone. The estimate informs a routine credit purchase. Only one presentation and failed parsing attempt are documented. Variable usage was expressly qualified and the user was refunded. Neither the parsing issue nor the refund is a second discrepancy.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "Missing material qualifications",
+                                                                                           "Overstated performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "performance"
+                                                                              ],
+                                                                    "classification_basis":  "One reported transaction consumed more than the illustrated credit budget. That conflicts with the estimate in that instance alone.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -39367,16 +39500,18 @@
                                                                  "600690.SS"
                                                              ],
                                                  "sector":  "Home appliances",
-                                                 "reviewed_on":  "2026-12-10",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Haier Smart Home markets AI-enabled defrosting and washing appliances. December 10 follow-up: The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. Haier describes automatic food recognition on a Seeker refrigerator. Earlier review scope follows. Haier Smart Home markets AI-enabled defrosting and washing appliances. December 10 follow-up: The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
                                                  "searches":  [
                                                                   "海尔智家 AI 2026 监管 问询",
                                                                   "\"海尔智家\" 600690 人工智能 独立 测评 AI 夸大 宣传 实测",
                                                                   "\"Haier\" \"AI\" \"washing machine\" \"tested\" review",
                                                                   "海尔智家 600690 人工智能 AI 落地 应用 客户 实测 独立 评测",
-                                                                  "Haier F11 washer AI one touch review load sensing HWD120"
+                                                                  "Haier F11 washer AI one touch review load sensing HWD120",
+                                                                  "https://www.haier.com/about_haier/xinwen/20260904_294671.shtml",
+                                                                  "https://news.zol.com.cn/1187/11877300.html"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -39416,6 +39551,34 @@
                                                                     "reasoning":  "Firsthand testing verifies load-dependent wash settings but does not distinguish a learned AI model from conventional control logic. The AI implementation claim therefore remains unscored.",
                                                                     "confidence":  "moderate",
                                                                     "limitations":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing."
+                                                                },
+                                                                {
+                                                                    "claim":  "Haier describes automatic food recognition on a Seeker refrigerator.",
+                                                                    "evidence":  "A ZOL manufacturer-news item describes the food recognition feature in a demonstration setting.",
+                                                                    "reasoning":  "Both descriptions appear promotional. No observer reports a controlled recognition attempt.",
+                                                                    "limitations":  "Seek a demonstration on unseen items and partially obscured foods.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  null,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Insufficient matching evidence",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  null,
+                                                                    "factor_notes":  [
+
+                                                                                     ],
+                                                                    "factor_basis":  "",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -39445,11 +39608,27 @@
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-12-10",
                                                                      "review_basis":  "Opened and read the relevant article/report passages; evidentiary scope and attribution recorded in the appended claim."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "海尔智家 AI：管吃、管住、管家务-海尔官网",
+                                                                     "url":  "https://www.haier.com/about_haier/xinwen/20260904_294671.shtml",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "当世界名画遇上AI科技，海尔Seeker为您分担家务_厂商动态-中关村在线",
+                                                                     "url":  "https://news.zol.com.cn/1187/11877300.html",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Manufacturer news channel",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
                                                                  }
                                                              ],
                                                  "overall_score":  null,
-                                                 "overall_reasoning":  "Observed automatic wash control does not establish AI provenance; the available evidence does not support a numerical AI-washing assessment.",
-                                                 "limitations":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable.",
+                                                 "overall_reasoning":  "Both descriptions appear promotional. No observer reports a controlled recognition attempt.",
+                                                 "limitations":  "Seek a demonstration on unseen items and partially obscured foods. Earlier review limitations follow. The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable.",
                                                  "follow_up":  {
                                                                    "reviewed_on":  "2026-12-09",
                                                                    "original_questions":  "Verify the AI function versus conventional sensors/rules, laboratory protocols, real-home performance and user controls; standards participation is not independent validation of each model.",
@@ -39487,14 +39666,6 @@
                                                                                                      ]
                                                                          }
                                                                      ],
-                                                 "eligibility":  {
-                                                                     "status":  "eligible",
-                                                                     "reviewed_on":  "2026-12-10",
-                                                                     "reason":  "The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
-                                                                     "source_ids":  [
-                                                                                        "D10B600690A"
-                                                                                    ]
-                                                                 },
                                                  "research_protocol":  {
                                                                            "version":  "deep-review-2026-12",
                                                                            "status":  "complete",
@@ -39510,7 +39681,20 @@
                                                                            "remaining_questions":  [
                                                                                                        "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing."
                                                                                                    ]
-                                                                       }
+                                                                       },
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "Observed automatic wash control does not establish AI provenance; the available evidence does not support a numerical AI-washing assessment.",
+                                                 "original_reviewed_on":  "2026-12-10",
+                                                 "original_scope":  "Haier Smart Home markets AI-enabled defrosting and washing appliances. December 10 follow-up: The Haier F11\u0027s marketed AI One-Touch mode automatically chooses differing wash settings for different loads.",
+                                                 "prior_limitations":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "Haier describes automatic food recognition on a Seeker refrigerator.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "research":  {
                                            "id":  "CSI600690",
@@ -49295,9 +49479,6 @@
                                                                                                 "D10B601211A",
                                                                                                 "D10B601211B"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Independent test reports a bounded disclosure-presentation concern.",
                                                                     "conditional":  true,
                                                                     "reasoning":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy. Retail investors may rely on the recommendations in capital decisions. One notice treatment in the tested interface is implicated. The notices were present. Reduced visibility cannot also be scored as complete omission.",
@@ -49322,7 +49503,16 @@
                                                                                      ],
                                                                     "factor_basis":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy. Retail investors may rely on the recommendations in capital decisions. One notice treatment in the tested interface is implicated. The notices were present. Reduced visibility cannot also be scored as complete omission.",
                                                                     "abstention":  null,
-                                                                    "original_limitations":  "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed."
+                                                                    "original_limitations":  "80 addresses the reported prominence of AI/financial limitations only; it is not a fraud finding or a 90%-versus-85 accuracy comparison. Company response to this specific presentation criticism was not located; interfaces may have changed.",
+                                                                    "original_types":  [
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "disclosure"
+                                                                              ],
+                                                                    "classification_basis":  "Reporters described low-contrast notices next to recommendations. The issue is prominence, not comparative accuracy.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -62924,14 +63114,16 @@
                                                              ],
                                                  "sector":  "Semiconductors",
                                                  "industry":  "Semiconductors",
-                                                 "reviewed_on":  "2026-12-09",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Rockchip says RK1820/RK1828 coprocessors support local inference for 3B/7B-parameter models.",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. Rockchip specifies a neural processing unit rated at 6 TOPS in the RK3588. Earlier review scope follows. Rockchip says RK1820/RK1828 coprocessors support local inference for 3B/7B-parameter models.",
                                                  "searches":  [
                                                                   "Fuzhou Rockchip Electronics Co., Ltd. — Chinese issuer name with AI/人工智能 and 2026; scoped discovery search (terms summarized, not a verbatim query log).",
                                                                   "\"瑞芯微\" 603893 人工智能 独立 测评 AI 夸大 宣传 实测",
-                                                                  "\"RK1828\" \"benchmark\" independent"
+                                                                  "\"RK1828\" \"benchmark\" independent",
+                                                                  "https://www.rock-chips.com/a/cn/product/RK35xilie/2022/0926/1656.html",
+                                                                  "https://docs.radxa.com/rock5/rock5b/getting-started/introduction"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -62952,6 +63144,42 @@
                                                                     "reasoning":  "Its interim disclosure identifies chips and model-size support; supported parameter count alone does not measure useful speed or task quality. The reviewed public record does not establish a representation gap or justify a company-wide numerical score.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch."
+                                                                },
+                                                                {
+                                                                    "claim":  "Rockchip specifies a neural processing unit rated at 6 TOPS in the RK3588.",
+                                                                    "evidence":  "Radxa documents a ROCK 5B board using RK3588 and identifies the same peak neural processing specification.",
+                                                                    "reasoning":  "A downstream board maker corroborates the AI accelerator and its rated specification.",
+                                                                    "limitations":  "Peak operations are not application throughput. The board document may reproduce chip specifications.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "A downstream board maker corroborates the AI accelerator and its rated specification.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "A downstream board maker corroborates the AI accelerator and its rated specification. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
                                                  "sources":  [
@@ -62972,11 +63200,27 @@
                                                                      "accessed_on":  "2026-12-09",
                                                                      "source_type":  "research follow-up source; authority and limits described in follow-up",
                                                                      "review_basis":  "Opened source and reviewed relevant accessible passages. Seeed\u0027s public repository provides Rockchip RKNN/RKLLM demo and benchmark launch code for named RK devices. The reviewed README is a reproducibility lead, not an executed performance test. Publication date not normalized in this follow-up record; consult the linked source."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "Rockchip-瑞芯微电子股份有限公司",
+                                                                     "url":  "https://www.rock-chips.com/a/cn/product/RK35xilie/2022/0926/1656.html",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "产品介绍 | Radxa Docs",
+                                                                     "url":  "https://docs.radxa.com/rock5/rock5b/getting-started/introduction",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Board manufacturer documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. Chinese source retained. English summary is a paraphrase."
                                                                  }
                                                              ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "Its interim disclosure identifies chips and model-size support; supported parameter count alone does not measure useful speed or task quality. Missing validation is not proof of AI washing; no clean score is assumed. Additional 2026-12-09 pass: Seeed\u0027s public repository provides Rockchip RKNN/RKLLM demo and benchmark launch code for named RK devices. The reviewed README is a reproducibility lead, not an executed performance test. Evidence remains insufficient for a numerical assessment.",
-                                                 "limitations":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch. Additional evidence request: Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "A downstream board maker corroborates the AI accelerator and its rated specification.",
+                                                 "limitations":  "Peak operations are not application throughput. The board document may reproduce chip specifications. Earlier review limitations follow. Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch. Additional evidence request: Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput.",
                                                  "follow_up":  {
                                                                    "reviewed_on":  "2026-12-09",
                                                                    "original_questions":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch.",
@@ -63013,7 +63257,20 @@
                                                                                                          "Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "Its interim disclosure identifies chips and model-size support; supported parameter count alone does not measure useful speed or task quality. Missing validation is not proof of AI washing; no clean score is assumed. Additional 2026-12-09 pass: Seeed\u0027s public repository provides Rockchip RKNN/RKLLM demo and benchmark launch code for named RK devices. The reviewed README is a reproducibility lead, not an executed performance test. Evidence remains insufficient for a numerical assessment.",
+                                                 "original_reviewed_on":  "2026-12-09",
+                                                 "original_scope":  "Rockchip says RK1820/RK1828 coprocessors support local inference for 3B/7B-parameter models.",
+                                                 "prior_limitations":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch. Additional evidence request: Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "Rockchip specifies a neural processing unit rated at 6 TOPS in the RK3588.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "research":  {
                                            "id":  "CSI603893",

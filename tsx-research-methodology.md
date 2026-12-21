@@ -39,3 +39,7 @@ PowerShell commands may require the per-process invocation: powershell -NoProfil
 The [supplemental review file](coverage-2026-12-20.json) includes 33 TSX issuers. For each comparison, read the claim source, the matching evidence and its access notes together. Supplier documentation, shared announcements and indexed passages have limited scope. An AI maturity ranking can verify placement only. A deployment can establish availability without establishing savings or accuracy. Six comparisons remain unscored.
 
 The TSX progress file counts 28 issuers with a direct score. The directory also includes a linked historical assessment for Thomson Reuters. Prior discovery failures and unresolved claims remain in the records.
+
+## Platform follow-up
+
+The [platform batch](coverage-platform.json) adds ten TSX comparisons. Seven are scored on bounded evidence. The [eligibility ledger](tsx-eligibility-audit.json) matches a further 100 unscored records by issuer, ticker and saved claim without asserting that the representation is proven. The latest [progress file](tsx-review-progress.json) lists 35 direct assessments plus one linked historical assessment, 109 eligible comparisons still needing evidence and 519 entries pending eligibility. Use `compare_next` for the next targeted pass.

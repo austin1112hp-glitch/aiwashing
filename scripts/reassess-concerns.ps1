@@ -1,3 +1,4 @@
+. (Join-Path $PSScriptRoot 'classify.ps1')
 # Join only an exact claim/evidence pair to its reviewed factor decisions.
 . (Join-Path $PSScriptRoot 'score-rules.ps1')
 $factorReview=Get-Content -Raw -Encoding UTF8 (Join-Path (Split-Path $PSScriptRoot -Parent) 'concern-reassessments.json')|ConvertFrom-Json
@@ -29,6 +30,7 @@ function Update-ConcernReview($review) {
   $item|Add-Member original_limitations $item.limitations -Force
   $item.limitations=$item.limitations.Replace('80 addresses','This assessment addresses')
  }
+ Set-MarketMechanisms $review
  $item.reasoning=$factors.factor_basis
  $review.overall_score=Get-ReviewScore $review.claims
  $review.overall_reasoning=$factors.factor_basis

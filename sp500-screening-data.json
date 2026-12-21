@@ -16,7 +16,7 @@
                      "follow_up_addressed":  399,
                      "follow_up_pending":  0,
                      "follow_up":  399,
-                     "review_scored":  156,
+                     "review_scored":  160,
                      "excluded":  1
                  },
     "roster_sources":  [
@@ -7256,10 +7256,6 @@
                                                                                                 "S2",
                                                                                                 "S3"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "validation",
-                                                                                  "performance"
-                                                                              ],
                                                                     "evidence_status":  "Specific substantiation challenge alleged by ACLU; no adjudicated finding established.",
                                                                     "conditional":  true,
                                                                     "reasoning":  "The ACLU challenges the fairness attribute of real NLP scoring, without establishing a measured disparity. Selection can affect equal access to work. The complaint targets interview scoring, one hiring workflow. Validation concerns support that same challenge. No separate withheld condition is established.",
@@ -7283,7 +7279,18 @@
                                                                                          "Validation concerns support that same challenge. No separate withheld condition is established."
                                                                                      ],
                                                                     "factor_basis":  "The ACLU challenges the fairness attribute of real NLP scoring, without establishing a measured disparity. Selection can affect equal access to work. The complaint targets interview scoring, one hiring workflow. Validation concerns support that same challenge. No separate withheld condition is established.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "validation",
+                                                                                           "performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "validation",
+                                                                                  "safety"
+                                                                              ],
+                                                                    "classification_basis":  "The ACLU challenges the fairness attribute of real NLP scoring, without establishing a measured disparity.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  60,
@@ -8177,10 +8184,6 @@
                                                                                                 "DX1",
                                                                                                 "DX2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "Misleading AI-linked returns",
-                                                                                  "Overstated performance"
-                                                                              ],
                                                                     "conditional":  true,
                                                                     "evidence_status":  "Conditional editorial assessment of reported or interpretive concern; no AI-specific liability finding",
                                                                     "reasoning":  "If the short seller is right, install attribution confounds the explanation for ad gains. No matched uplift test failed. Advertisers allocate campaign budgets on incrementality. The dispute concerns AXON conversion attribution. AppHub installation practices are the alleged confound itself. The CEO disputes the report.",
@@ -8205,7 +8208,18 @@
                                                                                          "AppHub installation practices are the alleged confound itself. The CEO disputes the report."
                                                                                      ],
                                                                     "factor_basis":  "If the short seller is right, install attribution confounds the explanation for ad gains. No matched uplift test failed. Advertisers allocate campaign budgets on incrementality. The dispute concerns AXON conversion attribution. AppHub installation practices are the alleged confound itself. The CEO disputes the report.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "Misleading AI-linked returns",
+                                                                                           "Overstated performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "validation",
+                                                                                  "returns"
+                                                                              ],
+                                                                    "classification_basis":  "If the short seller is right, install attribution confounds the explanation for ad gains. No matched uplift test failed.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  65,
@@ -10210,10 +10224,10 @@
                                                  "symbols":  [
                                                                  "ADSK"
                                                              ],
-                                                 "reviewed_on":  "2026-12-11",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Neural CAD roadmap",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. Autodesk describes AI recognition of imported markup in AutoCAD. Earlier review scope follows. Neural CAD roadmap",
                                                  "searches":  [
                                                                   "Autodesk generative design AI artificial intelligence",
                                                                   "Autodesk generative design AI claims misleading independent evaluation limitations",
@@ -10223,7 +10237,9 @@
                                                                   "\"AutoConstrain\" review hands on Fusion AI",
                                                                   "\"Autodesk\" artificial intelligence AI implementation customer deployment",
                                                                   "\"Autodesk\" AI independent review performance limitations claims",
-                                                                  "\"Autodesk\" \"AutoConstrain\" review tested"
+                                                                  "\"Autodesk\" \"AutoConstrain\" review tested",
+                                                                  "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Platform/files/GUID-46693B8E-FDC8-41F2-8E11-C96B718D815D.htm",
+                                                                  "https://robotechcad.com/blog/markup-assist/"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -10263,12 +10279,48 @@
                                                                     "conditional":  false,
                                                                     "evidence_status":  "Scoped evidence with unresolved substantiation",
                                                                     "confidence":  "limited"
+                                                                },
+                                                                {
+                                                                    "claim":  "Autodesk describes AI recognition of imported markup in AutoCAD.",
+                                                                    "evidence":  "Robotech CAD describes machine-learning identification of markups and a workflow for applying text changes.",
+                                                                    "reasoning":  "The implementation guide corroborates the assisted recognition workflow.",
+                                                                    "limitations":  "A reseller guide may use vendor materials. Recognition accuracy and labor savings remain outside this assessment.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "The implementation guide corroborates the assisted recognition workflow.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "The implementation guide corroborates the assisted recognition workflow. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "The implementation guide corroborates the assisted recognition workflow.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration.",
+                                                 "limitations":  "A reseller guide may use vendor materials. Recognition accuracy and labor savings remain outside this assessment. Earlier review limitations follow. Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -10304,6 +10356,22 @@
                                                                      "published_on":  null,
                                                                      "accessed_on":  "2026-12-11",
                                                                      "review_basis":  "Opened page; accessible relevant text reviewed. See claim-specific limitations."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "Data Processing for Markup Import and Markup Assist",
+                                                                     "url":  "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Platform/files/GUID-46693B8E-FDC8-41F2-8E11-C96B718D815D.htm",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "Markup Assist | Robotech CAD Solutions",
+                                                                     "url":  "https://robotechcad.com/blog/markup-assist/",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "CAD implementation guide",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
                                                                  }
                                                              ],
                                                  "follow_up":  {
@@ -10360,14 +10428,6 @@
                                                                                                      ]
                                                                          }
                                                                      ],
-                                                 "eligibility":  {
-                                                                     "status":  "eligible",
-                                                                     "reviewed_on":  "2026-12-11",
-                                                                     "reason":  "A company-specific public AI use or capability statement was located; relevance does not establish a score.",
-                                                                     "source_ids":  [
-                                                                                        "D10S1"
-                                                                                    ]
-                                                                 },
                                                  "research_protocol":  {
                                                                            "version":  "deep-review-2026-12",
                                                                            "status":  "complete",
@@ -10385,7 +10445,20 @@
                                                                                                        "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
                                                                                                    ]
                                                                        },
-                                                 "deep_review_notes":  "Fusion\u0027s accessible AutoConstrain help now confirms an AI tool generating alternative sketch dimensions and constraints, including splines, and requires users to review/select results. This resolves access to a functional description, not representative correctness, correction-time or entitlement testing. An award announcement and issuer acceptance-rate claims are not an independent sketch benchmark; retained broader foundation-model claims remain unscored."
+                                                 "deep_review_notes":  "Fusion\u0027s accessible AutoConstrain help now confirms an AI tool generating alternative sketch dimensions and constraints, including splines, and requires users to review/select results. This resolves access to a functional description, not representative correctness, correction-time or entitlement testing. An award announcement and issuer acceptance-rate claims are not an independent sketch benchmark; retained broader foundation-model claims remain unscored.",
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "The December 11 follow-up adds relevant evidence, but the reviewed claim remains insufficiently substantiated for a numerical assessment.",
+                                                 "original_reviewed_on":  "2026-12-11",
+                                                 "original_scope":  "Neural CAD roadmap",
+                                                 "prior_limitations":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "Autodesk describes AI recognition of imported markup in AutoCAD.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "eligibility":  {
                                               "id":  "SP0000769397",
@@ -11242,9 +11315,6 @@
                                                                                                 "S2",
                                                                                                 "S3"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance"
-                                                                              ],
                                                                     "evidence_status":  "Independent controlled trial contradicts a broad benefit claim in one setting",
                                                                     "conditional":  false,
                                                                     "reasoning":  "A preregistered trial did not reproduce the advertised time saving. Non-significance cannot be treated as a measured zero. Staffing and procurement can depend on writing time. The trial covers the reporting workflow in one department. The review and editing steps were described. No separate omission was shown.",
@@ -11268,7 +11338,16 @@
                                                                                          "The review and editing steps were described. No separate omission was shown."
                                                                                      ],
                                                                     "factor_basis":  "A preregistered trial did not reproduce the advertised time saving. Non-significance cannot be treated as a measured zero. Staffing and procurement can depend on writing time. The trial covers the reporting workflow in one department. The review and editing steps were described. No separate omission was shown.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "returns"
+                                                                              ],
+                                                                    "classification_basis":  "A preregistered trial did not reproduce the advertised time saving. Non-significance cannot be treated as a measured zero.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  50,
@@ -25659,10 +25738,6 @@
                                                                                                 "S1",
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance",
-                                                                                  "availability"
-                                                                              ],
                                                                     "evidence_status":  "Public-source review; source assertions are not an independent audit.",
                                                                     "conditional":  true,
                                                                     "reasoning":  "WIRED saw useful session grading but could not reproduce the promised longer-term advice. Personalization can influence a toothbrush purchase. The unobserved feature is coaching, separate from session grading. The same missing recommendation earns no additional points. One historical test limits generalization.",
@@ -25686,7 +25761,17 @@
                                                                                          "The same missing recommendation earns no additional points. One historical test limits generalization."
                                                                                      ],
                                                                     "factor_basis":  "WIRED saw useful session grading but could not reproduce the promised longer-term advice. Personalization can influence a toothbrush purchase. The unobserved feature is coaching, separate from session grading. The same missing recommendation earns no additional points. One historical test limits generalization.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance",
+                                                                                           "availability"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "performance"
+                                                                              ],
+                                                                    "classification_basis":  "WIRED saw useful session grading but could not reproduce the promised longer-term advice.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 },
                                                                 {
                                                                     "claim":  "Colgate describes the E1-to-hum product transition and sensor-based learning.",
@@ -29594,9 +29679,6 @@
                                                                                                 "S3",
                                                                                                 "F1"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Conditional disclosure concern; surviving investor allegations and legislative scrutiny",
                                                                     "conditional":  true,
                                                                     "reasoning":  "The pleaded issue is the description of past predictive technology use and phaseout. Present automated denials were not proved. Profitability disclosures matter to investors committing capital. The allegation is bounded to Medicare Advantage authorization practices. The allegedly incomplete timeline is the discrepancy itself. A procedural order does not prove a second omission.",
@@ -29620,7 +29702,16 @@
                                                                                          "The allegedly incomplete timeline is the discrepancy itself. A procedural order does not prove a second omission."
                                                                                      ],
                                                                     "factor_basis":  "The pleaded issue is the description of past predictive technology use and phaseout. Present automated denials were not proved. Profitability disclosures matter to investors committing capital. The allegation is bounded to Medicare Advantage authorization practices. The allegedly incomplete timeline is the discrepancy itself. A procedural order does not prove a second omission.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "automation"
+                                                                              ],
+                                                                    "classification_basis":  "The pleaded issue is the description of past predictive technology use and phaseout. Present automated denials were not proved.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 },
                                                                 {
                                                                     "claim":  "CVS faces surviving securities allegations concerning AI-related financial disclosures.",
@@ -34549,9 +34640,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "Firsthand reporting documents a change from new to enhanced for an existing listing flow. No supported change in workflow or buyer decisions follows from this wording. One novelty description changed. Seller approval remained explicit. No separate restriction was concealed.",
@@ -34575,7 +34663,16 @@
                                                                                          "Seller approval remained explicit. No separate restriction was concealed."
                                                                                      ],
                                                                     "factor_basis":  "Firsthand reporting documents a change from new to enhanced for an existing listing flow. No supported change in workflow or buyer decisions follows from this wording. One novelty description changed. Seller approval remained explicit. No separate restriction was concealed.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "provenance"
+                                                                              ],
+                                                                    "classification_basis":  "Firsthand reporting documents a change from new to enhanced for an existing listing flow.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  97,
@@ -45013,10 +45110,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure",
-                                                                                  "safety"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "Cruise acknowledged a false written account that left out post-impact movement, not a nonexistent driving system. Pedestrian dragging directly affects safety oversight. The admission concerns one crash report. The missing movement is the entire reporting error. The separately supplied video provides context.",
@@ -45040,7 +45133,17 @@
                                                                                          "The missing movement is the entire reporting error. The separately supplied video provides context."
                                                                                      ],
                                                                     "factor_basis":  "Cruise acknowledged a false written account that left out post-impact movement, not a nonexistent driving system. Pedestrian dragging directly affects safety oversight. The admission concerns one crash report. The missing movement is the entire reporting error. The separately supplied video provides context.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "disclosure",
+                                                                                           "safety"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "safety"
+                                                                              ],
+                                                                    "classification_basis":  "Cruise acknowledged a false written account that left out post-impact movement, not a nonexistent driving system.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  69,
@@ -46934,10 +47037,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "provenance",
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "Wizards corrected the human-only attribution after identifying vendor AI components. Attribution can matter to audience preference and trust. The record concerns one promotional image. The undisclosed component is the same provenance error. No further penalty follows from vendor involvement.",
@@ -46961,7 +47060,17 @@
                                                                                          "The undisclosed component is the same provenance error. No further penalty follows from vendor involvement."
                                                                                      ],
                                                                     "factor_basis":  "Wizards corrected the human-only attribution after identifying vendor AI components. Attribution can matter to audience preference and trust. The record concerns one promotional image. The undisclosed component is the same provenance error. No further penalty follows from vendor involvement.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "provenance",
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "provenance"
+                                                                              ],
+                                                                    "classification_basis":  "Wizards corrected the human-only attribution after identifying vendor AI components.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  84,
@@ -48530,10 +48639,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "availability",
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Launch statement versus contemporaneous executive clarification",
                                                                     "conditional":  false,
                                                                     "reasoning":  "The CTO described autonomous operation as disabled despite selectable-mode launch language. An industrial buyer could procure equipment based on staffing needs. Only one advertised mode is at issue. Manual operation and pilot development remain credible. The activation mismatch is counted once. Override controls were disclosed.",
@@ -48557,7 +48662,17 @@
                                                                                          "The activation mismatch is counted once. Override controls were disclosed."
                                                                                      ],
                                                                     "factor_basis":  "The CTO described autonomous operation as disabled despite selectable-mode launch language. An industrial buyer could procure equipment based on staffing needs. Only one advertised mode is at issue. Manual operation and pilot development remain credible. The activation mismatch is counted once. Override controls were disclosed.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "availability",
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "availability"
+                                                                              ],
+                                                                    "classification_basis":  "The CTO described autonomous operation as disabled despite selectable-mode launch language.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  70,
@@ -49263,10 +49378,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "availability",
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "Download guidance conflicts with the dated retirement notice. The application did exist. Assistant access could affect an ordinary PC purchase. The documented contradiction concerns one FAQ instruction. The successor compatibility caveat appears in the retirement notice. No second concealment is shown.",
@@ -49290,7 +49401,17 @@
                                                                                          "The successor compatibility caveat appears in the retirement notice. No second concealment is shown."
                                                                                      ],
                                                                     "factor_basis":  "Download guidance conflicts with the dated retirement notice. The application did exist. Assistant access could affect an ordinary PC purchase. The documented contradiction concerns one FAQ instruction. The successor compatibility caveat appears in the retirement notice. No second concealment is shown.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "availability",
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "availability"
+                                                                              ],
+                                                                    "classification_basis":  "Download guidance conflicts with the dated retirement notice. The application did exist.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  79,
@@ -49613,10 +49734,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "automation",
-                                                                                  "disclosure"
-                                                                              ],
                                                                     "evidence_status":  "Contested claim-output mismatch alleged in active litigation; no merits finding",
                                                                     "conditional":  true,
                                                                     "reasoning":  "If the surviving allegations hold, predictions substituted for the promised clinical judgment. Humana expressly denies this. Care coverage affects health and contractual rights. Only the contested post-acute coverage workflow is in scope. The alleged displacement is already the gap. Denial patterns cannot independently prove a hidden rule.",
@@ -49640,7 +49757,17 @@
                                                                                          "The alleged displacement is already the gap. Denial patterns cannot independently prove a hidden rule."
                                                                                      ],
                                                                     "factor_basis":  "If the surviving allegations hold, predictions substituted for the promised clinical judgment. Humana expressly denies this. Care coverage affects health and contractual rights. Only the contested post-acute coverage workflow is in scope. The alleged displacement is already the gap. Denial patterns cannot independently prove a hidden rule.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "automation",
+                                                                                           "disclosure"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "automation"
+                                                                              ],
+                                                                    "classification_basis":  "If the surviving allegations hold, predictions substituted for the promised clinical judgment. Humana expressly denies this.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 },
                                                                 {
                                                                     "claim":  "Humana\u0027s disputed nH Predict case remains in active procedural and discovery stages.",
@@ -50304,11 +50431,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S1"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance",
-                                                                                  "safety",
-                                                                                  "validation"
-                                                                              ],
                                                                     "evidence_status":  "Reported allegation; not adjudicated",
                                                                     "conditional":  true,
                                                                     "reasoning":  "Reported internal examples of unsafe recommendations challenge Watson’s clinical decision-support benefit in the examined setting. Treatment advice can affect patient safety. The evidence covers oncology recommendations, not IBM’s other products. Synthetic-case reliance informs this same reliability concern. A distinct withheld operating condition is not established.",
@@ -50332,7 +50454,19 @@
                                                                                          "Synthetic-case reliance informs this same reliability concern. A distinct withheld operating condition is not established."
                                                                                      ],
                                                                     "factor_basis":  "Reported internal examples of unsafe recommendations challenge Watson’s clinical decision-support benefit in the examined setting. Treatment advice can affect patient safety. The evidence covers oncology recommendations, not IBM’s other products. Synthetic-case reliance informs this same reliability concern. A distinct withheld operating condition is not established.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance",
+                                                                                           "safety",
+                                                                                           "validation"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "performance",
+                                                                                  "safety"
+                                                                              ],
+                                                                    "classification_basis":  "Reported internal examples of unsafe recommendations challenge Watson’s clinical decision-support benefit in the examined setting.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 },
                                                                 {
                                                                     "claim":  "The historical report contrasts public training-data statements with internal concerns, while carrying IBM and MSK responses.",
@@ -52789,9 +52923,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "The 2024 test repeatedly encountered irrelevant answers despite the promise of personalized financial guidance. Users may rely on recommendations in tax and financial decisions. The finding covers the tested question-answering workflow before retrieval changes. Intuit described the assistant as supplementary. No additional hidden dependency is established.",
@@ -52815,7 +52946,16 @@
                                                                                          "Intuit described the assistant as supplementary. No additional hidden dependency is established."
                                                                                      ],
                                                                     "factor_basis":  "The 2024 test repeatedly encountered irrelevant answers despite the promise of personalized financial guidance. Users may rely on recommendations in tax and financial decisions. The finding covers the tested question-answering workflow before retrieval changes. Intuit described the assistant as supplementary. No additional hidden dependency is established.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "performance"
+                                                                              ],
+                                                                    "classification_basis":  "The 2024 test repeatedly encountered irrelevant answers despite the promise of personalized financial guidance.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  45,
@@ -54761,10 +54901,6 @@
                                                                                                 "S2",
                                                                                                 "S3"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance",
-                                                                                  "safety"
-                                                                              ],
                                                                     "evidence_status":  "Historical accuracy claim disputed by patient allegations; causation unresolved",
                                                                     "conditional":  true,
                                                                     "reasoning":  "Reported allegations question navigation reliability. No matched study establishes AI causation or a quantified error rate. Instrument location affects surgical safety. The concern is confined to an AI-enhanced navigation feature under former ownership. An adverse event does not establish a separate concealed operating restriction. The successor disputes causation.",
@@ -54788,7 +54924,17 @@
                                                                                          "An adverse event does not establish a separate concealed operating restriction. The successor disputes causation."
                                                                                      ],
                                                                     "factor_basis":  "Reported allegations question navigation reliability. No matched study establishes AI causation or a quantified error rate. Instrument location affects surgical safety. The concern is confined to an AI-enhanced navigation feature under former ownership. An adverse event does not establish a separate concealed operating restriction. The successor disputes causation.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance",
+                                                                                           "safety"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "safety"
+                                                                              ],
+                                                                    "classification_basis":  "Reported allegations question navigation reliability. No matched study establishes AI causation or a quantified error rate.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 },
                                                                 {
                                                                     "claim":  "FDA recall establishes a specific navigation-accuracy problem, without attributing it to AI.",
@@ -64028,14 +64174,16 @@
                                                  "symbols":  [
                                                                  "MU"
                                                              ],
-                                                 "reviewed_on":  "2026-12-06",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Anthropic memory-supply collaboration and internal AI",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. Micron reports a 12-high HBM3E design for NVIDIA HGX B300 AI hardware. Earlier review scope follows. Anthropic memory-supply collaboration and internal AI",
                                                  "searches":  [
                                                                   "Micron Technology AI AI artificial intelligence",
                                                                   "\"Micron Technology\" AI AI limitations review failure",
-                                                                  "Micron Anthropic strategic agreement 2026"
+                                                                  "Micron Anthropic strategic agreement 2026",
+                                                                  "https://investors.micron.com/news/press-release/2025/Micron-Innovates-From-the-Data-Center-to-the-Edge-With-NVIDIA-03-18-2025/default.aspx",
+                                                                  "https://www.techinsights.com/ko/node/61897"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -64075,12 +64223,48 @@
                                                                     "conditional":  false,
                                                                     "evidence_status":  "Scoped evidence with unresolved substantiation",
                                                                     "confidence":  "limited"
+                                                                },
+                                                                {
+                                                                    "claim":  "Micron reports a 12-high HBM3E design for NVIDIA HGX B300 AI hardware.",
+                                                                    "evidence":  "TechInsights examined a Micron 12-high HBM3E package taken from an HGX B300 accelerator.",
+                                                                    "reasoning":  "Physical inspection matches the claimed component and target platform.",
+                                                                    "limitations":  "One sample cannot establish market share, model performance or energy savings.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "Physical inspection matches the claimed component and target platform.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "Physical inspection matches the claimed component and target platform. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "Infrastructure supply and investment are not evidence that Micron sells a proprietary frontier model or has already realized the expected efficiency gains.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "Physical inspection matches the claimed component and target platform.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Obtain workload-specific energy, latency and cost baselines plus measured internal productivity and delivered supply volumes.",
+                                                 "limitations":  "One sample cannot establish market share, model performance or energy savings. Earlier review limitations follow. Obtain workload-specific energy, latency and cost baselines plus measured internal productivity and delivered supply volumes.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -64098,6 +64282,22 @@
                                                                      "accessed_on":  "2026-12-06",
                                                                      "source_type":  "company",
                                                                      "review_basis":  "Opened and inspected relevant passages."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "Micron Technology, Inc. - Micron Innovates From the Data Center to the Edge With NVIDIA",
+                                                                     "url":  "https://investors.micron.com/news/press-release/2025/Micron-Innovates-From-the-Data-Center-to-the-Edge-With-NVIDIA-03-18-2025/default.aspx",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "High Bandwidth Memory Package in NVIDIA HGX B300 | TechInsights",
+                                                                     "url":  "https://www.techinsights.com/ko/node/61897",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Hardware teardown",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
                                                                  }
                                                              ],
                                                  "follow_up":  {
@@ -64114,7 +64314,20 @@
                                                                    "source_ids":  [
                                                                                       "F1"
                                                                                   ]
-                                                               }
+                                                               },
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "Infrastructure supply and investment are not evidence that Micron sells a proprietary frontier model or has already realized the expected efficiency gains.",
+                                                 "original_reviewed_on":  "2026-12-06",
+                                                 "original_scope":  "Anthropic memory-supply collaboration and internal AI",
+                                                 "prior_limitations":  "Obtain workload-specific energy, latency and cost baselines plus measured internal productivity and delivered supply volumes.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "Micron reports a 12-high HBM3E design for NVIDIA HGX B300 AI hardware.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "eligibility":  {
                                               "id":  "SP0000723125",
@@ -82381,9 +82594,6 @@
                                                                                                 "F4",
                                                                                                 "F1"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "safety"
-                                                                              ],
                                                                     "evidence_status":  "Researcher-reported control bypass; remediation acknowledged; editorial concern, not legal finding",
                                                                     "conditional":  true,
                                                                     "reasoning":  "A reported proof of concept bypassed the promised URL safeguard in a tested configuration. Exposure of sensitive account information puts privacy rights at stake. The bypass concerns URL enforcement in an agent workflow. No independent hidden dependency was demonstrated. Reported remediation limits the finding in time.",
@@ -82407,7 +82617,16 @@
                                                                                          "No independent hidden dependency was demonstrated. Reported remediation limits the finding in time."
                                                                                      ],
                                                                     "factor_basis":  "A reported proof of concept bypassed the promised URL safeguard in a tested configuration. Exposure of sensitive account information puts privacy rights at stake. The bypass concerns URL enforcement in an agent workflow. No independent hidden dependency was demonstrated. Reported remediation limits the finding in time.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "safety"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "safety"
+                                                                              ],
+                                                                    "classification_basis":  "A reported proof of concept bypassed the promised URL safeguard in a tested configuration.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  45,
@@ -83515,17 +83734,19 @@
                                                  "symbols":  [
                                                                  "NOW"
                                                              ],
-                                                 "reviewed_on":  "2026-12-09",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "Enterprise AI agent effectiveness and governance",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. ServiceNow documents generating incident summaries with Now Assist. Earlier review scope follows. Enterprise AI agent effectiveness and governance",
                                                  "searches":  [
                                                                   "ServiceNow AI agents AI artificial intelligence",
                                                                   "\"ServiceNow\" AI agents AI limitations review failure",
                                                                   "ServiceNow AI agents prompt injection 2026 AppOmni research",
                                                                   "site.servicenow.com \"CVE-2025-12420\"",
                                                                   "\"ServiceNow\" \"Now Assist\" prompt injection AppOmni 2025",
-                                                                  "site.servicenow.com \"Now Assist Guardian\" \"prompt injection\""
+                                                                  "site.servicenow.com \"Now Assist Guardian\" \"prompt injection\"",
+                                                                  "https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/now-assist-case-summary.html?contentId=Z7MMU0RY7SLldQ1lXtlTyg",
+                                                                  "https://note.com/u_sn_notes/n/nd5a4e05f2dbe?hl=en"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -83548,12 +83769,48 @@
                                                                     "reasoning":  "Security weaknesses merit investigation but do not alone establish AI washing. No specific contemporaneous assurance-to-failure comparison was completed for this record, so no numerical concern is assigned.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE."
+                                                                },
+                                                                {
+                                                                    "claim":  "ServiceNow documents generating incident summaries with Now Assist.",
+                                                                    "evidence":  "A practitioner tested incident summarization in a demo instance and described its on-screen behavior.",
+                                                                    "reasoning":  "A named workflow in a demonstration corroborates the presence of that skill.",
+                                                                    "limitations":  "This single account has limited provenance. It does not test production permissions, completeness or time savings.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "A named workflow in a demonstration corroborates the presence of that skill.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "A named workflow in a demonstration corroborates the presence of that skill. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "Security weaknesses merit investigation but do not alone establish AI washing. No specific contemporaneous assurance-to-failure comparison was completed for this record, so no numerical concern is assigned. Additional 2026-12-09 pass: AppOmni documents configurable cross-agent prompt injection with protection enabled and reports that ServiceNow clarified documentation. AppOmni sells a mitigation product; the demonstrated configuration is not evidence that every safeguard promise fails. Evidence remains insufficient for a numerical assessment.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "A named workflow in a demonstration corroborates the presence of that skill.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE. Additional evidence request: Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation.",
+                                                 "limitations":  "This single account has limited provenance. It does not test production permissions, completeness or time savings. Earlier review limitations follow. Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE. Additional evidence request: Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -83589,6 +83846,22 @@
                                                                      "accessed_on":  "2026-12-09",
                                                                      "source_type":  "research follow-up source; authority and limits described in follow-up",
                                                                      "review_basis":  "Opened source and reviewed relevant accessible passages. AppOmni documents configurable cross-agent prompt injection with protection enabled and reports that ServiceNow clarified documentation. AppOmni sells a mitigation product; the demonstrated configuration is not evidence that every safeguard promise fails. Publication date not normalized in this follow-up record; consult the linked source."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "Record summarization",
+                                                                     "url":  "https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/now-assist-case-summary.html?contentId=Z7MMU0RY7SLldQ1lXtlTyg",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "Now Assist OOTB Skills: What\u0027s Available Out-of-the-Box and How It Works on Screen｜ServiceNow観察日記",
+                                                                     "url":  "https://note.com/u_sn_notes/n/nd5a4e05f2dbe?hl=en",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Practitioner demonstration",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
                                                                  }
                                                              ],
                                                  "follow_up":  {
@@ -83648,7 +83921,20 @@
                                                                                                          "Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "Security weaknesses merit investigation but do not alone establish AI washing. No specific contemporaneous assurance-to-failure comparison was completed for this record, so no numerical concern is assigned. Additional 2026-12-09 pass: AppOmni documents configurable cross-agent prompt injection with protection enabled and reports that ServiceNow clarified documentation. AppOmni sells a mitigation product; the demonstrated configuration is not evidence that every safeguard promise fails. Evidence remains insufficient for a numerical assessment.",
+                                                 "original_reviewed_on":  "2026-12-09",
+                                                 "original_scope":  "Enterprise AI agent effectiveness and governance",
+                                                 "prior_limitations":  "Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE. Additional evidence request: Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "ServiceNow documents generating incident summaries with Now Assist.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "eligibility":  {
                                               "id":  "SP0001373715",
@@ -85804,9 +86090,6 @@
                                                                     "evidence_source_ids":  [
                                                                                                 "S2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "performance"
-                                                                              ],
                                                                     "evidence_status":  "Public source review",
                                                                     "conditional":  false,
                                                                     "reasoning":  "Employee accounts of miscounts and item confusion contradict the accuracy benefit in observed stores. Closure alone would not support a gap. Inventory decisions determine store purchasing and staff effort. The evidence concerns the counting workflow, not unrelated assistants. The reported errors do not establish an additional undisclosed condition.",
@@ -85830,7 +86113,16 @@
                                                                                          "The reported errors do not establish an additional undisclosed condition."
                                                                                      ],
                                                                     "factor_basis":  "Employee accounts of miscounts and item confusion contradict the accuracy benefit in observed stores. Closure alone would not support a gap. Inventory decisions determine store purchasing and staff effort. The evidence concerns the counting workflow, not unrelated assistants. The reported errors do not establish an additional undisclosed condition.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "performance"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "performance"
+                                                                              ],
+                                                                    "classification_basis":  "Employee accounts of miscounts and item confusion contradict the accuracy benefit in observed stores. Closure alone would not support a gap.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  50,
@@ -93550,10 +93842,6 @@
                                                                                                 "F1",
                                                                                                 "F2"
                                                                                             ],
-                                                                    "types":  [
-                                                                                  "disclosure",
-                                                                                  "safety"
-                                                                              ],
                                                                     "evidence_status":  "Pending allegations; discovery ruling is procedural, not a liability finding.",
                                                                     "conditional":  true,
                                                                     "reasoning":  "If plaintiffs are correct, the model replaced promised physician judgment. Optum disputes that use. Adverse coverage decisions directly affect access to care. The allegation concerns a specific coverage decision workflow. Disputed substitution accounts for the whole concern. Discovery orders add no separate deduction.",
@@ -93577,7 +93865,17 @@
                                                                                          "Disputed substitution accounts for the whole concern. Discovery orders add no separate deduction."
                                                                                      ],
                                                                     "factor_basis":  "If plaintiffs are correct, the model replaced promised physician judgment. Optum disputes that use. Adverse coverage decisions directly affect access to care. The allegation concerns a specific coverage decision workflow. Disputed substitution accounts for the whole concern. Discovery orders add no separate deduction.",
-                                                                    "abstention":  null
+                                                                    "abstention":  null,
+                                                                    "original_types":  [
+                                                                                           "disclosure",
+                                                                                           "safety"
+                                                                                       ],
+                                                                    "types":  [
+                                                                                  "automation"
+                                                                              ],
+                                                                    "classification_basis":  "If plaintiffs are correct, the model replaced promised physician judgment. Optum disputes that use.",
+                                                                    "classification_version":  "2.1",
+                                                                    "classified_on":  "2026-12-20"
                                                                 }
                                                             ],
                                                  "overall_score":  30,
@@ -99696,17 +99994,19 @@
                                                  "symbols":  [
                                                                  "WDAY"
                                                              ],
-                                                 "reviewed_on":  "2026-12-09",
+                                                 "reviewed_on":  "2026-12-20",
                                                  "ai_relevance":  "identified",
                                                  "review_status":  "limited",
-                                                 "scope":  "AI outcome assurances and contested hiring impacts",
+                                                 "scope":  "Additional claim comparison on 2026-12-20. Workday offers AI job-description generation within job requisitions. Earlier review scope follows. AI outcome assurances and contested hiring impacts",
                                                  "searches":  [
                                                                   "Workday, Inc. AI AI artificial intelligence",
                                                                   "\"Workday, Inc.\" AI AI limitations review failure",
                                                                   "\"Mobley\" \"Workday\" 2026 discrimination court order",
                                                                   "Mobley Workday November 2026 lawsuit order AI discrimination",
                                                                   "\"Workday\" \"Mobley\" AI discrimination response court 2026",
-                                                                  "site.workday.com \"Mobley\" \"bias\""
+                                                                  "site.workday.com \"Mobley\" \"bias\"",
+                                                                  "https://doc.workday.com/admin-guide/en-us/human-capital-management/recruiting/job-requisitions-for-recruiting/steps--set-up-generate-job-description-for-job-req.html?toc=3.1.3",
+                                                                  "https://www.albida.com/wp-content/uploads/2024/08/Workday-2024R2-Release-Notes-Albida-Customer.pdf#page=8"
                                                               ],
                                                  "claims":  [
                                                                 {
@@ -99729,12 +100029,48 @@
                                                                     "reasoning":  "The hiring allegations remain contested. A discovery ruling does not establish AI washing, and evidence concerning older hiring products must not be generalized to unrelated current products. Retain the conditional assessment and company response.",
                                                                     "confidence":  "limited",
                                                                     "limitations":  "Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context."
+                                                                },
+                                                                {
+                                                                    "claim":  "Workday offers AI job-description generation within job requisitions.",
+                                                                    "evidence":  "Albida’s 2024R2 release notes describe generative drafting on requisitions, distinct from job profiles.",
+                                                                    "reasoning":  "The configured object and function match across both sets of documentation.",
+                                                                    "limitations":  "Release notes support availability only. No claim about completeness, hiring fairness or saved time was verified.",
+                                                                    "source_ids":  [
+                                                                                       "P21_0"
+                                                                                   ],
+                                                                    "evidence_source_ids":  [
+                                                                                                "P21_1"
+                                                                                            ],
+                                                                    "score":  100,
+                                                                    "original_score":  null,
+                                                                    "types":  [
+
+                                                                              ],
+                                                                    "conditional":  false,
+                                                                    "confidence":  "limited",
+                                                                    "evidence_status":  "Supported in the limited comparison",
+                                                                    "rubric_version":  2,
+                                                                    "scored_on":  "2026-12-20",
+                                                                    "deductions":  [
+                                                                                       0,
+                                                                                       0,
+                                                                                       0,
+                                                                                       0
+                                                                                   ],
+                                                                    "factor_notes":  [
+                                                                                         "The configured object and function match across both sets of documentation.",
+                                                                                         "No supported discrepancy to weight by decision impact.",
+                                                                                         "No supported mismatch within this bounded comparison.",
+                                                                                         "No additional material omission established in this comparison."
+                                                                                     ],
+                                                                    "factor_basis":  "The configured object and function match across both sets of documentation. No supported discrepancy to weight by decision impact. No supported mismatch within this bounded comparison. No additional material omission established in this comparison.",
+                                                                    "research_pass_id":  "platform-2.1"
                                                                 }
                                                             ],
-                                                 "overall_score":  null,
-                                                 "overall_reasoning":  "The hiring allegations remain contested. A discovery ruling does not establish AI washing, and evidence concerning older hiring products must not be generalized to unrelated current products. Retain the conditional assessment and company response. Additional 2026-12-09 pass: The opened court order addresses privilege and discovery of Workday bias-testing and applicant data. It does not adjudicate whether the advertised recruiting safeguards are false. Evidence remains insufficient for a numerical assessment.",
+                                                 "overall_score":  100,
+                                                 "overall_reasoning":  "The configured object and function match across both sets of documentation.",
                                                  "exclusion_note":  null,
-                                                 "limitations":  "Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context. Additional evidence request: Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing.",
+                                                 "limitations":  "Release notes support availability only. No claim about completeness, hiring fairness or saved time was verified. Earlier review limitations follow. Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context. Additional evidence request: Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing.",
                                                  "sources":  [
                                                                  {
                                                                      "id":  "S1",
@@ -99777,6 +100113,22 @@
                                                                      "accessed_on":  "2026-12-09",
                                                                      "source_type":  "research follow-up source; authority and limits described in follow-up",
                                                                      "review_basis":  "Opened source and reviewed relevant accessible passages. The opened court order addresses privilege and discovery of Workday bias-testing and applicant data. It does not adjudicate whether the advertised recruiting safeguards are false. Publication date not normalized in this follow-up record; consult the linked source."
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_0",
+                                                                     "title":  "Set Up Job Description Generation on Job Requisitions",
+                                                                     "url":  "https://doc.workday.com/admin-guide/en-us/human-capital-management/recruiting/job-requisitions-for-recruiting/steps--set-up-generate-job-description-for-job-req.html?toc=3.1.3",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Company or named partner documentation",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
+                                                                 },
+                                                                 {
+                                                                     "id":  "P21_1",
+                                                                     "title":  "Workday 2024R2 Release Notes - Albida Customer",
+                                                                     "url":  "https://www.albida.com/wp-content/uploads/2024/08/Workday-2024R2-Release-Notes-Albida-Customer.pdf#page=8",
+                                                                     "accessed_on":  "2026-12-20",
+                                                                     "source_type":  "Implementation partner release notes",
+                                                                     "review_basis":  "Reviewed relevant passages of the linked document. "
                                                                  }
                                                              ],
                                                  "follow_up":  {
@@ -99832,7 +100184,20 @@
                                                                                                          "Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing."
                                                                                                      ]
                                                                          }
-                                                                     ]
+                                                                     ],
+                                                 "original_overall_score":  null,
+                                                 "original_overall_reasoning":  "The hiring allegations remain contested. A discovery ruling does not establish AI washing, and evidence concerning older hiring products must not be generalized to unrelated current products. Retain the conditional assessment and company response. Additional 2026-12-09 pass: The opened court order addresses privilege and discovery of Workday bias-testing and applicant data. It does not adjudicate whether the advertised recruiting safeguards are false. Evidence remains insufficient for a numerical assessment.",
+                                                 "original_reviewed_on":  "2026-12-09",
+                                                 "original_scope":  "AI outcome assurances and contested hiring impacts",
+                                                 "prior_limitations":  "Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context. Additional evidence request: Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing.",
+                                                 "eligibility":  {
+                                                                     "status":  "eligible",
+                                                                     "reason":  "Workday offers AI job-description generation within job requisitions.",
+                                                                     "source_ids":  [
+                                                                                        "P21_0"
+                                                                                    ],
+                                                                     "review_basis":  "Specific AI representation identified in the additional public-source comparison."
+                                                                 }
                                              },
                           "eligibility":  {
                                               "id":  "SP0001327811",

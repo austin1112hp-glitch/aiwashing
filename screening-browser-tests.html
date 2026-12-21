@@ -42,7 +42,10 @@ frame.onload=()=>{
  $('close-why').click();
  const all=w.ScreeningDirectory.entries('all',w.AICompanyData,w.SP500Data,w.CSI300Data,w.TSXData),rows=all.map(c=>w.ScreeningDirectory.assess(c,w.AICompanyData,w.AICompanyScreening));
  const withMarks=all.filter(c=>w.CompanyLogos.html(c.id,c.company).includes('<img'));
- check(withMarks.every(c=>c.id in w.CompanyLogos.mapping||w.CompanyMarks[c.id]),'mapped ids');
+ check(withMarks.every(c=>c.id in w.CompanyLogos.mapping||w.CompanyMarks[c.id]||w.CompanyLogos.alternate[c.id]),'mapped ids');
+ const csv=rows.map(a=>a.industry.toLowerCase());
+ check(new Set(csv).size===new Set(rows.map(a=>a.industry)).size,'industry capitalization');
+ check(rows.every(a=>a.score===null||a.score===100||a.types.every(k=>d.querySelector('#type option[value="'+k+'"]'))),'every mechanism filterable');
  const scored=rows.filter(a=>a.score!==null),concerns=scored.filter(a=>a.score<100);
  output.textContent=tests+' passed at '+w.innerWidth+'px. Entries '+all.length+', mapped '+withMarks.length+', scored '+scored.length+', concerns '+concerns.length+', conditional '+scored.filter(a=>a.conditional).length;
  }catch(e){output.textContent='Failed after '+tests+' checks. '+e.message;}

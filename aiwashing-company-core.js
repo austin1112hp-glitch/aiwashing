@@ -2,6 +2,8 @@
 "use strict";
 const VERSION="2.0.0";
 const TYPES={
+human:{name:"Concealed human work",description:"Staff supplied work represented as machine output."},
+expertise:{name:"Misrepresented expertise",description:"Specialist credentials or expertise were overstated."},
 use:{name:"Misrepresented AI use",description:"The marketed AI function was absent or not used as described."},
 automation:{name:"Overstated automation",description:"Human work or supervision exceeded the impression conveyed."},
 performance:{name:"Overstated performance",description:"Accuracy, productivity or capability claims exceeded the supporting evidence."},
@@ -46,7 +48,7 @@ const score=calculate(review.deductions);
 if(score!==review.score||(score===null?(!review.abstention||review.deductions!==null):(!review.factor_notes||review.factor_notes.length!==4||review.factor_notes.some(s=>!s.trim()))))throw Error("Invalid historical assessment.");
 const band=score===null?null:LEVELS[5-Math.floor(score/20)];
 return {...review,schema:"ai-company-assessment/2",rubricVersion:VERSION,company:c.company,caseId:c.id,score,extent:band?.name||"Unscored",legacyExtentLevel:c.screening.extentLevel,extentDefinition:score===null?review.abstention:review.factor_basis,deduction:score===null?null:100-score,
-types:c.screening.types.map(id=>({id,...TYPES[id]})),rationale:review.factor_basis||review.abstention,originalRationale:c.screening.rationale,evidence,claim:c.ai_claim,outcome:c.chart.documented_outcome,limitations:c.limitations,sources:c.sources,
+original_types:c.screening.types,types:review.types.map(id=>({id,...TYPES[id]})),rationale:review.factor_basis||review.abstention,originalRationale:c.screening.rationale,evidence,claim:c.ai_claim,outcome:c.chart.documented_outcome,limitations:c.limitations,sources:c.sources,
 industry:c.industry,market:c.market_category,country:c.country||"Not assessed in this record",evidenceStatus:c.evidence_status,sourceDate:c.source_event_date,dateBasis:c.date_basis||"Date of the cited event/publication; not necessarily the conduct or claim date.",sourceReviewDate:c.reviewed_on,originalReviewDate:c.screening.reviewedOn,scoringReviewDate:review.scored_on,
 interpretation:"100 means no AI-washing concern identified in the reviewed evidence, not proof of no AI washing. This is a historical claim-level screening score, not a percentage of AI washing, probability of innocence, measured accuracy or current company-wide audit.",
 conditionalScore:score!==null&&evidence.conditional,calculation:score===null?review.abstention:"100 − ("+review.deductions.join(" + ")+") = "+score+"."};

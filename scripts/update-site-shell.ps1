@@ -1,14 +1,15 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-$pages = @('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','policy.html','aiwashingreview.html')
-$labels = @('Home','Screening','Understanding','Case library','Methodology','Policy &amp; regulation','Advanced review')
+$pages = @('index.html','aiwashingdetector.html','aiwashinginfo.html','aiwashingcases.html','methodology.html','policy.html','aiwashingreview.html','claims.html','findings.html','validation.html','practice.html')
+$labels = @('Home','Companies','Learn','Cases','Method','Policy','Advanced review','Check a claim','Findings','Validation','Practice')
 foreach ($page in $pages) {
  $path = Join-Path $root $page
  $html = Get-Content -LiteralPath $path -Raw -Encoding UTF8
- $nav = for ($i=0;$i -lt $pages.Count;$i++) { $current = if ($pages[$i] -eq $page) {' aria-current="page"'} else {''}; '<a href="'+$pages[$i]+'"'+$current+'>'+$labels[$i]+'</a>' }
+ $nav = foreach ($i in 1,7,2,3,8,5,4) { $current = if ($pages[$i] -eq $page -or ($page -eq 'validation.html' -and $i -eq 8) -or ($page -eq 'practice.html' -and $i -eq 2) -or ($page -eq 'aiwashingreview.html' -and $i -eq 7)) {' aria-current="page"'} else {''}; '<a href="'+$pages[$i]+'"'+$current+'>'+$labels[$i]+'</a>' }
  $header = '<header class="app-header"><div class="shell"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ai/</span><span>AI Claim Review<small>Evidence &amp; accountability</small></span></a><nav class="app-nav" aria-label="Main navigation">'+($nav -join '')+'</nav></div></header>'
+ if($page -eq 'index.html'){$header=$header.Replace('class="brand"','class="brand" aria-current="page"')}
  $html = [regex]::Replace($html,'(?s)<header\b[^>]*>.*?</header>',$header)
- $footer = '<footer class="app-footer"><div class="shell footer-row"><div><strong>AI Claim Review</strong><p>An academic research tool. Scores summarize reviewed evidence, not legal liability or the probability of fraud. Logos identify companies and do not imply endorsement or wrongdoing.</p></div><div class="footer-links"><a href="methodology.html">Research method</a><a href="assets/logos/README.md">Logo credits</a></div></div></footer>'
+ $footer = '<footer class="app-footer"><div class="shell footer-row"><div><strong>AI Claim Review</strong><p>An academic research tool. Scores summarize reviewed evidence, not legal liability or the probability of fraud. Logos identify companies and do not imply endorsement or wrongdoing.</p></div><div class="footer-links"><a href="validation.html">Validation</a><a href="practice.html">Practice</a><a href="aiwashingreview.html">Advanced review</a><a href="assets/logos/README.md">Logo credits</a></div></div></footer>'
  $html = [regex]::Replace($html,'(?s)<footer\b[^>]*>.*?</footer>',$footer)
  if (-not $html.Contains('research-design.css')) {$html=$html.Replace('</head>','<link rel="stylesheet" href="research-design.css"><script defer src="company-logos.js"></script><script defer src="site-interactions.js"></script></head>')}
  $html = $html.Replace('<script defer src="company-logos.js"></script>','')

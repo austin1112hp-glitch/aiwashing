@@ -8,49 +8,49 @@
                         "market":  "sp500",
                         "companies":  500,
                         "scored_before":  117,
-                        "scored_after":  161,
-                        "overall_coverage":  32.2,
+                        "scored_after":  165,
+                        "overall_coverage":  33,
                         "eligible":  492,
-                        "eligible_coverage":  32.72,
+                        "eligible_coverage":  33.54,
                         "not_applicable":  1,
                         "pending_eligibility":  7,
                         "eligibility_review_coverage":  98.6,
                         "protocol_complete":  100,
                         "protocol_completion_coverage":  20,
                         "new_protocol_started":  117,
-                        "remaining_active":  338
+                        "remaining_active":  334
                     },
                     {
                         "market":  "csi300",
                         "companies":  300,
                         "scored_before":  10,
-                        "scored_after":  67,
-                        "overall_coverage":  22.33,
+                        "scored_after":  69,
+                        "overall_coverage":  23,
                         "eligible":  278,
-                        "eligible_coverage":  24.1,
+                        "eligible_coverage":  24.82,
                         "not_applicable":  1,
                         "pending_eligibility":  21,
                         "eligibility_review_coverage":  93,
                         "protocol_complete":  149,
                         "protocol_completion_coverage":  49.67,
                         "new_protocol_started":  180,
-                        "remaining_active":  232
+                        "remaining_active":  230
                     },
                     {
                         "market":  "combined",
                         "companies":  800,
                         "scored_before":  127,
-                        "scored_after":  228,
-                        "overall_coverage":  28.5,
+                        "scored_after":  234,
+                        "overall_coverage":  29.25,
                         "eligible":  770,
-                        "eligible_coverage":  29.61,
+                        "eligible_coverage":  30.39,
                         "not_applicable":  2,
                         "pending_eligibility":  28,
                         "eligibility_review_coverage":  96.5,
                         "protocol_complete":  249,
                         "protocol_completion_coverage":  31.12,
                         "new_protocol_started":  297,
-                        "remaining_active":  570
+                        "remaining_active":  564
                     }
                 ],
     "companies":  [
@@ -793,16 +793,16 @@
                           "id":  "SP0000769397",
                           "company":  "Autodesk",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "complete",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
+                          "remaining_questions":  "A reseller guide may use vendor materials. Recognition accuracy and labor savings remain outside this assessment. Earlier review limitations follow. Need versioned entitlement and feature documentation, representative sketch tests, correction time and a clear mapping to the claimed foundation models. Direct-page access and broader roadmap validation remain open. Additional evidence request: Obtain a third-party AutoConstrain evaluation using comparable sketches and the actual release/entitlement configuration."
                       },
                       {
                           "id":  "SP0000008670",
@@ -4723,16 +4723,16 @@
                           "id":  "SP0000723125",
                           "company":  "Micron Technology",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Obtain workload-specific energy, latency and cost baselines plus measured internal productivity and delivered supply volumes."
+                          "remaining_questions":  "One sample cannot establish market share, model performance or energy savings. Earlier review limitations follow. Obtain workload-specific energy, latency and cost baselines plus measured internal productivity and delivered supply volumes."
                       },
                       {
                           "id":  "SP0000789019",
@@ -6118,16 +6118,16 @@
                           "id":  "SP0001373715",
                           "company":  "ServiceNow",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE. Additional evidence request: Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation."
+                          "remaining_questions":  "This single account has limited provenance. It does not test production permissions, completeness or time savings. Earlier review limitations follow. Match dated, specific safety representations to affected versions and configurations. Request confirmation of patch status and access controls for any deployment under investigation; do not infer current exposure from a historical CVE. Additional evidence request: Match the exploit configuration and date to an exact unqualified ServiceNow assurance and current remediation; retain ordinary misconfiguration as an alternative explanation."
                       },
                       {
                           "id":  "SP0000089800",
@@ -7438,16 +7438,16 @@
                           "id":  "SP0001327811",
                           "company":  "Workday, Inc.",
                           "market":  "sp500",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context. Additional evidence request: Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing."
+                          "remaining_questions":  "Release notes support availability only. No claim about completeness, hiring fairness or saved time was verified. Earlier review limitations follow. Monitor certification and merits decisions; obtain model-specific disparate-impact evidence and employer configuration context. Additional evidence request: Obtain merits evidence and the exact fairness assurance; withholding privileged data under a court order is not proof of bias or AI washing."
                       },
                       {
                           "id":  "SP0001174922",
@@ -7597,7 +7597,7 @@
                           "protocol_status":  "complete",
                           "active":  true,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
+                          "remaining_questions":  "Obtain a dated call test on the correct firmware, with translation errors and latency. Earlier review limitations follow. Model and precision are now identified. Obtain exact GPU configuration, baseline, batch/concurrency, input/output lengths, latency constraints and independent reproduction. Additional evidence request: Obtain the configuration, workloads and per-card baseline behind the claimed ZIS acceleration; infrastructure revenue is not accuracy evidence. December review: Obtain the actual Taier reports, exact product/version mapping, named operator test, baseline stack and latency/quality conditions."
                       },
                       {
                           "id":  "CSI000100",
@@ -8533,16 +8533,16 @@
                           "id":  "CSI002594",
                           "company":  "BYD Co Ltd",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "complete",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased."
+                          "remaining_questions":  "One variant and route cannot establish autonomous driving or fleet-wide safety. Earlier review limitations follow. Match country, vehicle, sensor hardware and software before claim-output scoring. Current website labels a new physical-AI model as forthcoming; prior failures remain relevant and are not erased."
                       },
                       {
                           "id":  "CSI002600",
@@ -10177,7 +10177,7 @@
                           "protocol_status":  "complete",
                           "active":  true,
                           "next_action":  "Protocol completed; retain unresolved evidence requirements.",
-                          "remaining_questions":  "The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable."
+                          "remaining_questions":  "Seek a demonstration on unseen items and partially obscured foods. Earlier review limitations follow. The AI architecture/provenance question remains unscored. One household and one supplied unit do not establish universal fabric recognition, quantified savings or superiority. Powder detergent bypasses automatic dosing. Prior unresolved claim limitations remain applicable."
                       },
                       {
                           "id":  "CSI600741",
@@ -11683,16 +11683,16 @@
                           "id":  "CSI603893",
                           "company":  "Fuzhou Rockchip Electronics Co., Ltd.",
                           "market":  "csi300",
-                          "scored":  false,
-                          "review_score":  null,
+                          "scored":  true,
+                          "review_score":  100,
                           "historical_case_ids":  [
 
                                                   ],
                           "eligibility":  "eligible",
                           "protocol_status":  "not_started",
-                          "active":  true,
+                          "active":  false,
                           "next_action":  "Complete the defined research protocol.",
-                          "remaining_questions":  "Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch. Additional evidence request: Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput."
+                          "remaining_questions":  "Peak operations are not application throughput. The board document may reproduce chip specifications. Earlier review limitations follow. Require precision, memory, context length, power and tokens-per-second benchmarks; distinguish current chips from planned RK186X launch. Additional evidence request: Retrieve actual hardware run logs, model precision and memory settings; distinguish included code from observed sustained throughput."
                       },
                       {
                           "id":  "CSI603986",

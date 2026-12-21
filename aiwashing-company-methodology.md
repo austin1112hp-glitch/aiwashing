@@ -88,3 +88,7 @@ Automated checks cover all 100 profiles, score bounds and direction, evidence-st
 Release checks passed: 26 company-scoring checks, all 39 existing evidence-rule checks, and simulated rendering for all 100 company assessments. Selection, empty selection, filter clearing, JSON/HTML exports, printing and local links were checked. No rendered-browser visual audit was available in this workspace.
 
 Before using scores for enforcement prioritization, independently annotate a representative sample with legitimate AI uses and unresolved cases, evaluate reviewer agreement and errors by industry/language, assess impact and applicable jurisdiction, and provide a process for corrections and company responses. The selected 100-case library cannot establish accuracy or prevalence.
+
+### Classification and platform release
+
+[Version 2.1](mechanism-audit.json) changes mechanism attribution only. It preserves historical labels and dates alongside revised decisions. The directory normalizes industry names and broad sectors when read. The separate [rules engine](claim-engine.js) produces provisional comparisons for user-supplied claims and never writes to the reviewed company dataset. See [the audit and validation report](platform-report.md).

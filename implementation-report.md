@@ -1,5 +1,7 @@
 # AI Claim Review implementation report
 
+See the [current implementation and research report](platform-report.md) for the subsequent research platform release.
+
 > This report records the initial interface release. Its totals and three pilot reassessments predate the [full concern migration and coverage update](reassessment-report.md).
 
 December 20, 2026 · Directory rubric v2

@@ -1,5 +1,8 @@
+. (Join-Path $PSScriptRoot 'classify.ps1')
 # Apply the dated pass in memory so earlier reviews and open questions remain recoverable.
 $coveragePass=Get-Content -Raw -Encoding UTF8 (Join-Path (Split-Path $PSScriptRoot -Parent) 'coverage-2026-12-20.json')|ConvertFrom-Json
+$newPass=Get-Content -Raw -Encoding UTF8 (Join-Path (Split-Path $PSScriptRoot -Parent) 'coverage-platform.json')|ConvertFrom-Json
+$coveragePass.updates+=@($newPass.updates)
 $passById=@{}
 foreach($row in $coveragePass.updates){
  if($passById.ContainsKey($row.id)){throw "Duplicate update $($row.id)"}
@@ -29,13 +32,14 @@ function Add-CoveragePass($review) {
  $review|Add-Member prior_limitations $review.limitations -Force
  $review.sources=@($review.sources)+@($row.sources)
  $review.claims=@($review.claims)+@($item)
+ if($null -ne $item.score -and $item.score -lt 100){Set-MarketMechanisms $review}
  $review.searches=@($review.searches)+@($row.sources.url)
  $review.reviewed_on=$coveragePass.reviewed_on
  $review.scope='Additional claim comparison on '+$coveragePass.reviewed_on+'. '+$item.claim+' Earlier review scope follows. '+$review.scope
  $review.overall_score=Get-ReviewScore $review.claims
  $review.overall_reasoning=$item.reasoning
  $review.limitations=$item.limitations+' Earlier review limitations follow. '+$review.prior_limitations
- if($row.id -like 'TSX*'){
+ if($row.id -like 'TSX*' -or $item.research_pass_id -eq 'platform-2.1'){
   $review|Add-Member -NotePropertyName eligibility -NotePropertyValue ([pscustomobject]@{status='eligible';reason=$item.claim;source_ids=@($item.source_ids);review_basis='Specific AI representation identified in the additional public-source comparison.'}) -Force
  }
 }
