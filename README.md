@@ -1,8 +1,12 @@
 # AI Claim Review
 
+## Phase 1 detector
+
+Open [Check a claim](claims.html) for the local scope-rules-2.0.0 checker. The [implementation report](PHASE1_REPORT.md) links the [method](DETECTION_METHODOLOGY.md), [development results](DEVELOPMENT_ANALYSIS.md) and [pinned versions](development/phase1-manifest.json). The earlier pilot still uses rules-1.1. No independent validation of this revision has been performed.
+
 ## Current platform
 
-Use [new claim analysis](claims.html), [interactive findings](findings.html), [validation and reproducible experiments](validation.html) or [guided practice](practice.html). See the [current implementation report](platform-report.md) for the latest counts, queue, verification limits and rebuild steps. The older implementation and reassessment reports describe previous snapshots.
+Use [new claim analysis](claims.html), [interactive findings](findings.html), [validation and reproducible experiments](validation.html) or [guided practice](practice.html). See the [prior platform report](platform-report.md) for its snapshot counts, queue, verification limits and rebuild steps. The older implementation and reassessment reports describe previous snapshots.
 
 The [December 20 reassessment report](reassessment-report.md) covers all 28 earlier directory concerns, 100 historical scenarios and 39 additional claim reviews. It includes the prior and revised scores, evidence links and build instructions.
 

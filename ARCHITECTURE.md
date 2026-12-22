@@ -6,8 +6,8 @@ The deployed unit is a set of ordinary files. The browser does not read staging 
 |---|---|---|
 | Discovery | Direct research or Read-LocalEvidence in [the importer](scripts/import-evidence.ps1) | Private worker or scheduled adapter returning evidence-1 |
 | Normalization | ConvertTo-Candidates, provenance, date and duplicate hints | Licensed text extraction, language checks, entity matching and content hashes |
-| Analysis | Reviewer compares evidence and writes the structured profile | Draft claim extraction with reproducible model and prompt versions |
-| Scoring | claim-engine.js, aiwashing-detector-core.js, aiwashing-company-core.js, screening-directory.js and scripts/score-rules.ps1 | Run a frozen engine against approved inputs and save a separate event |
+| Analysis | [Checker](detector/engine.js) compares supplied passages. Reviewers write the separate company profiles. The legacy pilot retains claim-engine.js. | Draft claim extraction with reproducible model and prompt versions |
+| Scoring | aiwashing-detector-core.js, aiwashing-company-core.js, screening-directory.js and scripts/score-rules.ps1 | Run a frozen engine against approved inputs and save a separate event |
 | Storage | Ignored evidence queue, research/library.json, research/audit.json, directory datasets, sealed releases | Relational tables with stable keys and immutable revisions |
 | Review | Explicit editorial states and manual promotion into the curated file | Authenticated roles, recorded signatures, appeals and dual approval |
 | Release | [Rules](scripts/library-rules.ps1), [exporter](scripts/publish-library.ps1), shell and homepage generators | Private build that emits the same files to a reviewed Pages branch |

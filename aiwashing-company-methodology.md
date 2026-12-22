@@ -91,4 +91,4 @@ Before using scores for enforcement prioritization, independently annotate a rep
 
 ### Classification and platform release
 
-[Version 2.1](mechanism-audit.json) changes mechanism attribution only. It preserves historical labels and dates alongside revised decisions. The directory normalizes industry names and broad sectors when read. The separate [rules engine](claim-engine.js) produces provisional comparisons for user-supplied claims and never writes to the reviewed company dataset. See [the audit and validation report](platform-report.md).
+[Version 2.1](mechanism-audit.json) changes mechanism attribution only. It preserves historical labels and dates alongside revised decisions. The directory normalizes industry names and broad sectors when read. The separate [Phase 1 checker](DETECTION_METHODOLOGY.md) produces provisional comparisons for user-supplied claims and never writes to the reviewed company dataset. The [original pilot](platform-report.md) continues to use [rules-1.1](claim-engine.js).
