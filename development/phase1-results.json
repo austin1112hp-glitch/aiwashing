@@ -1,6 +1,6 @@
 {
   "version": "scope-rules-2.0.0",
-  "passed": 259,
+  "passed": 266,
   "failures": [],
   "math": {
     "unscored": 1194,
@@ -2580,8 +2580,8 @@
         "revised": [
           {
             "unit": "Specific AI capability",
-            "label": "supported",
-            "rule": "aligned",
+            "label": "insufficient",
+            "rule": "unresolved",
             "mechanism": null
           }
         ]
@@ -2634,8 +2634,8 @@
         "revised": [
           {
             "unit": "Specific AI capability",
-            "label": "insufficient",
-            "rule": "unresolved",
+            "label": "supported",
+            "rule": "aligned",
             "mechanism": null
           }
         ]
@@ -2731,9 +2731,9 @@
         ],
         "revised": [
           {
-            "unit": "AI integration",
-            "label": "insufficient",
-            "rule": "unresolved",
+            "unit": "No specific AI representation",
+            "label": "none",
+            "rule": "noClaim",
             "mechanism": null
           }
         ]

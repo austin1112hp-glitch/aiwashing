@@ -156,6 +156,13 @@ function developmentChecks(check){
  abstain(test,'The claim of 95% accuracy was false.');
  assert('contradicted','AI independently manages investments.','AI managed investments with human supervision.');
  check(D.split('AI predicts trends and assists analysts.').length===2,'assisted clause');
+ abstain('Our AI generates reports.','The AI generates reports.');
+ abstain('Our AI achieves 95% accuracy and recall.',ok);
+ abstain(test,'Testing measured 95% accuracy and recall.');
+ assert('supported','AI drafts reports.','Researchers saw AI compose reports.');
+ assert('none','AI delivers innovation.');
+ assert('none','AI improves everything.');
+ check(D.split('We have AI.')[0].facet==='integration','existence claim');
  const strong={independent:true,origin:'test A',current:true,original:true,representative:true,sampleAdequate:true,uncertaintyResolved:true};
  const a=e(ok,strong),b=e(ok.replace('independent','second'),{...strong,id:'E2',url:'https://b.example.org',origin:'test B'});
  const combine=(...items)=>D.analyze(test,items,cut)[0];

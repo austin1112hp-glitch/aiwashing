@@ -12,7 +12,7 @@ const labor = /\b(?:replac\w* (?:all |our |[\d,]+ )?(?:staff|workers?|jobs?|huma
 const availability = /\b(?:available|unavailable|launched?|released?|shipped?|roll(?:ed|ing)? out|live (?:in|on|for)|on the market|access(?:ible)? (?:to|in|now)|customers can now|now includes|on sale|in production)\b/i;
 const comparison = /\b(?:outperform\w*|beats?|better than|superior to|more accurate than|faster than|than (?:humans?|experts?|doctors?|people)|human[- ]level|competitive (?:advantage|edge)|best.performing|exceeds? human)\b/i;
 const negation = /\b(?:never|cannot|can.t|doesn.t|didn.t|isn.t|aren.t|hasn.t|not(?! only)|no (?:ai|model|automation|such)|failed to|unable to|unavailable|nonexistent|absent)\b/i;
-const capability = /\b(?:uses?|integrat\w+|employ\w*|includes?|features?|can|deployed|incorporat\w+|runs? on|powered by|ai[- ]powered|enables?|provides?|adds?|delivers?|offers?|built with|implemented)\b/i;
+const capability = /\b(?:uses?|used|integrat\w+|employ\w*|includes?|features?|deployed|incorporat\w+|runs? on|powered by|ai[- ]powered|built with|implemented|(?:have|has|built|created|provides?|adds?|offers?|delivers?) (?:an? |our )?(?:generative )?(?:ai|artificial intelligence|machine learning))\b/i;
 const safety = /\b(?:saf(?:e|ety|eguar)\w*|protect\w*|no errors|error[- ]free|blocks? (?:attacks?|threats?)|privacy|secure\w*|bias[- ]free|unbiased|fairness|prevents?|prevention|never (?:fails?|misses?|leaks?|shares?)|respects? .{0,30}exclusions|eliminates? risk|guaranteed safe)\b/i;
 const expertise = /\b(?:diagnos\w*|medical advice|prescri\w+|legal advice|lawyer|attorney|doctor|clinical (?:advice|decision)|certified expert|professional advice)\b/i;
 const benefit = /\b(?:sav(?:e[sd]?|ings)|cheaper|faster|cut[s]?|reduce[sd]?|lower[s]?|increas\w*|boost\w*|improv\w*|doubl\w*|productivity|revenue|profits?|returns?|earn\w*|efficien\w*|speed up)\b/i;
@@ -118,7 +118,7 @@ function facets(text,d,related) {
  if(d.autonomy!=='unspecified'||d.labour&&!d.q.length)kinds.push('autonomy');
  if(d.q.length && d.metric==='coverage')kinds.push('coverage');
  if(d.metric==='adoption'&&d.q.length)kinds.push('adoption');
- if(!d.comparison&&(d.benefit&&!performance.has(d.metric)||d.q.length&&money.has(d.metric)))kinds.push('benefit');
+ if(!d.comparison&&(d.benefit&&!performance.has(d.metric)&&(d.metric||d.q.length||/\b(?:sav(?:e[sd]?|ings)|cheaper|faster|efficien\w*)\b/i.test(text))||d.q.length&&money.has(d.metric)))kinds.push('benefit');
  if(!d.comparison&&performance.has(d.metric)||d.q.length&&!d.metric)kinds.push('performance');
  if(d.available)kinds.push('availability');
  if(d.comparison)kinds.push('comparison');
@@ -157,7 +157,7 @@ function split(input,context={}) {
       company:context.company||null,product:scope.product||null,audience:context.audience||facts.endUser,claimDate:context.claimDate||null,
       scope,scopeConflict:Object.keys(facts.scope).some(k=>context.scope?.[k]&&String(context.scope[k]).toLowerCase()!==facts.scope[k].toLowerCase()),stage:facts.stage,autonomy:facts.autonomy,qualifiers:facts.qualifiers,negated:facts.negated,actions:facts.actions,
       quantitative:measurable&&facts.q.length>0,measurement:measurable&&facts.q.length===1?facts.q[0]:null,
-      metric:measurable?facts.metric:null,wording:warning,requiredEvidence,
+      metric:measurable?facts.metric:null,ambiguousMetric:measurable&&facts.metricNames.filter(k=>performance.has(k)).length>1,wording:warning,requiredEvidence,
       impression:facet==='none'?'No bounded proposition isolated':(facts.stage==='present'?'Current':facts.stage==='planned'?'Planned':'Experimental')+' · '+titles[facet].toLowerCase()+
         (facet==='autonomy'?' ('+facts.autonomy+')':'')+(facts.negated?' · negative wording':'')+(facts.qualifiers.length?' · qualified':'')});
   }

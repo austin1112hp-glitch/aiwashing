@@ -34,7 +34,7 @@ const uncertain=/\b(?:uncertain|inconclusive|no (?:reliable )?evidence|no signif
 const mismatch=/\b(?:wrong (?:product|version)|different (?:product|model|version|population|cohort|denominator|period|task|test set|benchmark|time period)|not comparable|obsolete|outdated|superseded|last year|previously|old systems?|prior versions?|earlier versions?)\b/i;
 const selective=/\b(?:cherry[- ]picked|selected (?:only|the best)|best (?:run|result|of)|excluded (?:all )?(?:failures|failed|unsuccessful)|only (?:successful|winning)|omitted (?:failed|unsuccessful|losing)|hand[- ]picked|unrepresentative)\b/i;
 const demo=/\b(?:demo(?:nstration)?|simulation|simulated|mock[- ]?up|staged|prerecorded|pre-recorded)\b/i;
-const observed=/\b(?:test(?:s|ed|ing)?|measured|demonstrated|achieved|observed|verified|confirmed|study|reported|found|recorded|audit(?:ed)?|result\w*|registered|averaged|reached|was|were|showed|delivered|detected|produced|replaced|eliminated|reduced|cut|increased|saved|accuracy of|had|is|works?|can|successfully)\b/i;
+const observed=/\b(?:test(?:s|ed|ing)?|measured|demonstrated|achieved|observed|saw|verified|confirmed|study|reported|found|recorded|audit(?:ed)?|result\w*|registered|averaged|reached|was|were|showed|delivered|detected|produced|replaced|eliminated|reduced|cut|increased|saved|accuracy of|had|is|works?|can|successfully)\b/i;
 const limited=/\b(?:only (?:in|on|for|with|when|after)|limited to|requires? (?:a |an )?(?:paid|separate|additional)|subject to|except (?:for|when)|excluding|subset of|selected (?:users|customers|markets))\b/i;
 const broad=/\b(?:every\w*|always|any|all|unlimited|worldwide|universally|never|entire\w*|fully|100\s*%)\b/i;
 const missingAI=/\b(?:no (?:ai|machine learning|model|algorithm)(?! (?:errors?|failures?|bias|risks?|defects?|issues?|problems?))|without (?:any )?ai|(?:does|did|do|was|is|were) not (?:actually )?(?:use|using|run|deploy|involve|include|implement|have|powered by|integrate) (?:any |an )?(?:ai|machine learning|model)|never (?:used|implemented|deployed) (?:any )?ai|ai (?:was |is )?(?:not (?:used|deployed|integrated)|absent|nonexistent)|(?:ai |the )?(?:feature|system|model) (?:did |does )?not exist)\b/i;
@@ -96,6 +96,7 @@ function compareScope(c,item,p){
 }
 function comparison(c,item,p){
  const f=p.facts,t=p.text, q=c.measurement, m=f.q[0];
+ if(c.ambiguousMetric||f.metricNames.filter(k=>D.performance.has(k)).length>1)return partial('metrics','Isolate measurements that mention several performance metrics.');
  if(!q||!c.metric||f.q.length!==1 ||item.metric!==true)return partial('measurement','Require a single observed value and explicit confirmation of the same measure, population, denominator and conditions.');
  if(c.metric!==f.metric||q.unit!==m.unit)return skip('metric','Units or metrics differ · '+c.metric+' '+q.unit+' versus '+(f.metric||'unknown')+' '+m.unit+'.');
  if(c.facet==='comparison'&&(!f.comparison||!c.scope.comparator||!f.scope.comparator&&!item.scope?.comparator))return partial('comparator','Match the compared group and task before interpreting the difference.');
@@ -230,7 +231,8 @@ function check(c,item,cutoff){
  if(item.status && !['observation','finding','documentation','test'].includes(item.status))return reject('status','This status alone cannot establish operation or a contradiction.');
  if(item.sampleSize!=null&&(!Number.isSafeInteger(item.sampleSize)||item.sampleSize<1))return reject('sample','Invalid sample size.');
  if([item.observedFrom,item.observedUntil].some(v=>v&&(!dateOK(v)||v>cutoff))||item.observedUntil&&item.observedFrom>item.observedUntil)return reject('period','Invalid observation period.');
- if(normal(item.text)===normal(c.text))return reject('repeat','The claim is repeated without verification.');
+ const repeated=s=>normal(s).replace(/^(?:our|this|the)\s+/,'').replace(/[.!?]+$/,'');
+ if(repeated(item.text)===repeated(c.text))return reject('repeat','The claim is repeated without verification.');
  return item.pieces.map(p=>{
   const result=compareScope(c,item,p)||qualitative(c,item,p);
   if(result.stance!=='conflict')result.codes=[];
