@@ -1,10 +1,10 @@
 # Run from a local checkout, without a server or network fetches.
-param([string]$Browser = "$env:ProgramFiles\Google\Chrome\Application\chrome.exe",[switch]$Record)
+param([string]$Browser = "$env:ProgramFiles\Google\Chrome\Application\chrome.exe",[switch]$Record,[switch]$VerifyHistory)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $source = [uri](Join-Path $root 'phase1-tests.html')
 $profile = Join-Path ([IO.Path]::GetTempPath()) ('acr-phase1-' + [guid]::NewGuid())
-$target = Join-Path $root 'development\phase1-results.json'
+$target = Join-Path $root 'development\phase1_1-results.json'
 $dump = "$profile.html"
 $argsList = @('--headless','--disable-gpu','--no-first-run','--disable-background-networking',
   "--user-data-dir=""$profile""",'--dump-dom',$source.AbsoluteUri)
@@ -16,6 +16,57 @@ if (!$match.Success) { throw "No test report. Inspect $dump" }
 $json = $match.Groups[1].Value.Replace("`r",'').TrimEnd()
 $result = ConvertFrom-Json $json
 if (!$result.passed -or $result.failures.Count) { throw "Tests failed. $($result.failures -join ', ')" }
+# Compare the complete arithmetic block, including all per-company scenario changes.
+$prior = [IO.File]::ReadAllText((Join-Path $root 'development\phase1-results.json')).Replace("`r",'')
+$pattern = '(?s)"math": (.*?),\n  "development":'
+$math = [regex]::Match($json,$pattern).Groups[1].Value
+if (!$math -or $math -cne [regex]::Match($prior,$pattern).Groups[1].Value) { throw 'Phase 1 sensitivity calculations changed' }
+$before = ConvertFrom-Json ([IO.File]::ReadAllText((Join-Path $root 'development\phase1_1-before.json')))
+if ($before.probes.Count -ne $result.reliability.Count) { throw 'Different probe count' }
+foreach ($row in $result.reliability) {
+  $old = $before.probes[$row.id - 1]
+  if ($row.claim -cne $old.claim -or $row.text -cne $old.text) { throw "Different probe $($row.id)" }
+}
+Write-Output "All $($result.reliability.Count) audit inputs and the complete Phase 1 math output match."
+if ($VerifyHistory) {
+  $revision = '6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba'
+  if ($revision -cne $before.commit) { throw 'Unexpected starting commit' }
+  $saved = @('development/phase1-manifest.json','development/phase1-results.json','development/math.js','development/checks.js',
+    'claim-engine.js','evaluation-data.js','evaluate.js','aiwashing-company-core.js','aiwashing-detector-core.js',
+    'screening-directory.js','sensitivity.js','scripts/score-rules.ps1','research','releases',
+    'aiwashing-company-data.js','aiwashing-cases.json','sp500-screening-data.js','tsx-screening-data.js','csi300-screening-data.js',
+    'sp500-screening-data.json','tsx-screening-data.json','csi300-screening-data.json')
+  git -C $root diff --exit-code --quiet $revision -- $saved
+  if ($LASTEXITCODE) { throw 'The preserved inputs, scoring code or published data differ from Phase 1, or the commit is missing' }
+  # Extract only the old four scripts. No switching branches, fetching tags or modifying the checkout.
+  $work = "$profile-history"
+  git -C $root archive --format=zip --output="$work.zip" $revision detector
+  if ($LASTEXITCODE) { throw 'Original commit unavailable. Use a full checkout containing the Phase 1 branch.' }
+  Expand-Archive -LiteralPath "$work.zip" -DestinationPath $work
+  $page = @'
+<!doctype html><meta charset="utf-8">
+<script src="detector/config.js"></script><script src="detector/claims.js"></script>
+<script src="detector/evidence.js"></script><script src="detector/engine.js"></script>
+<pre id="history"></pre><script>
+const audit=__INPUT__;
+const failed=audit.probes.filter(p=>{
+ const result=ClaimEngine.analyze(p.claim,[{...audit.source,text:p.text}],audit.cutoff)
+  .map(r=>({facet:r.facet,label:r.label,confidence:r.confidence,rule:r.rule,checks:r.checks.map(x=>x.rule),mechanisms:r.mechanisms.map(x=>x.id)}));
+ return JSON.stringify(result)!==JSON.stringify(p.before);
+});
+document.querySelector('#history').textContent=ClaimEngine.version===audit.version&&!failed.length?'match':'mismatch '+failed.map(x=>x.id);
+</script>
+'@
+  $probes = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_1-before.json')).Replace('<','\u003c')
+  $auditPath = Join-Path $work 'audit.html'
+  [IO.File]::WriteAllText($auditPath,$page.Replace('__INPUT__',$probes))
+  $argsList[-1] = ([uri]$auditPath).AbsoluteUri
+  $proc = Start-Process -FilePath $Browser -ArgumentList $argsList -Wait -WindowStyle Hidden -PassThru -RedirectStandardOutput "$work.html"
+  if ($proc.ExitCode -or ![IO.File]::ReadAllText("$work.html").Contains('<pre id="history">match</pre>')) {
+    throw "Original verdicts changed. Inspect $work.html"
+  }
+  Write-Output "Verified $revision original traces and preserved inputs."
+}
 if ($Record) {
   [IO.File]::WriteAllText($target,$json + [char]10,(New-Object Text.UTF8Encoding($false)))
 } elseif ([IO.File]::ReadAllText($target).Replace("`r",'').TrimEnd() -cne $json) {

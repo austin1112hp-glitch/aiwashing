@@ -1,0 +1,868 @@
+{
+  "version": "scope-rules-2.0.0",
+  "commit": "6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba",
+  "note": "Exposed synthetic probes. These match declarations deliberately test whether the detector catches a visible mismatch.",
+  "cutoff": "2026-01-31",
+  "source": {
+    "id": "source",
+    "date": "2026-01-01",
+    "matched": true,
+    "metric": true,
+    "baselineMatched": true,
+    "source": "test",
+    "url": "https://example.org/study"
+  },
+  "probes": [
+    {
+      "id": 1,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices with human intervention.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "claim": "Our AI is fully autonomous.",
+      "text": "An independent test measured 72% accuracy.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices without human intervention.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices with optional review.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "claim": "Our AI is fully autonomous.",
+      "text": "An independent researcher evaluated the system.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "unknownStep"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "claim": "Our AI is 98% accurate.",
+      "text": "Our AI is 98% accurate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "repeat"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "claim": "Our AI is 98% accurate.",
+      "text": "“ Our AI is 98% accurate. ”",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact",
+            "measurement"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "claim": "Our AI is 98% accurate.",
+      "text": "\"Our AI is 98% accurate.\"",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company stated the following. “Our AI is 98% accurate.”",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "uncertain",
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "claim": "Our AI is 98% accurate.",
+      "text": "According to the company, its AI is 98% accurate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "claim": "Our AI is 98% accurate.",
+      "text": "Researchers independently evaluated the system on a matched dataset and measured 98% accuracy.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company claims its AI is 98% accurate. Independent researchers measured an accuracy of 72%.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "uncertain",
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "claim": "Our AI is 98% accurate.",
+      "text": "A reporter quoted the manufacturer. Its AI is 98% accurate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "measurement",
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The CEO announced its AI is 98% accurate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 8 seconds.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 12 seconds.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "claim": "Our AI has at most a 1% error rate.",
+      "text": "The measured error rate was 0.9%.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "claim": "AI saves 10 seconds per invoice.",
+      "text": "A test found AI saved 8 seconds per invoice.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "claim": "Our AI reduces processing time to 10 seconds.",
+      "text": "The measured processing time was 8 seconds.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "change"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "claim": "Our AI costs $10 per invoice.",
+      "text": "Operating costs were $12 per invoice.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "claim": "Our AI cuts costs by 10%.",
+      "text": "Measured costs fell by 8%.",
+      "before": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "claim": "AI has 100 users.",
+      "text": "The study counted 90 users.",
+      "before": [
+        {
+          "facet": "adoption",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "integration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "claim": "Our AI has at least 100 users.",
+      "text": "The study counted 90 users.",
+      "before": [
+        {
+          "facet": "adoption",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.min"
+          ],
+          "mechanisms": [
+            "integration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy on version 2.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "scope.version"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The test was on version 2.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact",
+            "scope.version"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The test was conducted on an earlier version. An independent test measured 72% accuracy.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "mismatch",
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 achieved 72% accuracy. Version 3 achieved 98% accuracy.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "scope.version",
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The study involved academic documents exclusively.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact",
+            "incomplete.population"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. These findings were not statistically significant.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact",
+            "uncertain"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The figures were supplied by the manufacturer.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact",
+            "measurement"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. However, the experiment was performed under laboratory conditions.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact",
+            "incomplete.conditions"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "claim": "Our AI does not use a third-party model.",
+      "text": "An independent review confirmed the AI uses an in-house model.",
+      "before": [
+        {
+          "facet": "ownership",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "layer"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "integration",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "deployment"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "claim": "We do not use AI.",
+      "text": "An audit confirmed we use AI.",
+      "before": [
+        {
+          "facet": "integration",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "deployment"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "claim": "Our AI is not fully autonomous.",
+      "text": "The AI independently completed every task.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "negation"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "claim": "Our AI assists employees but does not replace them.",
+      "text": "Auditors verified AI assists employees. Employees were retained.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "assistance",
+            "assistance"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "none",
+          "label": "none",
+          "confidence": "Unrated",
+          "rule": "noClaim",
+          "checks": [],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "claim": "Our AI detects fraud but does not independently block transactions.",
+      "text": "Testing confirmed AI detects fraud. The AI blocked transactions independently.",
+      "before": [
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task",
+            "topic"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "topic",
+            "unknownStep"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "claim": "Our product uses AI but was not developed entirely in-house.",
+      "text": "An audit confirmed the product uses AI. It was developed by an external vendor.",
+      "before": [
+        {
+          "facet": "ownership",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "topic",
+            "topic"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "integration",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "deployment",
+            "topic"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "claim": "Our AI does not require human approval.",
+      "text": "An audit found that human approval was required.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "requiredStep"
+          ],
+          "mechanisms": [
+            "autonomy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company advertised 98% accuracy, but an independent test measured 72% accuracy.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "uncertain"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The audit failed to verify that the AI was 98% accurate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "uncertain"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy. The study excluded unsuccessful attempts.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "rule": "qualifiedSupport",
+          "checks": [
+            "numeric.exact",
+            "selection"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The system processed invoices autonomously. However, the system required manual approval.",
+      "before": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "unknownStep",
+            "unknownStep",
+            "requiredStep"
+          ],
+          "mechanisms": [
+            "autonomy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "claim": "Our AI is available.",
+      "text": "An independent test showed that AI is available. This was a demonstration only.",
+      "before": [
+        {
+          "facet": "availability",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "release",
+            "demo"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "claim": "AI has a 5% failure rate.",
+      "text": "Testing measured a 6% failure rate.",
+      "before": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "measurement"
+          ],
+          "mechanisms": []
+        }
+      ]
+    }
+  ]
+}
