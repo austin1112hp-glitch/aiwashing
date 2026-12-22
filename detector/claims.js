@@ -24,7 +24,7 @@ const zeroStaff=/\b(?:no|zero|0) (?:human|manual|staff|operator|employee) (?:int
 const inquiry=String.raw`(?:investigat|examin|test|evaluat|assess|check|establish|determin|address|consider|measur|verif|confirm|substantiate|replicat|validat|reproduc|resolv|prov|explor)\w*`;
 const unexamined=new RegExp("\\b(?:(?:not|never|cannot|can't|couldn't|didn't|wasn't|unable to|failed to) (?:independently |actually |directly )?"+inquiry+
  "|(?:remains?|is|was) (?:unknown|unclear|unresolved|outside (?:the )?scope)|no (?:test|study|investigation|evaluation) (?:of|examined|assessed|addressed|determined|established))\\b",'i');
-const inquiryQuestion=new RegExp('\\b'+inquiry+' (?:independently |actually |directly )?whether\\b','i');
+const inquiryQuestion=new RegExp('\\b(?:'+inquiry+'|ask(?:ed|s|ing)?) (?:independently |actually |directly )?whether\\b','i');
 function workflow(text,actions){
  // Resolve the investigation before removing investigator adverbs from task wording.
  const untested=unexamined.test(text),question=inquiryQuestion.test(text);

@@ -29,7 +29,7 @@ function clauses(text,issuer){
  add(text.length);
  return rows;
 }
-const attributed=/\b(?:according to (?:an? |the |its )?(?:company|firm|vendor|manufacturer|supplier|seller|press release|announcement|promotional material|product website|ceo)|(?:company|firm|manufacturer|vendor|spokesperson|founder|ceo|seller|supplier|press release|announcement|website|advertisement|marketing materials?|promotional material)(?:['’]s (?:website|statement|release|advertising))? (?:has |had )?(?:says?|said|claims?|states?|stated|announc\w*|reports?|reported|advertis\w*|promis\w*|explains?|explained|touts?|insists?|declares?|wrote|boasts?|asserts?|suggests?|describes?)|marketed as|advertised as|press release|company[- ](?:reported|provided|supplied)|provided by the company|quot(?:ed|ing) (?:the )?(?:company|manufacturer|ceo)|self[- ]reported)\b/i;
+const attributed=/\b(?:according to (?:an? |the |its )?(?:company|firm|vendor|manufacturer|supplier|seller|press release|announcement|promotional material|product (?:website|page)|brochure|ceo)|(?:company|firm|manufacturer|vendor|spokesperson|founder|ceo|seller|supplier|press release|announcement|website|product page|brochure|advertisement|marketing materials?|promotional material)(?:['’]s (?:website|statement|release|advertising))? (?:has |had )?(?:says?|said|claims?|states?|stated|announc\w*|reports?|reported|advertis\w*|promis\w*|explains?|explained|touts?|insists?|declares?|wrote|boasts?|asserts?|suggests?|describes?)|marketed as|advertised as|press release|company[- ](?:reported|provided|supplied)|provided by the company|quot(?:ed|ing) (?:the )?(?:company|manufacturer|ceo)|self[- ]reported)\b/i;
 const supplied=/\b(?:(?:figures?|data|results?|numbers?|measurements?|findings?|statistics?|estimates?).{0,55}(?:from|provided by|supplied by|based on|came from) (?:the )?(?:manufacturer|company|firm|vendor|seller)|(?:reli\w*|based|depend\w*) (?:entirely |solely |only )?on (?:the )?(?:issuer|company|manufacturer|vendor)|(?:company|manufacturer|vendor)[- ](?:provided|supplied|reported) (?:figures|data|results)|(?:company|manufacturer|vendor) (?:provided|supplied) (?:these |the )?(?:figures|data|results))\b/i;
 const finding=/\b(?:measur(?:ed|ements?)|observed|test(?:s|ed|ing)?|audit(?:ed|ors?)?|study|researchers?|verif(?:ied|ication)|confirmed|evaluated|experiment|found|recorded|reviewers?|investigators?|investigation|inspection|demonstrated|regulator|decision|documented|reproduced|we (?:saw|ran|checked)|logs?|records?|field trial|benchmark)\b/i;
 const ownObservation=/\b(?:independent(?:ly)?|our (?:own )?(?:test|study|audit|measurements?)|we (?:observed|tested|measured)|researchers? (?:measured|observed)|auditors? (?:found|verified))\b/i;
@@ -63,18 +63,34 @@ const dataProvider=new RegExp('\\b'+seller+' (?:provided|supplied|shared|furnish
 // A lab doing its own tests of the issuer's product is a different relationship.
 const issuerResult=new RegExp('\\b'+seller+' (?:has |had )?(?:achieved|reached|attained|scored|posted|obtained|reported|recorded)\\b','i');
 const ownTesting=/\b(?:its|their) (?:own|internal|in-house) (?:tests?|testing|evaluations?|trials?|benchmarks?|assessments?|studies|study)\b/i;
+const testOperator=/\b(?:lab(?:oratory)?|researchers?|auditors?|investigators?|team)\b/i;
+const ranTest=new RegExp(testOperator.source+' (?:ran|conducted|performed|carried out) $','i');
+const issuerOperator=new RegExp('\\b'+seller+"(?:['’]s)? (?:own |internal |in-house )?"+testOperator.source,'i');
+const leadingOperator=new RegExp('^\\s*,?\\s*(?:an? |the )?(?:independent )?'+testOperator.source,'i');
 function origin(t){
  if(sponsorship.test(t))return 'funding';
  if(dataProvider.test(t)||supplied.test(t)||/\b(?:these|those|they) (?:were |are )?(?:supplied|provided) by\b/i.test(t))return 'dependentData';
  if(conducted.test(t)||corporate.test(t)||internal.test(t)||/\bcompany (?:published|released) (?:its |an? )?(?:own |internal )?(?:research|results|findings|study|measurements)\b/i.test(t))return 'issuerTest';
  if(attributed.test(t))return 'attributed';
  const actor=issuerResult.exec(t);
- if(actor&&ownTesting.test(t.slice(actor.index+actor[0].length)))return 'issuerTest';
+ const own=ownTesting.exec(t);
+ if(own){
+  const before=t.slice(0,own.index),end=own.index+own[0].length;
+  // An explicit operator takes precedence over the subject of the reported result.
+  if(issuerOperator.test(t))return 'issuerTest';
+  if(ranTest.test(before)||leadingOperator.test(t.slice(end)))return 'originalWording';
+  if(actor&&!testOperator.test(before)){
+   if(end<=actor.index&&/^\s*,?\s*(?:the )?$/i.test(t.slice(end,actor.index)))return 'issuerTest';
+   if(own.index>actor.index&&/\b(?:in|during|based on|from|on|using) $/i.test(before))return 'issuerTest';
+  }
+  if(actor||!testOperator.test(t))return 'unclearOperator';
+ }
  return originalTest.test(t)?'originalWording':null;
 }
 function originExclusion(role){
  switch(role){
   case 'funding':return skip(role,'Commercial funding or commissioning is disclosed. Verify control of methods, data and publication before counting this study.');
+  case 'unclearOperator':return skip(role,'The test operator is unclear. Confirm who ran the test before treating this result as independent.');
   case 'issuerTest':return skip(role,'The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.');
   case 'dependentData':return skip(role,'The underlying figures are attributed to an interested party. Verify the original data independently.');
   case 'attributed':return skip(role,'This statement reports the seller’s representation. Seek an original observation.');
@@ -83,6 +99,9 @@ function originExclusion(role){
 const experiment=/\b(?:tested|evaluated|assessed|examined|studied|measured|inspected|benchmarked|investigated|analysed|analyzed|experimented|compared)\b/i;
 const severalVersions=/\bversions?\s+v?\d+(?:\.\d+)*\s*(?:and|or|,|[-–—])\s*(?:version\s*)?v?\d+\b/i;
 const publication=/\b(?:article|report|paper|release|story|website|document) (?:was |is )?(?:published|dated|written|updated|issued|released)\b/i;
+function contextLink(p,ambiguous){
+ return {start:p.start,end:p.end,text:p.text,origin:p.origin,samples:p.facts.samples,ambiguous:p.multi||ambiguous};
+}
 function contextualize(rows,issuer){
  for(const p of rows){
   const t=p.text,f=p.facts;
@@ -90,7 +109,7 @@ function contextualize(rows,issuer){
   p.origin=origin(roles);
   p.attributed=!!p.origin&&p.origin!=='originalWording';
   const numeric=f.q.length||f.intervals.length;
-  p.observation=!!(numeric||f.available||f.proprietary||f.thirdParty||
+  p.observation=!f.operation.question&&!!(numeric||f.available||f.proprietary||f.thirdParty||
    f.autonomy!=='unspecified'||f.actions.some(a=>a!=='audit'&&a!=='analyse')||
    D.ai.test(t)&&positiveAI.test(t));
   const blocks=supplied.test(t)||uncertain.test(t)||mismatch.test(t)||selective.test(t)||
@@ -98,6 +117,9 @@ function contextualize(rows,issuer){
   const extra=Object.keys(f.scope).length||f.endUser||blocks||f.metric&&D.performance.has(f.metric);
   p.multi=severalVersions.test(t);
   p.setup=f.samples.length>0||experiment.test(t)&&(extra||p.multi)||p.multi&&/\b(?:test|study|evaluation)\b/i.test(t);
+  // Experimental questions can identify a subsequent test result, never supply one.
+  p.inquirySetup=f.operation.question&&!f.operation.untested&&experiment.test(t)&&
+    !!(f.scope.version||f.scope.product||p.multi||f.samples.length)&&!otherSubject.test(t);
   const provenance=p.origin==='dependentData'||p.origin==='funding'||p.origin==='issuerTest';
   p.contextual=!f.operation.question&&!otherSubject.test(t)&&!publication.test(t)&&p.origin!=='attributed'&&(!numeric||/\b(?:sample of|margin of error|confidence interval|figures? (?:came|were))\b/i.test(t))&&
    (blocks||provenance||p.setup||extra&&(qualifierLead.test(t)||connects.test(t)))&&
@@ -108,6 +130,13 @@ function contextualize(rows,issuer){
   const prev=rows[i-1],next=rows[i+1];
   if(!part.attributed&&prev?.origin==='attributed'&&(!prev.observation||/^(?:it|they|its|their|this|the (?:product|system|ai))\b/i.test(t))&&!ownObservation.test(t)&&!otherSubject.test(t))part.attributed=true;
   if(next?.attributed&&!next.observation&&/^(?:according to|(?:the )?(?:company|manufacturer|ceo) (?:said|says|stated)(?: this| so)?$)/i.test(next.text))part.attributed=true;
+  // A question starts a new experiment. Only the next measurement can inherit
+  // its scope. An explicit result already identifies its own version.
+  if(prev?.inquirySetup&&part.observation&&!part.attributed&&!otherSubject.test(t)&&
+     (part.facts.q.length||part.facts.intervals.length)&&!part.facts.scope.version){
+   const competing=!!rows[i-2]?.inquirySetup;
+   for(let j=i-1;rows[j]?.inquirySetup;j--)part.links.unshift(contextLink(rows[j],competing));
+  }
   if(!part.contextual){
    // A pronominal continuation inherits identity, never measurements or attribution.
    if(prev&&!prev.attributed&&!otherSubject.test(t)&&/^(?:it|they|this (?:model|system|version|product|trial|test))\b/i.test(t)){
@@ -149,7 +178,7 @@ function contextualize(rows,issuer){
   for(const x of chosen){
     if(otherSubject.test(x.text)&&x.start>part.start)continue;
     if(part.origin==='issuerTest'&&originalTest.test(x.text)&&!back)continue;
-    x.links.push({start:part.start,end:part.end,text:t,origin:part.origin,samples:part.facts.samples,ambiguous:part.multi||chosen.length>1});
+    x.links.push(contextLink(part,chosen.length>1));
    }
  }
  return rows;
@@ -159,11 +188,13 @@ function canonical(s){
    .replace(/\b(?:our|its|this|their|the|a|an|we|it|is|are|has|have|of|achieves?|achieved)\b/g,' ')
    .replace(/\baccurate\b/g,'accuracy').replace(/\s+/g,' ').trim();
 }
-// Operational counts can be stated without an introductory test verb.
+// Without a finding verb, require a direct subject, action and count.
 function operationalCount(p){
  const {metric,q}=p.facts;
- return q.length===1&&(metric==='throughput'&&/\bprocesses\b/i.test(p.text)||
-    metric==='adoption'&&/\bserved\b/i.test(p.text));
+ if(q.length!==1||p.facts.operation.question||p.attributed)return false;
+ const action=/^(?:(?:the|our|an?|this) )?(?:AI(?: system| model| tool)?|system|model|platform|tool|software|service|it) (?:successfully )?(processes|(?:has |had )?served) (?=\d)/i.exec(p.text);
+ return !!action&&(metric==='throughput'&&/^processes$/i.test(action[1])||
+    metric==='adoption'&&/served$/i.test(action[1]));
 }
 function fraction(text){
  if(/\b\d[\d,]* (?:out )?of \d/i.test(text))return partial('fraction','Verify the numerator, denominator and endpoint before comparing a count or rate.');
@@ -171,6 +202,7 @@ function fraction(text){
 function attribution(c,p){
  const t=p.text;
  if(p.attributed)return originExclusion(p.origin)||originExclusion('attributed');
+ if(p.inquirySetup)return skip('context','This research question identifies the test setup without reporting a result.');
  if(/\b(?:unrelated|different|another) (?:product|system|experiment|study|model|company|firm)\b/i.test(t))return irrelevant('This observation concerns a separate subject.');
  if(c.quantitative&&!selective.test(t)&&!limited.test(t)&&p.contextual&&!p.facts.q.length&&!p.facts.intervals.length)return skip('context','This sentence supplies context, without a separate observation.');
  if(c.quantitative&&!selective.test(t)&&!limited.test(t)&&!p.facts.q.length&&!p.facts.intervals.length&&!restriction.test(t))
@@ -511,7 +543,7 @@ function check(c,item,cutoff,blocked){
     (blocked?partial('claim.'+blocked[1],blocked[2]):qualitative(c,item,p));
   // A denial contradicted by a stronger capability cannot justify an overstatement proposal.
   if(result.stance!=='conflict'||c.negated&&c.facet!=='ownership'||item.dependent)result.codes=[];
-  return {...base,...result,independent:base.independent&&!['repeat','quotation','attributed','attribution','issuerTest','funding','dependentData'].includes(result.rule),
+  return {...base,...result,independent:base.independent&&!['repeat','quotation','attributed','attribution','issuerTest','unclearOperator','funding','dependentData'].includes(result.rule),
     originRole:p.origin,publisher:item.host,
     samples:p.facts.samples,interval:p.facts.intervals[0]||null,operation:{...p.facts.operation,actions:p.facts.actions,objects:objects(p.text)},
     context:p.links,passage:p.text,start:p.start,end:p.end};
