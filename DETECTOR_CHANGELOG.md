@@ -1,5 +1,14 @@
 # Detector change log
 
+## scope-rules-2.2.3 • Phase 1.2.3 • 22 December 2026
+
+* Carry a question’s experimental scope forward to an unlabelled measurement. Keep explicit versions separate.
+* Distinguish operational counts from embedded inquiries and product-page statements.
+* Check who ran the test in both word orders. Withhold a vote when ownership is unclear.
+* Retain all 956 previous development checks and 362 browser checks per width. Add 41 development checks and 205 browser checks per width.
+
+[Report](PHASE1_2_3_REPORT.md) · [Manifest](development/phase1_2_3-manifest.json) · [Recorded outputs](development/phase1_2_3-results.json)
+
 ## scope-rules-2.2.2 • Phase 1.2.2 • 22 December 2026
 
 * Check the original wording for missing investigations. An inquiry alone cannot supply a direct vote. Separately stated findings remain eligible.
