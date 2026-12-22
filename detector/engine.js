@@ -7,10 +7,11 @@ function decision(c,checks,cutoff){
  if(c.scopeConflict)return ['insufficient','ambiguous','The supplied context disagrees with the wording. Resolve the scope first.'];
  if(c.claimDate&&(!D.dateOK(c.claimDate)||c.claimDate>cutoff))return ['insufficient','timing','The claim needs a valid date within the review period.'];
  if(c.stage!=='present')return ['insufficient','stage','A plan or experiment requires evidence of its own milestones. Delivery cannot be inferred.'];
+ if(c.interval)return ['insufficient','interval','The claim describes an interval. Establish what the endpoints and statistic represent before comparing.'];
  if(c.qualifiers.length)return ['insufficient','qualified','Check the conditions attached to “'+c.qualifiers.join('”, “')+'” before comparing results.'];
  if(c.quantitative&&!c.measurement)return ['insufficient','quantity','Several figures may describe different outcomes. Compare each separately.'];
  const eligible=checks.filter(x=>direct(x)&&x.independent);
- const useful=checks.find(x=>x.context?.length)||checks.find(x=>x.stance!=='irrelevant')||checks[0];
+ const useful=checks.find(x=>x.context?.length)||checks.find(x=>x.rule!=='context'&&x.stance!=='irrelevant')||checks[0];
  if(!eligible.length)return ['insufficient',checks.some(direct)?'issuer':'unresolved',
   checks.some(direct)?'Only interested or dependent sources address this directly. Seek outside verification.':
    !checks.length?'Wording alone cannot verify this claim.':useful.reason+' No direct independent match.'];
@@ -56,7 +57,7 @@ function extent(c,label,conflicts){
  const observations=conflicts.filter(x=>x.comparison).map(x=>({index:x.index,...x.comparison}));
  const form=observations.length?'measured':codes.includes('absent')||codes.includes('rules')?'implementation':
   codes.includes('rollout')?'access':codes.includes('autonomy')?'workflow':'specific';
- const extent={measured:'A measured difference concerns this endpoint only. Check its uncertainty and practical size.',
+ const extent={measured:observations.every(x=>x.difference===0)?'The observed value equals the boundary, which the claim excludes. Check precision and practical significance.':'A measured difference concerns this endpoint only. Check its uncertainty and practical size.',
   implementation:'The account challenges whether AI performed the task at all. Check the full workflow.',
   access:'The conflict concerns access in the advertised setting. Check which buyers could use the feature.',
   workflow:'The conflict concerns who completed the task. Check the proportion needing help.',
@@ -70,7 +71,9 @@ function verification(c,checks){
  const rules=checks.map(x=>x.rule);
  if(rules.some(k=>/version|linkedConflict|linkedMismatch|ambiguousContext/i.test(k)))return 'Identify the exact product and version for each result. Obtain a separate observation for the advertised release.';
  if(rules.some(k=>/population|conditions|denominator|sample|linkedLimit|restriction|definition/i.test(k)))return 'Obtain a comparable observation for the same population, denominator and conditions, including any limitations.';
- if(rules.some(k=>/attribut|repeat|quotation|dependentData/i.test(k)))return 'Find an original observation independent of the seller. '+c.requiredEvidence;
+ if(c.interval||checks.some(x=>x.interval))return 'Identify the endpoints, statistic, test conditions and uncertainty. Obtain a comparable point measurement or review the interval manually.';
+ if(rules.includes('funding'))return 'Establish who designed the test, controlled the data and could publish the results.';
+ if(rules.some(k=>/issuerTest|attribut|repeat|quotation|dependentData/i.test(k)))return 'Find an original observation independent of the seller. '+c.requiredEvidence;
  if(rules.some(k=>/baseline|change/i.test(k)))return 'Match the starting value, endpoint and time period. Distinguish savings from the amount consumed.';
  return c.requiredEvidence;
 }

@@ -3,25 +3,39 @@
 const ai = /\b(?:ai|artificial intelligence|machine[- ]learning|deep learning|neural networks?|large language models?|llms?|generative models?|chatbots?|foundation models?)\b/i;
 const future = /\b(?:will|forthcoming|soon|next (?:year|quarter|month)|plans? to|projected|expected to|expects? to|intends? to|roadmap|aims? to|anticipates?|scheduled to|not yet released)\b/i;
 const stage = /\b(?:developing|research(?:ing)?|in development|under development|experimental|experimenting|prototype|proof of concept|pilot(?:ing)?|trial phase|testing phase|beta|demonstration only)\b/i;
-const hedges = /\b(?:may(?!\s+\d)|might|could|would|potentially|potential to|designed to|aimed at|should|if|unless|provided that|only when|subject to|approximately|about\s+\d|roughly|around\s+\d|up to|as much as|not necessarily|under (?:certain|specific) conditions|in selected markets|when available|where available|depending on)\b/gi;
+const hedges = /\b(?:may(?!\s+\d)|might|could(?! not)|would|potentially|potential to|designed to|aimed at|should|if|unless|provided that|only when|subject to|nearly|typically|estimated|no worse than|approximately|about\s+\d+|roughly|around\s+\d+|up to|as much as|not necessarily|under (?:certain|specific) conditions|in selected markets|when available|where available|depending on)\b/gi;
 const supply = /\b(?:third[- ]party|externally (?:built|developed|provided)|licensed from|external (?:provider|model|vendor|infrastructure|training data)|supplier.s model)\b/i;
 const own = /\b(?:proprietary|develop\w* (?:\w+ ){0,4}internally|in[- ]house|internally (?:built|developed)|developed internally|built (?:entirely )?by us|our own (?:ai|model)|own[s]? the model|trained from scratch)\b/i;
 // An adverb must modify operation or task completion, never verification or a reporter.
 const operational=/\b(?:operat\w*|run[s]?|ran|function\w*|work\w*|act\w*|decid\w*|perform\w*|execut\w*|finish\w*)\b/i;
 const autonomous=/\b(?:unattended|end.to.end automation|fully automat\w*|completely automat\w*|self[- ]driving|autonom(?:ous(?:ly)?|y)|independent (?:operation|execution|completion|decisions?))\b/i;
-const noStaff=/\b(?:without (?:requiring )?(?:any |a )?(?:supervision|assistance|intervention|human|manual|staff|operator|employee)|(?:no|zero) (?:human|manual|staff|operator|employee)|(?:does not|doesn't|did not|never) (?:need|require)s? (?:a |any )?(?:human|manual|staff)|(?:human|manual|staff) (?:review|intervention|supervision|approval|assistance|input) (?:is |was )?(?:not |never )required)\b/i;
+const noStaff=/\b(?:without (?:requiring )?(?:any |a )?(?:supervision|assistance|intervention|human|manual|staff|operator|employee|people)|(?:no|zero) (?:human|manual|staff|operator|employee)|(?:does not|doesn't|did not|never) (?:need|require)s? (?:a |any )?(?:human|manual|staff)|(?:human|manual|staff) (?:review|intervention|supervision|approval|assistance|input) (?:is |was )?(?:not |never )required)\b/i;
 const assisted=/\b(?:assist(?:s|ed|ing)?|aids?|supports? (?:human|analysts?|doctors?|staff|employees?)|helps?|suggested|human[- ](?:assisted|supervised)|subject to (?:human|staff)|with (?:human|manual|staff) (?:intervention|assistance|oversight|review|approval|supervision)|requires? (?:human|manual)|reviewed by (?:humans?|staff)|(?:employees|staff|analysts|humans?) (?:must )?review\w*)\b/i;
 const labor=/\b(?:(?:replac\w*|eliminat\w*) (?:the need for |all |our |[\d,]+ )?(?:staff|workers?|jobs?|human\w*|agents?|employees?|accountants?|analysts?|doctors?|lawyers?|them)|work of \d+)\b/i;
-function workflow(text){
+// Resolve what is negated before assigning an autonomy or capability stance.
+const requirement=/\b(?:(?:not|never|no longer|doesn't|didn't) (?:need|require)(?:s|d|ed)? (?:an? |any )?(?:human|manual|staff|operator)|(?:human|manual|staff) (?:review|intervention|supervision|approval|assistance|input|oversight) (?:is |was )?(?:not |never |no longer )(?:required|needed|necessary))\b/i;
+const refusal=/\b(?:not(?! only)|never|cannot|no longer|can't|couldn't|doesn't|didn't|isn't|wasn't|failed to|unable to|incapable of)\b/i;
+function workflow(text,actions){
  const speech=text.replace(/\bwithout (?:human|manual) (?:label\w*|training|data collection|testing|maintenance|evaluation)\b/ig,'').replace(/\bindependently (?:test|verif|evaluat|assess|confirm|audit|measur|report|investigat|review|publish|develop)\w*/gi,'');
- const operation=autonomous.test(speech)||noStaff.test(speech)||Array.from(speech.matchAll(/\bindependently\b/gi)).some(m=>{
+ const noRequirement=requirement.test(speech);
+ const independent=autonomous.test(speech)||noStaff.test(speech)||noRequirement||Array.from(speech.matchAll(/\bindependently\b/gi)).some(m=>{
   const left=speech.slice(0,m.index).split(/[,:;]/).pop().trim().split(/\s+/).slice(-5).join(' ');
   const right=speech.slice(m.index+m[0].length).trim().split(/\s+/)[0];
   const task=w=>operational.test(w)||Object.entries(tasks).some(([k,rx])=>k!=='audit'&&rx.test(w));
   return task(right)||task(left)&&!/\b(?:tests?|researchers?|auditors?|analysts?|investigators?)\b/i.test(left);
  });
- if(/\b(?:not|never|cannot|can't|isn't|is no longer|doesn't|didn't) (?:fully )?(?:autonom\w*|automat\w*|independently|(?:operate|act|work|function|run) independently|without (?:human|manual))\b/i.test(text))return 'qualified';
- return operation?'independent':assisted.test(text)?'assisted':/\bautomat\w*\b/i.test(text)?'automated':'unspecified';
+ const denied=refusal.test(speech.replace(requirement,''));
+ const automated=/\bautomat\w*\b/i.test(speech);
+ const required=/\b(?:needs?|requires?|needed|required) (?:a |an |any )?(?:human|staff|manual|operator)\b/i.test(speech);
+ const uncertain=noRequirement&&denied||/\b(?:(?:not|can't|doesn't|didn't|cannot) (?:always|consistently|reliably|necessarily)|not clear|unclear whether|not necessarily|not every|not consistently|not reliably|not in all|sometimes|not without difficulty)\b/i.test(speech);
+ const limited=denied&&(independent||automated);
+ const autonomy=limited?'qualified':independent?'independent':assisted.test(speech)||required?'assisted':automated?'automated':'unspecified';
+ const actor=/\b(?:ai|model|system|tool|robot|software|platform)\b/i.exec(speech)?.[0]||null;
+ const necessity=uncertain?'uncertain':noRequirement?'notRequired':limited?'independenceDenied':required?'required':
+   /\boptional(?:ly)?\b/i.test(speech)?'optional':independent?'independent':assisted.test(speech)?'assisted':'unspecified';
+ // A requirement for doing X is not an observation that the system did X.
+ const taskUnresolved=limited||required&&/\bto \w+/i.test(speech)||noRequirement&&actions.length>0;
+ return {actor,autonomy,necessity,taskUnresolved,uncertain};
 }
 function component(text){
  if(/\b(?:third.party|external|licensed|proprietary|in.house) (?:cloud |training )?(?:data|infrastructure|hosting)\b/i.test(text))return 'infrastructure';
@@ -42,7 +56,7 @@ function localNegation(text,facet,d){
 }
 const availability = /\b(?:available|unavailable|launched?|released?|shipped?|roll(?:ed|ing)? out|live (?:in|on|for)|on the market|access(?:ible)? (?:to|in|now)|customers can now|now includes|on sale|in production)\b/i;
 const comparison = /\b(?:outperform\w*|beats?|better than|superior to|more accurate than|faster than|than (?:humans?|experts?|doctors?|people)|human[- ]level|competitive (?:advantage|edge)|best.performing|exceeds? human)\b/i;
-const negation = /\b(?:no longer|never|cannot|can.t|doesn.t|didn.t|isn.t|aren.t|hasn.t|not(?! only)|no (?:ai|model|automation|such)|failed to|unable to|unavailable|nonexistent|absent)\b/i;
+const negation = /\b(?:no longer|never|cannot|can.t|doesn.t|didn.t|isn.t|aren.t|hasn.t|not(?! only)|no (?:ai|model|automation|such)|failed to|unable to|incapable of|couldn.t|wasn.t|unavailable|nonexistent|absent)\b/i;
 const capability = /\b(?:uses?|used|integrat\w+|employ\w*|includes?|features?|deployed|incorporat\w+|runs? on|powered by|ai[- ]powered|built with|implemented|(?:have|has|built|created|provides?|adds?|offers?|delivers?) (?:an? |our )?(?:generative )?(?:ai|artificial intelligence|machine learning))\b/i;
 const safety = /\b(?:saf(?:e|ety|eguar)\w*|protect\w*|no errors|error[- ]free|blocks? (?:attacks?|threats?)|privacy|secure\w*|bias[- ]free|unbiased|fairness|prevents?|prevention|never (?:fails?|misses?|leaks?|shares?)|respects? .{0,30}exclusions|eliminates? risk|guaranteed safe)\b/i;
 const expertise = /\b(?:diagnos\w*|medical advice|prescri\w+|legal advice|lawyer|attorney|doctor|clinical (?:advice|decision)|certified expert|professional advice)\b/i;
@@ -85,20 +99,58 @@ const metrics = [
 const directions=Object.fromEntries(metrics.map(([name,,direction])=>[name,direction]));
 const performance=new Set(['false positive rate','false negative rate','error rate','failure rate','recall','precision','specificity','accuracy','detection rate','success rate']);
 const money=new Set(['cost','time','energy','throughput','productivity','returns','profit','revenue','labour']);
-const measurement=/(?:[$£€]\s*)?[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?\s*(?:percentage points?|percent(?:age)?\b|%|kilowatt[- ]hours?\b|watt[- ]hours?\b|kwh\b|wh\b|joules?\b|hours?\b|minutes?\b|milliseconds?\b|ms\b|seconds?\b|x\b|times\b|dollars?\b|employees?\b|workers?\b|users?\b|jobs?\b|customers?\b|locations?\b|branches?\b|installations?\b|deployments?\b|transactions?\b|invoices?\b|requests?\b|tasks?\b)|[$£€]\s*\d+(?:,\d{3})*(?:\.\d+)?/gi;
-function quantities(text) {
- return Array.from(text.matchAll(measurement),m=>{
-  const raw=m[0], num=raw.match(/[+-]?\d[\d,]*(?:\.\d+)?/)[0];
-  const unit=/percentage point/i.test(raw)?'pp':/%|percent/i.test(raw)?'%':
+// Compare observed values to the claimed threshold. Match inclusive phrases first.
+// Metric preference is separate from the truth of an explicit inequality.
+const operators=Object.freeze({
+ min:{symbol:'>=',matches:/(?:\b(?:at least|no less than|minimum of|greater than or equal to|equal to or greater than|lower bound of)|≥|>=)$/i,test:(v,n)=>v>=n},
+ max:{symbol:'<=',matches:/(?:\b(?:at most|no more than|no greater than|maximum of|less than or equal to|equal to or less than|upper bound of|within)|≤|<=)$/i,test:(v,n)=>v<=n},
+ above:{symbol:'>',matches:/(?:\b(?:over|above|more than|greater than|higher than|in excess of|exceeds?)|>)$/i,test:(v,n)=>v>n},
+ below:{symbol:'<',matches:/(?:\b(?:under|below|less than|fewer than|lower than)|<)$/i,test:(v,n)=>v<n},
+ potential:{matches:/\b(?:up to|as much as)$/i},
+ exact:{symbol:'=',test:(v,n)=>v===n}
+});
+const amount=String.raw`(?:[$£€]\s*)?[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?`;
+const units=String.raw`(?:percentage points?\b|percent(?:age)?\b|%|kilowatt[- ]hours?\b|watt[- ]hours?\b|kwh\b|wh\b|joules?\b|hours?\b|minutes?\b|milliseconds?\b|ms\b|seconds?\b|x\b|times\b|dollars?\b|employees?\b|workers?\b|users?\b|jobs?\b|customers?\b|locations?\b|branches?\b|installations?\b|deployments?\b|transactions?\b|invoices?\b|requests?\b|tasks?\b)`;
+const measurement=new RegExp(amount+'\\s*'+units+'|(?=[$£€])'+amount,'gi');
+const endpoint='('+amount+'(?:\\s*'+units+')?)';
+const intervalPattern=new RegExp('(?:\\b(between)\\s+)?'+endpoint+'\\s*(to\\b|and\\b|[-–—])\\s*'+endpoint,'gi');
+function quantity(raw){
+ const num=raw.match(/[+-]?\d[\d,]*(?:\.\d+)?/)[0];
+ const unit=/percentage point/i.test(raw)?'pp':/%|percent/i.test(raw)?'%':
     raw.match(/[$£€]/)?.[0]||raw.split(num).at(-1).trim().toLowerCase().replace(/(?<!m)s$/,'').replace(/^ms$/,'millisecond');
+ return {raw,unit,value:Number(num.replace(/,/g,''))};
+}
+function quantities(text) {
+ const intervals=[];
+ // Look for two related endpoints before matching individual points. Require a
+ // measured unit on at least one end. Keep bare dates and identifiers separate.
+ for(const m of text.matchAll(intervalPattern)){
+  const [,between,left,join,right]=m;
+  if(/^and$/i.test(join)&&!between)continue;
+  const a=quantity(left),b=quantity(right);
+  if(!a.unit&&!b.unit)continue;
+  const prefix=text.slice(0,m.index);
+  if(/(?:\b(?:v(?:ersions?)?|references?|plans?|sample size|dated)\s*|\d[-.])$/i.test(prefix))continue;
+  const unit=a.unit&&b.unit&&a.unit!==b.unit?'incompatible':a.unit||b.unit;
+  const kind=/confidence interval/i.test(text)?'confidence':/\b(?:approximat\w*|estimat\w*|around|about|roughly)\b/i.test(text)?'estimated':'range';
+  intervals.push({raw:m[0],lower:a.value,upper:b.value,unit,kind,start:m.index,end:m.index+m[0].length});
+ }
+ const q=[];
+ let wording='',last=0;
+ for(const m of text.matchAll(measurement)){
+  if(intervals.some(r=>m.index>=r.start&&m.index<r.end))continue;
   const prefix=text.slice(0,m.index).trimEnd().replace(/\s+(?:a|an|the)$/i,'');
-  const bound=/\b(?:up to|as much as)$/i.test(prefix)?'potential':
-    /\b(?:at least|no less than|minimum of)$/i.test(prefix)?'min':
-    /\b(?:at most|no more than|maximum of|within)$/i.test(prefix)?'max':
-    /\b(?:over|above|more than|exceeds?)$/i.test(prefix)?'above':
-    /\b(?:under|below|less than|fewer than)$/i.test(prefix)?'below':'exact';
-  return {raw,unit,value:Number(num.replace(/,/g,'')),bound};
- });
+  const bound=Object.keys(operators).find(key=>operators[key].matches?.test(prefix))||'exact';
+  const match=operators[bound].matches?.exec(prefix);
+  if(match&&bound!=='potential'){
+   // Remove just the operator, so "higher than" cannot become a relative gain
+   // and "no greater than" cannot negate the proposition.
+   wording+=text.slice(last,match.index)+' ';
+   last=match.index+match[0].length;
+  }
+  q.push({...quantity(m[0]),bound});
+ }
+ return {q,intervals,wording:wording+text.slice(last)};
 }
 function semantics(text,metric,q){
  const lower=/\b(?:cut|reduc|lowered|sav|decreas|drop|fell|fewer|cheaper)\w*/i.test(text);
@@ -124,15 +176,17 @@ function semantics(text,metric,q){
 const terms = (s,re) => [...new Set(Array.from(s.matchAll(re),m=>m[0].toLowerCase()))];
 function describe(text) {
  text=text.replace(/[’]/g,"'");
- const q=quantities(text), metricNames=metrics.filter(([,rx])=>rx.test(text)).map(([k])=>k);
+ const {q,intervals,wording}=quantities(text), metricNames=metrics.filter(([,rx])=>rx.test(text)).map(([k])=>k);
  const actions=Object.keys(tasks).filter(k=>tasks[k].test(text)&&!(k==='audit'&&/\b(?:an |the |independent )audit\b/i.test(text)));
  let metric=metricNames[0]||'';
  if(metric==='adoption' && actions.length && metricNames.includes('coverage') && !/adopt|users|deployed across/i.test(text)) metric='coverage';
  if(metric==='labour' && !q.length && !labor.test(text) && !/headcount|jobs|employee[s]? replaced/i.test(text)) metric=metricNames.find(k=>k==='coverage'||k==='adoption')||metric;
- const autonomy=workflow(text);
+ const operation=workflow(text,actions),autonomy=operation.autonomy;
  const qualifiers=terms(text,hedges);
+ if(operation.uncertain)qualifiers.push('uncertain frequency or scope');
+ if(q.length&&/(?:[<>≥≤]|\b(?:no (?:higher|lower|better|fewer|smaller|larger|worse) than|at (?:or|around)|beyond|exceeding|upwards of|in the region of|close to|approach\w*|underneath|approximately|roughly|almost|circa|in the vicinity of|not exceeding|at a minimum|at a maximum|or (?:higher|lower|less|more|better|greater|above|below))\b)/i.test(wording))qualifiers.push('unclear bound');
  if(/\b(?:not|never|cannot|can't|without) (?:not|never|unable|impossible|unavailable|without|fail to)\b/i.test(text))qualifiers.push('ambiguous negation');
- if(/\b(?:not (?:yet |necessarily )?(?:guarantee|in every|available in every)|no guarantee|no longer|not yet|previously|formerly|used to|in the past)\b/i.test(text))qualifiers.push('timing or limited assurance');
+ if(/\b(?:not (?:yet |necessarily )?(?:guarantee|in every|available in every)|no guarantee|not yet|previously|formerly|used to|in the past)\b/i.test(text)||/\bno longer\b/i.test(text)&&!['independenceDenied','notRequired'].includes(operation.necessity))qualifiers.push('timing or limited assurance');
  const scope={
   generation:text.match(/\b(?:generation|gen)\s*([0-9]+)\b/i)?.[1],
   company:text.match(/\b(?:[Cc]ompany|[Ff]irm|[Vv]endor)\s+([A-Z][\w-]*)\b/)?.[1],
@@ -150,9 +204,9 @@ function describe(text) {
  };
  if(/^(?:was|were|is|are|has|had|uses?|will|does|in|for|on|that|and|the|accuracy|achieves?|achieved|version|report\w*|measured|results?|test\w*|found|model|system|to|can|not|claims?|said)$/i.test(scope.product))delete scope.product;
  for(const k of Object.keys(scope))if(!scope[k])delete scope[k];
- return {q,metric,metricNames,measure:semantics(text,metric,q[0]),actions,scope,autonomy,qualifiers,
+ return {q,intervals,metric,metricNames,measure:semantics(wording,metric,q[0]),actions,scope,operation,autonomy,qualifiers,
    stage:future.test(text)?'planned':stage.test(text)?'experimental':'present',
-   negated:negation.test(text.replace(/\b(?:no more than|no less than|not only|does not require (?:a )?human)\b/ig,'')),
+   negated:negation.test(wording.replace(requirement,'').replace(/\b(?:no more than|no less than|not only|does not require (?:a )?human)\b/ig,'')),
    component:component(text),thirdParty:supply.test(text),proprietary:own.test(text),
    available:availability.test(text),comparison:comparison.test(text),safety:safety.test(text),
    expertise:expertise.test(text),benefit:benefit.test(text),labour:labor.test(text),
@@ -160,7 +214,7 @@ function describe(text) {
 }
 // Preserve exact spans. Never copy a number from another clause.
 const boundary=/(?:[.!?](?=\s|$)|[;\n])+|(?:(?:,\s*|\s+)(?:and|but|while|also|yet|however)\b\s+|,\s+)(?=(?:(?:it|our ai|the (?:system|model|product)|we|can|now|also|independently|automatically|fully|only|does not|did not|do not|never|cannot|not|is|was|were|has not|will)\s+)*(?:[a-z-]*ai\b|develop|licens|host|train|built|deploy|integrat|generat|cut|reduc|sav|increas|detect|predict|writ|compos|draft|summari|translat|provid|requir|process|achiev|block|use|offer|creat|improv|support|assist|recommend|approv|manag|automate|automat|eliminat|has\b|is\b|are\b|deliver|claim|reach|handl|resolv|identif|diagnos|track|monitor|operat|outperform|earn|perform|work|did\b|does\b|can\b|could\b|fail|replac|lower|boost|classif|never\b|no\b|\d+\s*%))/gi;
-function segments(input) {
+function segments(input,evidence=false) {
  const rows=[];let start=0,separator='';
  function take(end){
   const part=input.slice(start,end),text=part.trim();
@@ -170,6 +224,10 @@ function segments(input) {
  }
  for(const m of input.matchAll(boundary)){
   const lead=input.slice(start,m.index).trim();
+  // A bare second number shares the reporting verb. Keep multiple observations
+  // together until the excerpt identifies their samples or separate subjects.
+  if(evidence&&!/[.!?;\n]/.test(m[0])&&/^\d+(?:\.\d+)?\s*%/.test(input.slice(m.index+m[0].length))&&/\d\s*%/.test(lead))continue;
+  if(/\band\b/i.test(m[0])&&/\bbetween\s+[$£€]?[+-]?[\d.,]+\s*(?:%|[\w -]+)?$/i.test(lead))continue;
   if(!/[.!?;\n]/.test(m[0])&&(/^(?:it|we|our ai|the (?:model|platform|system|tool))$/i.test(lead)||
     m[0].includes(',')&&/^(?:if|unless|when|where|under|subject to|provided)\b/i.test(lead)))continue;
   take(m.index);start=m.index+m[0].length;separator=m[0];
@@ -182,22 +240,23 @@ const titles={testing:'Test coverage',ownership:'Technology ownership',integrati
  availability:'Availability',comparison:'Comparative performance',safety:'Safety or safeguards',expertise:'Professional expertise',
  adoption:'Scale of adoption',capability:'Specific AI capability',none:'No specific AI representation'};
 function facets(text,d,related) {
- if(!related || /\?$/.test(text) || /\b(?:vision|mission|dream|aspire|future of|impact of ai|revolutionary|transformative)\b/i.test(text)&&!d.actions.length&&!d.q.length&&!d.available&&!d.proprietary)return ['none'];
+ const numeric=d.q.length||d.intervals.length;
+ if(!related || /\?$/.test(text) || /\b(?:vision|mission|dream|aspire|future of|impact of ai|revolutionary|transformative)\b/i.test(text)&&!d.actions.length&&!numeric&&!d.available&&!d.proprietary)return ['none'];
  const kinds=[];
  if(/\b(?:benchmark|test results?|study|evaluation)\b/i.test(text)&&/\b(?:all|every|complete|representative|unselected)\b/i.test(text))kinds.push('testing');
  if(d.proprietary||d.thirdParty)kinds.push('ownership');
- if(d.autonomy!=='unspecified'||d.labour&&!d.q.length)kinds.push('autonomy');
- if(d.q.length && d.metric==='coverage')kinds.push('coverage');
- if(d.metric==='adoption'&&d.q.length)kinds.push('adoption');
- if(!d.comparison&&(d.benefit&&!performance.has(d.metric)&&(d.metric||d.q.length||/\b(?:sav(?:e[sd]?|ings)|cheaper|faster|efficien\w*)\b/i.test(text))||d.q.length&&money.has(d.metric)))kinds.push('benefit');
- if(!d.comparison&&performance.has(d.metric)||d.q.length&&!d.metric)kinds.push('performance');
+ if(d.autonomy!=='unspecified'||d.labour&&!numeric)kinds.push('autonomy');
+ if(numeric && d.metric==='coverage')kinds.push('coverage');
+ if(d.metric==='adoption'&&numeric)kinds.push('adoption');
+ if(!d.comparison&&(d.benefit&&!performance.has(d.metric)&&(d.metric||numeric||/\b(?:sav(?:e[sd]?|ings)|cheaper|faster|efficien\w*)\b/i.test(text))||numeric&&money.has(d.metric)))kinds.push('benefit');
+ if(!d.comparison&&performance.has(d.metric)||numeric&&!d.metric)kinds.push('performance');
  if(d.available)kinds.push('availability');
  if(d.comparison)kinds.push('comparison');
  if(d.safety)kinds.push('safety');
  if(d.expertise)kinds.push('expertise');
  if(!((d.proprietary||d.thirdParty)&&d.negated)&&/\b(?:uses?|deploys?|integrat\w*|powered by|runs? on|embedded|implemented|incorporat\w*)\b/i.test(text)&&ai.test(text))kinds.push('integration');
- if(d.actions.length&&!(d.actions.every(k=>k==='approve')&&/\bapproval\b/i.test(text))&&d.autonomy==='independent'&&!d.labour&&!d.q.length&&!d.safety&&!d.expertise&&!d.available&&!d.benefit)kinds.push('capability');
- if(d.actions.length&&kinds.includes('integration')&&!kinds.includes('autonomy')&&!d.q.length&&!d.safety&&!d.expertise)kinds.push('capability');
+ if(d.actions.length&&!(d.actions.every(k=>k==='approve')&&/\bapproval\b/i.test(text))&&d.autonomy==='independent'&&!d.labour&&!numeric&&!d.safety&&!d.expertise&&!d.available&&!d.benefit)kinds.push('capability');
+ if(d.actions.length&&kinds.includes('integration')&&!kinds.includes('autonomy')&&!numeric&&!d.safety&&!d.expertise)kinds.push('capability');
  if(!kinds.length && (d.actions.length || capability.test(text) || /\b(?:exists?|does not exist)\b/i.test(text)))kinds.push(d.actions.length?'capability':'integration');
  return kinds.length?[...new Set(kinds)]:['none'];
 }
@@ -230,7 +289,8 @@ function split(input,context={}) {
       context:inherited?'AI context inherited from a related clause':context.aiContext===true?'AI context confirmed by reviewer':'',
       company:context.company||null,product:scope.product||null,audience:context.audience||facts.endUser,claimDate:context.claimDate||null,
       scope,scopeConflict:Object.keys(facts.scope).some(k=>context.scope?.[k]&&String(context.scope[k]).toLowerCase()!==facts.scope[k].toLowerCase()),stage:facts.stage,autonomy:facts.autonomy,qualifiers:facts.qualifiers,component:facts.component,negated,actions:facts.actions,
-      quantitative:measurable&&facts.q.length>0,measurement:measurable&&facts.q.length===1?facts.q[0]:null,
+      operation:facts.operation,interval:measurable?facts.intervals[0]||null:null,
+      quantitative:measurable&&(facts.q.length>0||facts.intervals.length>0),measurement:measurable&&!facts.intervals.length&&facts.q.length===1?facts.q[0]:null,
       metric:measurable?facts.metric:null,measure:measurable?facts.measure:null,ambiguousMetric:measurable&&facts.metricNames.filter(k=>performance.has(k)).length>1,wording:warning,requiredEvidence,
       impression:facet==='none'?'No bounded proposition isolated':(facts.stage==='present'?'Current':facts.stage==='planned'?'Planned':'Experimental')+' · '+titles[facet].toLowerCase()+
         (facet==='autonomy'?' ('+facts.autonomy+')':'')+(negated?' · negative wording':'')+(facts.qualifiers.length?' · qualified':'')});
@@ -240,5 +300,5 @@ function split(input,context={}) {
  if(result.length>D.config.limits.units)throw RangeError('Too many distinct claims. Submit a shorter passage.');
  return result;
 }
-Object.assign(D,{localNegation,noStaff,directions:Object.freeze(directions),describe,segments,split,ai,performance,negation});
+Object.assign(D,{operators,localNegation,noStaff,directions:Object.freeze(directions),describe,segments,split,ai,performance,negation});
 })(globalThis.DetectorRules);
