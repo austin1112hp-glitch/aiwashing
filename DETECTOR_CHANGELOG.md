@@ -1,5 +1,13 @@
 # Detector change log
 
+## scope-rules-2.2.1 • Final targeted patch • 22 December 2026
+
+* Preserve mathematical contradictions while reserving numerical overstatement proposals for worse performance. Excluded equality has a zero difference. All 96 historical threshold verdicts remain unchanged.
+* Distinguish zero completed tasks, zero human involvement and missing investigations. Apply source attribution to a supplied company name and keep independent observations separate. Keep sample counts attached to the relevant test.
+* Add 84 development checks and 118 browser checks per width. Replay the reviewed 2.2.0 release with its original expectations. No company scores or published datasets changed.
+
+[Report](FINAL_PATCH_REPORT.md) · [Manifest](development/phase1_2_1-manifest.json) · [Recorded outputs](development/phase1_2_1-results.json)
+
 ## scope-rules-2.2.0 • Phase 1.2 • 22 December 2026
 
 * Separate a denial of autonomy from denial of the underlying task. Carry active and passive test context to the associated observation. Preserve separate measurements.

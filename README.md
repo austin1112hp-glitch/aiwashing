@@ -1,14 +1,12 @@
 # AI Claim Review
 
-## Phase 1.1 detector
+## Claim checker
 
-Open [Check a claim](claims.html) for the local scope-rules-2.1.0 checker. See the [reliability report and reproduction instructions](PHASE1_1_REPORT.md), [current method](DETECTION_METHODOLOGY.md) and [pinned files](development/phase1_1-manifest.json). The [Phase 1 report](PHASE1_REPORT.md) covers the previous checker. The earlier pilot still uses rules-1.1. No independent validation of this revision has been performed.
+Open [Check a claim](claims.html) for the local scope-rules-2.2.1 checker. See the [patch report and reproduction instructions](FINAL_PATCH_REPORT.md), [current method](DETECTION_METHODOLOGY.md) and [pinned files](development/phase1_2_1-manifest.json). Previous releases are documented in [Phase 1](PHASE1_REPORT.md), [Phase 1.1](PHASE1_1_REPORT.md) and [Phase 1.2](PHASE1_2_REPORT.md). The earlier pilot still uses rules-1.1. No independent validation of this revision has been performed.
 
-Run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1 -VerifyHistory` in a full checkout containing the Phase 1 commit. The [browser suite](phase1-tests.html) also works without Git. The historical releases are accessible by commit ID without local tags.
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1 -VerifyHistory` in a full checkout containing the earlier detector commits. The [browser suite](phase1-tests.html) also works without Git. The historical releases are accessible by commit ID without local tags.
 
 ## Current platform
-
-The [claim checker](claims.html) uses scope-rules-2.2.0. The [Phase 1.2 report](PHASE1_2_REPORT.md) explains the semantic corrections, limitations and local replay steps. See the [technical method](DETECTION_METHODOLOGY.md) for the decision rules.
 
 Use [new claim analysis](claims.html), [interactive findings](findings.html), [validation and reproducible experiments](validation.html) or [guided practice](practice.html). See the [prior platform report](platform-report.md) for its snapshot counts, queue, verification limits and rebuild steps. The older implementation and reassessment reports describe previous snapshots.
 
