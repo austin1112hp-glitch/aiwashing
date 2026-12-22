@@ -13,7 +13,7 @@ if ($proc.ExitCode -ne 0) { throw 'Browser failed' }
 $html = [IO.File]::ReadAllText($dump)
 $match = [regex]::Match($html,'(?s)<script type="application/json" id="report">(.*?)</script>')
 if (!$match.Success) { throw "No test report. Inspect $dump" }
-$json = $match.Groups[1].Value
+$json = $match.Groups[1].Value.Replace("`r",'').TrimEnd()
 $result = ConvertFrom-Json $json
 if (!$result.passed -or $result.failures.Count) { throw "Tests failed. $($result.failures -join ', ')" }
 if ($Record) {

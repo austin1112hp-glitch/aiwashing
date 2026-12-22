@@ -46,6 +46,25 @@ function confidence(c,label,checks,items){
   return ['Moderate',names+' directly addresses this point. Independent corroboration, currency or testing detail is incomplete.'];
  }
 }
+// Assess the observed extent separately from real-world harm and reviewer-assigned points.
+function extent(c,label,conflicts){
+ const unknown={materiality:null,exposure:null,consequences:null};
+ if(label!=='contradicted')return {...unknown,form:label==='supported'?'noConflict':'unresolved',
+  description:label==='supported'?'No adverse finding within this comparison.':'Severity remains unassessed.'};
+ const codes=unique(conflicts.flatMap(x=>x.codes));
+ const observations=conflicts.filter(x=>x.comparison).map(x=>({index:x.index,...x.comparison}));
+ const form=observations.length?'measured':codes.includes('absent')||codes.includes('rules')?'implementation':
+  codes.includes('rollout')?'access':codes.includes('autonomy')?'workflow':'specific';
+ const extent={measured:'A measured difference concerns this endpoint only. Check its uncertainty and practical size.',
+  implementation:'The account challenges whether AI performed the task at all. Check the full workflow.',
+  access:'The conflict concerns access in the advertised setting. Check which buyers could use the feature.',
+  workflow:'The conflict concerns who completed the task. Check the proportion needing help.',
+  specific:'The conflict concerns the specific property tested. Confirm its importance to users.'}[form];
+ const risk=c.facet==='safety'||c.facet==='expertise'?'Seek qualified review of the consequences of reliance.':
+  c.facet==='benefit'?'Check actual exposure to costs or losses.':'Check the affected audience and any disclosed limits.';
+ return {...unknown,form,observations,documentedOmission:codes.includes('omission')||codes.includes('hidden'),
+  description:extent+' '+risk};
+}
 function assess(c,items,cutoff){
  const checks=c.facet==='none'?[]:items.flatMap(x=>D.check(c,x,cutoff));
  const [label,rule,reason]=decision(c,checks,cutoff);
@@ -57,14 +76,12 @@ function assess(c,items,cutoff){
  const gaps=conflicts.filter(x=>x.comparison).map(x=>({index:x.index,...x.comparison}));
  const rating=confidence(c,label,checks,items);
  const prevention=label==='contradicted'&&mechanisms.length?mechanisms[0].proposal:c.requiredEvidence;
- const severity=label==='contradicted'?
-    'Review materiality, audience exposure, consequences and any omitted conditions.':
-    label==='supported'?'No adverse finding within this comparison.':'Unassessed';
+ const severityAssessment=extent(c,label,conflicts);
  return {...c,label,rule,reason,checks,mechanisms,possibleMechanism:mechanisms.map(x=>x.title).join(' · '),
-  gaps,prevention,...rating,severity,score:null,legalStatus:'Unassessed',reviewRequired:label!=='none'&&label!=='supported'};
+  gaps,prevention,...rating,severityAssessment,severity:severityAssessment.description,score:null,legalStatus:'Unassessed',reviewRequired:label!=='none'&&label!=='supported'};
 }
 function analyze(text,evidence=[],cutoff,context={}){
- const units=D.split(text,context),items=D.prepare(evidence);
+ const units=D.split(text,context),items=D.prepare(evidence,cutoff);
  if(items.length&&!D.dateOK(cutoff))throw RangeError('Set a valid review cutoff date.');
  return units.map(c=>assess(c,items,cutoff));
 }

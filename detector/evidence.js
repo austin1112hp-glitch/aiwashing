@@ -7,7 +7,7 @@ function reference(url) {
  const m=/^https?:\/\/([a-z0-9]+(?:[.-][a-z0-9]+)*)(?::\d{1,5})?(?:[/?#][^\s\\]*)?$/i.exec(url||'');
  return m?m[1].toLowerCase().replace(/^www\./,''):'';
 }
-function prepare(evidence){
+function prepare(evidence,cutoff){
  if(!Array.isArray(evidence)||evidence.length>D.config.limits.sources)throw RangeError('Supply at most 20 evidence passages.');
  const items=evidence.map((item,i)=>{
   const text=item.text??item.excerpt??'';
@@ -20,13 +20,15 @@ function prepare(evidence){
  const parents=items.map(x=>x.index), owner=new Map();
  const find=i=>parents[i]===i?i:find(parents[i]);
  for(const x of items){
+  if(!x.host||!x.text.trim()||!dateOK(x.date)||x.date>cutoff||!D.config.sourceTypes.includes(x.source))continue;
   const keys=[x.host&&'host:'+x.host,x.origin&&'origin:'+normal(x.origin),x.text.trim()&&'text:'+normal(x.text).replace(/[^\p{L}\p{N}]/gu,'')];
   for(const k of keys.filter(Boolean)){
    if(owner.has(k))parents[find(x.index)]=find(owner.get(k));
    else owner.set(k,x.index);
   }
  }
- return items.map(x=>({...x,cluster:find(x.index)+1}));
+ const interested=new Set(items.filter(x=>x.source==='issuer'||x.independent===false).map(x=>find(x.index)));
+ return items.map(x=>({...x,cluster:find(x.index)+1,dependent:interested.has(find(x.index))}));
 }
 const uncertain=/\b(?:uncertain|inconclusive|no (?:reliable )?evidence|no significant|not statistically|not significant|unconfirmed|not verified|not tested|not evaluated|could not (?:confirm|verify|determine)|insufficient|unclear|unknown|unverified|alleg\w*|disputed|reported by the company|(?:company|issuer|vendor|seller|manufacturer) (?:stated|said|reported|says|claims|announced|advertised)|no independent|claimed|promised|advertised|would|may|might|could be|denied|denies)\b/i;
 const mismatch=/\b(?:wrong (?:product|version)|different (?:product|model|version|population|cohort|denominator|period|task|test set|benchmark|time period)|not comparable|obsolete|outdated|superseded|last year|previously|old systems?|prior versions?|earlier versions?)\b/i;
@@ -57,6 +59,8 @@ function compareScope(c,item,p){
  const t=p.text, f=p.facts;
  const a=objects(c.text), b=objects(t);
  if(a.length&&b.length&&!overlaps(a,b))return irrelevant('The passage concerns a different object or workflow.');
+ if(/\b(?:no (?:\w+ ){0,2}(?:were |was )?(?:detected|found|observed|identified|reported)|not (?:unavailable|unable|absent|impossible)|(?:claim|promise|assertion) (?:of|that)|(?:was|is|were) (?:false|wrong|inaccurate|misleading|incorrect)|no errors? (?:at|with))\b/i.test(t))
+   return partial('polarity','Distinguish a statement about a claim or a negative result from an observed capability.');
  if(mismatch.test(t))return skip('mismatch','The passage signals a scope mismatch.');
  const fields=['company','product','version','region','tier','task','population','denominator','period','conditions','comparator','horizon','baseline','unit','metric','audience'];
  const given={...item.scope};
@@ -80,14 +84,14 @@ function compareScope(c,item,p){
  if(c.claimDate && item.date>c.claimDate && item.coversClaimDate!==true && !(item.observedFrom&&item.observedUntil))return skip('later','A later publication needs explicit confirmation that it covers the original claim date.');
  if(c.claimDate && c.facet==='availability' && c.stage==='present' && /\b(?:since then|subsequently|later|now available|new version)\b/i.test(t)&&!item.coversClaimDate)return skip('later','A later release cannot verify availability at the time of advertising.');
  if(!target.period&&f.scope.period&&!c.quantitative&&!item.coversClaimDate)return partial('period','A dated observation needs a matched claim period.');
+ if(item.current===false)return skip('outdated','Source marked as outdated for the comparison.');
+ if(item.limitations && item.limitationsResolved!==true)return partial('limitations','Review the supplied limitations before relying on this observation.');
  if(c.quantitative && (item.representative===false || item.sampleAdequate===false || item.uncertaintyResolved===false))return partial('sample','The sample, uncertainty or representativeness needs review.');
  if(selective.test(t)&&c.facet!=='testing'&&!f.negated)return indirect('selection','Selected results may hide failures. Obtain the full test series.');
  if((demo.test(t)||f.stage==='experimental')&&!demo.test(c.text)&&!absentRelease.test(t))return partial('demo','A demonstration or trial does not establish production use.');
  if(f.stage==='planned'&&!absentRelease.test(t))return partial('projection','A prediction or roadmap is not an achieved result.');
  if(uncertain.test(t)||/\b(?:did not|does not|could not|failed to) (?:test|measure|confirm|establish|verify|assess|prove|evaluate|find)\b/i.test(t)||/\b(?:not|never) (?:confirmed|measured|demonstrated|established|proven|verified|tested)\b/i.test(t))return partial('uncertain','Attribution, uncertainty or lack of testing prevents a direct comparison.');
  if(limited.test(t)&&!(c.facet==='availability'&&broad.test(c.text)&&/\b(?:omitted|failed to disclose|concealed|did not disclose)\b/i.test(t))&&!limited.test(c.text)&&!absentRelease.test(t))return indirect('restriction','The passage describes narrower conditions. Check the offer for a missing qualification.');
- if(item.current===false)return skip('outdated','Source marked as outdated for the comparison.');
- if(item.limitations && item.limitationsResolved!==true)return partial('limitations','Review the supplied limitations before relying on this observation.');
  return null;
 }
 function comparison(c,item,p){
@@ -160,6 +164,8 @@ function qualitative(c,item,p){
    }
    if(/\b(?:human|manual|staff) (?:review|approval|assistance|intervention|oversight|supervision) (?:is |was )?(?:not |never )required\b/i.test(t))return outcome('support','noStep','The record explicitly rules out a required human step.');
    if(f.autonomy==='qualified'&&c.autonomy==='independent')return outcome('conflict','qualified','The account explicitly denies independent operation.',['autonomy']);
+   if(c.autonomy==='independent'&&sameTask&&/\bwith (?:human|staff|manual) (?:supervision|approval|oversight|review)\b/i.test(t)&&!neg)
+    return outcome('conflict','supervision','The matched operation included supervision despite a promise of independent completion.',['autonomy']);
    if(human){
     if(/\b(?:for testing|to evaluate|for quality|audit purposes|optional|occasionally)\b/i.test(t)||
        /\b(?:humans?|staff|employees?|agents?) (?:review|check|approve)\w*/i.test(t)&&!/\b(?:must|have to|had to|required|necessary|mandatory|every|all|instead)\b/i.test(t))
@@ -199,8 +205,10 @@ function qualitative(c,item,p){
   case 'performance':
   case 'adoption':return partial('metric','Specify the result, unit and comparator.');
  }
- if(/\b(?:by hand|manually|(?:humans?|staff|employees?|workers?) (?:generate|write|draft|process|classif|detect|complete|answer)\w*)\b/i.test(t)&&!D.ai.test(t))
+ if(/\b(?:by hand|manually|by (?:the )?(?:team|humans?|staff|employees?|workers?)|(?:humans?|staff|employees?|workers?) (?:generate|write|draft|process|classif|detect|complete|answer)\w*)\b/i.test(t)&&!D.ai.test(t))
   return partial('actor','The passage may describe work by a person rather than the AI.');
+ if(neg&&!broad.test(c.text)&&/\b(?:one (?:sample|case|test|occasion)|a single|once|sometimes|occasionally)\b/i.test(t))
+   return indirect('exception','One failure is compatible with a non-universal capability.');
  if(absent&&c.facet==='capability')return direct(false,'absent','The advertised AI operation is explicitly absent.',[fixed.test(t)?'rules':'absent']);
  if(!sameTask)return irrelevant('No matching action on the claimed task.');
  if(objects(c.text).length&&!subject)return partial('object','The action is similar but its object is unconfirmed.');
@@ -213,7 +221,7 @@ function qualitative(c,item,p){
 }
 function check(c,item,cutoff){
  const base={id:item.id,index:item.index,source:item.source,url:item.url,date:item.date,cluster:item.cluster,
-   independent:item.source!=='issuer'&&item.independent!==false,verifiedOrigin:!!item.origin&&item.independent===true};
+   independent:!item.dependent,verifiedOrigin:!!item.origin&&item.independent===true};
  const reject=(rule,reason)=>[{...base,...skip(rule,reason)}];
  if(!item.text.trim()||!item.pieces.length)return reject('empty','Supply a focused excerpt.');
  if(!D.config.sourceTypes.includes(item.source)||!item.host||!dateOK(item.date))return reject('provenance','Provide an attributable source, a valid URL and a full publication date.');
