@@ -1,5 +1,12 @@
 # Detector change log
 
+## scope-rules-2.2.4 • Phase 1.2.4 • 22 December 2026
+
+* Check possessive ownership of the test operator before accepting independent evidence. Keep ambiguous ownership unresolved.
+* Add 14 paired development checks and 70 browser checks per width. All 997 previous development checks and 567 browser checks per width still pass.
+
+[Report](PHASE1_2_4_REPORT.md) · [Manifest](development/phase1_2_4-manifest.json) · [Recorded outputs](development/phase1_2_4-results.json)
+
 ## scope-rules-2.2.3 • Phase 1.2.3 • 22 December 2026
 
 * Carry a question’s experimental scope forward to an unlabelled measurement. Keep explicit versions separate.

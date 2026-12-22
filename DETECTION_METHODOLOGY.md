@@ -1,6 +1,6 @@
 # How the checker evaluates a claim
 
-Phase 1.2.3 • scope-rules-2.2.3 • mechanisms-1.0 • evidence-1.2 • directory rubric 2
+Phase 1.2.4 • scope-rules-2.2.4 • mechanisms-1.0 • evidence-1.2 • directory rubric 2
 
 ## What counts as AI washing
 
@@ -47,7 +47,7 @@ The earlier [audit](DETECTOR_TECHNICAL_AUDIT.md) explains why a textual conflict
 
 **Context.** Within one supplied excerpt, nearby statements about versions, samples, measurements, settings, dates or limitations can be attached to an observation. Explicit back references usually attach to the preceding observation. Plural qualifications can apply to multiple results. Separately reported measurements retain their own scopes. The checker can carry identity into a short pronominal continuation. Ambiguous attachment or mismatched metadata can prevent a direct result. The trace includes linked text and original offsets. This is a local heuristic. Distant references, unknown names, shifts in speaker or more complex sequences can still be attached incorrectly. The match declaration cannot override a detected mismatch.
 
-When supplied, the company name is matched as literal text with common capitalization, apostrophe and legal suffix variants. Role rules apply to this match. Independent testing **of** a company's product can count. Testing **by** the company cannot supply an outside vote. Ownership can precede or follow the result. The checker looks for the operator of the test and excludes unresolved ownership under `unclearOperator`. A laboratory doing its own tests of the vendor's product can still supply an independent observation. No corporate identity or affiliation is authenticated. Changing the company clears the affected source declarations.
+When supplied, the company name is matched as literal text with common capitalization, apostrophe and legal suffix variants. Role rules apply to this match. Independent testing **of** a company's product can count. Testing **by** the company cannot supply an outside vote. Ownership can precede or follow the result. The checker examines who owns the operator in phrases such as “its researchers ran their own tests.” It excludes unresolved ownership under `unclearOperator`. A laboratory doing its own tests of the vendor's product can still supply an independent observation. No corporate identity or affiliation is authenticated. Changing the company clears the affected source declarations.
 
 Recognized experimental counts stay with the test conditions and can carry a version across a sentence boundary. Wording such as “tested against 100 invoices” and “evaluated across 100 transactions” can describe an input sample. An explicit mismatch in the associated product, version or recognized task object excludes that result. For example, testing on 100 invoices gives a sample size. Processing 100 invoices per minute reports capacity. A direct processing or customer count can qualify without a test verb. Asking whether the system reaches a number or quoting a product page cannot establish that result. A count such as 90 of 100 needs a separate check of the numerator and denominator. Sample size alone establishes neither adequacy nor representativeness.
 
@@ -139,7 +139,7 @@ The optional function `ClaimEngine.deductions(result, judgments)` checks a revie
 
 ## Interface and reproducibility
 
-Load the four classic scripts in [manifest](development/phase1_2_3-manifest.json) order. In the checker console a reviewer can replay a saved JSON object with `ClaimEngine.review(packet)`. Use the same claim, context, passages and cutoff. Export includes raw inputs, derived results and a compatibility list of claim records. Only share excerpts suitable for the intended recipient.
+Load the four classic scripts in [manifest](development/phase1_2_4-manifest.json) order. In the checker console a reviewer can replay a saved JSON object with `ClaimEngine.review(packet)`. Use the same claim, context, passages and cutoff. Export includes raw inputs, derived results and a compatibility list of claim records. Only share excerpts suitable for the intended recipient.
 
 ```js
 ClaimEngine.review({
@@ -158,4 +158,4 @@ ClaimEngine.review({
 * The five source roles are test, official, customer, report and issuer. Optional evidence statuses accepted for comparison are observation, test, documentation and finding. Additional fields include origin, independent, original, current, narrow, limitations, limitationsResolved, sampleSize, representative, sampleAdequate and uncertaintyResolved. An explicit false for adequacy, representativeness or resolved uncertainty blocks measured comparisons. A positive sample size alone proves nothing.
 * Limits are 4,000 characters per text, 20 sources, 60 passages per source and 40 units. A dated cutoff is mandatory with evidence. The page defaults to the local day and exports that choice. Logic is deterministic for fixed inputs. No storage, provider credentials or automatic publication are required. Future discovery services can provide these packets after verification. Classification, reviewed scoring and approval remain separate steps.
 
-The [Phase 1.2.3 report](PHASE1_2_3_REPORT.md) records the current checks, comparisons and replay instructions. The [Phase 1.2.2 report](PHASE1_2_2_REPORT.md) covers the preceding corrections. The [previous patch report](FINAL_PATCH_REPORT.md) documents the numerical policy expectations. See the [Phase 1.2 report](PHASE1_2_REPORT.md) for the semantic checks, coverage changes and replay commands. See the [Phase 1.1 audit and report](PHASE1_1_REPORT.md) for adverse examples, coverage and remaining uncertainties. The [earlier development analysis](DEVELOPMENT_ANALYSIS.md) describes the Phase 1 release.
+The [Phase 1.2.4 report](PHASE1_2_4_REPORT.md) records the ownership checks and replay instructions. The [Phase 1.2.3](PHASE1_2_3_REPORT.md) and [Phase 1.2.2](PHASE1_2_2_REPORT.md) reports cover the preceding corrections. The [previous patch report](FINAL_PATCH_REPORT.md) documents the numerical policy expectations. See the [Phase 1.2 report](PHASE1_2_REPORT.md) for the semantic checks, coverage changes and replay commands. See the [Phase 1.1 audit and report](PHASE1_1_REPORT.md) for adverse examples, coverage and remaining uncertainties. The [earlier development analysis](DEVELOPMENT_ANALYSIS.md) describes the Phase 1 release.
