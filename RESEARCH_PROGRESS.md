@@ -1,0 +1,18 @@
+# Research update log
+
+## 2026-12-21 · Toronto
+
+- Inspected the 11-page static site, directory scoring, manual review, claim engine, pilot and their build/test dependencies. The 100 records have 142 distinct cited URLs. Existing directory assessments use linked historical deductions, and the policy counts, training material and findings share these records.
+- Froze the inputs and presentation from clean commit 4eb05b1ae661f4605456fa69a9668cf237a8e6a5 in releases/library-1.0.zip. Keep the legacy training material out of the new incident denominators. Frozen claim comparison baseline 1.1, pilot-1.0, directory rubric v2. No tuning.
+- Began direct checks of the old citation list and a separate search for 2025–26 events. Count incidents, keep proceedings separate from merits and record the precision of each event. All review in this pass is AI-assisted. Human adjudication remains outstanding.
+
+- Requested the 142 distinct legacy links directly. 129 returned extractable material and 13 did not. A returned page alone is not verification. Reviewed inclusion case by case and followed leads through orders, agency files, product notices and reporting in multiple languages.
+- Drafted 48 profiles including 7 separately tracked unresolved incidents. Captured source sections, limitations, review precision and event dates. Correct the Workado denominators, group the three Active Listening orders and retain a separate pilot exposure flag. Next are the remaining candidate checks, publication controls, interface and regression tests.
+
+- The candidate search added GTOHero, SafelyYou and a verified Evolv remedy update. Wrote 100 audit decisions and a release of 51 incidents with 80 cited documents. The 40 contemporary records include outcomes without a finding. Four earlier cases and seven unresolved matters have separate denominators. Nine investigations have visual evidence guides.
+- Published locally with immutability and relationship checks. Rebuilt browsing, homepage coverage, method, policy and findings. Checked the first desktop and mobile captures. Next are negative tests, export parity, provider staging, annotation and maintenance resources, browser tests and audit totals.
+
+- Preserved the first reconstruction and issued local 2.1 after checking the filed Workado complaint, official dates, Apple settlement administrator and two SEC dockets. Total now 81 documents. Same 51 incidents. Seven open matters are AW008, AW028, AW029, AW060, AW064, AW070 and AW076. US and UK coverage dominates. The Canadian sweep did not support a named contemporary entry.
+- Replaced the advanced exercise input with the dated collections. Kept withdrawn examples and original scoring dependencies in the v1 archive. Marked Base44 and Starkey as pilot overlap and kept all revised cases exposed. Independent human verification remains outstanding for all 51. No holdout, new validation result or change to scores.
+- Finished documentation, local evidence import, revision controls, exports and evaluation templates. Verified the sealed archive, 100 legacy anchors, 361 local page references, 16 invalid dataset variants, all library filters, deep links, CSV compatibility and the existing browser suites. Final v2.1 library checks passed 1,262 assertions per width, editorial checks 208 at 320, 390, 820 and 1,260 px. Screenshots in docs/library-2.1. No credential-pattern or encoding hits in the changed text files.
+- Local work complete. No remote publication or service activation. Start future updates with NEXT_UPDATE_PROMPT.md and the unresolved, archived and translation gaps in RESEARCH_AUDIT.md. Use the actual date of substantive review. Never recalculate company scores from the case list.

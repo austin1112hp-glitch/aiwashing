@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Append-only assessment event (future private review store)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "eventId",
+    "companyId",
+    "claimId",
+    "productId",
+    "asOf",
+    "sourceIds",
+    "outcome",
+    "confidence",
+    "rubric",
+    "score",
+    "reason",
+    "priorEventId",
+    "state"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "companyId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claimId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "productId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rubric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "parentAtReview": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "priorEventId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "caseIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "outcome": {
+      "enum": [
+        "current",
+        "historical",
+        "corrected",
+        "resolved",
+        "unresolved",
+        "unassessed"
+      ]
+    },
+    "score": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "moderate",
+        "limited",
+        null
+      ]
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "approved",
+        "rejected"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "outcome": {
+            "enum": [
+              "unresolved",
+              "unassessed"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "score": {
+            "type": "integer"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sourceIds": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

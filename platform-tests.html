@@ -64,7 +64,7 @@ notes.push(['insufficient_evidence','not_applicable','pending_review'].map(k=>k+
 [w,$]=await load('practice');
 accessible();for(let i=0;i<5;i++){$('choices').children[i%4].click();check($('feedback').textContent.length>60&&!$('next').hidden,'feedback');$('next').click();}
 check(w.document.querySelectorAll('input[type=checkbox]').length===7,'checklist');
-[w,$]=await load('policy');check(w.document.querySelectorAll('[data-frequency]').length===11&&$('policy-counts').textContent.includes('100 selected'),'policy statistics');check(w.document.querySelectorAll('.info-card>details').length>=14,'policy disclosure');
+[w,$]=await load('policy');check(w.document.querySelectorAll('[data-frequency]').length===11&&$('policy-counts').textContent.includes(w.CaseRelease.cases.filter(c=>c.collection==='current'&&!['civil','commitments','pending','reversed'].includes(c.status)).length+' contemporary'),'policy statistics');check(w.document.querySelectorAll('.info-card>details').length>=14,'policy disclosure');
 out.textContent=n+' passed at '+w.innerWidth+'px. '+notes.join(' · ');
 }catch(e){out.textContent='Failed after '+n+' '+e.message+' '+e.stack.slice(0,150);}
 })();

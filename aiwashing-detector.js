@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const A=globalThis.AIReview, catalog=globalThis.AIReviewCases, $=id=>document.getElementById(id), e=A.escapeHTML;
+const A=globalThis.AIReview, catalog=globalThis.CaseRelease, $=id=>document.getElementById(id), e=A.escapeHTML;
 let claims=[], lastReport=null;
 const fields={company:"company",industry:"industry",jurisdiction:"jurisdiction",reviewer:"reviewer",claimDate:"claim-date",claimSource:"claim-source",claimText:"claim-text",impact:"impact",context:"context"};
 function message(s){$("message").textContent=s;}
@@ -45,12 +45,18 @@ $("extract").addEventListener("click",()=>{
 try{const result=A.extract($("claim-text").value);claims=result.claims;renderClaims();stale();message(claims.length+" candidate claims identified. "+(result.omitted?result.omitted+" additional candidates omitted; split this document into smaller reviews.":"Confirm qualifiers and add any missed or non-English claims manually."));}catch(err){message(err.message);}
 });
 $("add-claim").addEventListener("click",()=>{if(claims.length>=30){message("Maximum 30 claims. Export this review and start another.");return;}const next=Math.max(0,...claims.map(c=>Number(c.id.slice(1))||0))+1;claims.push(A.blankClaim("","C"+next));renderClaims();stale();$("claim-list").lastElementChild.querySelector("textarea").focus();});
-catalog.cases.forEach(c=>{const o=document.createElement("option");o.value=c.id;o.textContent=c.id+" · "+c.company;$("case-example").append(o);});
+catalog.cases.filter(c=>c.collection!=="unresolved").forEach(c=>{const o=document.createElement("option");o.value=c.id;o.textContent=c.id+" · "+c.companies.join(" / ");$("case-example").append(o);});
 $("load-case").addEventListener("click",()=>{
-const c=catalog.cases.find(x=>x.id===$("case-example").value);if(!c){message("Choose a case first.");return;}
+const c=catalog.cases.find(x=>x.id===$("case-example").value&&x.collection!=="unresolved");if(!c){message("Choose a case first.");return;}
 const claim=A.blankClaim(c.claim);claim.rules=A.RULES.filter(r=>r.pattern&&r.pattern.test(c.claim)).map(r=>r.id);if(!claim.rules.length)claim.rules=["manual"];
-claim.origin="case";claim.evidence=c.outcome;claim.source=c.sources.map(s=>s.title+": "+s.url).join("\n");claim.evidenceDate=c.date;claim.response="Library limitations: "+c.limitations;claim.scopeNote="Library status: "+c.status+". Verify the underlying record and date basis.";
-fill({company:c.company,industry:c.industry,jurisdiction:c.country||"Cross-jurisdiction research",reviewer:$("reviewer").value,claimSource:c.sources[0]?.url||"",claimDate:"",claimText:c.claim,context:"Historical case "+c.id+"; research paraphrase. Source event "+c.date+" is not necessarily the claim publication date. Library snapshot "+catalog.version+".",claims:[claim]});
+const refs=c.sources.map(id=>catalog.sources.find(s=>s.id===id));
+claim.origin="case";
+claim.evidence=c.evidence;
+claim.source=refs.map(s=>s.title+" · "+s.url).join("\n");
+claim.evidenceDate=c.dates.latest.length===10?c.dates.latest:"";
+claim.response=c.response+" "+c.limits;
+claim.scopeNote=c.outcome+" Verify the underlying record and dates before use.";
+fill({company:c.companies.join(" / "),industry:c.industry,jurisdiction:c.jurisdiction,reviewer:$("reviewer").value,claimSource:refs[0].url,claimDate:c.dates.claim?.length===10?c.dates.claim:"",claimText:c.claim,context:"Retrospective example "+c.id+" · library v"+catalog.meta.version+". Claim date "+(c.dates.claim||"unknown")+". Latest event "+c.dates.latest+". Research paraphrase.",claims:[claim]});
 message("Loaded "+c.id+". Evidence remains unreviewed; dates and source status require confirmation.");
 });
 $("load-transparent").addEventListener("click",()=>{

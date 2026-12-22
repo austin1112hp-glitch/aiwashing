@@ -1,0 +1,50 @@
+{
+  "edition": "2.0",
+  "purpose": "Matched subclaims for teaching only. Read the referenced source in the release. Never input the assessment or scope to a predictor.",
+  "records": [
+    {
+      "id": "COMP-1",
+      "incident": "AW085",
+      "source": "S114",
+      "company": "Horizon Brands",
+      "claim": "The monitor uses AI processing.",
+      "scope": "The inquiry accepted chip and inspection evidence for the general hardware claim. This does not establish infant safety.",
+      "role": "exposed",
+      "assessment": "supported in cited scope",
+      "human": null
+    },
+    {
+      "id": "COMP-2",
+      "incident": "AW087",
+      "source": "S116",
+      "company": "Samsung",
+      "claim": "With AI Energy Mode and phone app controls, energy savings can reach up to 10%.",
+      "scope": "NAD accepted support for the qualified ceiling. It is neither a typical saving nor a result for every refrigerator.",
+      "role": "exposed",
+      "assessment": "supported in cited scope",
+      "human": null
+    },
+    {
+      "id": "COMP-3",
+      "incident": "AW088",
+      "source": "S117",
+      "company": "Microsoft",
+      "claim": "Copilot can summarize and draft content from files.",
+      "scope": "The express functionality had support. Do not extend the result to unrestricted retrieval or a quantified productivity gain.",
+      "role": "exposed",
+      "assessment": "supported in cited scope",
+      "human": null
+    },
+    {
+      "id": "COMP-4",
+      "incident": "AW110",
+      "source": "S247",
+      "company": "SafelyYou",
+      "claim": "The system alerts on-site staff within seconds.",
+      "scope": "NAD found reasonable support for staff notification, a different endpoint from a reduction in injuries.",
+      "role": "exposed",
+      "assessment": "supported in cited scope",
+      "human": null
+    }
+  ]
+}

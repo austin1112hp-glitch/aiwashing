@@ -20,7 +20,7 @@ const views=[
  ['Assessment coverage by sector',all,coverage(all,a=>a.sector),'Scored entries divided by entries in each analytical sector.'],
  ['Period of the concern',flag,group(flag,a=>a.scope.map(s=>({historical:'Historical',current:'Reviewed version',undated:'Continuity unknown'})[s]||s)),'A reviewed version may have since changed.'],
  ['Changes from v1 to v2',prior,group(prior,a=>a.score===a.originalScore?'Unchanged':a.score>a.originalScore?'Higher score':'Lower score'),'Previously flagged directory entries with an archived score.'],
- ['Historical library · mechanisms',cases,group(cases,c=>c.score===null?['Unscored']:types(c)),'Selected training scenarios, including disputed accounts. Categories overlap.'],
+ ['Archived library v1.0 · mechanisms',cases,group(cases,c=>c.score===null?['Unscored']:types(c)),'Original v1.0 training scenarios, including disputed accounts. Categories overlap.'],
  ['Coverage by industry',all,coverage(all,a=>a.industry),'Scored divided by total within industry. Very small samples are descriptive only.']
 ];
 const opt=(v,t)=>new Option(t,v);

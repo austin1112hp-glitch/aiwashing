@@ -21,7 +21,7 @@ $history|Add-Member reassessedOn $factorReview.reviewed_on -Force
 if($index.Count -ne 100){throw 'Historical scoring records missing'}
 $utf8=New-Object Text.UTF8Encoding($false)
 $datasetPath=Join-Path $root 'aiwashing-cases.json'
-$htmlPath=Join-Path $root 'aiwashingcases.html'
+$htmlPath=Join-Path $root 'library-v1.html'
 $dataset=Get-Content -Raw -Encoding UTF8 $datasetPath|ConvertFrom-Json
 $training=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'historical-case-training.json')|ConvertFrom-Json
 $proposals=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'historical-prevention.json')|ConvertFrom-Json

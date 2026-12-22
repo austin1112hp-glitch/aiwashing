@@ -1,3 +1,10 @@
 research-cache/
 research-backups/
 regression-result.html
+.env
+.env.*
+!.env.example
+*.local.env
+research-private/
+*.pem
+*.pfx

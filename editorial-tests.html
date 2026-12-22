@@ -81,6 +81,17 @@
   for(const b of all('[data-scene]')){b.click();examine(b.dataset.scene)}
   for(const o of [...modes.options].slice(1)){change(modes,o.value);examine(o.value)}
   await visit('aiwashingcases.html?mechanism=availability#dataset-controls');
+  check($('#AW026')&&all('.case-entry').every(e=>w.CaseRelease.cases.find(c=>c.id===e.id).mechanism.includes('availability')),'v2 availability filter');
+  for(const b of all('#study-list button')){
+   b.click();check($('#study a')?.hash&&$('#study figure li')&&!$('#study').textContent.includes('undefined'),'investigation figure');fit('v2 figure');
+  }
+  change($('#mechanism-filter'),'');
+  for(const b of all('#collections button')){
+    b.click();check(all('.case-entry').length===w.CaseRelease.counts[b.value],'full '+b.value);
+    all('.case-entry').forEach(el=>el.open=true);
+    await new Promise(r=>setTimeout(r,60));fit('v2 full profiles');
+  }
+  await visit('library-v1.html?mechanism=availability#dataset-controls');
   const visible=()=>all('.case-record:not([hidden])');
   check(visible().some(e=>e.id==='AW026')&&visible().every(e=>e.mechanisms.includes('availability')),'filtered cases');
   for(const b of all('[data-case]')){

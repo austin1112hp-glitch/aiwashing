@@ -61,7 +61,8 @@ $homePage=Get-Content -Raw -Encoding UTF8 (Join-Path $root 'index.html')
 if(!$method.Contains("$scored of $($rosters.Count) directory entries scored") -or !$homePage.Contains("$scored entries have a numerical assessment")){$errors.Add('Refresh counts with update-home-stats.ps1')}
 $screen=Get-Content (Join-Path $root 'aiwashingdetector.html') -Raw
 foreach($dependency in @('research-visuals.js','company-logos.js','screening-directory.js')){if($screen.IndexOf($dependency) -gt $screen.IndexOf('aiwashing-company.js')){$errors.Add("Screening dependency order: $dependency")}}
-$library=Get-Content (Join-Path $root 'aiwashingcases.html') -Raw
+& (Join-Path $PSScriptRoot 'publish-library.ps1') -Check
+$library=Get-Content (Join-Path $root 'library-v1.html') -Raw
 if(([regex]::Matches($library,'class="case-record"')).Count -ne 100){$errors.Add('Expected 100 historical case records')}
 if(([regex]::Matches($library,'class="case-factors"')).Count -ne 100){$errors.Add('Expected 100 factor decisions')}
 if(([regex]::Matches($library,'class="case-proposal"')).Count -ne 100){$errors.Add('Expected 100 case prevention proposals')}
@@ -71,4 +72,4 @@ foreach($file in Get-ChildItem (Join-Path $root 'assets/logos') -Filter '*.svg')
  if($svg -match '<script|onload=|onclick=|<foreignObject'){$errors.Add("Unsafe SVG: $($file.Name)")}
 }
 if($errors.Count){$errors | Write-Output;throw "$($errors.Count) site check failures"}
-Write-Output "Passed $($pages.Count) main pages, $checked local links and assets, unique IDs, navigation, script dependencies, 100 cases, notes and proposals. $($source.Count) remote logo mappings. $scored scores."
+Write-Output "Passed $($pages.Count) main pages, $checked local links and assets, unique IDs, navigation, script dependencies, 100 archived cases, notes and proposals. $($source.Count) remote logo mappings. $scored scores."

@@ -1,0 +1,40 @@
+# What would an independent test show?
+
+## Frozen systems and the target
+
+The unit is a representation about one version, audience, task and period. A misleading overall impression may coexist with a functioning component. Intent, legality and company-wide honesty are outside the target. Do not use a directory score as a label.
+
+Keep the [original build](releases/library-1.0.zip), commit 4eb05b1ae661f4605456fa69a9668cf237a8e6a5, including configuration, examples, [pilot inputs](evaluation-data.js) and [predictions](pilot-results.json). The exact engine identifier is rules-1.1. Directory rubric 2, mechanism revision 2.1, pilot-1.0 and library editions are separate. Compare normalised Git blobs when line endings differ. The frozen archive checksum is in the changelog.
+
+| Experiment | Admissible input | What it measures |
+|---|---|---|
+| Claim language | Dated public words, properly licensed, with no verdicts or evidence | Flags for review. A keyword hit cannot determine deception. |
+| Evidence comparison | Claim plus pre-cutoff, version-matched passages, dates and provenance flags | rules-1.1 splits and matches language using hand-written checks. A person selects passages and confirms comparability. This tests conditional classification. |
+| End-to-end monitoring | Claims plus a separately frozen retrieval corpus, provider logs and a fixed budget | Future evaluation including retrieval misses. No such live system is operating. |
+| Retrospective explanation | Order, defenses, outcomes, corrections and technical records | Library analysis and curated directory judgments. Exclude this material from prospective prediction. |
+
+The separate advanced review uses structured user inputs. The company explorer calculates with stored evidence and editorial factor choices. Automated arithmetic, string matching and interface tests cannot validate these choices.
+
+## Exposure audit and partitioning
+
+* Treat all 100 old IDs as exposed to rule development, scoring refinement or demonstrations. There is no dependable per-record development log proving any was untouched. The explicit historical links are Alphabet AW053, Apple AW026, IBM AW054, Meta AW091, Microsoft AW088, Tesla AW043 and Thomson Reuters AW046. Four are outside the rebuilt case set. Their directory calculations remain frozen.
+* All published profiles, consultation sources and editorial examples are exposed, including newly added cases. Pilot P01 Base44 and P02 Starkey share incidents and decision sources with AW108 and AW109. The other pilot companies are Proton, Perplexity, Cohere and Anthropic. Quarantine all six, even when names are absent from this release. Any earlier isolation check referred to its original inputs. Keep the pilot descriptive. Do not pool its metrics with the revised library.
+* [Four comparison subclaims](research/comparisons.json) document supported assertions in the same advertisements or systems as narrower concerns. Each points to a source and its exact scope. They help teach false positives. They are selected on outcomes and share incidents with development material. They are ineligible for a blind test.
+* No untouched holdout is claimed. Freeze the next prospective protocol, cutoff, code commit, environments, random seed, hypotheses, sample size justification, cost cap and decision thresholds before any coding changes or access to labels. An independent custodian should sample a subsequent interval before exposing documents to developers. Keep the key and raw data outside Pages.
+* Build connected components across case IDs, aliases, parents, vendors, people, campaigns, near-duplicate claims, syndicated articles and shared underlying proceedings. Exclude any group touching development, pilot, rubric or exposed comparisons from the strict holdout. Deduplicate beyond URLs with entity resolution and human review. Treat the CMG chain as one group. Keep the separate SEC complaints sharing S036 together for partitioning. A second, explicitly longitudinal experiment may study seen companies separately.
+* Draw claims from routine advertising and filings as well as investigations. Match supported and challenged examples by market, language, sector, firm size, period, channel, measurable endpoint and evidence availability. Require positive support for controls. Absence of enforcement is inadequate. Include ordinary non-AI statements, genuinely ambiguous and incomplete evidence packets. Record sampling probabilities and missingness. A matched case-control design cannot estimate population precision without appropriate weighting.
+
+## Annotation and blinding
+
+1. For a prospective run, strip legal outcomes, case numbers, agency conclusions, obvious verdict words, URL paths, benchmark filenames and answer-bearing metadata. Mask identities consistently where compatible with task scope. Present independent technical observations from the same decision date. Keep retrieval snapshots fixed, with a later outcome window for reference review only. If the only evidence is a verdict, abstain or evaluate retrospectively.
+2. Two qualified reviewers, independent of the automated process and each other, complete separate copies of [the blank CSV](research/annotations.csv). Assign opaque IDs, randomize order, document language competence and conflicts. Do not show model predictions or ask the same model to supply human annotations. All published IDs have null human verification. The existing browser kappa importer uses its own JSON packets. This CSV is a protocol template, not a populated importer file.
+3. Reviewers mark target, scope match, affected people, evidence IDs, limitations, alternative interpretation, mechanism, confidence and one label. Use **supported** for material support in scope, **contradicted** for an evidenced contradiction, **mixed** for conflicting or partly supported readings, **insufficient** for weak or mismatched evidence, and **none** for no testable AI statement. A missing document alone cannot establish contradiction. Record regulatory status separately. Lock initial judgments, report agreement and Cohen’s kappa with label marginals, then resolve disagreements with a third reviewer and preserve dissent.
+4. Save predictions before unblinding. Prevent tuning on the test set. A revision requires another independent set. Monitor time drift, group contamination, languages and newly available evidence separately. Retrieving new documents cannot alter a completed run.
+
+## Analysis agreed in advance
+
+Publish counts for sampling, exclusions, unlabelled records, abstentions and evaluable decisions first. Report the full reference-by-prediction matrix including all five labels. For a predeclared binary comparison use contradicted as positive and supported as negative. Report other reference labels separately. Mixed, insufficient and none predictions on binary references are abstentions. Show both selective performance among decisions and a sensitivity analysis counting abstentions as errors. Separately assess referrals for human review with its own locked threshold.
+
+* TP and TN are correct positive and negative decisions. FP means flagging a supported claim. FN means accepting a contradicted one. Precision = TP/(TP+FP), recall = TP/(TP+FN), F1 = 2TP/(2TP+FP+FN), accuracy = (TP+TN)/decisions. FPR = FP/(FP+TN), FNR = FN/(FN+TP).
+* Assessment coverage = decisions / eligible labelled records. Abstention rate = abstentions / eligible labelled records. Also report missing-reference rates over sampled packets. Show undefined ratios as unavailable. These rates are separate from directory coverage.
+* Compare against keyword, majority-class and review-everything baselines under equal evidence budgets. Report by mechanism, jurisdiction, language and sector with denominators. Count related incidents once or use cluster resampling. Use 95% cluster-bootstrap intervals where enough independent groups exist, or Wilson intervals for independent binomial estimates. With sparse strata report raw counts and uncertainty without ranking. Include paired differences, review time and cost. No new accuracy estimate is justified yet.

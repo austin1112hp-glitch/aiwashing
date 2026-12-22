@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Published case regression checks</title>
+<body><pre id="out">Starting</pre><iframe title="Research page" height="750"></iframe>
+<script>
+(async()=>{
+ let d,w,n=0;
+ const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+ const check=(value,label)=>{if(!value)throw Error(label);n++};
+ const $=s=>d.querySelector(s),all=s=>[...d.querySelectorAll(s)];
+ frame.width=+new URLSearchParams(location.search).get('width')||1260;
+ async function visit(page){
+   await new Promise(resolve=>{frame.onload=resolve;frame.src=page});
+   w=frame.contentWindow;d=frame.contentDocument;
+ }
+ function choose(s,value){const el=$(s);el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}))}
+ function ids(){return all('.case-entry').map(el=>el.id)}
+ const tick=()=>new Promise(resolve=>setTimeout(resolve,15));
+ try{
+   await visit('aiwashingcases.html#AW060');
+   const {cases,counts,sources,audit}=w.CaseRelease;
+   const selected=key=>cases.filter(c=>c.collection===key);
+   check($('#AW060')?.open && ids().length===counts.unresolved,'deep link to allegations');
+   check(!$('.case-entry:not(#AW060)[open]'),'sibling disclosure');
+   for(const el of all('#collections button')){
+     const group=el.value,rows=selected(group);
+     el.click();check(ids().length===counts[group]&&counts[group]===rows.length,group);
+     for(const s of all('#archive-filters select:not(#case-sort)')){
+       for(const opt of [...s.options].slice(1)){
+         choose('#'+s.id,opt.value);
+         check(ids().length===Number($('#matches').textContent.split(' ')[0]),s.id+' count');
+         const key=s.id.split('-')[0];
+         if(key==='period')continue;
+         const matches=rows.filter(c=>['claim','action'].includes(key)?(c.dates[key]?.slice(0,4)||'Unknown')===opt.value:
+           key==='company'?c.companies.includes(opt.value):key==='mechanism'?c.mechanism.includes(opt.value):c[key]===opt.value);
+         check(ids().sort().join()===matches.map(c=>c.id).sort().join(),s.id+' '+opt.value);
+       }
+       choose('#'+s.id,'');
+     }
+     for(const opt of all('#case-sort option')){
+       choose('#case-sort',opt.value);
+       const sorted=ids().map(id=>rows.find(c=>c.id===id));
+       const rank=c=>opt.value==='company'?c.companies.join(' / '):opt.value==='strength'?c.strength:c.dates[opt.value]||'9999';
+       check(sorted.every((c,i)=>!i||rank(c).localeCompare(rank(sorted[i-1]))*(['latest','review'].includes(opt.value)?-1:1)>=0),'sort '+opt.value);
+     }
+     $('#formal').click();
+     check(ids().length===rows.filter(c=>['court','finding'].includes(c.status)).length,'adjudicated only');
+     $('#formal').click();
+   }
+   $('#collections button').click();
+   choose('#period-filter','Earlier claim resolved in period');
+   check(ids().includes('AW004')&&!ids().includes('AW104'),'older conduct');
+   choose('#period-filter','Claim in period');check(ids().includes('AW104')&&!ids().includes('AW004'),'new claim');
+   choose('#period-filter','First documented in period');check(ids().includes('AW011')&&!ids().includes('AW004'),'discrepancy dates');
+   choose('#case-search','detector workado');
+   choose('#mechanism-filter','performance');
+   check(ids().join()==='AW011','combined filters');
+   choose('#company-filter','Apple');check(ids().length===0,'conflicting filters');
+   $('button[type=reset]').click();await tick();check(ids().length===counts.current,'reset');
+   for(const c of cases){
+     w.location.hash=c.id;await tick();
+     const el=$('#'+c.id);
+     check(el?.open&&el.querySelector('.dossier')&&el.textContent.includes(c.limits),'profile '+c.id);
+     check(el.querySelectorAll('.case-refs a').length===c.sources.length && c.sources.every(id=>[...el.querySelectorAll('.case-refs a')].some(a=>a.getAttribute('href')===sources.find(s=>s.id===id).url)),'citations '+c.id);
+     check(!el.textContent.includes('undefined')&&el.querySelector('a[href="aiwashingcases.html#'+c.id+'"]'),'permalink '+c.id);
+   }
+   for(const a of audit.filter(x=>x.decision!=='rewritten')){
+     w.location.hash=a.id;await tick();
+     check(!$('#retired').hidden&&$('#retired a').getAttribute('href')==='library-v1.html#'+a.id,'archive '+a.id);
+   }
+   await visit('findings.html');
+   for(const group of all('#incident-scope option')){
+     choose('#incident-scope',group.value);
+     for(const opt of all('#incident-axis option')){
+       choose('#incident-axis',opt.value);
+       const labels=all('#incident-bars strong').map(el=>el.textContent.split(' / ').map(Number));
+       check(labels.every(([n,den])=>n<=den&&den===counts[group.value]),'denominator '+opt.value);
+       check(labels.reduce((sum,[n])=>sum+n,0)===selected(group.value).reduce((sum,c)=>sum+(opt.value==='mechanism'?c.mechanism.length:1),0),'sum '+opt.value);
+     }
+   }
+   await visit('aiwashingreview.html');
+   check(all('#case-example option').length===1+counts.current+counts.historical,'practice set');
+   check(!$('#case-example option[value="AW008"]'),'no unresolved training input');
+   $('#case-example').value='AW011';$('#load-case').click();
+   check($('#company').value==='Workado'&&$('#claim-date').value===''&&all('textarea').some(t=>t.value.includes('74.5%')),'mixed denominator example and partial date');
+   out.textContent=n+' passed at '+frame.width+'px';
+ }catch(e){out.textContent=n+' passed. FAILED '+e.stack}
+})();
+</script></body></html>

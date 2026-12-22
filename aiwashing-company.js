@@ -71,6 +71,11 @@ function report(a){
  const older=a.histories.slice(1).map(h=>'<details><summary>Additional historical concern · '+e(h.caseId)+'</summary><p>'+e(h.claim)+'</p><p>'+e(h.outcome)+'</p><p>'+math(h)+'</p><p>'+e(h.evidenceStatus)+' · '+e(h.sourceDate)+'</p><p>'+e(h.limitations)+'</p>'+sources(h.sources)+'</details>').join('');
  return fullReport(a).replace('</article>',older+'</article>');
 }
+function caseRevision(item){
+ const decision=globalThis.CaseRelease?.audit.find(entry=>entry.id===item.caseId)?.decision;
+ const label=decision==='rewritten'?'Revised case':decision==='archived'?'Archived for further review':decision==='excluded'?'Excluded from current library':'Review case status';
+ return '<a href="aiwashingcases.html#'+e(item.caseId)+'">'+e(item.caseId)+' · '+label+'</a>';
+}
 function render(a){
  const h=a.historical,r=a.review,claims=r?.claims||[];
  const claim=claims.find(c=>c.score===a.calculation.base&&a.score!==null)||claims.find(c=>c.research_pass_id==="coverage-2026-12-20"||c.research_pass_id==="platform-2.1")||claims[0];
@@ -91,6 +96,7 @@ function render(a){
  (a.score!==null&&a.score<100?'<p><strong>Why points were deducted</strong> '+short((history?h:claim)?.factor_notes?.[0])+'</p>':'')+
  (note?'<details class="scope-note"><summary>Scope and limitations</summary><p>'+e(note)+'</p></details>':'')+
  '<div class="principal">'+refs.slice(0,3).map((s,i)=>link('Source '+(i+1)+' · '+(H.safeURL(s.url)?s.url.split('/')[2].replace(/^www\./,''):'Reference'),s.url)).join(' &nbsp; ')+'</div></div></div>'+
+ (h?'<p class="meta">This assessment retains the evidence and scoring of the earlier review. The case library was revised separately. '+a.histories.map(caseRevision).join(' · ')+'</p>':'')+
  (a.recommendation?'<p class="evidence-callout"><a href="policy.html#policy-'+e(a.types[0])+'">Prevention proposal</a> · '+e(a.recommendation)+'</p>':'')+'</article>';
 }
 function openReport(){
@@ -110,7 +116,7 @@ if(a.review)return renderReview(a);
 const h=a.historical;
 let html=reportHead(a,h?'Historical assessment':'Research pending');
 html+=V.dashboard(a,{showGauge:false})+calculation(a)+eligibilityNote(a);
-if(h)html+='<details><summary>Claim, evidence and company response</summary><div><div class="compare"><div><h4>Claim</h4><p>'+e(h.claim)+'</p></div><div><h4>Documented evidence</h4><p>'+e(h.outcome)+'</p></div></div><h3>Qualifications and response</h3><p>'+e(h.limitations)+'</p><p class="meta">'+e(h.evidenceStatus)+' · Source event '+e(h.sourceDate)+'<br>'+e(h.dateBasis)+'</p>'+sources(h.sources)+'<p><a href="aiwashingcases.html#'+e(h.caseId)+'">Full historical case</a></p></div></details>';
+if(h)html+='<details><summary>Claim, evidence and company response</summary><div><div class="compare"><div><h4>Claim</h4><p>'+e(h.claim)+'</p></div><div><h4>Documented evidence</h4><p>'+e(h.outcome)+'</p></div></div><h3>Qualifications and response</h3><p>'+e(h.limitations)+'</p><p class="meta">'+e(h.evidenceStatus)+' · Source event '+e(h.sourceDate)+'<br>'+e(h.dateBasis)+'</p>'+sources(h.sources)+'<p><a href="library-v1.html#'+e(h.caseId)+'">Original historical assessment</a></p></div></details>';
 if(a.research||a.primaryClaims.length||a.relatedEvidence.length)html+='<details><summary>Collected sources and research leads</summary><div>'+discovery(a)+'</div></details>';
 if(h)html+='<details><summary>Why this score?</summary><div><p>'+e(h.calculation)+'</p><p>'+e(h.extentDefinition)+'</p><p class="meta">'+e(h.interpretation)+'</p><p><a href="aiwashinginfo.html#scores">Score guide</a> · <a href="aiwashing-company-methodology.md">Full methodology</a></p></div></details>';
 return html+'</article>';

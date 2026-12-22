@@ -108,7 +108,7 @@ if($('case-feature')){
  const features=[
  ['AW004','Presto','Who entered the order?','inbox','Drive-through order','person','Staff intervention','The SEC counted orders where a person intervened. Changing the definition of intervention can change the impression of autonomy.'],
  ['AW026','Apple','The difference between a launch and a rollout','calendar','iPhone 16 launch','calendar','Oct 2024 to Mar 2025','NAD considered when buyers could actually use the promoted features. The decision came from an industry self-regulatory body.'],
- ['AW011','Workado','Which texts were tested?','seal','98% advertised','sample','About 53% in testing','The general-purpose test challenges the breadth of the claim. It does not measure performance on every type of writing.']
+ ['AW011','Workado','Which texts were tested?','seal','98% advertised','sample','74.5% mixed text','The complaint gives 74.5% overall on mixed non-academic text and 53.2% detection for its AI-written subset. The measures have different denominators.']
  ];
  section.hidden=false;
  section.innerHTML='<div class="switches" role="group" aria-label="Featured cases">'+features.map(([id,name],i)=>'<button type="button" data-case="'+id+'" aria-pressed="'+(!i)+'">'+name+'</button>').join('')+'</div><div id="case-spread" aria-live="polite"></div>';
