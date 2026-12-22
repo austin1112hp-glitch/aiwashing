@@ -3,6 +3,7 @@
 <body><pre id="out">Starting</pre><iframe title="Checker under test" height="840"></iframe>
 <script src="development/semantic-consistency.js"></script>
 <script src="development/patch-checks.js"></script>
+<script src="development/corrective-checks.js"></script>
 <script>
 (async()=>{
  const f=document.querySelector('iframe'),out=document.querySelector('#out');
@@ -12,13 +13,16 @@
  try{
   await new Promise(resolve=>{f.onload=resolve;f.src='claims.html'});
   const w=f.contentWindow,d=f.contentDocument,$=s=>d.querySelector(s),click=s=>$(s).click(),form=$('#checker');
+  const errors=[];
+  w.addEventListener('error',e=>errors.push(e.message));
+  w.addEventListener('unhandledrejection',e=>errors.push(String(e.reason)));
   const fit=()=>check(d.documentElement.scrollWidth<=d.documentElement.clientWidth+1,'overflow');
   let exported;
   w.URL.createObjectURL=()=> 'blob:example';
   w.HTMLAnchorElement.prototype.click=()=>{};
   const Blob=w.Blob;
   w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
-  check(w.ClaimEngine.version==='scope-rules-2.2.1','active detector');
+  check(w.ClaimEngine.version==='scope-rules-2.2.2','active detector');
   click('#example');form.requestSubmit();fit();
   check($('#answer mark').textContent==='98%','highlight');
   check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
@@ -77,7 +81,7 @@
   check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
   confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
   click('#download');
-  check(exported.version==='scope-rules-2.2.1'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  check(exported.version==='scope-rules-2.2.2'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
   edit('#product','A');
   check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
   click('#example');
@@ -144,7 +148,7 @@
    for(const article of articles)article.querySelector('summary').click();
    fit();click('#download');
    const {results,context,evidence}=exported,first=results[0],detail=articles[0].textContent;
-   check(exported.version==='scope-rules-2.2.1'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
+   check(exported.version==='scope-rules-2.2.2'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
     evidence[0].matched&&evidence[0].metric&&results.every((r,i)=>r.score===null&&articles[i].textContent.includes(r.confidenceReason))&&
     JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed company, confidence and replay');
    const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(x=>x.getAttribute('href'));
@@ -170,6 +174,32 @@
   edit('#company','Acme');
   check(!$('#answer article')&&!$('#download')&&!$('[name=independent]').checked&&!$('[name=matched]').checked&&!$('[name=metric]').checked,'identity change clears prior proposal and declarations');
   confirm();check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'identity correction suppresses proposal');
+  for(const [id,claim,passage,want,code='',company=''] of correctiveChecks.browser){
+   click('#example');
+   edit('#claim',claim);edit('#company',company);
+   edit('[name=source]',company?'report':'test');edit('[name=passage]',passage);
+   confirm();
+   const cards=[...d.querySelectorAll('#answer article')];
+   check(cards.map(a=>a.querySelector('.verdict').textContent).join()===Array.from(want,k=>labels[k]).join(),id+' verdict');
+   for(const card of cards)card.querySelector('summary').click();
+   fit();click('#download');
+   const {results,evidence,context}=exported,trace=results[0].checks,detail=cards[0].querySelector('details').textContent;
+   check(exported.claim===claim&&context.company===company&&evidence[0].text===passage&&evidence[0].matched&&evidence[0].metric&&
+    evidence[0].source===(company?'report':'test')&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed inputs and replay');
+   check(results.every((r,i)=>cards[i].querySelector('.rating-value').textContent.includes(r.confidence)&&
+     cards[i].textContent.includes(r.confidenceReason)&&r.checks.every(x=>cards[i].textContent.includes(x.reason)&&
+      passage.slice(x.start,x.end)===x.passage)),id+' confidence, explanation and provenance');
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(a=>a.getAttribute('href'));
+   check(results.flatMap(r=>r.mechanisms.map(m=>m.id)).join()===code&&results[0].policyEligible===!!code&&
+    links.join()===(code?'policy.html#policy-'+(code==='autonomy'?'automation':'performance'):''),id+' intervention');
+   if(id.startsWith('inquiry.'))check(results.every(r=>r.checks[0].stance==='partial')&&
+    detail.includes(id==='inquiry.C'?'research question':'did not examine or resolve'),id+' inquiry only');
+   if(company&&id!=='independent.lab')check(detail.includes('company or internal testing')&&trace.some(x=>!x.independent&&x.stance==='excluded'),id+' excluded issuer');
+   if(id.startsWith('scope.'))check(detail.includes('Related context')&&
+    (!passage.includes('version 2')||detail.includes('different product version'))&&
+    (id==='scope.A'||detail.includes('100 invoices')),id+' applicable experiment');
+  }
+  check(!errors.length,'checker errors '+errors.join(', '));
   for(const link of [help,policy]){
    await new Promise(resolve=>{f.onload=resolve;f.src=link});
    const page=f.contentDocument,topic=page.getElementById(link.split('#')[1]);

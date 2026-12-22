@@ -1,0 +1,3030 @@
+{
+  "version": "scope-rules-2.2.2",
+  "passed": 956,
+  "failures": [],
+  "unchangedChecks": "phase1_2_1-results.json",
+  "corrections": {
+    "version": "scope-rules-2.2.2",
+    "cases": [
+      {
+        "id": "inquiry.A",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study did not test whether the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 83,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 83,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.B",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study did not independently test whether the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 97,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 97,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.C",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study tested whether the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.A",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme's own tests showed 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 36,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.B",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 43,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.C",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 43,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "mixed.A",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy in its own tests. Independent researchers measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "rate",
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "contradicted",
+            "confidence": "Limited",
+            "mechanisms": [
+              "rate"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 43,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 45,
+                "end": 90,
+                "rule": "numeric.exact",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "mixed.B",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Independent researchers measured 72% accuracy. Acme achieved 98% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "rate",
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "contradicted",
+            "confidence": "Limited",
+            "mechanisms": [
+              "rate"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 45,
+                "rule": "numeric.exact",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              },
+              {
+                "id": "E1",
+                "start": 47,
+                "end": 90,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.A",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 against invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 36,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 38,
+                "end": 62,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.B",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 against 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.C",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 against 100 invoices. We measured 72% accuracy. Version 3 achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 68,
+                "end": 99,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.evaluate",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study did not independently evaluate whether the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 101,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 101,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.assess",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study did not independently assess whether the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 99,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 99,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.investigate",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The researchers investigated whether the AI processed invoices independently."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 76,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 76,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.unclear",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "It remains unclear whether the AI processed invoices independently."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 66,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 66,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.yes",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study found that the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "supported",
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 73,
+                "rule": "autonomous",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 73,
+                "rule": "task",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.after",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study tested whether the AI processed invoices without human intervention. It found that the AI processed invoices without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "supported",
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 79,
+                "end": 145,
+                "rule": "autonomous",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 79,
+                "end": 145,
+                "rule": "task",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.no",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "No invoices were processed without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted",
+          "insufficient"
+        ],
+        "expectedMechanism": "autonomy",
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "contradicted",
+            "confidence": "Moderate",
+            "mechanisms": [
+              "autonomy"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 53,
+                "rule": "qualified",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 53,
+                "rule": "manner",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.after-no",
+        "input": {
+          "claim": "Our AI processes invoices without human intervention.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study tested whether the AI processed invoices without human intervention. No invoices were processed without human intervention."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted",
+          "insufficient"
+        ],
+        "expectedMechanism": "autonomy",
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "contradicted",
+            "confidence": "Limited",
+            "mechanisms": [
+              "autonomy"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 79,
+                "end": 132,
+                "rule": "qualified",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 79,
+                "end": 132,
+                "rule": "manner",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.joined",
+        "input": {
+          "claim": "The AI detects fraud.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "Researchers examined whether the AI detects fraud and found that the AI detected fraud."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "capability",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 49,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 54,
+                "end": 86,
+                "rule": "task",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.direct",
+        "input": {
+          "claim": "AI processes documents independently.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The reviewers did not directly verify whether the model processed documents independently."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 89,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 89,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.actual",
+        "input": {
+          "claim": "AI detects fraud.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The study did not actually determine whether the AI detects fraud."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 65,
+                "rule": "investigation",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.verified",
+        "input": {
+          "claim": "AI processes documents independently.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "Investigators verified whether the AI processed documents independently."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient",
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 71,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 71,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "inquiry.number",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The laboratory assessed whether the AI achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 60,
+                "rule": "inquiry",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.confirmed",
+        "input": {
+          "claim": "AI processes documents independently.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The audit independently confirmed that AI processed documents independently."
+            }
+          ]
+        },
+        "expected": [
+          "supported",
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "autonomy",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 75,
+                "rule": "autonomous",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          },
+          {
+            "facet": "capability",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 75,
+                "rule": "task",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "finding.established",
+        "input": {
+          "claim": "AI detects fraud.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "Investigators established that the AI did not detect fraud."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "integration",
+        "actual": [
+          {
+            "facet": "capability",
+            "label": "contradicted",
+            "confidence": "Moderate",
+            "mechanisms": [
+              "integration"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 58,
+                "rule": "task",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.internal",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme recorded 98% accuracy during internal testing."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 50,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.evaluation",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme reported 98% accuracy based on its own evaluation."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 54,
+                "rule": "attributed",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.benchmark",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy in its internal benchmarks."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 53,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.conducted",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "According to tests conducted by Acme, the system achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 36,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 38,
+                "end": 70,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "independent.test",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Independent researchers tested Acme's AI and measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 66,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "independent.lab",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "An independent laboratory evaluated Acme's detector and measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "rate",
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "contradicted",
+            "confidence": "Limited",
+            "mechanisms": [
+              "rate"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 77,
+                "rule": "numeric.exact",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "independent.own",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Independent researchers conducted their own tests of Acme's system and measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 92,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.other",
+        "input": {
+          "claim": "Our AI achieves 91% precision.",
+          "context": {
+            "company": "North Ridge Inc."
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "North Ridge reached 89% precision during its own evaluation."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 59,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "origin.generic",
+        "input": {
+          "claim": "Our AI achieves 92% recall.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The vendor achieved 92% recall in its own trials."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 48,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "independent.other",
+        "input": {
+          "claim": "Our AI achieves 91% precision.",
+          "context": {
+            "company": "North Ridge"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "A laboratory measured 91% precision in its own tests of North Ridge’s AI."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 72,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "mixed.reverse",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy in its own tests. A separate lab measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 43,
+                "rule": "issuerTest",
+                "stance": "excluded",
+                "independent": false,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 45,
+                "end": 81,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.on",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 on 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 35,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 37,
+                "end": 61,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.using",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We evaluated version 2 using 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 41,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 43,
+                "end": 67,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.across",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 across 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 39,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 41,
+                "end": 65,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.with",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 with 40 transactions. We measured 88% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.sample",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We evaluated version 2 on a sample of 200 requests. We measured 81% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 50,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 52,
+                "end": 76,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.dataset",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 using a dataset of 275 documents. We measured 81% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 52,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 54,
+                "end": 78,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.worse",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 3 against 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "rate",
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "contradicted",
+            "confidence": "Moderate",
+            "mechanisms": [
+              "rate"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "numeric.exact",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.match",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 3 against 100 invoices. We measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.reverse",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 2 against 100 invoices. We measured 98% accuracy. Version 3 achieved 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "contradicted"
+        ],
+        "expectedMechanism": "rate",
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "contradicted",
+            "confidence": "Moderate",
+            "mechanisms": [
+              "rate"
+            ],
+            "policy": true,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 42,
+                "end": 66,
+                "rule": "scope.version",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 68,
+                "end": 99,
+                "rule": "numeric.exact",
+                "stance": "conflict",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.product",
+        "input": {
+          "claim": "AI on product Atlas achieves 93% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "Researchers evaluated product River across 450 requests. They measured 89% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 55,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 57,
+                "end": 83,
+                "rule": "scope.product",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.unclear",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We evaluated versions 2 and 3 against 120 transactions. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 54,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 56,
+                "end": 80,
+                "rule": "ambiguousContext",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.alone",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested version 3 against 100 invoices."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 40,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.matched-other",
+        "input": {
+          "claim": "AI version 4 achieves 85% recall.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We measured 85% recall. Version 4 was tested across 75 requests."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 22,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              },
+              {
+                "id": "E1",
+                "start": 24,
+                "end": 63,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "scope.object",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy on invoices.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The team tested the model against 42 documents. They measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Unrated",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 46,
+                "rule": "context",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              },
+              {
+                "id": "E1",
+                "start": 48,
+                "end": 74,
+                "rule": "scope.task",
+                "stance": "excluded",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "outcome.throughput",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The AI processes 100 invoices per hour."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "benefit",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 38,
+                "rule": "numeric.min",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "outcome.completed",
+        "input": {
+          "claim": "Our AI processes 100 invoices.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The system successfully processed 100 invoices."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "coverage",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 46,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "outcome.adoption",
+        "input": {
+          "claim": "Our AI has 100 customers.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The system served 100 customers."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "adoption",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 31,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "outcome.fraction",
+        "input": {
+          "claim": "Our AI achieves 90% accuracy.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The AI correctly identified 90 out of 100 cases."
+            }
+          ]
+        },
+        "expected": [
+          "insufficient"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "performance",
+            "label": "insufficient",
+            "confidence": "Limited",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 47,
+                "rule": "fraction",
+                "stance": "partial",
+                "independent": true,
+                "eligible": false
+              }
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "outcome.capacity",
+        "input": {
+          "claim": "AI processes 80 requests per hour.",
+          "context": {},
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "Tests measured 80 requests per hour processed by AI."
+            }
+          ]
+        },
+        "expected": [
+          "supported"
+        ],
+        "expectedMechanism": null,
+        "actual": [
+          {
+            "facet": "benefit",
+            "label": "supported",
+            "confidence": "Moderate",
+            "mechanisms": [],
+            "policy": false,
+            "evidence": [
+              {
+                "id": "E1",
+                "start": 0,
+                "end": 51,
+                "rule": "numeric.exact",
+                "stance": "support",
+                "independent": true,
+                "eligible": true
+              }
+            ]
+          }
+        ],
+        "passed": true
+      }
+    ]
+  }
+}
