@@ -15,27 +15,38 @@ const labor=/\b(?:(?:replac\w*|eliminat\w*) (?:the need for |all |our |[\d,]+ )?
 // Resolve what is negated before assigning an autonomy or capability stance.
 const requirement=/\b(?:(?:not|never|no longer|doesn't|didn't) (?:need|require)(?:s|d|ed)? (?:an? |any )?(?:human|manual|staff|operator)|(?:human|manual|staff) (?:review|intervention|supervision|approval|assistance|input|oversight) (?:is |was )?(?:not |never |no longer )(?:required|needed|necessary))\b/i;
 const refusal=/\b(?:not(?! only)|never|cannot|no longer|can't|couldn't|doesn't|didn't|isn't|wasn't|failed to|unable to|incapable of)\b/i;
+const taskObjects=['report','invoice','receipt','email','contract','application','refund','complaint','request','ticket','order','transaction','account','patient','tumor','fraud','defect','image','video','audio','text','file','document','translation','portfolio','investment','decision','prediction','alert','payment','password','attack','fall','loan','resume','applicant','meeting','diagnosis','scan','delivery','recommendation'];
+const zeroTasks=new RegExp("\\b(?:no|none of (?:the|these|our|those|its)|not (?:a single|one)|zero|0) "+
+ "(?:(?:relevant|eligible|assigned|submitted|tested|completed|processed|customer|individual|incoming|sampled|requested|independently|successfully) ){0,3}"+
+ "(?:"+taskObjects.join('|')+"|task|case|record|item|job|message|claim|output)s?\\b",'i');
+const zeroStaff=/\b(?:no|zero|0) (?:human|manual|staff|operator|employee) (?:intervention|review|assistance|approval|involvement|input|supervision|verification|oversight|help|work)\b/i;
+// Absence of verification is about the investigator, not the AI's behavior.
+const inquiry=String.raw`(?:investigat|examin|test|evaluat|assess|check|establish|determin|address|consider|measur|verif|confirm|substantiate|replicat|validat|reproduc|resolv|prov|explor)\w*`;
+const unexamined=new RegExp("\\b(?:(?:not|never|cannot|can't|couldn't|didn't|wasn't|unable to|failed to) (?:independently |actually |directly )?"+inquiry+
+ "|(?:remains?|is|was) (?:unknown|unclear|unresolved|outside (?:the )?scope)|no (?:test|study|investigation|evaluation) (?:of|examined|assessed|addressed|determined|established))\\b",'i');
 function workflow(text,actions){
  const speech=text.replace(/\bwithout (?:human|manual) (?:label\w*|training|data collection|testing|maintenance|evaluation)\b/ig,'').replace(/\bindependently (?:test|verif|evaluat|assess|confirm|audit|measur|report|investigat|review|publish|develop)\w*/gi,'');
  const noRequirement=requirement.test(speech);
- const independent=autonomous.test(speech)||noStaff.test(speech)||noRequirement||Array.from(speech.matchAll(/\bindependently\b/gi)).some(m=>{
+ const noStep=zeroStaff.test(speech),noTasks=zeroTasks.test(speech);
+ const untested=unexamined.test(speech);
+ const independent=autonomous.test(speech)||noStaff.test(speech)||noStep||noRequirement||Array.from(speech.matchAll(/\bindependently\b/gi)).some(m=>{
   const left=speech.slice(0,m.index).split(/[,:;]/).pop().trim().split(/\s+/).slice(-5).join(' ');
   const right=speech.slice(m.index+m[0].length).trim().split(/\s+/)[0];
   const task=w=>operational.test(w)||Object.entries(tasks).some(([k,rx])=>k!=='audit'&&rx.test(w));
   return task(right)||task(left)&&!/\b(?:tests?|researchers?|auditors?|analysts?|investigators?)\b/i.test(left);
  });
- const denied=refusal.test(speech.replace(requirement,''));
+ const denied=noTasks||refusal.test(speech.replace(requirement,''));
  const automated=/\bautomat\w*\b/i.test(speech);
  const required=/\b(?:needs?|requires?|needed|required) (?:a |an |any )?(?:human|staff|manual|operator)\b/i.test(speech);
- const uncertain=noRequirement&&denied||/\b(?:(?:not|can't|doesn't|didn't|cannot) (?:always|consistently|reliably|necessarily)|not clear|unclear whether|not necessarily|not every|not consistently|not reliably|not in all|sometimes|not without difficulty)\b/i.test(speech);
- const limited=denied&&(independent||automated);
- const autonomy=limited?'qualified':independent?'independent':assisted.test(speech)||required?'assisted':automated?'automated':'unspecified';
+ const uncertain=untested||noRequirement&&denied||/\b(?:(?:not|can't|doesn't|didn't|cannot) (?:always|consistently|reliably|necessarily)|not clear|unclear whether|not necessarily|not every|not consistently|not reliably|not in all|sometimes|not without difficulty)\b/i.test(speech);
+ const limited=!untested&&denied&&(independent||automated);
+ const autonomy=untested?'unspecified':limited?'qualified':independent?'independent':assisted.test(speech)||required?'assisted':automated?'automated':'unspecified';
  const actor=/\b(?:ai|model|system|tool|robot|software|platform)\b/i.exec(speech)?.[0]||null;
- const necessity=uncertain?'uncertain':noRequirement?'notRequired':limited?'independenceDenied':required?'required':
+ const necessity=uncertain?'uncertain':limited?'independenceDenied':noRequirement||noStep?'notRequired':required?'required':
    /\boptional(?:ly)?\b/i.test(speech)?'optional':independent?'independent':assisted.test(speech)?'assisted':'unspecified';
  // A requirement for doing X is not an observation that the system did X.
  const taskUnresolved=limited||required&&/\bto \w+/i.test(speech)||noRequirement&&actions.length>0;
- return {actor,autonomy,necessity,taskUnresolved,uncertain};
+ return {actor,autonomy,necessity,taskUnresolved,uncertain,noTasks,untested};
 }
 function component(text){
  if(/\b(?:third.party|external|licensed|proprietary|in.house) (?:cloud |training )?(?:data|infrastructure|hosting)\b/i.test(text))return 'infrastructure';
@@ -120,7 +131,23 @@ function quantity(raw){
     raw.match(/[$£€]/)?.[0]||raw.split(num).at(-1).trim().toLowerCase().replace(/(?<!m)s$/,'').replace(/^ms$/,'millisecond');
  return {raw,unit,value:Number(num.replace(/,/g,''))};
 }
+// Counts describe experimental inputs only when their local syntax marks
+// sampling or participation. A throughput, outcome or adoption count is a result.
+function sampleCounts(text){
+ const samples=[];
+ const count=/\b(\d[\d,]*)\s+(?:(?:academic|adult|pediatric|mixed|general-purpose|eligible|test|sampled|randomly selected)\s+)?(invoices?|documents?|requests?|transactions?|tasks?|customers?|users?|participants?|patients?|people|images?|records?|samples?|cases?|texts?|orders?|examples?|employees?|workers?)\b/gi;
+ for(const m of text.matchAll(count)){
+  const before=text.slice(0,m.index).trimEnd(),after=text.slice(m.index+m[0].length).trimStart();
+  if(/^(?:per\b|\/)/i.test(after)||/\b\d+\s+(?:out )?of$/i.test(before))continue;
+  const study=/\b(?:test\w*|evaluat\w*|stud\w*|trial|experiment|assess\w*|examined|benchmark\w*|measured|dataset|sample)\b/i.test(text);
+  const setup=study&&/\b(?:on|with|using|included|involved|used|tested|evaluated|assessed|examined|sample of|dataset of|sample size (?:of|was))$/i.test(before);
+  const participant=/^(?:(?:were|are) (?:tested|examined|evaluated|sampled|selected|enrolled)|participated|took part|enrolled)\b/i.test(after);
+  if(setup||participant)samples.push({count:Number(m[1].replace(/,/g,'')),unit:m[2].toLowerCase(),start:m.index,end:m.index+m[0].length});
+ }
+ return samples;
+}
 function quantities(text) {
+ const samples=sampleCounts(text);
  const intervals=[];
  // Look for two related endpoints before matching individual points. Require a
  // measured unit on at least one end. Keep bare dates and identifiers separate.
@@ -138,7 +165,7 @@ function quantities(text) {
  const q=[];
  let wording='',last=0;
  for(const m of text.matchAll(measurement)){
-  if(intervals.some(r=>m.index>=r.start&&m.index<r.end))continue;
+  if(intervals.some(r=>m.index>=r.start&&m.index<r.end)||samples.some(r=>r.start===m.index))continue;
   const prefix=text.slice(0,m.index).trimEnd().replace(/\s+(?:a|an|the)$/i,'');
   const bound=Object.keys(operators).find(key=>operators[key].matches?.test(prefix))||'exact';
   const match=operators[bound].matches?.exec(prefix);
@@ -150,7 +177,7 @@ function quantities(text) {
   }
   q.push({...quantity(m[0]),bound});
  }
- return {q,intervals,wording:wording+text.slice(last)};
+ return {q,intervals,samples,wording:wording+text.slice(last)};
 }
 function semantics(text,metric,q){
  const lower=/\b(?:cut|reduc|lowered|sav|decreas|drop|fell|fewer|cheaper)\w*/i.test(text);
@@ -176,14 +203,14 @@ function semantics(text,metric,q){
 const terms = (s,re) => [...new Set(Array.from(s.matchAll(re),m=>m[0].toLowerCase()))];
 function describe(text) {
  text=text.replace(/[’]/g,"'");
- const {q,intervals,wording}=quantities(text), metricNames=metrics.filter(([,rx])=>rx.test(text)).map(([k])=>k);
+ const {q,intervals,samples,wording}=quantities(text), metricNames=metrics.filter(([,rx])=>rx.test(text)).map(([k])=>k);
  const actions=Object.keys(tasks).filter(k=>tasks[k].test(text)&&!(k==='audit'&&/\b(?:an |the |independent )audit\b/i.test(text)));
  let metric=metricNames[0]||'';
  if(metric==='adoption' && actions.length && metricNames.includes('coverage') && !/adopt|users|deployed across/i.test(text)) metric='coverage';
  if(metric==='labour' && !q.length && !labor.test(text) && !/headcount|jobs|employee[s]? replaced/i.test(text)) metric=metricNames.find(k=>k==='coverage'||k==='adoption')||metric;
  const operation=workflow(text,actions),autonomy=operation.autonomy;
  const qualifiers=terms(text,hedges);
- if(operation.uncertain)qualifiers.push('uncertain frequency or scope');
+ if(operation.uncertain)qualifiers.push(operation.untested?'question not investigated or resolved':'uncertain frequency or scope');
  if(q.length&&/(?:[<>≥≤]|\b(?:no (?:higher|lower|better|fewer|smaller|larger|worse) than|at (?:or|around)|beyond|exceeding|upwards of|in the region of|close to|approach\w*|underneath|approximately|roughly|almost|circa|in the vicinity of|not exceeding|at a minimum|at a maximum|or (?:higher|lower|less|more|better|greater|above|below))\b)/i.test(wording))qualifiers.push('unclear bound');
  if(/\b(?:not|never|cannot|can't|without) (?:not|never|unable|impossible|unavailable|without|fail to)\b/i.test(text))qualifiers.push('ambiguous negation');
  if(/\b(?:not (?:yet |necessarily )?(?:guarantee|in every|available in every)|no guarantee|not yet|previously|formerly|used to|in the past)\b/i.test(text)||/\bno longer\b/i.test(text)&&!['independenceDenied','notRequired'].includes(operation.necessity))qualifiers.push('timing or limited assurance');
@@ -204,9 +231,9 @@ function describe(text) {
  };
  if(/^(?:was|were|is|are|has|had|uses?|will|does|in|for|on|that|and|the|accuracy|achieves?|achieved|version|report\w*|measured|results?|test\w*|found|model|system|to|can|not|claims?|said)$/i.test(scope.product))delete scope.product;
  for(const k of Object.keys(scope))if(!scope[k])delete scope[k];
- return {q,intervals,metric,metricNames,measure:semantics(wording,metric,q[0]),actions,scope,operation,autonomy,qualifiers,
+ return {q,intervals,samples,metric,metricNames,measure:semantics(wording,metric,q[0]),actions,scope,operation,autonomy,qualifiers,
    stage:future.test(text)?'planned':stage.test(text)?'experimental':'present',
-   negated:negation.test(wording.replace(requirement,'').replace(/\b(?:no more than|no less than|not only|does not require (?:a )?human)\b/ig,'')),
+   negated:operation.noTasks||negation.test(wording.replace(requirement,'').replace(/\b(?:no more than|no less than|not only|does not require (?:a )?human)\b/ig,'')),
    component:component(text),thirdParty:supply.test(text),proprietary:own.test(text),
    available:availability.test(text),comparison:comparison.test(text),safety:safety.test(text),
    expertise:expertise.test(text),benefit:benefit.test(text),labour:labor.test(text),
@@ -224,6 +251,7 @@ function segments(input,evidence=false) {
  }
  for(const m of input.matchAll(boundary)){
   const lead=input.slice(start,m.index).trim();
+  if(m[0]==='.'&&/\b(?:inc|corp|ltd)$/i.test(lead)&&/^\s+[a-z]/.test(input.slice(m.index+1)))continue;
   // A bare second number shares the reporting verb. Keep multiple observations
   // together until the excerpt identifies their samples or separate subjects.
   if(evidence&&!/[.!?;\n]/.test(m[0])&&/^\d+(?:\.\d+)?\s*%/.test(input.slice(m.index+m[0].length))&&/\d\s*%/.test(lead))continue;
@@ -300,5 +328,5 @@ function split(input,context={}) {
  if(result.length>D.config.limits.units)throw RangeError('Too many distinct claims. Submit a shorter passage.');
  return result;
 }
-Object.assign(D,{operators,localNegation,noStaff,directions:Object.freeze(directions),describe,segments,split,ai,performance,negation});
+Object.assign(D,{taskObjects,operators,localNegation,noStaff,directions:Object.freeze(directions),describe,segments,split,ai,performance,negation});
 })(globalThis.DetectorRules);

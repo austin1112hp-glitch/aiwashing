@@ -31,7 +31,7 @@ function edited(event){
   return;
  }
  for(const row of box?[box]:form.querySelectorAll('fieldset')){
-  if(confirmed.get(row)!==pairing(row))reconsider(row,!!box);
+  if(confirmed.get(row)!==pairing(row))reconsider(row,!!box||field.id==='company');
  }
 }
 function source(x={}){
@@ -99,8 +99,10 @@ function passage(x){
  return '<div class="passage"><p><strong>'+stance+'</strong> · '+link+' · '+esc(x.source||'unknown source')+'</p>'+
   (x.passage?'<p>“'+esc(x.passage)+'”</p>':'')+'<p>'+esc(x.reason)+'</p>'+
   (x.context||[]).map(c=>'<p><strong>Related context</strong> · “'+esc(c.text)+'”</p>').join('')+
+  (x.samples||[]).map(sample=>'<p>Test sample · '+esc(String(sample.count))+' '+esc(sample.unit)+'</p>').join('')+
   (x.interval?'<p>Reported interval · '+esc(x.interval.raw)+'</p>':'')+
-  (metric?'<p>Claim minus observation · '+esc(String(diff))+' '+esc(metric.differenceUnit)+'</p>'+
+  (metric?'<p>Literal comparison · '+(metric.satisfied?'met':'unmet')+' · Performance relative to the stated value · '+esc(metric.performance)+'</p>'+
+   '<p>Claim minus observation · '+esc(String(diff))+' '+esc(metric.differenceUnit)+'</p>'+
    '<p>Observed '+esc(String(metric.observed))+' · target '+esc(metric.operator)+' '+esc(String(metric.claimed))+' · '+esc(metric.metric)+' ('+esc(metric.unit)+') · '+
    esc(({higher:'higher is better',lower:'lower is better',neutral:'no preferred direction'})[metric.direction])+'</p>':'')+
   '<small>Rule · '+esc(x.rule)+(x.independent?'':' · No independent verification here')+'</small></div>';
@@ -108,9 +110,9 @@ function passage(x){
 function article(r){
  const conflict=r.label==='contradicted',m=r.mechanisms;
  const lead=m.length?'<p><strong>'+(conflict?'Possible concern':'Unresolved concern')+'</strong> · '+esc(r.possibleMechanism)+'</p>':'';
- const summary=r.checks.filter(x=>x.independent&&x.comparison&&['support','conflict'].includes(x.stance))[0];
+ const summary=r.checks.find(x=>x.independent&&x.comparison?.adverse)||r.checks.find(x=>x.independent&&x.comparison&&['support','conflict'].includes(x.stance));
  const note=summary&&['supported','contradicted'].includes(r.label)?summary.reason:r.reason;
- const policy=conflict?m.map((x,i)=>'<p><strong>'+esc(x.title)+'</strong> · '+esc([...new Set(x.evidence.map(y=>y.id))].join(', '))+'</p><p>'+esc(x.request)+' '+(i?esc(x.proposal)+' ':'')+esc(x.cost)+' <a href="policy.html#policy-'+x.family+'">Explore this proposal →</a></p>').join(''):'';
+ const policy=r.policyEligible?m.map((x,i)=>'<p><strong>'+esc(x.title)+'</strong> · '+esc([...new Set(x.evidence.map(y=>y.id))].join(', '))+'</p><p>'+esc(x.request)+' '+(i?esc(x.proposal)+' ':'')+esc(x.cost)+' <a href="policy.html#policy-'+x.family+'">Explore this proposal →</a></p>').join(''):'';
  const scope=[r.company,r.audience,...Object.values(r.scope),r.claimDate].filter(Boolean).map(esc).join(' · ');
  return '<article><div class="evidence-pair"><div><strong class="verdict">'+esc(E.labels[r.label])+'</strong><h3>'+esc(r.kind)+'</h3></div>'+
   ResearchVisuals.confidence(r.confidence,r.confidenceReason)+'</div><blockquote>'+highlight(r)+'</blockquote>'+

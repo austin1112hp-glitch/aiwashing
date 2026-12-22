@@ -11,8 +11,10 @@ function reference(url) {
  return m[1].toLowerCase().replace(/^www\./,'');
 }
 // Keep the original character ranges even when a quote is followed by a new observation.
-function clauses(text){
+function clauses(text,issuer){
  const breaks=/[.!?]["”’»)]{1,3}(?=\s|$)|(?:,\s*|\s+)(?:and|but|whereas|while|yet|however)\s+(?=(?:an? |the )?(?:independent (?:test|lab|research|team|auditor|study|investigat)|researchers?|investigators?|auditors?|tests?|study|company|vendor|manufacturer|we |our (?:independent )?test|version |product ))|[,:]\s+(?=(?:according to|(?:the )?(?:company|manufacturer|ceo) (?:said|says|stated)))/gi;
+ // Keep distinct reporting actors separate in either order.
+ const delimiters=issuer?new RegExp(breaks.source+'|(?:,\\s*|\\s+)(?:and|but|whereas|while|yet|however)\\s+(?=(?:the )?'+issuer.source+')','giu'):breaks;
  let at=0;
  const rows=[];
  function add(stop){
@@ -21,7 +23,7 @@ function clauses(text){
    rows.push({...p,start:p.start+at,end:p.end+at,facts:D.describe(p.text),links:[]});
   }
  }
- for(const m of text.matchAll(breaks)){add(m.index+(/^[.!?]/.test(m[0])?m[0].length:0));at=m.index+m[0].length}
+ for(const m of text.matchAll(delimiters)){add(m.index+(/^[.!?]/.test(m[0])?m[0].length:0));at=m.index+m[0].length}
  add(text.length);
  return rows;
 }
@@ -29,7 +31,7 @@ const attributed=/\b(?:according to (?:an? |the |its )?(?:company|firm|vendor|ma
 const supplied=/\b(?:(?:figures?|data|results?|numbers?|measurements?|findings?|statistics?|estimates?).{0,55}(?:from|provided by|supplied by|based on|came from) (?:the )?(?:manufacturer|company|firm|vendor|seller)|(?:reli\w*|based|depend\w*) (?:entirely |solely |only )?on (?:the )?(?:issuer|company|manufacturer|vendor)|(?:company|manufacturer|vendor)[- ](?:provided|supplied|reported) (?:figures|data|results)|(?:company|manufacturer|vendor) (?:provided|supplied) (?:these |the )?(?:figures|data|results))\b/i;
 const finding=/\b(?:measur(?:ed|ements?)|observed|test(?:s|ed|ing)?|audit(?:ed|ors?)?|study|researchers?|verif(?:ied|ication)|confirmed|evaluated|experiment|found|recorded|reviewers?|investigators?|investigation|inspection|demonstrated|regulator|decision|documented|reproduced|we (?:saw|ran|checked)|logs?|records?|field trial|benchmark)\b/i;
 const ownObservation=/\b(?:independent(?:ly)?|our (?:own )?(?:test|study|audit|measurements?)|we (?:observed|tested|measured)|researchers? (?:measured|observed)|auditors? (?:found|verified))\b/i;
-const restriction=/\b(?:(?:did not|does not|failed to) (?:state|describe|disclose|identify|report|specify) (?:the |its )?(?:test |evaluation )?(?:population|sample|denominator|baseline|metric|conditions|limitations)|(?:population|denominator|baseline|sample|test conditions) (?:is|was|were) (?:not (?:reported|disclosed|provided|specified)|unknown)|without (?:stating|confirming|saying) whether|exclusively|only (?:a |the )?selected|non[- ]representative|small sample|sample (?:was|of)|involved only|limited sample|no control group|before (?:the )?(?:feature|release|launch)|prior to (?:release|launch)|not (?:representative|generalizable|comparable|statistically significant)|could (?:also )?be (?:explained|due)|attributable to|different baseline|alternative explanation|failed to (?:replicate|substantiate)|the baseline (?:was|differed)|margin of error|confidence interval|not independently verified)\b/i;
+const restriction=/\b(?:(?:did not|does not|failed to) (?:state|describe|disclose|identify|report|specify) (?:the |its )?(?:test |evaluation )?(?:population|sample|denominator|baseline|metric|conditions|limitations)|(?:population|denominator|baseline|sample|test conditions) (?:is|was|were) (?:not (?:reported|disclosed|provided|specified)|unknown)|without (?:stating|confirming|saying) whether|exclusively|only (?:a |the )?selected|non[- ]representative|small sample|sample (?:was|of)(?! \d)|involved only|limited sample|no control group|before (?:the )?(?:feature|release|launch)|prior to (?:release|launch)|not (?:representative|generalizable|comparable|statistically significant)|could (?:also )?be (?:explained|due)|attributable to|different baseline|alternative explanation|failed to (?:replicate|substantiate)|the baseline (?:was|differed)|margin of error|confidence interval|not independently verified)\b/i;
 const qualifierLead=/^(?:(?:and|but|however|also)[,\s]+)?(?:the|that|these|those|this|its|all|both|our|an?|it|they|only|in|under|on|for)\b/i;
 const otherSubject=/\b(?:another|separate|different|unrelated|second|other) (?:experiment|test|team|study|research|trial|finding|system|product|analysis|observation|report)\b/i;
 const connects=/\b(?:result\w*|samples?|stud(?:y|ies)|test(?:s|ing)?|finding\w*|figures?|data|trial|report|experiment\w*|participants?|population|measurement\w*|statistics?|benchmark|investigation|observations?|evaluation|baseline|denominator|performance|period|conditions?|rate|scope|value|prototype|demonstration|verification|appl(?:y|ies)|used|conducted|performed|involved|excluded|included|based on)\b/i;
@@ -41,10 +43,24 @@ const conducted=new RegExp('\\b'+seller+' (?:itself |also |had |has )?(?:measure
 const sponsorship=new RegExp('\\b'+seller+'[- ](?:funded|sponsored|commissioned|financed)\\b|\\b(?:funded|sponsored|commissioned|financed) by (?:the )?'+seller+'\\b','i');
 const internal=/\b(?:internal (?:company |corporate |test )?(?:records?|data|figures?|research|results?|tests?|testing|benchmarks?)|in[- ]house (?:tests?|testing|evaluation))\b/i;
 const originalTest=/\b(?:independent (?:lab\w*|auditors?|team|researchers?|stud\w+|test\w*|investigation|evaluation)|independently (?:verified|measured|tested|replicated|confirmed)|our own (?:tests?|research)|we (?:independently )?(?:tested|measured|observed))\b/i;
+// Replace an explicitly identified issuer only in a private copy used by
+// the role rules. Keep the original excerpt and offsets for review.
+const suffixes=['inc(?:orporated)?','corp(?:oration)?','ltd|limited','llc','plc'];
+function issuerPattern(company){
+ if(typeof company!=='string'||!company.trim())return null;
+ const name=company.normalize('NFKC').trim().replace(/[’]/g,"'");
+ const legal=suffixes.find(s=>new RegExp('(?:,?\\s+)(?:'+s+')\\.?$','i').test(name));
+ const base=legal?name.replace(new RegExp(',?\\s+(?:'+legal+')\\.?$','i'),''):name;
+ if(!/[\p{L}\p{N}]/u.test(base))return null;
+ const literal=base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\s+/g,'\\s+');
+ const suffix='(?:,?\\s+(?:'+(legal||suffixes.join('|'))+')\\.?)?';
+ return new RegExp('(?<![\\p{L}\\p{N}_+&.-])'+literal+suffix+"(?![\\p{L}\\p{N}_+&]|-(?!funded|sponsored|commissioned|provided|supplied|reported))",'giu');
+}
+const dataProvider=new RegExp('\\b'+seller+' (?:provided|supplied|shared|furnished) (?:[\\w-]+ ){0,7}(?:data|results?|statistics|measurements?|numbers?|figures?|findings?)\\b','i');
 function origin(t){
  if(sponsorship.test(t))return 'funding';
- if(supplied.test(t)||/\b(?:these|those|they) (?:were |are )?(?:supplied|provided) by\b/i.test(t))return 'dependentData';
- if(conducted.test(t)||corporate.test(t)||internal.test(t))return 'issuerTest';
+ if(dataProvider.test(t)||supplied.test(t)||/\b(?:these|those|they) (?:were |are )?(?:supplied|provided) by\b/i.test(t))return 'dependentData';
+ if(conducted.test(t)||corporate.test(t)||internal.test(t)||/\bcompany (?:published|released) (?:its |an? )?(?:own |internal )?(?:research|results|findings|study|measurements)\b/i.test(t))return 'issuerTest';
  if(attributed.test(t))return 'attributed';
  return originalTest.test(t)?'originalWording':null;
 }
@@ -59,10 +75,11 @@ function originExclusion(role){
 const experiment=/\b(?:tested|evaluated|assessed|examined|studied|measured|inspected|benchmarked|investigated|analysed|analyzed|experimented|compared)\b/i;
 const severalVersions=/\bversions?\s+v?\d+(?:\.\d+)*\s*(?:and|or|,|[-–—])\s*(?:version\s*)?v?\d+\b/i;
 const publication=/\b(?:article|report|paper|release|story|website|document) (?:was |is )?(?:published|dated|written|updated|issued|released)\b/i;
-function contextualize(rows){
+function contextualize(rows,issuer){
  for(const p of rows){
   const t=p.text,f=p.facts;
-  p.origin=origin(t);
+  const roles=issuer?t.normalize('NFKC').replace(/[’]/g,"'").replace(issuer,'company').replace(/\bcompany'(?=\s)/gi,"company's"):t;
+  p.origin=origin(roles);
   p.attributed=!!p.origin&&p.origin!=='originalWording';
   const numeric=f.q.length||f.intervals.length;
   p.observation=!!(numeric||f.available||f.proprietary||f.thirdParty||
@@ -72,7 +89,7 @@ function contextualize(rows){
     limited.test(t)||restriction.test(t)||demo.test(t)||f.stage!=='present';
   const extra=Object.keys(f.scope).length||f.endUser||blocks||f.metric&&D.performance.has(f.metric);
   p.multi=severalVersions.test(t);
-  p.setup=experiment.test(t)&&(extra||p.multi)||p.multi&&/\b(?:test|study|evaluation)\b/i.test(t);
+  p.setup=f.samples.length>0||experiment.test(t)&&(extra||p.multi)||p.multi&&/\b(?:test|study|evaluation)\b/i.test(t);
   const provenance=p.origin==='dependentData'||p.origin==='funding'||p.origin==='issuerTest';
   p.contextual=!otherSubject.test(t)&&!publication.test(t)&&p.origin!=='attributed'&&(!numeric||/\b(?:sample of|margin of error|confidence interval|figures? (?:came|were))\b/i.test(t))&&
    (blocks||provenance||p.setup||extra&&(qualifierLead.test(t)||connects.test(t)))&&
@@ -124,7 +141,7 @@ function contextualize(rows){
   for(const x of chosen){
     if(otherSubject.test(x.text)&&x.start>part.start)continue;
     if(part.origin==='issuerTest'&&originalTest.test(x.text)&&!back)continue;
-    x.links.push({start:part.start,end:part.end,text:t,origin:part.origin,ambiguous:part.multi||chosen.length>1});
+    x.links.push({start:part.start,end:part.end,text:t,origin:part.origin,samples:part.facts.samples,ambiguous:part.multi||chosen.length>1});
    }
  }
  return rows;
@@ -163,7 +180,12 @@ function linkedScope(c,item,p){
   if(x.ambiguous)return partial('ambiguousContext','Separate the experiments and attach this qualification to the correct result.');
   const t=x.text,info=D.describe(t);
   const excluded=originExclusion(x.origin);
-   if(excluded)return excluded;
+  if(excluded)return excluded;
+  for(const key of ['product','version']){
+   const target=c.scope[key],found=info.scope[key];
+   if(target&&found&&normal(target)!==normal(found))return skip('scope.'+key,
+     'The evidence concerns a different '+(key==='version'?'product version':'product')+' · '+target+' versus '+found+'.');
+  }
   if(mismatch.test(t))return skip('linkedMismatch','A linked sentence identifies an incompatible test or version.');
   if(restriction.test(t)||uncertain.test(t)||selective.test(t)||limited.test(t)||demo.test(t)||info.stage!=='present')
    return partial('linkedLimit','A linked qualification limits this observation. Verify the test conditions, independence and applicability.');
@@ -175,14 +197,15 @@ function linkedScope(c,item,p){
  }
  return null;
 }
-function prepare(evidence,cutoff){
+function prepare(evidence,cutoff,company){
+ const issuer=issuerPattern(company);
  if(!Array.isArray(evidence)||evidence.length>D.config.limits.sources)throw RangeError('Supply at most 20 evidence passages.');
  const items=evidence.map((item,i)=>{
   const text=item.text??item.excerpt??'';
   if(typeof text!=='string'||text.length>D.config.limits.characters)throw RangeError('Each source must contain at most 4,000 characters.');
-  const pieces=clauses(text);
+  const pieces=clauses(text,issuer);
   if(pieces.length>D.config.limits.passages)throw RangeError('Use a shorter, focused source excerpt.');
-  return {...item,text,host:reference(item.url),index:i,id:item.id||'E'+(i+1),pieces:contextualize(pieces)};
+  return {...item,text,host:reference(item.url),index:i,id:item.id||'E'+(i+1),pieces:contextualize(pieces,issuer)};
  });
  // Conservative connected components. One host, same passage or shared origin cannot multiply votes.
  const parents=items.map(x=>x.index), owner=new Map();
@@ -220,7 +243,7 @@ const skip=(rule,reason)=>outcome('excluded',rule,reason);
 const partial=(rule,reason)=>outcome('partial',rule,reason);
 const indirect=(rule,reason)=>outcome('indirect',rule,reason);
 const irrelevant=reason=>outcome('irrelevant','topic',reason);
-const tasks=['report','invoice','receipt','email','contract','application','refund','complaint','request','ticket','order','transaction','account','patient','tumor','fraud','defect','image','video','audio','text','file','document','translation','portfolio','investment','decision','prediction','alert','payment','password','attack','fall','loan','resume','applicant','meeting','diagnosis','scan','delivery','recommendation'];
+const tasks=D.taskObjects;
 function objects(s){
  const set=words(s);
  return tasks.filter(w=>set.has(w)||set.has(w+'s'));
@@ -237,6 +260,7 @@ function compareScope(c,item,p){
  if(a.length&&b.length&&!overlaps(a,b))return irrelevant('The passage concerns a different object or workflow.');
  if(/\b(?:no (?:\w+ ){0,2}(?:were |was )?(?:detected|found|observed|identified|reported)|not (?:unavailable|unable|absent|impossible)|(?:claim|promise|assertion) (?:of|that)|(?:was|is|were) (?:false|wrong|inaccurate|misleading|incorrect)|no errors? (?:at|with))\b/i.test(t))
    return partial('polarity','Distinguish a statement about a claim or a negative result from an observed capability.');
+ if(f.operation.untested)return partial('investigation','The source did not examine or resolve this question. Seek an observation of the capability itself.');
  if(f.qualifiers.length&&!c.quantitative)return partial('qualifier','Verify the conditions on this observation before applying it to the full promise.');
  if(f.qualifiers.includes('ambiguous negation'))return partial('negation','Resolve the scope of the overlapping negatives.');
  if(restriction.test(t)||/\b(?:unable to|couldn't|unsuccessfully attempted to|failed to|did not|could not) (?:independently )?(?:establish|replicate|confirm|substantiate|verify|validate|reproduce|determine|detect evidence)\b/i.test(t))
@@ -279,6 +303,7 @@ function compareScope(c,item,p){
 }
 function comparison(c,item,p){
  const f=p.facts,t=p.text, q=c.measurement, m=f.q[0];
+ if(/\b\d[\d,]* (?:out )?of \d/i.test(t+' '+c.text))return partial('fraction','Verify the numerator, denominator and endpoint before comparing a count or rate.');
  if(c.interval||f.intervals.length)return partial('interval','The reported measurement is an interval. It cannot establish the exact result. Check the endpoints and uncertainty.');
  if(c.ambiguousMetric||f.metricNames.filter(k=>D.performance.has(k)).length>1)return partial('metrics','Isolate measurements that mention several performance metrics.');
  if(!q||!c.metric||f.q.length!==1 ||item.metric!==true)return partial('measurement','Require a single observed value and explicit confirmation of the same measure, population, denominator and conditions.');
@@ -303,27 +328,34 @@ function comparison(c,item,p){
  const {symbol:operator,test}=D.operators[q.bound];
  if(!operator)return partial('bound','Interpret the advertised bound before comparing.');
  const satisfied=test(m.value,q.value);
- const shortfall=q.bound!=='exact'?!satisfied:cmp===0?false:a.direction==='neutral'?null:
-  a.direction==='lower'?cmp<0:cmp>0;
+ // A missed bound is a statement about truth. A shortfall additionally
+ // requires an observation on the unfavorable side of a directional metric.
+ const boundaryEquality=!satisfied&&cmp===0;
+ const performance=cmp===0?'equivalent':a.direction==='neutral'?'indeterminate':
+   (a.direction==='higher'?cmp>0:cmp<0)?'worse':'better';
+ const adverse=!satisfied&&performance==='worse';
+ const shortfall=performance==='indeterminate'?null:adverse;
  const delta=Number(cmp.toPrecision(15));
  const neutral=shortfall===null;
- const value={claimed:q.value,observed:m.value,unit:q.unit,metric:c.metric,bound:q.bound,operator,
+ const value={satisfied,performance,boundaryEquality,adverse,claimed:q.value,observed:m.value,unit:q.unit,metric:c.metric,bound:q.bound,operator,
   direction:a.direction,form:a.form,statistic:a.statistic,difference:delta,absoluteDifference:Math.abs(delta),
   differenceUnit:q.unit==='%'?'percentage points':q.unit,shortfall,
   limitations:'Descriptive comparison only. Verify rounding, uncertainty and practical significance.'};
  const extra={comparison:value};
- if(!satisfied&&!shortfall)return outcome('partial','exact',neutral?
+ if(q.bound==='exact'&&!satisfied&&!adverse)return outcome('partial','exact',neutral?
   'The count differs. Verify the intended bound and period. This measure has no preferred direction.':
   'A better observation does not establish the exact advertised value.',[],extra);
  const why='Claim '+operator+' '+q.raw+' · observed '+m.raw+' ('+c.metric+'). '+(satisfied?'The reported result meets this comparison.':
-    cmp===0?'Equality does not meet a strict threshold. Verify the precision of both values.':
-    'The reported result misses the stated measure. Check rounding, uncertainty and materiality.');
+    boundaryEquality?'Equality fails the strict threshold. The difference is zero. Check rounding, precision and materiality.':
+    performance==='better'?'The result falls outside the bound but indicates better performance. This comparison does not establish exaggeration.':
+    neutral?'The result falls outside the bound. The measure has no established preferred direction, so overstatement remains unproven.':
+    'The result is worse than advertised. Check rounding, uncertainty and materiality.');
  const code=c.facet==='comparison'?'comparison':c.facet==='adoption'?'integration':
     c.facet==='benefit'&&(a.form!=='level'||!['time','energy','throughput'].includes(c.metric))?'benefit':'rate';
- return outcome(satisfied?'support':'conflict','numeric.'+q.bound,why,[code],extra);
+ return outcome(satisfied?'support':'conflict','numeric.'+q.bound,why,adverse?[code]:[],extra);
 }
 function qualitative(c,item,p){
- const t=p.text,f=p.facts,source=D.describe(c.text),human=manual.test(t)&&!optionalHuman.test(t)&&(!f.negated||/undisclosed|not disclosed|without disclosure/i.test(t));
+ const t=p.text,f=p.facts,source=D.describe(c.text),human=f.operation.necessity!=='notRequired'&&manual.test(t)&&!optionalHuman.test(t)&&(!f.negated||/undisclosed|not disclosed|without disclosure/i.test(t));
  const neg=D.localNegation(t,c.facet,f), sameTask=overlaps(c.actions,f.actions), subject=overlaps(objects(c.text),objects(t));
  const absent=missingAI.test(t)||fixed.test(t)&&!neg;
  const direct=(positive,rule,why,codes)=>outcome(opposite(!c.negated,positive),rule,why,codes);
@@ -381,6 +413,7 @@ function qualitative(c,item,p){
    }
    if(/\b(?:can only|only able to|only (?:processed|completed))\b/i.test(t)&&manual.test(t)&&sameTask&&c.autonomy==='independent')
     return outcome('conflict','requiredStep','The account limits successful operation to a staff-assisted process.',['autonomy']);
+   if(f.operation.necessity==='notRequired'&&(!taskNamed||sameTask||subject))return outcome('support','noStep','The account explicitly rules out a required human step.');
    if(optionalHuman.test(t)&&!D.noStaff.test(t)&&!operating&&f.operation.necessity!=='notRequired')return partial('optional','Optional review or later quality checks do not establish a required operational step.');
    if(taskNamed&&!sameTask&&!subject&&f.actions.some(k=>!['approve','audit','analyse'].includes(k)))return irrelevant('The operational step concerns another action.');
    if(taskNamed&&f.autonomy!=='qualified'&&!sameTask&&!subject&&!/\b(?:required|requires?|must|mandatory|all tasks|every task)\b/i.test(t))return partial('task','Link the stated autonomy or intervention to the claimed task.');
@@ -394,7 +427,6 @@ function qualitative(c,item,p){
     const hidden=/\b(?:secretly|undisclosed|without disclosure|not disclosed|concealed|unreported|hidden)\b/i.test(t);
     return outcome('conflict','requiredStep','The evidence describes a required staff step. Compare who completes the advertised task.',hidden?['autonomy','hidden']:['autonomy']);
    }
-   if(f.operation.necessity==='notRequired'&&(!taskNamed||sameTask||subject))return outcome('support','noStep','The account explicitly rules out a required human step.');
    if(operating&&!neg&&(observed.test(t)||/\b(?:operate\w*|run\w*|without|no human|no manual)\b/i.test(t)))
     return outcome('support','autonomous','The passage explicitly describes operation without the relevant manual step.');
    return partial('unknownStep','An observed output does not identify who approved or completed it.');
@@ -458,7 +490,7 @@ function check(c,item,cutoff,blocked){
   if(result.stance!=='conflict'||c.negated&&c.facet!=='ownership'||item.dependent)result.codes=[];
   return {...base,...result,independent:base.independent&&!['repeat','quotation','attributed','attribution','issuerTest','funding','dependentData'].includes(result.rule),
     originRole:p.origin,publisher:item.host,
-    interval:p.facts.intervals[0]||null,operation:{...p.facts.operation,actions:p.facts.actions,objects:objects(p.text)},
+    samples:p.facts.samples,interval:p.facts.intervals[0]||null,operation:{...p.facts.operation,actions:p.facts.actions,objects:objects(p.text)},
     context:p.links,passage:p.text,start:p.start,end:p.end};
  });
 }
