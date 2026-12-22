@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Claim checker integration checks</title>
+<body><pre id="out">Starting</pre><iframe title="Checker under test" height="840"></iframe>
+<script src="development/semantic-consistency.js"></script>
+<script src="development/patch-checks.js"></script>
+<script src="development/corrective-checks.js"></script>
+<script src="development/premerge-checks.js"></script>
+<script src="development/ownership-checks.js"></script>
+<script>
+(async()=>{
+ const f=document.querySelector('iframe'),out=document.querySelector('#out');
+ f.width=Number(new URLSearchParams(location.search).get('width'))||1260;
+ let n=0;
+ function check(v,s){if(!v)throw Error(s); n++}
+ try{
+  await new Promise(resolve=>{f.onload=resolve;f.src='claims.html'});
+  const w=f.contentWindow,d=f.contentDocument,$=s=>d.querySelector(s),click=s=>$(s).click(),form=$('#checker');
+  const errors=[];
+  w.addEventListener('error',e=>errors.push(e.message));
+  w.addEventListener('unhandledrejection',e=>errors.push(String(e.reason)));
+  const fit=()=>check(d.documentElement.scrollWidth<=d.documentElement.clientWidth+1,'overflow');
+  let exported;
+  w.URL.createObjectURL=()=> 'blob:example';
+  w.HTMLAnchorElement.prototype.click=()=>{};
+  const Blob=w.Blob;
+  w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
+  check(w.ClaimEngine.version==='scope-rules-2.2.4','active detector');
+  click('#example');form.requestSubmit();fit();
+  check($('#answer mark').textContent==='98%','highlight');
+  check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
+  check($('#answer .rating-value').textContent.includes('Moderate'),'confidence label');
+  click('#answer .confidence-help');
+  check($('#confidence-panel .rating-context').textContent.includes('Source 1'),'specific confidence help');
+  const help=$('#confidence-panel a').getAttribute('href');
+  check(help==='methodology.html#checker-confidence','checker confidence destination');
+  const policy=$('#answer a[href^="policy"]').getAttribute('href');
+  click('#confidence-panel button');
+  check(!$('#confidence-panel'),'close confidence');
+  click('#answer summary');fit();
+  check($('#answer a[href="policy.html#policy-performance"]'),'policy topic');
+  check($('#answer details').textContent.includes('26 percentage points'),'numeric gap');
+  click('#download');
+  check(exported.results[0].score===null&&exported.results[0].checks[0].rule==='numeric.exact','non-scoring trace');
+  check(JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'replay export');
+  click('input[name=matched]');
+  check(!$('#download'),'invalidate stale evidence');
+  form.requestSubmit();check($('#answer .verdict').textContent.includes('Insufficient'),'unmatched');
+  click('#another');check(d.querySelectorAll('fieldset').length===2,'add source');
+  click('fieldset button');check(d.querySelectorAll('fieldset').length===1&&!$('#answer article'),'remove source');
+  click('#saved');form.requestSubmit();check($('#answer .verdict').textContent.includes('Insufficient'),'library population');
+  $('#claim').value='Our proprietary AI independently processes 95% of customer requests and reduces operating costs by 40%.';
+  $('#sources textarea').value='';form.requestSubmit();
+  check(d.querySelectorAll('#answer article').length===4,'four questions');
+  check(!$('#answer a[href^="policy"]'),'no unsupported proposals');
+  $('#claim').value='AI generates reports <img src=x onerror=alert(1)> '+('z'.repeat(620));
+  $('#sources textarea').value='<svg onload=alert(1)>AI generates reports.';
+  form.requestSubmit();click('#answer summary');fit();
+  check(!$('#answer img,#answer svg'),'escaped content');
+  click('button[type=reset]');await new Promise(resolve=>setTimeout(resolve,20));
+  check(!$('#claim').value&&!$('#answer').textContent&&d.querySelectorAll('fieldset').length===1,'clean reset');
+  check([...d.querySelectorAll('input,textarea,select')].every(x=>x.labels.length),'labels');
+  const edit=(sel,value)=>{
+   const field=$(sel);field.value=value;field.dispatchEvent(new w.Event('input',{bubbles:true}));
+  };
+  const confirm=()=>{for(const name of ['matched','metric'])if(!$('[name='+name+']').checked)click('[name='+name+']');form.requestSubmit()};
+  const result=()=>$('#answer .verdict').textContent;
+  click('#example');form.requestSubmit();click('#another');
+  check(!$('#download'),'adding a source invalidates the old comparison');
+  click('fieldset:last-child button');
+  edit('#claim','Our AI detector version 3 achieves 98% accuracy.');
+  check(!$('[name=matched]').checked&&!$('[name=metric]').checked&&$('#recheck').textContent,'changed claim resets declarations');
+  edit('textarea[name=passage]','Testing measured 72% accuracy. The test was on version 2.');
+  confirm();
+  check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'no recommendation on mismatch');
+  click('#answer summary');
+  check($('#answer details').textContent.includes('Related context')&&$('#answer details').textContent.includes('version 2'),'linked mismatch visible');
+  click('#download');
+  check(exported.results[0].checks[0].context[0].text.includes('version 2')&&exported.results[0].score===null,'linked evidence export');
+  click('fieldset summary');click('[name=independent]');click('[name=sample]');
+  click('#another');click('fieldset:last-child [name=matched]');
+  edit('textarea[name=passage]','A test measured 72% accuracy. The test was on version 3.');
+  check(!$('[name=matched]').checked&&!$('[name=metric]').checked&&!$('[name=sample]').checked&&!$('[name=independent]').checked,'source edit clears dependent declarations');
+  check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
+  confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
+  click('#download');
+  check(exported.version==='scope-rules-2.2.4'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  edit('#product','A');
+  check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
+  click('#example');
+  edit('#claim','Our AI processes invoices without human intervention.');
+  edit('[name=passage]','An independent test found the AI processed invoices.');
+  confirm();fit();
+  check(result().includes('Insufficient')&&d.querySelectorAll('#answer .verdict')[1]?.textContent.includes('Supported'),'function separate from autonomy');
+  edit('[name=passage]','An independent test found the AI processed invoices with human intervention.');
+  confirm();check(result().includes('Contradicted')&&$('#answer a[href="policy.html#policy-automation"]'),'autonomy proposal');
+  edit('#claim','Our AI is 98% accurate.');
+  edit('[name=passage]','The CEO stated the following. “Our AI is 98% accurate.”');
+  confirm();check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'quote rejected');
+  edit('[name=passage]','The CEO stated the following. “Our AI is 98% accurate.” Independently measured accuracy was 72%.');
+  confirm();check(result().includes('Contradicted'),'separate observation kept');
+  click('#answer summary');check($('#answer details').textContent.includes('Excluded')&&$('#answer details').textContent.includes('Conflicts'),'attribution trace');
+  edit('#claim','Our AI processes invoices in 10 seconds.');
+  edit('[name=passage]','The measured processing time was 8 seconds.');
+  confirm();check(result().includes('Insufficient'),'no adverse shorter time');
+  edit('[name=passage]','The measured processing time was 12 seconds.');
+  confirm();click('#answer summary');fit();
+  check(result().includes('Contradicted')&&$('#answer details').textContent.includes('lower is better'),'duration reasoning');
+  click('#download');check(exported.results[0].checks[0].comparison.difference===-2,'signed gap');
+  // Exercise the public form and inspect the download payload for every critical pair.
+  const labels={s:'Supported within scope',c:'Contradicted within scope',i:'Insufficient evidence'};
+  for(const [id,claim,passage,want,source='test'] of semanticChecks.critical){
+   click('#example');
+   edit('#claim',claim);edit('[name=passage]',passage);edit('[name=source]',source);
+   confirm();
+   const articles=[...d.querySelectorAll('#answer article')];
+   const verdicts=articles.map(a=>a.querySelector('.verdict').textContent);
+   check(verdicts.join()===Array.from(want,k=>labels[k]).join(),id+' displayed verdicts '+verdicts);
+   for(const article of articles)article.querySelector('summary').click();
+   fit();
+   click('#download');
+   const {results,evidence}=exported;
+   check(exported.claim===claim&&evidence[0].source===source&&evidence[0].text===passage&&
+     results.every((r,i)=>w.ClaimEngine.labels[r.label]===verdicts[i]&&r.score===null&&
+      articles[i].textContent.includes(r.confidenceReason))&&
+     JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' download and replay');
+   const target=want.includes('c')&&!id.startsWith('operator')?(id.startsWith('negation')?'automation':'performance'):'';
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(a=>a.getAttribute('href'));
+   check(links.join()=== (target?'policy.html#policy-'+target:'')&&
+    articles.slice(1).every(a=>!a.querySelector('a[href^="policy"]')),id+' policy scope '+links);
+   const trace=results[0].checks,details=articles[0].querySelector('details').textContent;
+   if(id.startsWith('range'))check(details.includes('Reported interval')&&trace[0].interval&&!trace[0].comparison,id+' interval');
+   if(id.startsWith('operator'))check(details.includes('target > 95')&&details.includes('Equality')&&trace[0].comparison.difference===0,id+' equality');
+   if(id.startsWith('origin'))check(details.includes('No independent verification here')&&!trace[0].independent&&
+    trace.filter(x=>x.independent&&x.stance==='conflict').length===(target?1:0),id+' publisher and test origin');
+   if(id.startsWith('scope'))check(details.includes('different product version')&&
+     (id==='scope.A'||details.includes('Related context')),id+' scope reason');
+   if(id.startsWith('negation'))check(results[1].checks[0].rule===(target?'manner':'task'),id+' task polarity');
+  }
+  edit('#claim','Our AI achieves <= 95% accuracy.');
+  confirm();click('#answer summary');fit();
+  check(result().includes('Supported')&&$('#answer details').textContent.includes('target <= 95')&&!$('#answer a[href^="policy"]'),'escaped inclusive comparator');
+  edit('[name=source]','issuer');confirm();
+  check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'issuer classification enforced');
+  for(const [id,claim,passage,want,code,performance,company=''] of patchChecks.principal){
+   click('#example');edit('#claim',claim);edit('#company',company);
+   edit('[name=source]',company?'report':'test');edit('[name=passage]',passage);
+   confirm();
+   const articles=[...d.querySelectorAll('#answer article')];
+   check(articles.map(a=>a.querySelector('.verdict').textContent).join()===Array.from(want,k=>labels[k]).join(),id+' public verdict');
+   for(const article of articles)article.querySelector('summary').click();
+   fit();click('#download');
+   const {results,context,evidence}=exported,first=results[0],detail=articles[0].textContent;
+   check(exported.version==='scope-rules-2.2.4'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
+    evidence[0].matched&&evidence[0].metric&&results.every((r,i)=>r.score===null&&articles[i].textContent.includes(r.confidenceReason))&&
+    JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed company, confidence and replay');
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(x=>x.getAttribute('href'));
+   const proposal=code?('policy.html#policy-'+(code==='rate'?'performance':'automation')):'';
+   check(links.join()===proposal&&results.flatMap(r=>r.mechanisms.map(m=>m.id)).join()===code&&first.policyEligible===!!code&&
+    detail.includes('Prevention proposal')===!!code,id+' targeted proposal');
+   if(performance){
+    const comparison=first.checks[0].comparison;
+    check(!comparison.satisfied&&comparison.performance===performance&&comparison.adverse===!!code&&detail.includes('Literal comparison · unmet')&&
+     detail.includes(performance==='better'?'better performance':performance==='equivalent'?'difference is zero':'worse than advertised')&&
+     (!!code||detail.includes('mathematical comparison only')&&!first.gaps.length),id+' performance direction');
+   }
+   if(company&&id!=='company.F')check(!first.checks[0].independent&&detail.includes('No independent verification here'),id+' seller disclosed');
+   if(['sample.B','sample.D','sample.E'].includes(id))check(detail.includes('Related context')&&detail.includes('100 invoices')&&
+    first.checks.some(x=>x.context?.some(l=>l.samples?.[0]?.count===100)),id+' sample and scope');
+   if(id==='negation.H'||id==='negation.I')check(detail.includes('did not examine or resolve'),id+' absence of verification');
+  }
+  // Changing the reviewed company changes which source may be independent.
+  click('#example');edit('#claim','Our AI is 98% accurate.');
+  edit('[name=passage]',"Acme's tests measured 72% accuracy.");edit('[name=source]','report');
+  edit('#company','Other Labs');click('fieldset summary');click('[name=independent]');confirm();
+  check(result().includes('Contradicted')&&$('#answer a[href^="policy"]'),'unrelated organization');
+  edit('#company','Acme');
+  check(!$('#answer article')&&!$('#download')&&!$('[name=independent]').checked&&!$('[name=matched]').checked&&!$('[name=metric]').checked,'identity change clears prior proposal and declarations');
+  confirm();check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'identity correction suppresses proposal');
+  for(const [id,claim,passage,want,code='',company=''] of correctiveChecks.browser){
+   click('#example');
+   edit('#claim',claim);edit('#company',company);
+   edit('[name=source]',company?'report':'test');edit('[name=passage]',passage);
+   confirm();
+   const cards=[...d.querySelectorAll('#answer article')];
+   check(cards.map(a=>a.querySelector('.verdict').textContent).join()===Array.from(want,k=>labels[k]).join(),id+' verdict');
+   for(const card of cards)card.querySelector('summary').click();
+   fit();click('#download');
+   const {results,evidence,context}=exported,trace=results[0].checks,detail=cards[0].querySelector('details').textContent;
+   check(exported.claim===claim&&context.company===company&&evidence[0].text===passage&&evidence[0].matched&&evidence[0].metric&&
+    evidence[0].source===(company?'report':'test')&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed inputs and replay');
+   check(results.every((r,i)=>cards[i].querySelector('.rating-value').textContent.includes(r.confidence)&&
+     cards[i].textContent.includes(r.confidenceReason)&&r.checks.every(x=>cards[i].textContent.includes(x.reason)&&
+      passage.slice(x.start,x.end)===x.passage)),id+' confidence, explanation and provenance');
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(a=>a.getAttribute('href'));
+   check(results.flatMap(r=>r.mechanisms.map(m=>m.id)).join()===code&&results[0].policyEligible===!!code&&
+    links.join()===(code?'policy.html#policy-'+(code==='autonomy'?'automation':'performance'):''),id+' intervention');
+   if(id.startsWith('inquiry.'))check(results.every(r=>r.checks[0].stance==='partial')&&
+    detail.includes(id==='inquiry.C'?'research question':'did not examine or resolve'),id+' inquiry only');
+   if(company&&id!=='independent.lab')check(detail.includes('company or internal testing')&&trace.some(x=>!x.independent&&x.stance==='excluded'),id+' excluded issuer');
+   if(id.startsWith('scope.'))check(detail.includes('Related context')&&
+    (!passage.includes('version 2')||detail.includes('different product version'))&&
+    (id==='scope.A'||detail.includes('100 invoices')),id+' applicable experiment');
+  }
+  for(const {id,input,want,role} of premergeChecks.browser.concat(ownershipChecks.browser)){
+   const {claim,context,cutoff,evidence:[source]}=input;
+   click('#example');
+   edit('#claim',claim);edit('#company',context.company);edit('#cut',cutoff);
+   edit('[name=source]',source.source);edit('[name=passage]',source.text);
+   edit('[name=date]',source.date);edit('[name=url]',source.url);
+   confirm();
+   const card=$('#answer article');
+   card.querySelector('summary').click();
+   fit();click('#download');
+   const r=exported.results[0],links=[...d.querySelectorAll('#answer a[href^="policy"]')];
+   const link=links.map(a=>a.getAttribute('href')).join();
+   const saved=exported.evidence[0],detail=card.querySelector('details').innerText;
+   check(exported.results.length===1&&card.querySelector('.verdict').textContent===labels[want]&&
+    r.score===null&&card.innerText.includes(r.prevention),id+' verdict and explanation');
+   check(exported.claim===claim&&exported.context.company===context.company&&exported.cutoff===cutoff&&
+    exported.evidence.length===1&&saved.matched&&saved.metric&&saved.date===source.date&&saved.url===source.url&&
+    saved.source===source.source&&saved.text===source.text&&
+    JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),id+' export and replay');
+   check((!role||r.checks[0].originRole===role&&r.checks[0].independent===(want!=='i'))&&
+    detail.includes(r.confidenceReason)&&r.checks.every(x=>detail.includes(x.reason)&&
+    source.text.slice(x.start,x.end)===x.passage&&x.context.every(l=>detail.includes('Related context')&&
+    detail.includes(l.text)&&source.text.slice(l.start,l.end)===l.text)),id+' visible trace');
+   const proposal=want==='c';
+   check(r.policyEligible===proposal&&r.mechanisms.map(m=>m.id).join()===(proposal?'rate':'')&&
+    card.innerText.includes('Prevention proposal')===proposal&&links.every(a=>a.offsetHeight>0)&&
+    link===(proposal?'policy.html#policy-performance':''),id+' policy eligibility and visible link');
+  }
+  check(!errors.length,'checker errors '+errors.join(', '));
+  for(const link of [help,policy]){
+   await new Promise(resolve=>{f.onload=resolve;f.src=link});
+   const page=f.contentDocument,topic=page.getElementById(link.split('#')[1]);
+   check(topic?.open&&topic.offsetHeight>0,'linked disclosure visible '+link);
+   check(page.documentElement.scrollWidth<=page.documentElement.clientWidth+1,'destination layout '+link);
+   check(page.querySelector('nav[aria-label] a[href="claims.html"]'),'navigation back to checker');
+   if(link===help){
+    page.querySelector('#worked-confidence .confidence-help').click();
+    check(page.querySelector('#confidence-panel a').getAttribute('href')==='methodology.html#confidence','company confidence destination preserved');
+   }
+  }
+  out.textContent=n+' passed at '+f.width+'px';
+ }catch(e){out.textContent='Failed after '+n+' '+e.stack}
+})();
+</script></body></html>

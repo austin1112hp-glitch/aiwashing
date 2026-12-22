@@ -1,0 +1,489 @@
+{
+  "version": "scope-rules-2.2.4",
+  "passed": 1011,
+  "failures": [],
+  "unchangedChecks": "phase1_2_3-results.json",
+  "ownership": {
+    "version": "scope-rules-2.2.4",
+    "cases": [
+      {
+        "id": "ownership.researchers.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy when its researchers ran their own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.researchers.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy when its researchers ran their own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.lab.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy when its lab conducted its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.lab.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy when its lab conducted its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.internal.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy when its internal team carried out its own evaluation."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.internal.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy when its internal team carried out its own evaluation."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.own.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy when its own lab ran its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.own.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy when its own lab ran its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.external.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy when the independent laboratory conducted its own tests."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "role": "originalWording",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "origin": "originalWording",
+          "independent": true,
+          "rule": "numeric.exact",
+          "stance": "conflict",
+          "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+          "codes": [
+            "rate"
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.external.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy when the independent laboratory conducted its own tests."
+            }
+          ]
+        },
+        "expected": "supported",
+        "role": "originalWording",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "origin": "originalWording",
+          "independent": true,
+          "rule": "numeric.exact",
+          "stance": "support",
+          "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.plural.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "North Ridge"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "North Ridge achieved 72% accuracy when their in-house auditors performed their own assessment."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.plural.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "North Ridge"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "North Ridge achieved 98% accuracy when their in-house auditors performed their own assessment."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "issuerTest",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "issuerTest",
+          "independent": false,
+          "rule": "issuerTest",
+          "stance": "excluded",
+          "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.ambiguous.72",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The laboratory found that Acme achieved 72% accuracy when its researchers ran their own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "unclearOperator",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "unclearOperator",
+          "independent": false,
+          "rule": "unclearOperator",
+          "stance": "excluded",
+          "reason": "The test operator is unclear. Confirm who ran the test before treating this result as independent.",
+          "codes": []
+        },
+        "passed": true
+      },
+      {
+        "id": "ownership.ambiguous.98",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The laboratory found that Acme achieved 98% accuracy when its researchers ran their own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "role": "unclearOperator",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "origin": "unclearOperator",
+          "independent": false,
+          "rule": "unclearOperator",
+          "stance": "excluded",
+          "reason": "The test operator is unclear. Confirm who ran the test before treating this result as independent.",
+          "codes": []
+        },
+        "passed": true
+      }
+    ]
+  }
+}

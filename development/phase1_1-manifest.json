@@ -1,0 +1,240 @@
+{
+  "edition": "Phase 1.1",
+  "recorded": "2026-12-22",
+  "branch": "phase-1-detector",
+  "implementation": "59e235dd0bb183230ee8b5b53f65d168b02658f1",
+  "baseline": {
+    "commit": "8c2c0898ba31f183bf38a0a2b697304529448abc",
+    "engine": "rules-1.1",
+    "path": "claim-engine.js"
+  },
+  "engine": {
+    "version": "scope-rules-2.1.0",
+    "framework": "mechanisms-1.0",
+    "confidence": "evidence-1.1",
+    "rubric": "directory-2",
+    "limits": {
+      "characters": 4000,
+      "sources": 20,
+      "units": 40,
+      "passages": 60
+    },
+    "factors": [
+      "Gap",
+      "Stakes",
+      "Reach",
+      "Omission"
+    ],
+    "caps": [
+      50,
+      20,
+      15,
+      15
+    ],
+    "sourceTypes": [
+      "official",
+      "test",
+      "customer",
+      "report",
+      "issuer"
+    ],
+    "labels": {
+      "supported": "Supported within scope",
+      "contradicted": "Contradicted within scope",
+      "mixed": "Mixed evidence",
+      "insufficient": "Insufficient evidence",
+      "none": "No testable AI claim"
+    }
+  },
+  "loadOrder": [
+    "detector/config.js",
+    "detector/claims.js",
+    "detector/evidence.js",
+    "detector/engine.js"
+  ],
+  "entry": "ClaimEngine.review({claim, context, evidence, cutoff})",
+  "dictionaries": {
+    "detector/claims.js": "AI cues, actions, scopes, measurements, qualifiers, negation and boundary patterns",
+    "detector/evidence.js": "task objects, matching, evidence roles, uncertainty, source and stance gates",
+    "detector/config.js": "limits, labels, mechanism families, requests and proposed interventions",
+    "detector/engine.js": "decision precedence, confidence, extent and optional reviewed arithmetic"
+  },
+  "rules": {
+    "cutoff": "Inclusive ISO calendar day. Explicit when evidence supplied. Checker exports user's cutoff.",
+    "outsideDirectMinimum": 1,
+    "mixed": "Opposing independent direct observations, or an eligible direct stance with a separate material indirect warning. No intervention on mixed or unresolved outcomes.",
+    "quantity": "Confirmed compatible measures and units. Distinguish level, increase, reduction, improvement, replacement and speed. Explicit bounds precede direction. Exact underperformance conflicts. Better or directionless unequal results require review. No numeric tolerance.",
+    "confidence": {
+      "levels": [
+        "Unrated",
+        "Limited",
+        "Moderate",
+        "High"
+      ],
+      "highMinimumClusters": 2,
+      "highException": "One original narrow official finding",
+      "requirements": "Independence, original access, named origin, currency, no limitations and matched observation. For quantities require representative adequate sample and uncertainty resolved.",
+      "grouping": "Cluster by host, normalized excerpt, declared origin and certain explicit study citations. Exclude interested accounts and distinguish attributed statements from independent observations.",
+      "guards": "No usable material is unrated. Mixed, incomplete, secondary-only reporting or relevant qualifications limit confidence. Ordinary direct material is moderate."
+    },
+    "automaticCompanyScore": null,
+    "levelDirections": {
+      "false positive rate": "lower",
+      "false negative rate": "lower",
+      "error rate": "lower",
+      "failure rate": "lower",
+      "recall": "higher",
+      "precision": "higher",
+      "specificity": "higher",
+      "accuracy": "higher",
+      "detection rate": "higher",
+      "success rate": "higher",
+      "energy": "lower",
+      "cost": "lower",
+      "throughput": "higher",
+      "time": "lower",
+      "productivity": "higher",
+      "returns": "higher",
+      "revenue": "higher",
+      "profit": "higher",
+      "labour": "neutral",
+      "adoption": "neutral",
+      "coverage": "neutral"
+    },
+    "context": "Preserve sentence offsets, separate quoted claims from observed findings, link local qualifiers to observations and reject ambiguous linkage."
+  },
+  "scoring": {
+    "version": "2",
+    "core": "2.0.0",
+    "mechanismAudit": "2.1",
+    "weights": [
+      50,
+      20,
+      15,
+      15
+    ],
+    "order": [
+      "Gap",
+      "Stakes",
+      "Reach",
+      "Omission"
+    ],
+    "formula": "100 minus integer deductions, positive gap required for adverse results",
+    "aggregate": "Minimum per incident, missing IDs together, worst less ceil(other deduction/4) per additional incident",
+    "extraCap": 20,
+    "floor": 0,
+    "missing": null,
+    "historyScale": 1,
+    "findingsBandLowerBounds": [
+      0,
+      40,
+      60,
+      80,
+      100
+    ]
+  },
+  "mechanisms": {
+    "absent": "use",
+    "rules": "use",
+    "integration": "use",
+    "autonomy": "automation",
+    "hidden": "human",
+    "rate": "performance",
+    "selection": "validation",
+    "ownership": "provenance",
+    "rollout": "availability",
+    "benefit": "returns",
+    "professional": "expertise",
+    "omission": "disclosure",
+    "demo": "validation",
+    "comparison": "validation",
+    "safety": "safety"
+  },
+  "environment": {
+    "runtime": "Modern browser, classic JavaScript scripts. No npm or provider dependencies.",
+    "replay": "Windows PowerShell 5.1.26100.10248 with Chrome 159.0.8154.112",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1",
+    "expectedChecks": 542,
+    "serialization": "UTF-8, CRLF normalized to LF, trailing whitespace trimmed",
+    "historyReplay": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1 -VerifyHistory",
+    "interactions": {
+      "page": "phase1-browser-tests.html?width=360",
+      "widths": [
+        360,
+        390,
+        768,
+        1280
+      ],
+      "checksPerWidth": 51
+    }
+  },
+  "exposed": {
+    "caseRelease": "2.1",
+    "incidents": 51,
+    "pilot": "pilot-1.0 P01–P06",
+    "synthetic": "development/checks.js S1–S44 plus inline assertions",
+    "directory": {
+      "sp500": "2026-11-22",
+      "csi300": "2026-11-25",
+      "tsx": "2026-11-27",
+      "entries": 1464,
+      "scored": 270,
+      "concerns": 29
+    },
+    "log": "PHASE1_1_REPORT.md",
+    "reliability": "development/phase1_1-before.json contains 45 synthetic audit probes. development/reliability.js adds paired checks. The audit and all new form exercises are development-exposed.",
+    "results": "development/phase1_1-results.json"
+  },
+  "limitations": [
+    "English pattern rules can miss context or invert a relationship.",
+    "Source identity, origin, task, sample and period rely on declarations.",
+    "No retrieval or independent fact checking. No implied intent, legal result or measured harm.",
+    "Saved judgments use prior evidence and normative scoring. No independent performance estimate."
+  ],
+  "gitBlobs": {
+    "aiwashing-company-core.js": "012f200a8d7eec0256e59203b3840c429ded0082",
+    "aiwashing-company-data.js": "63b4d0fd06e180b74e0b2d262c157f3ac3dc11ef",
+    "aiwashing-detector-core.js": "e2fed6b69b07f40eec80226cde2efbb4e1193f41",
+    "claim-engine.js": "281af5a84502702650b3edb246f2fdec0134da8c",
+    "claims.css": "45e1100998dee6109db73884b7beae55d5951fbd",
+    "claims.html": "ffc5c8d6f6da47c78e9f07ff32f991c6c8f3e627",
+    "claims.js": "c57075d4883d2a590f89666a3fb93416ea08172f",
+    "company-logos.js": "6fce679cbe352733bb06c71edf6fbdf38a69d3fb",
+    "company-marks.js": "3f4f1ff86feb9434609c1ad957c1643234c2c20c",
+    "csi300-screening-data.js": "b3c160ad178aaded5067f0456af6ffec0edadb99",
+    "detector/claims.js": "ca738b4c20410f1e6fdc8193e390fa3fb19f7123",
+    "detector/config.js": "de38c6052e0d0ce45b576f3df9f1c40f75ee4a06",
+    "detector/engine.js": "8c7b9a8764bcfcfd205d705febf65e80be0f0d18",
+    "detector/evidence.js": "91567897bba457c8dd54004968239caa7ec88331",
+    "development/checks.js": "2d382d160db1f0879a1872cf6605a8a765474528",
+    "development/math.js": "a1c72f3007f7689fb303a2ffb8857633f3be3f85",
+    "development/phase1-manifest.json": "841af8a0eeb82dc8382622ec7223bd9d760a971e",
+    "development/phase1-results.json": "c750c1371f5c2a113dad5aa3b1a8467b225d111e",
+    "development/phase1_1-before.json": "29fe686b9eadb905bcc17c7f635448baffc6c10f",
+    "development/phase1_1-results.json": "60abd8e2ce6e5529422d26e965f10a78f4d95514",
+    "development/reliability.js": "1d3a3869b72ff923420fa874c8c1184d18e2f75e",
+    "editorial.css": "0ce80acacb843d8b3aebc230fd7ea24e4bbd595a",
+    "evaluation-data.js": "7868364007a81fc5a590377167d10695032bc330",
+    "methodology.html": "f28b27c92d2622e923bed51fa7f731a5e0861a46",
+    "phase1-browser-tests.html": "1dd339871940104aa1489f13c54c0f4b30a1e4cd",
+    "phase1-tests.html": "2d4e24ff6575146fa6e8360578d7fe9763e8ad02",
+    "policy.html": "f41fe03c6398b475a29b6d57fc6e57dda46bb3cf",
+    "releases/2.1/library.js": "2e348ac7cac27a539a48e44e6242d9e0e7c40ee0",
+    "research-design.css": "ddcf27e1c9a702c9ec0dcd156acbf7a63f728cc8",
+    "research-visuals.js": "561b52e08f68d24b45be5f9c014fbb0227b13f58",
+    "screening-directory.js": "3782ae0eba44d27d04f6318a98b4c0c501bc4dfc",
+    "scripts/score-rules.ps1": "435b1cb7d9502b9a4c66421db63d517775a17e44",
+    "scripts/test-detector.ps1": "09e6c9145f6324faef0f3ff56e9a066b085bde58",
+    "sensitivity.js": "465e7e6a37789b2bdfd58d993a32bad11c36b616",
+    "site-interactions.js": "46e067369e319d818e997c92e55481b829f1bb0d",
+    "sp500-screening-data.js": "fc8b2416e026eb5b7a5c5e44b91dc8f9f42f0690",
+    "tsx-screening-data.js": "acb8ae8c0d290105c85c9cf7393e31c808c7f19e",
+    "validation.html": "5f4ef8c4eddd8aa8882d96173330035d25a98469"
+  },
+  "previous": {
+    "commit": "6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba",
+    "engine": "scope-rules-2.0.0",
+    "manifest": "development/phase1-manifest.json",
+    "results": "development/phase1-results.json"
+  }
+}

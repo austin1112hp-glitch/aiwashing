@@ -1,0 +1,3707 @@
+{
+  "version": "scope-rules-2.1.0",
+  "passed": 542,
+  "failures": [],
+  "math": {
+    "unscored": 1194,
+    "input": [
+      {
+        "id": "SP0001652044",
+        "score": 74,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 75,
+          "gap": 75,
+          "harm": 65,
+          "omission": 80,
+          "halfHistory": 87,
+          "noHistory": null,
+          "Gap-5": 73,
+          "Gap+5": 75,
+          "Stakes-5": 77,
+          "Stakes+5": 71,
+          "Reach-5": 73,
+          "Reach+5": 75,
+          "Omission-5": 72,
+          "Omission+5": 76
+        }
+      },
+      {
+        "id": "SP0000315293",
+        "score": 60,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 53,
+          "gap": 65,
+          "harm": 50,
+          "omission": 67,
+          "Gap-5": 58,
+          "Gap+5": 62,
+          "Stakes-5": 64,
+          "Stakes+5": 56,
+          "Reach-5": 62,
+          "Reach+5": 58,
+          "Omission-5": 58,
+          "Omission+5": 62
+        }
+      },
+      {
+        "id": "SP0000320193",
+        "score": 70,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 68,
+          "gap": 72,
+          "harm": 62,
+          "omission": 76,
+          "halfHistory": 85,
+          "noHistory": null,
+          "Gap-5": 69,
+          "Gap+5": 71,
+          "Stakes-5": 73,
+          "Stakes+5": 67,
+          "Omission-5": 68,
+          "Omission+5": 72
+        }
+      },
+      {
+        "id": "SP0001751008",
+        "score": 65,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 60,
+          "gap": 69,
+          "harm": 59,
+          "omission": 71,
+          "Gap-5": 63,
+          "Gap+5": 66,
+          "Stakes-5": 67,
+          "Stakes+5": 62,
+          "Reach-5": 67,
+          "Reach+5": 63,
+          "Omission-5": 63,
+          "Omission+5": 67
+        }
+      },
+      {
+        "id": "SP0001069183",
+        "score": 50,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              15,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 52,
+          "harm": 47,
+          "omission": 59,
+          "Stakes-5": 52,
+          "Stakes+5": 48,
+          "Reach-5": 51,
+          "Reach+5": 49,
+          "Omission-5": 47,
+          "Omission+5": 53
+        }
+      },
+      {
+        "id": "CSI300418",
+        "score": 79,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              10,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 81,
+          "harm": 74,
+          "omission": 83,
+          "Stakes-5": 81,
+          "Stakes+5": 77,
+          "Reach-5": 78,
+          "Reach+5": 80,
+          "Omission-5": 78,
+          "Omission+5": 80
+        }
+      },
+      {
+        "id": "CSI000625",
+        "score": 65,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              5,
+              5
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 60,
+          "gap": 69,
+          "harm": 57,
+          "omission": 66,
+          "Gap-5": 63,
+          "Gap+5": 66,
+          "Stakes-5": 67,
+          "Stakes+5": 62
+        }
+      },
+      {
+        "id": "SP0000021665",
+        "score": 60,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              10,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 67,
+          "gap": 57,
+          "harm": 59,
+          "omission": 67,
+          "Gap-5": 61,
+          "Gap+5": 59,
+          "Stakes-5": 61,
+          "Stakes+5": 59,
+          "Omission-5": 58,
+          "Omission+5": 62
+        }
+      },
+      {
+        "id": "SP0000064803",
+        "score": 60,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 53,
+          "gap": 65,
+          "harm": 50,
+          "omission": 67,
+          "Gap-5": 58,
+          "Gap+5": 62,
+          "Stakes-5": 64,
+          "Stakes+5": 56,
+          "Reach-5": 62,
+          "Reach+5": 58,
+          "Omission-5": 58,
+          "Omission+5": 62
+        }
+      },
+      {
+        "id": "SP0001065088",
+        "score": 97,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              2,
+              0,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "harm": 98
+        }
+      },
+      {
+        "id": "SP0001467858",
+        "score": 69,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 68,
+          "gap": 71,
+          "harm": 56,
+          "omission": 76,
+          "Gap-5": 68,
+          "Gap+5": 70,
+          "Stakes-5": 73,
+          "Stakes+5": 65,
+          "Reach-5": 68,
+          "Reach+5": 70,
+          "Omission-5": 67,
+          "Omission+5": 71
+        }
+      },
+      {
+        "id": "CSI601211",
+        "score": 77,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              2,
+              20,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 72,
+          "gap": 82,
+          "harm": 63,
+          "omission": 82,
+          "Gap-5": 75,
+          "Gap+5": 79,
+          "Stakes-5": 82,
+          "Stakes+5": 72,
+          "Reach-5": 76,
+          "Reach+5": 78,
+          "Omission-5": 76,
+          "Omission+5": 78
+        }
+      },
+      {
+        "id": "SP0000046080",
+        "score": 84,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              5,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 87,
+          "gap": 83,
+          "harm": 83,
+          "omission": 87,
+          "Stakes-5": 85,
+          "Stakes+5": 83,
+          "Reach-5": 83,
+          "Reach+5": 85,
+          "Omission-5": 83,
+          "Omission+5": 85
+        }
+      },
+      {
+        "id": "CSI300033",
+        "score": 65,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 62,
+          "gap": 69,
+          "harm": 54,
+          "omission": 72,
+          "Gap-5": 63,
+          "Gap+5": 66,
+          "Stakes-5": 69,
+          "Stakes+5": 61,
+          "Omission-5": 63,
+          "Omission+5": 67
+        }
+      },
+      {
+        "id": "SP0000773840",
+        "score": 70,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 68,
+          "gap": 72,
+          "harm": 62,
+          "omission": 76,
+          "Gap-5": 69,
+          "Gap+5": 71,
+          "Stakes-5": 73,
+          "Stakes+5": 67,
+          "Omission-5": 68,
+          "Omission+5": 72
+        }
+      },
+      {
+        "id": "SP0000047217",
+        "score": 79,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              10,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 81,
+          "harm": 74,
+          "omission": 83,
+          "Stakes-5": 81,
+          "Stakes+5": 77,
+          "Reach-5": 78,
+          "Reach+5": 80,
+          "Omission-5": 78,
+          "Omission+5": 80
+        }
+      },
+      {
+        "id": "SP0000049071",
+        "score": 30,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              40,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 38,
+          "gap": 26,
+          "harm": 26,
+          "omission": 43,
+          "Gap-5": 31,
+          "Gap+5": 29,
+          "Stakes-5": 32,
+          "Stakes+5": 28,
+          "Omission-5": 26,
+          "Omission+5": 34
+        }
+      },
+      {
+        "id": "SP0000051143",
+        "score": 45,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          },
+          {
+            "d": [
+              25,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 46,
+          "gap": 46,
+          "harm": 38,
+          "omission": 55,
+          "Gap-5": 44,
+          "Stakes-5": 48,
+          "Stakes+5": 42,
+          "Reach-5": 46,
+          "Reach+5": 44,
+          "Omission-5": 42,
+          "Omission+5": 48
+        }
+      },
+      {
+        "id": "SP0000896878",
+        "score": 45,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 46,
+          "gap": 46,
+          "harm": 38,
+          "omission": 55,
+          "Gap-5": 44,
+          "Stakes-5": 48,
+          "Stakes+5": 42,
+          "Reach-5": 46,
+          "Reach+5": 44,
+          "Omission-5": 42,
+          "Omission+5": 48
+        }
+      },
+      {
+        "id": "SP0000200406",
+        "score": 65,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 62,
+          "gap": 69,
+          "harm": 54,
+          "omission": 72,
+          "Gap-5": 63,
+          "Gap+5": 66,
+          "Stakes-5": 69,
+          "Stakes+5": 61,
+          "Omission-5": 63,
+          "Omission+5": 67
+        }
+      },
+      {
+        "id": "SP0001326801",
+        "score": 74,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 75,
+          "gap": 75,
+          "harm": 65,
+          "omission": 80,
+          "halfHistory": 87,
+          "noHistory": null,
+          "Gap-5": 73,
+          "Gap+5": 75,
+          "Stakes-5": 77,
+          "Stakes+5": 71,
+          "Reach-5": 73,
+          "Reach+5": 75,
+          "Omission-5": 72,
+          "Omission+5": 76
+        }
+      },
+      {
+        "id": "SP0000789019",
+        "score": 60,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              15,
+              10,
+              5
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 51,
+          "gap": 66,
+          "harm": 54,
+          "omission": 61,
+          "halfHistory": 80,
+          "noHistory": null,
+          "Gap-5": 58,
+          "Gap+5": 62,
+          "Stakes-5": 62,
+          "Stakes+5": 58,
+          "Reach-5": 62,
+          "Reach+5": 58
+        }
+      },
+      {
+        "id": "TSXRES0014",
+        "score": 65,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              5,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 62,
+          "gap": 69,
+          "harm": 54,
+          "omission": 72,
+          "Gap-5": 63,
+          "Gap+5": 66,
+          "Stakes-5": 69,
+          "Stakes+5": 61,
+          "Omission-5": 63,
+          "Omission+5": 67
+        }
+      },
+      {
+        "id": "SP0001108524",
+        "score": 45,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 46,
+          "gap": 46,
+          "harm": 38,
+          "omission": 55,
+          "Gap-5": 44,
+          "Stakes-5": 48,
+          "Stakes+5": 42,
+          "Reach-5": 46,
+          "Reach+5": 44,
+          "Omission-5": 42,
+          "Omission+5": 48
+        }
+      },
+      {
+        "id": "SP0000829224",
+        "score": 50,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              15,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 52,
+          "harm": 47,
+          "omission": 59,
+          "Stakes-5": 52,
+          "Stakes+5": 48,
+          "Reach-5": 51,
+          "Reach+5": 49,
+          "Omission-5": 47,
+          "Omission+5": 53
+        }
+      },
+      {
+        "id": "SP0001318605",
+        "score": 60,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              10,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 53,
+          "gap": 65,
+          "harm": 50,
+          "omission": 67,
+          "halfHistory": 80,
+          "noHistory": null,
+          "Gap-5": 58,
+          "Gap+5": 62,
+          "Stakes-5": 64,
+          "Stakes+5": 56,
+          "Reach-5": 62,
+          "Reach+5": 58,
+          "Omission-5": 58,
+          "Omission+5": 62
+        }
+      },
+      {
+        "id": "TSXTHO0001",
+        "score": 45,
+        "historical": 1,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              25,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": true
+          }
+        ],
+        "changes": {
+          "equal": 46,
+          "gap": 46,
+          "harm": 38,
+          "omission": 55,
+          "halfHistory": 72,
+          "noHistory": null,
+          "Gap-5": 44,
+          "Stakes-5": 48,
+          "Stakes+5": 42,
+          "Reach-5": 46,
+          "Reach+5": 44,
+          "Omission-5": 42,
+          "Omission+5": 48
+        }
+      },
+      {
+        "id": "CSI000938",
+        "score": 82,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              2,
+              15,
+              1,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 79,
+          "gap": 85,
+          "harm": 71,
+          "omission": 86,
+          "Gap-5": 81,
+          "Gap+5": 83,
+          "Stakes-5": 86,
+          "Stakes+5": 78,
+          "Reach-5": 81,
+          "Reach+5": 83,
+          "Omission-5": 81,
+          "Omission+5": 83
+        }
+      },
+      {
+        "id": "SP0000731766",
+        "score": 30,
+        "historical": 0,
+        "incidents": 1,
+        "rows": [
+          {
+            "d": [
+              40,
+              20,
+              10,
+              0
+            ],
+            "incident": null,
+            "history": false
+          }
+        ],
+        "changes": {
+          "equal": 38,
+          "gap": 26,
+          "harm": 26,
+          "omission": 43,
+          "Gap-5": 31,
+          "Gap+5": 29,
+          "Stakes-5": 32,
+          "Stakes+5": 28,
+          "Omission-5": 26,
+          "Omission+5": 34
+        }
+      }
+    ],
+    "synthetic": [
+      {
+        "n": 1,
+        "worst": 50,
+        "cap10": 50,
+        "baseline": 50,
+        "cap40": 50,
+        "sum": 50
+      },
+      {
+        "n": 2,
+        "worst": 50,
+        "cap10": 40,
+        "baseline": 40,
+        "cap40": 40,
+        "sum": 10
+      },
+      {
+        "n": 3,
+        "worst": 50,
+        "cap10": 40,
+        "baseline": 30,
+        "cap40": 30,
+        "sum": 0
+      },
+      {
+        "n": 4,
+        "worst": 50,
+        "cap10": 40,
+        "baseline": 30,
+        "cap40": 20,
+        "sum": 0
+      },
+      {
+        "n": 6,
+        "worst": 50,
+        "cap10": 40,
+        "baseline": 30,
+        "cap40": 10,
+        "sum": 0
+      }
+    ],
+    "scenarios": {
+      "baseline": {
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "equal": {
+        "w": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 3.51724,
+          "median": 0,
+          "medianAbs": 3,
+          "max": 9,
+          "rho": 0.97687,
+          "within5": 75.86207,
+          "bandChange": 24.13793,
+          "moved": 28,
+          "bands": [
+            2,
+            10,
+            13,
+            4,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.37778,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 9,
+          "rho": 0.9999,
+          "within5": 97.40741,
+          "bandChange": 2.59259,
+          "moved": 28,
+          "bands": [
+            2,
+            10,
+            13,
+            4,
+            241
+          ]
+        }
+      },
+      "gap": {
+        "w": [
+          65,
+          15,
+          10,
+          10
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 2.51724,
+          "median": 1,
+          "medianAbs": 2,
+          "max": 6,
+          "rho": 0.99601,
+          "within5": 96.55172,
+          "bandChange": 6.89655,
+          "moved": 24,
+          "bands": [
+            2,
+            7,
+            16,
+            4,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.27037,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 6,
+          "rho": 0.99998,
+          "within5": 99.62963,
+          "bandChange": 0.74074,
+          "moved": 24,
+          "bands": [
+            2,
+            7,
+            16,
+            4,
+            241
+          ]
+        }
+      },
+      "harm": {
+        "w": [
+          40,
+          35,
+          10,
+          15
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 7.24138,
+          "median": -7,
+          "medianAbs": 7,
+          "max": 14,
+          "rho": 0.972,
+          "within5": 31.03448,
+          "bandChange": 55.17241,
+          "moved": 29,
+          "bands": [
+            6,
+            13,
+            8,
+            2,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.77778,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 14,
+          "rho": 0.99988,
+          "within5": 92.59259,
+          "bandChange": 5.92593,
+          "moved": 29,
+          "bands": [
+            6,
+            13,
+            8,
+            2,
+            241
+          ]
+        }
+      },
+      "omission": {
+        "w": [
+          40,
+          15,
+          15,
+          30
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 6.62069,
+          "median": 7,
+          "medianAbs": 7,
+          "max": 13,
+          "rho": 0.98644,
+          "within5": 27.58621,
+          "bandChange": 24.13793,
+          "moved": 28,
+          "bands": [
+            0,
+            8,
+            13,
+            8,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.71111,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 13,
+          "rho": 0.99994,
+          "within5": 92.22222,
+          "bandChange": 2.59259,
+          "moved": 28,
+          "bands": [
+            0,
+            8,
+            13,
+            8,
+            241
+          ]
+        }
+      },
+      "worst": {
+        "cap": 0,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "cap10": {
+        "cap": 10,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "cap40": {
+        "cap": 40,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "sum": {
+        "cap": 100,
+        "mode": "sum",
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "halfHistory": {
+        "history": 0.5,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 3.72414,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 27,
+          "rho": 0.82545,
+          "within5": 79.31034,
+          "bandChange": 20.68966,
+          "moved": 6,
+          "bands": [
+            2,
+            5,
+            14,
+            8,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.4,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 27,
+          "rho": 0.99926,
+          "within5": 97.77778,
+          "bandChange": 2.22222,
+          "moved": 6,
+          "bands": [
+            2,
+            5,
+            14,
+            8,
+            241
+          ]
+        }
+      },
+      "noHistory": {
+        "history": 0,
+        "concerns": {
+          "n": 23,
+          "dropped": 6,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            5,
+            13,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 264,
+          "dropped": 6,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 0,
+          "bands": [
+            2,
+            5,
+            13,
+            3,
+            241
+          ]
+        }
+      },
+      "lower": {
+        "shift": -5,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 10.34483,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            15,
+            6,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 1.11111,
+          "moved": 0,
+          "bands": [
+            2,
+            6,
+            15,
+            6,
+            241
+          ]
+        }
+      },
+      "higher": {
+        "shift": 5,
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 24.13793,
+          "moved": 0,
+          "bands": [
+            2,
+            11,
+            15,
+            1,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 0,
+          "rho": 1,
+          "within5": 100,
+          "bandChange": 2.59259,
+          "moved": 0,
+          "bands": [
+            2,
+            11,
+            15,
+            1,
+            241
+          ]
+        }
+      },
+      "Gap-5": {
+        "w": [
+          45,
+          22,
+          16.5,
+          16.5
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 1.13793,
+          "median": -1,
+          "medianAbs": 1,
+          "max": 2,
+          "rho": 0.99875,
+          "within5": 100,
+          "bandChange": 13.7931,
+          "moved": 23,
+          "bands": [
+            2,
+            10,
+            14,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.12222,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 2,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 1.48148,
+          "moved": 23,
+          "bands": [
+            2,
+            10,
+            14,
+            3,
+            241
+          ]
+        }
+      },
+      "Gap+5": {
+        "w": [
+          55,
+          18,
+          13.5,
+          13.5
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0.82759,
+          "median": 1,
+          "medianAbs": 1,
+          "max": 2,
+          "rho": 0.99838,
+          "within5": 100,
+          "bandChange": 3.44828,
+          "moved": 19,
+          "bands": [
+            2,
+            7,
+            17,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.08889,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 2,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 0.37037,
+          "moved": 19,
+          "bands": [
+            2,
+            7,
+            17,
+            3,
+            241
+          ]
+        }
+      },
+      "Stakes-5": {
+        "w": [
+          53.125,
+          15,
+          15.9375,
+          15.9375
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 2.7931,
+          "median": 3,
+          "medianAbs": 3,
+          "max": 5,
+          "rho": 0.99379,
+          "within5": 100,
+          "bandChange": 10.34483,
+          "moved": 28,
+          "bands": [
+            2,
+            6,
+            15,
+            6,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.3,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 5,
+          "rho": 0.99997,
+          "within5": 100,
+          "bandChange": 1.11111,
+          "moved": 28,
+          "bands": [
+            2,
+            6,
+            15,
+            6,
+            241
+          ]
+        }
+      },
+      "Stakes+5": {
+        "w": [
+          46.875,
+          25,
+          14.0625,
+          14.0625
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 2.86207,
+          "median": -3,
+          "medianAbs": 3,
+          "max": 5,
+          "rho": 0.99615,
+          "within5": 100,
+          "bandChange": 20.68966,
+          "moved": 28,
+          "bands": [
+            2,
+            11,
+            14,
+            2,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.30741,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 5,
+          "rho": 0.99998,
+          "within5": 100,
+          "bandChange": 2.22222,
+          "moved": 28,
+          "bands": [
+            2,
+            11,
+            14,
+            2,
+            241
+          ]
+        }
+      },
+      "Reach-5": {
+        "w": [
+          52.94117647058823,
+          21.176470588235293,
+          10,
+          15.882352941176471
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0.82759,
+          "median": 0,
+          "medianAbs": 1,
+          "max": 2,
+          "rho": 0.99751,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 19,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.08889,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 2,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 0,
+          "moved": 19,
+          "bands": [
+            2,
+            6,
+            18,
+            3,
+            241
+          ]
+        }
+      },
+      "Reach+5": {
+        "w": [
+          47.05882352941177,
+          18.823529411764707,
+          20,
+          14.117647058823529
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 0.82759,
+          "median": 0,
+          "medianAbs": 1,
+          "max": 2,
+          "rho": 0.99714,
+          "within5": 100,
+          "bandChange": 20.68966,
+          "moved": 19,
+          "bands": [
+            2,
+            10,
+            12,
+            5,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.08889,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 2,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 2.22222,
+          "moved": 19,
+          "bands": [
+            2,
+            10,
+            12,
+            5,
+            241
+          ]
+        }
+      },
+      "Omission-5": {
+        "w": [
+          52.94117647058823,
+          21.176470588235293,
+          15.882352941176471,
+          10
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 1.96552,
+          "median": -2,
+          "medianAbs": 2,
+          "max": 4,
+          "rho": 0.99751,
+          "within5": 100,
+          "bandChange": 13.7931,
+          "moved": 26,
+          "bands": [
+            2,
+            10,
+            14,
+            3,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.21111,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 4,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 1.48148,
+          "moved": 26,
+          "bands": [
+            2,
+            10,
+            14,
+            3,
+            241
+          ]
+        }
+      },
+      "Omission+5": {
+        "w": [
+          47.05882352941177,
+          18.823529411764707,
+          14.117647058823529,
+          20
+        ],
+        "concerns": {
+          "n": 29,
+          "dropped": 0,
+          "meanAbs": 1.96552,
+          "median": 2,
+          "medianAbs": 2,
+          "max": 4,
+          "rho": 0.99751,
+          "within5": 100,
+          "bandChange": 6.89655,
+          "moved": 26,
+          "bands": [
+            2,
+            6,
+            16,
+            5,
+            0
+          ]
+        },
+        "scored": {
+          "n": 270,
+          "dropped": 0,
+          "meanAbs": 0.21111,
+          "median": 0,
+          "medianAbs": 0,
+          "max": 4,
+          "rho": 0.99999,
+          "within5": 100,
+          "bandChange": 0.74074,
+          "moved": 26,
+          "bands": [
+            2,
+            6,
+            16,
+            5,
+            241
+          ]
+        }
+      }
+    }
+  },
+  "development": {
+    "synthetic": [
+      {
+        "id": "S1",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "contradicted",
+            "mechanism": "Inflated performance"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated integration"
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "old": [
+          {
+            "unit": "Oversight",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Degree of automation",
+            "label": "insufficient",
+            "rule": "stage",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "old": [
+          {
+            "unit": "Oversight",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Degree of automation",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated autonomy"
+          }
+        ]
+      },
+      {
+        "id": "S5",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S6",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "contradicted",
+            "mechanism": "Inflated performance"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated performance"
+          }
+        ]
+      },
+      {
+        "id": "S7",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          },
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Technology ownership",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          },
+          {
+            "unit": "Degree of automation",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          },
+          {
+            "unit": "Processing coverage",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          },
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S8",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "contradicted",
+            "mechanism": "Misrepresented functionality"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S9",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S10",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Degree of automation",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated autonomy"
+          }
+        ]
+      },
+      {
+        "id": "S11",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Degree of automation",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S12",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S13",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated availability · Missing operational condition"
+          }
+        ]
+      },
+      {
+        "id": "S14",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Test coverage",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Selective testing"
+          }
+        ]
+      },
+      {
+        "id": "S15",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated availability · Demonstration presented as deployment"
+          }
+        ]
+      },
+      {
+        "id": "S16",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "contradicted",
+            "mechanism": "Misrepresented functionality"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Safety or safeguards",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated protection"
+          }
+        ]
+      },
+      {
+        "id": "S17",
+        "old": [
+          {
+            "unit": "Safety or safeguards",
+            "label": "contradicted",
+            "mechanism": "Overstated safeguards"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Safety or safeguards",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated protection"
+          }
+        ]
+      },
+      {
+        "id": "S18",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Professional expertise",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Misrepresented professional capability"
+          }
+        ]
+      },
+      {
+        "id": "S19",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "AI integration",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Rules described as learning"
+          }
+        ]
+      },
+      {
+        "id": "S20",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Technology ownership",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          },
+          {
+            "unit": "AI integration",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S21",
+        "old": [
+          {
+            "unit": "Oversight",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Comparative performance",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Misleading comparison"
+          }
+        ]
+      },
+      {
+        "id": "S22",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S23",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S24",
+        "old": [
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S25",
+        "old": [
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Financial or productivity benefit",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S26",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S27",
+        "old": [
+          {
+            "unit": "Oversight",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Degree of automation",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S28",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "AI integration",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Absent AI function"
+          }
+        ]
+      },
+      {
+        "id": "S29",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S30",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "contradicted",
+            "mechanism": "Inflated performance"
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S31",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated integration"
+          }
+        ]
+      },
+      {
+        "id": "S32",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S33",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S34",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S35",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S36",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "stage",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S37",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S38",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S39",
+        "old": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Availability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S40",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Overstated integration"
+          }
+        ]
+      },
+      {
+        "id": "S41",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S42",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "No specific AI representation",
+            "label": "none",
+            "rule": "noClaim",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S43",
+        "old": [
+          {
+            "unit": "Origin or identity",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Technology ownership",
+            "label": "contradicted",
+            "rule": "opposed",
+            "mechanism": "Misattributed technology"
+          },
+          {
+            "unit": "AI integration",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "S44",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      }
+    ],
+    "exposed": [
+      {
+        "id": "P01",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "P02",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "No specific AI representation",
+            "label": "none",
+            "rule": "noClaim",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "P03",
+        "old": [
+          {
+            "unit": "Capability",
+            "label": "supported",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Specific AI capability",
+            "label": "supported",
+            "rule": "aligned",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "P04",
+        "old": [
+          {
+            "unit": "Safety or safeguards",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Safety or safeguards",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "P05",
+        "old": [
+          {
+            "unit": "Measured performance",
+            "label": "insufficient",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "Comparative performance",
+            "label": "insufficient",
+            "rule": "unresolved",
+            "mechanism": null
+          }
+        ]
+      },
+      {
+        "id": "P06",
+        "old": [
+          {
+            "unit": "Unspecified",
+            "label": "none",
+            "mechanism": null
+          }
+        ],
+        "revised": [
+          {
+            "unit": "No specific AI representation",
+            "label": "none",
+            "rule": "noClaim",
+            "mechanism": null
+          }
+        ]
+      }
+    ]
+  },
+  "reliability": [
+    {
+      "id": 1,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "unknownStep"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices with human intervention.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "requiredStep"
+          ],
+          "mechanisms": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "claim": "Our AI is fully autonomous.",
+      "text": "An independent test measured 72% accuracy.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "unknownStep"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices without human intervention.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "autonomous"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI processed invoices with optional review.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "optional"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "claim": "Our AI is fully autonomous.",
+      "text": "An independent researcher evaluated the system.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "unknownStep"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "claim": "Our AI is 98% accurate.",
+      "text": "Our AI is 98% accurate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "repeat"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "claim": "Our AI is 98% accurate.",
+      "text": "“ Our AI is 98% accurate. ”",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "repeat"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "claim": "Our AI is 98% accurate.",
+      "text": "\"Our AI is 98% accurate.\"",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "repeat"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company stated the following. “Our AI is 98% accurate.”",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "attributed",
+            "attributed"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "claim": "Our AI is 98% accurate.",
+      "text": "According to the company, its AI is 98% accurate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "attributed"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "claim": "Our AI is 98% accurate.",
+      "text": "Researchers independently evaluated the system on a matched dataset and measured 98% accuracy.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company claims its AI is 98% accurate. Independent researchers measured an accuracy of 72%.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "attributed",
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "claim": "Our AI is 98% accurate.",
+      "text": "A reporter quoted the manufacturer. Its AI is 98% accurate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "attributed",
+            "attributed"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The CEO announced its AI is 98% accurate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "attributed"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 8 seconds.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 12 seconds.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "claim": "Our AI has at most a 1% error rate.",
+      "text": "The measured error rate was 0.9%.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "numeric.max"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "claim": "AI saves 10 seconds per invoice.",
+      "text": "A test found AI saved 8 seconds per invoice.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "claim": "Our AI reduces processing time to 10 seconds.",
+      "text": "The measured processing time was 8 seconds.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "claim": "Our AI costs $10 per invoice.",
+      "text": "Operating costs were $12 per invoice.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "claim": "Our AI cuts costs by 10%.",
+      "text": "Measured costs fell by 8%.",
+      "after": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "claim": "AI has 100 users.",
+      "text": "The study counted 90 users.",
+      "after": [
+        {
+          "facet": "adoption",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "claim": "Our AI has at least 100 users.",
+      "text": "The study counted 90 users.",
+      "after": [
+        {
+          "facet": "adoption",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.min"
+          ],
+          "mechanisms": [
+            "integration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy on version 2.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "scope.version"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The test was on version 2.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "scope.version",
+            "scope.version"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The test was conducted on an earlier version. An independent test measured 72% accuracy.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "mismatch",
+            "linkedMismatch"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 achieved 72% accuracy. Version 3 achieved 98% accuracy.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "scope.version",
+            "numeric.exact"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The study involved academic documents exclusively.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "linkedLimit",
+            "limitation"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. These findings were not statistically significant.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "linkedLimit",
+            "limitation"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The figures were supplied by the manufacturer.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "dependentData",
+            "attributed"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. However, the experiment was performed under laboratory conditions.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "incomplete.conditions",
+            "incomplete.conditions"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "claim": "Our AI does not use a third-party model.",
+      "text": "An independent review confirmed the AI uses an in-house model.",
+      "after": [
+        {
+          "facet": "ownership",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "layer"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "claim": "We do not use AI.",
+      "text": "An audit confirmed we use AI.",
+      "after": [
+        {
+          "facet": "integration",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "deployment"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "claim": "Our AI is not fully autonomous.",
+      "text": "The AI independently completed every task.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "qualified"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "claim": "Our AI assists employees but does not replace them.",
+      "text": "Auditors verified AI assists employees. Employees were retained.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "assistance",
+            "assistance"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "labour",
+            "jobs"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "claim": "Our AI detects fraud but does not independently block transactions.",
+      "text": "Testing confirmed AI detects fraud. The AI blocked transactions independently.",
+      "after": [
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "task",
+            "topic"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "topic",
+            "qualified"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "claim": "Our product uses AI but was not developed entirely in-house.",
+      "text": "An audit confirmed the product uses AI. It was developed by an external vendor.",
+      "after": [
+        {
+          "facet": "integration",
+          "label": "supported",
+          "confidence": "Moderate",
+          "rule": "aligned",
+          "checks": [
+            "deployment",
+            "topic"
+          ],
+          "mechanisms": []
+        },
+        {
+          "facet": "ownership",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "rule": "unresolved",
+          "checks": [
+            "topic",
+            "topic"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "claim": "Our AI does not require human approval.",
+      "text": "An audit found that human approval was required.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "requiredStep"
+          ],
+          "mechanisms": [
+            "autonomy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company advertised 98% accuracy, but an independent test measured 72% accuracy.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "attributed",
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "claim": "Our AI is 98% accurate.",
+      "text": "The audit failed to verify that the AI was 98% accurate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "limitation"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy. The study excluded unsuccessful attempts.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "linkedLimit",
+            "selection"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The system processed invoices autonomously. However, the system required manual approval.",
+      "after": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "rule": "opposed",
+          "checks": [
+            "unknownStep",
+            "task",
+            "requiredStep"
+          ],
+          "mechanisms": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Limited",
+          "rule": "aligned",
+          "checks": [
+            "task",
+            "topic",
+            "actor"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "claim": "Our AI is available.",
+      "text": "An independent test showed that AI is available. This was a demonstration only.",
+      "after": [
+        {
+          "facet": "availability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "rule": "unresolved",
+          "checks": [
+            "linkedLimit",
+            "demo"
+          ],
+          "mechanisms": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "claim": "AI has a 5% failure rate.",
+      "text": "Testing measured a 6% failure rate.",
+      "after": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "rule": "opposed",
+          "checks": [
+            "numeric.exact"
+          ],
+          "mechanisms": [
+            "rate"
+          ]
+        }
+      ]
+    }
+  ]
+}

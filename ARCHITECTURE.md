@@ -2,12 +2,14 @@
 
 The deployed unit is a set of ordinary files. The browser does not read staging records, require an API key or contact a server to assemble the case collection. The same edition can run from a local directory. External references and any third-party logo fallbacks require connectivity. Only a maintainer running local scripts can generate a new snapshot.
 
+The [scope-rules-2.1.0 manifest](development/phase1_1-manifest.json) pins four browser scripts. Claims supply aspects, measurement semantics and offsets. Evidence retains separate passages with attribution and attached context, eligibility gates, scope checks and quantitative traces. The engine resolves eligible stances before selecting confidence, mechanisms or proposals. The form invalidates stale comparisons. The downloaded packet can be replayed under the same engine. Research fixtures and historical snapshots are outside the public runtime.
+
 | Responsibility | Current boundary | Replaceable extension |
 |---|---|---|
 | Discovery | Direct research or Read-LocalEvidence in [the importer](scripts/import-evidence.ps1) | Private worker or scheduled adapter returning evidence-1 |
 | Normalization | ConvertTo-Candidates, provenance, date and duplicate hints | Licensed text extraction, language checks, entity matching and content hashes |
-| Analysis | Reviewer compares evidence and writes the structured profile | Draft claim extraction with reproducible model and prompt versions |
-| Scoring | claim-engine.js, aiwashing-detector-core.js, aiwashing-company-core.js, screening-directory.js and scripts/score-rules.ps1 | Run a frozen engine against approved inputs and save a separate event |
+| Analysis | [Checker](detector/engine.js) compares supplied passages. Reviewers write the separate company profiles. The legacy pilot retains claim-engine.js. | Draft claim extraction with reproducible model and prompt versions |
+| Scoring | aiwashing-detector-core.js, aiwashing-company-core.js, screening-directory.js and scripts/score-rules.ps1 | Run a frozen engine against approved inputs and save a separate event |
 | Storage | Ignored evidence queue, research/library.json, research/audit.json, directory datasets, sealed releases | Relational tables with stable keys and immutable revisions |
 | Review | Explicit editorial states and manual promotion into the curated file | Authenticated roles, recorded signatures, appeals and dual approval |
 | Release | [Rules](scripts/library-rules.ps1), [exporter](scripts/publish-library.ps1), shell and homepage generators | Private build that emits the same files to a reviewed Pages branch |

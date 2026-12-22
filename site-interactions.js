@@ -9,6 +9,17 @@ const guides=['Using the training library','Evidence status and case selection',
 document.querySelectorAll('.library-body #examples > .note').forEach((note,i)=>{const detail=document.createElement('details'),summary=document.createElement('summary');detail.className='library-guide';summary.textContent=guides[i]||'Research guidance';note.replaceWith(detail);detail.append(summary,note);});
 // Navigation to a claim chart expands the evidence it refers to.
 document.addEventListener('click',event=>{const a=event.target.closest('a[href^="#review-claim-"]');if(a){const detail=document.getElementById(a.getAttribute('href').slice(1));if(detail)detail.open=true;}});
+// Reveal the linked explanation on both direct loads and in-page navigation.
+function revealTopic(){
+ const id=location.hash.slice(1);
+ if(id!=='checker-confidence'&&!id.startsWith('policy-'))return;
+ const target=document.getElementById(id);
+ if(!target?.matches('details'))return;
+ for(let el=target;el;el=el.parentElement?.closest('details'))el.open=true;
+ target.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',revealTopic);
+revealTopic();
 // One help panel at a time. Keep it inside the active dialog's focus boundary.
 let owner,tip;
 function dismiss(restore=false){
@@ -42,6 +53,12 @@ document.addEventListener('click',ev=>{
  '<p>The score measures the gap between a claim and the evidence. Confidence tells you how firmly the sources support that judgment, given their reliability, relevance, scope and corroboration.</p>'+
  '<dl><dt>High</dt><dd>Strong, corroborated evidence directly addresses the claim.</dd><dt>Moderate</dt><dd>Relevant evidence has meaningful limits.</dd><dt>Limited</dt><dd>Evidence is narrow, indirect or contested.</dd><dt>Unrated</dt><dd>No confidence level has been assigned.</dd></dl>'+
  '<p>A narrow claim can score 100 with limited confidence when the evidence covers just one test.</p><p class="rating-context"></p><a href="methodology.html#confidence">How confidence is assigned</a>';
+ if(b.closest('#answer')){
+  tip.querySelector('a').href='methodology.html#checker-confidence';
+  tip.querySelector('p').textContent='Confidence describes how well the supplied accounts resolve this point. It is separate from a company score.';
+  tip.querySelector('dd').textContent='Current, direct originals from separate sources agree, or an official finding resolves this narrow point.';
+  tip.querySelector('dl + p').textContent='Source details depend on your verification. Multiple reports can repeat one account.';
+ }
  const context=tip.querySelector('.rating-context');
  const note=b.dataset.note;
  if(!note)context.remove();
