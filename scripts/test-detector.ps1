@@ -4,7 +4,7 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $source = [uri](Join-Path $root 'phase1-tests.html')
 $profile = Join-Path ([IO.Path]::GetTempPath()) ('acr-phase1-' + [guid]::NewGuid())
-$target = Join-Path $root 'development\phase1_2_3-results.json'
+$target = Join-Path $root 'development\phase1_2_4-results.json'
 $dump = "$profile.html"
 $argsList = @('--headless','--disable-gpu','--no-first-run','--disable-background-networking',
   "--user-data-dir=""$profile""",'--dump-dom',$source.AbsoluteUri)
@@ -39,17 +39,24 @@ $json = $json.Replace($frozen,'  "mathAndDevelopment": "phase1_2-results.json",'
 $phase121 = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_2_1-results.json')).Replace("`r",'').TrimEnd()
 $previous = $phase121.Substring($phase121.IndexOf('  "mathAndDevelopment":')).TrimEnd('}').TrimEnd()
 $existing = [regex]::Match($json,'(?s)  "mathAndDevelopment": .*?(?=,\n  "corrections":)').Value
-if (!$existing -or $existing.Replace('scope-rules-2.2.3','scope-rules-2.2.1') -cne $previous -or
-    $result.passed -ne 900 + $result.corrections.cases.Count + $result.premerge.cases.Count) { throw 'The previous 900 checks changed' }
+if (!$existing -or $existing.Replace('scope-rules-2.2.4','scope-rules-2.2.1') -cne $previous -or
+    $result.passed -ne 900 + $result.corrections.cases.Count + $result.premerge.cases.Count + $result.ownership.cases.Count) { throw 'The previous 900 checks changed' }
 $json = $json.Replace($existing,'  "unchangedChecks": "phase1_2_1-results.json"')
 # Preserve every 2.2.2 trace, including the decisions on the 56 corrective cases.
 $phase122 = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_2_2-results.json')).Replace("`r",'').TrimEnd()
 $reference = $phase122.Substring($phase122.IndexOf('  "unchangedChecks":')).TrimEnd('}').TrimEnd()
 $retained = [regex]::Match($json,'(?s)  "unchangedChecks": .*?(?=,\n  "premerge":)').Value
-if (!$retained -or $retained.Replace('scope-rules-2.2.3','scope-rules-2.2.2') -cne $reference -or
-    $result.passed -ne 956 + $result.premerge.cases.Count) { throw 'The previous 956 checks changed' }
+if (!$retained -or $retained.Replace('scope-rules-2.2.4','scope-rules-2.2.2') -cne $reference -or
+    $result.passed -ne 956 + $result.premerge.cases.Count + $result.ownership.cases.Count) { throw 'The previous 956 checks changed' }
 $json = $json.Replace($retained,'  "unchangedChecks": "phase1_2_2-results.json"')
-Write-Output "956 previous checks and $($result.premerge.cases.Count) pre-merge checks passed."
+# Require the full pre-merge record before referencing it in the ownership results.
+$phase123 = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_2_3-results.json')).Replace("`r",'').TrimEnd()
+$reference223 = $phase123.Substring($phase123.IndexOf('  "unchangedChecks":')).TrimEnd('}').TrimEnd()
+$premerge = [regex]::Match($json,'(?s)  "unchangedChecks": .*?(?=,\n  "ownership":)').Value
+if (!$premerge -or $premerge.Replace('scope-rules-2.2.4','scope-rules-2.2.3') -cne $reference223 -or
+    $result.passed -ne 997 + $result.ownership.cases.Count) { throw 'The previous 997 checks changed' }
+$json = $json.Replace($premerge,'  "unchangedChecks": "phase1_2_3-results.json"')
+Write-Output "997 previous checks and $($result.ownership.cases.Count) ownership checks passed."
 if ($VerifyHistory) {
   function Read-ArchivedDetectorReport($commit, $manifest, $folder) {
     $paths = (Get-Content -LiteralPath (Join-Path $root $manifest) -Encoding UTF8 -Raw | ConvertFrom-Json).gitBlobs.PSObject.Properties.Name
@@ -62,6 +69,16 @@ if ($VerifyHistory) {
     if ($proc.ExitCode -or !$archived.Success) { throw "Archived run failed. Inspect $folder.html" }
     return $archived.Groups[1].Value.Replace("`r",'').TrimEnd()
   }
+  $reviewed223 = 'fba329244c17a2a1e7d63f745e9ed588551da2fa'
+  git -C $root diff --exit-code --quiet $reviewed223 -- development/phase1_2_3-manifest.json development/phase1_2_3-results.json development/premerge-checks.js PHASE1_2_3_REPORT.md
+  if ($LASTEXITCODE) { throw 'The reviewed Phase 1.2.3 record is missing or changed' }
+  $original = Read-ArchivedDetectorReport $reviewed223 'development/phase1_2_3-manifest.json' "$profile-phase123"
+  $compact = $original.Replace($frozen,'  "mathAndDevelopment": "phase1_2-results.json",' + [char]10)
+  $compact = $compact.Replace($previous.Replace('scope-rules-2.2.1','scope-rules-2.2.3'),'  "unchangedChecks": "phase1_2_1-results.json"')
+  if ($compact.Replace($reference.Replace('scope-rules-2.2.2','scope-rules-2.2.3'),'  "unchangedChecks": "phase1_2_2-results.json"') -cne $phase123) {
+    throw 'The archived Phase 1.2.3 suite did not reproduce'
+  }
+  Write-Output "Verified $reviewed223 and all 997 original checks."
   $reviewed222 = '5395dbd61f1ccc1ac6391c94a284a4357a31f18e'
   git -C $root diff --exit-code --quiet $reviewed222 -- development/phase1_2_2-manifest.json development/phase1_2_2-results.json development/corrective-checks.js PHASE1_2_2_REPORT.md
   if ($LASTEXITCODE) { throw 'The reviewed Phase 1.2.2 record is missing or changed' }

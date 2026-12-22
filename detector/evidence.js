@@ -76,9 +76,17 @@ function origin(t){
  const own=ownTesting.exec(t);
  if(own){
   const before=t.slice(0,own.index),end=own.index+own[0].length;
-  // An explicit operator takes precedence over the subject of the reported result.
   if(issuerOperator.test(t))return 'issuerTest';
-  if(ranTest.test(before)||leadingOperator.test(t.slice(end)))return 'originalWording';
+  const operator=ranTest.exec(before);
+  if(operator){
+   // Resolve who owns the operator separately from who owns the test.
+   const prefix=before.slice(0,operator.index);
+   if(/\b(?:its|their) (?:own )?(?:internal |in-house )?$/i.test(prefix)){
+    return actor&&actor.index<operator.index&&!testOperator.test(prefix)?'issuerTest':'unclearOperator';
+   }
+   return 'originalWording';
+  }
+  if(leadingOperator.test(t.slice(end)))return 'originalWording';
   if(actor&&!testOperator.test(before)){
    if(end<=actor.index&&/^\s*,?\s*(?:the )?$/i.test(t.slice(end,actor.index)))return 'issuerTest';
    if(own.index>actor.index&&/\b(?:in|during|based on|from|on|using) $/i.test(before))return 'issuerTest';
