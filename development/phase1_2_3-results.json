@@ -1,0 +1,1949 @@
+{
+  "version": "scope-rules-2.2.3",
+  "passed": 997,
+  "failures": [],
+  "unchangedChecks": "phase1_2_2-results.json",
+  "premerge": {
+    "version": "scope-rules-2.2.3",
+    "cases": [
+      {
+        "id": "scope.plain",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could process invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 50,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 52,
+              "end": 76,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v3 versus v2.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 50,
+                  "text": "We tested whether version 2 could process invoices",
+                  "origin": "originalWording",
+                  "samples": [],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.lower",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 90,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v3 versus v2.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 2 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.equal",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. We measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 90,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v3 versus v2.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 2 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.worse",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 3 could identify fraud on 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 90,
+              "rule": "numeric.exact",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 3 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.match",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 3 could identify fraud on 100 invoices. We measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 90,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 3 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.separate",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. We measured 72% accuracy. Version 3 achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 90,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v3 versus v2.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 2 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            },
+            {
+              "start": 92,
+              "end": 123,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.explicit",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. Version 3 achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 97,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.alone",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 3 could identify fraud on 100 invoices."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.backward",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We measured 98% accuracy. We tested whether version 2 could identify fraud on 100 invoices. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 24,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            },
+            {
+              "start": 26,
+              "end": 90,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 92,
+              "end": 116,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v3 versus v2.",
+              "context": [
+                {
+                  "start": 26,
+                  "end": 90,
+                  "text": "We tested whether version 2 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.unrelated",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. In a separate experiment, we measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 116,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.multiple",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We evaluated whether versions 2 and 3 could identify fraud. We measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 58,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 60,
+              "end": 84,
+              "rule": "ambiguousContext",
+              "stance": "partial",
+              "independent": true,
+              "reason": "Separate the experiments and attach this qualification to the correct result.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 58,
+                  "text": "We evaluated whether versions 2 and 3 could identify fraud",
+                  "origin": null,
+                  "samples": [],
+                  "ambiguous": true
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.competing",
+        "input": {
+          "claim": "Our AI detector version 3 achieves 98% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "We tested whether version 2 could identify fraud on 100 invoices. We tested whether version 3 could identify fraud on 100 invoices. We measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 66,
+              "end": 130,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 132,
+              "end": 156,
+              "rule": "ambiguousContext",
+              "stance": "partial",
+              "independent": true,
+              "reason": "Separate the experiments and attach this qualification to the correct result.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 64,
+                  "text": "We tested whether version 2 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": true
+                },
+                {
+                  "start": 66,
+                  "end": 130,
+                  "text": "We tested whether version 3 could identify fraud on 100 invoices",
+                  "origin": "originalWording",
+                  "samples": [
+                    {
+                      "count": 100,
+                      "unit": "invoices",
+                      "start": 52,
+                      "end": 64
+                    }
+                  ],
+                  "ambiguous": true
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "scope.other",
+        "input": {
+          "claim": "Our AI version 5 achieves 91% precision.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "test",
+              "text": "The team assessed whether version 4 could detect defects. We measured 80% precision."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 56,
+              "rule": "context",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "This research question identifies the test setup without reporting a result.",
+              "context": []
+            },
+            {
+              "start": 58,
+              "end": 83,
+              "rule": "scope.version",
+              "stance": "excluded",
+              "independent": true,
+              "reason": "The evidence concerns a different product version · v5 versus v4.",
+              "context": [
+                {
+                  "start": 0,
+                  "end": 56,
+                  "text": "The team assessed whether version 4 could detect defects",
+                  "origin": null,
+                  "samples": [],
+                  "ambiguous": false
+                }
+              ]
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.asked-low",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The researchers asked whether the AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 67,
+              "rule": "inquiry",
+              "stance": "partial",
+              "independent": true,
+              "reason": "This passage describes a research question without giving the result. Seek an explicit finding.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.asked-equal",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The researchers asked whether the AI processes 100 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 68,
+              "rule": "inquiry",
+              "stance": "partial",
+              "independent": true,
+              "reason": "This passage describes a research question without giving the result. Seek an explicit finding.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.page",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The product page says the AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 59,
+              "rule": "attributed",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "This statement reports the seller’s representation. Seek an original observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.ad",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The advertisement states the AI processes 100 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 63,
+              "rule": "attributed",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "This statement reports the seller’s representation. Seek an original observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.low",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 37,
+              "rule": "numeric.min",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim >= 100 invoices · observed 70 invoices (throughput). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.equal",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The AI processes 100 invoices per hour."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 38,
+              "rule": "numeric.min",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim >= 100 invoices · observed 100 invoices (throughput). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.answer",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The researchers asked whether the AI processes 100 invoices per hour. The AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 68,
+              "rule": "inquiry",
+              "stance": "partial",
+              "independent": true,
+              "reason": "This passage describes a research question without giving the result. Seek an explicit finding.",
+              "context": []
+            },
+            {
+              "start": 70,
+              "end": 107,
+              "rule": "numeric.min",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim >= 100 invoices · observed 70 invoices (throughput). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.finding",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The researchers asked whether the AI processes 70 invoices per hour. We measured 100 invoices per hour."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 67,
+              "rule": "inquiry",
+              "stance": "partial",
+              "independent": true,
+              "reason": "This passage describes a research question without giving the result. Seek an explicit finding.",
+              "context": []
+            },
+            {
+              "start": 69,
+              "end": 102,
+              "rule": "numeric.min",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim >= 100 invoices · observed 100 invoices (throughput). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.embedded",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The brochure suggests the AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 59,
+              "rule": "attributed",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "This statement reports the seller’s representation. Seek an original observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.indirect",
+        "input": {
+          "claim": "Our AI handles at least 100 invoices per hour.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "A customer wonders whether the AI processes 70 invoices per hour."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 64,
+              "rule": "attribution",
+              "stance": "partial",
+              "independent": false,
+              "reason": "A stated figure needs a concrete observation, test or documented finding.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.adoption",
+        "input": {
+          "claim": "Our AI has 100 customers.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The system served 100 customers."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 31,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 100 customers · observed 100 customers (adoption). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.customers",
+        "input": {
+          "claim": "Our AI has 100 customers.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The reviewers asked whether the system served 100 customers."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 59,
+              "rule": "inquiry",
+              "stance": "partial",
+              "independent": true,
+              "reason": "This passage describes a research question without giving the result. Seek an explicit finding.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.completed",
+        "input": {
+          "claim": "Our AI processes 100 invoices.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The system successfully processed 100 invoices."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 46,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 100 invoices · observed 100 invoices (coverage). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "report.fraction",
+        "input": {
+          "claim": "Our AI achieves 90% accuracy.",
+          "context": {
+            "company": ""
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The AI correctly identified 90 out of 100 cases."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 47,
+              "rule": "fraction",
+              "stance": "partial",
+              "independent": true,
+              "reason": "Verify the numerator, denominator and endpoint before comparing a count or rate.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.front-low",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "In its own tests, Acme achieved 72% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 44,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.front-equal",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "In its own tests, Acme achieved 98% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 44,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.last-low",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 72% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 43,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.last-equal",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 43,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.lab-low",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The independent laboratory found that Acme achieved 72% accuracy when the lab ran its own tests."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 95,
+              "rule": "numeric.exact",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.lab-equal",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The independent laboratory found that Acme achieved 98% accuracy when the lab ran its own tests."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 95,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.lab-front",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "In its own tests, the independent laboratory found that Acme achieved 72% accuracy."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 82,
+              "rule": "numeric.exact",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.issuer-lab",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The report found that Acme achieved 72% accuracy when Acme's lab ran its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 82,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.unclear",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "The laboratory found that Acme achieved 72% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 69,
+              "rule": "unclearOperator",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The test operator is unclear. Confirm who ran the test before treating this result as independent.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.unknown",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "In its own tests, the detector achieved 72% accuracy."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 52,
+              "rule": "unclearOperator",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The test operator is unclear. Confirm who ran the test before treating this result as independent.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.product",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Independent researchers conducted their own tests of Acme's AI and measured 98% accuracy."
+            }
+          ]
+        },
+        "expected": "supported",
+        "actual": {
+          "label": "supported",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 88,
+              "rule": "numeric.exact",
+              "stance": "support",
+              "independent": true,
+              "reason": "Claim = 98% · observed 98% (accuracy). The reported result meets this comparison.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.mixed",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Acme achieved 98% accuracy in its own tests. Independent researchers measured 72% accuracy."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 43,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            },
+            {
+              "start": 45,
+              "end": 90,
+              "rule": "numeric.exact",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.reverse",
+        "input": {
+          "claim": "Our AI detector achieves 98% accuracy.",
+          "context": {
+            "company": "Acme"
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "Independent researchers measured 72% accuracy. Acme achieved 98% accuracy in its own tests."
+            }
+          ]
+        },
+        "expected": "contradicted",
+        "actual": {
+          "label": "contradicted",
+          "policy": true,
+          "mechanisms": [
+            "rate"
+          ],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 45,
+              "rule": "numeric.exact",
+              "stance": "conflict",
+              "independent": true,
+              "reason": "Claim = 98% · observed 72% (accuracy). The result is worse than advertised. Check rounding, uncertainty and materiality.",
+              "context": []
+            },
+            {
+              "start": 47,
+              "end": 90,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "id": "operator.other",
+        "input": {
+          "claim": "Our AI achieves 91% precision.",
+          "context": {
+            "company": "North Ridge Inc."
+          },
+          "cutoff": "2026-01-31",
+          "evidence": [
+            {
+              "id": "E1",
+              "date": "2026-01-01",
+              "url": "https://example.org/test",
+              "matched": true,
+              "metric": true,
+              "source": "report",
+              "text": "During its own evaluation, North Ridge reached 89% precision."
+            }
+          ]
+        },
+        "expected": "insufficient",
+        "actual": {
+          "label": "insufficient",
+          "policy": false,
+          "mechanisms": [],
+          "evidence": [
+            {
+              "start": 0,
+              "end": 60,
+              "rule": "issuerTest",
+              "stance": "excluded",
+              "independent": false,
+              "reason": "The excerpt identifies company or internal testing. Even an outside publisher cannot make this an independent observation.",
+              "context": []
+            }
+          ]
+        },
+        "passed": true
+      }
+    ]
+  }
+}

@@ -4,6 +4,7 @@
 <script src="development/semantic-consistency.js"></script>
 <script src="development/patch-checks.js"></script>
 <script src="development/corrective-checks.js"></script>
+<script src="development/premerge-checks.js"></script>
 <script>
 (async()=>{
  const f=document.querySelector('iframe'),out=document.querySelector('#out');
@@ -22,7 +23,7 @@
   w.HTMLAnchorElement.prototype.click=()=>{};
   const Blob=w.Blob;
   w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
-  check(w.ClaimEngine.version==='scope-rules-2.2.2','active detector');
+  check(w.ClaimEngine.version==='scope-rules-2.2.3','active detector');
   click('#example');form.requestSubmit();fit();
   check($('#answer mark').textContent==='98%','highlight');
   check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
@@ -81,7 +82,7 @@
   check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
   confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
   click('#download');
-  check(exported.version==='scope-rules-2.2.2'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  check(exported.version==='scope-rules-2.2.3'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
   edit('#product','A');
   check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
   click('#example');
@@ -148,7 +149,7 @@
    for(const article of articles)article.querySelector('summary').click();
    fit();click('#download');
    const {results,context,evidence}=exported,first=results[0],detail=articles[0].textContent;
-   check(exported.version==='scope-rules-2.2.2'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
+   check(exported.version==='scope-rules-2.2.3'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
     evidence[0].matched&&evidence[0].metric&&results.every((r,i)=>r.score===null&&articles[i].textContent.includes(r.confidenceReason))&&
     JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed company, confidence and replay');
    const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(x=>x.getAttribute('href'));
@@ -198,6 +199,33 @@
    if(id.startsWith('scope.'))check(detail.includes('Related context')&&
     (!passage.includes('version 2')||detail.includes('different product version'))&&
     (id==='scope.A'||detail.includes('100 invoices')),id+' applicable experiment');
+  }
+  for(const {id,input,want} of premergeChecks.browser){
+   const {claim,context,cutoff,evidence:[source]}=input;
+   click('#example');
+   edit('#claim',claim);edit('#company',context.company);edit('#cut',cutoff);
+   edit('[name=source]',source.source);edit('[name=passage]',source.text);
+   edit('[name=date]',source.date);edit('[name=url]',source.url);
+   confirm();
+   const card=$('#answer article');
+   card.querySelector('summary').click();
+   fit();click('#download');
+   const r=exported.results[0],links=[...d.querySelectorAll('#answer a[href^="policy"]')];
+   const link=links.map(a=>a.getAttribute('href')).join();
+   const saved=exported.evidence[0],detail=card.querySelector('details').innerText;
+   check(exported.results.length===1&&card.querySelector('.verdict').textContent===labels[want]&&
+    r.score===null&&card.innerText.includes(r.prevention),id+' verdict and explanation');
+   check(exported.claim===claim&&exported.context.company===context.company&&exported.cutoff===cutoff&&
+    exported.evidence.length===1&&saved.matched&&saved.metric&&saved.date===source.date&&saved.url===source.url&&
+    saved.source===source.source&&saved.text===source.text&&
+    JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),id+' export and replay');
+   check(detail.includes(r.confidenceReason)&&r.checks.every(x=>detail.includes(x.reason)&&
+    source.text.slice(x.start,x.end)===x.passage&&x.context.every(l=>detail.includes('Related context')&&
+    detail.includes(l.text)&&source.text.slice(l.start,l.end)===l.text)),id+' visible trace');
+   const proposal=want==='c';
+   check(r.policyEligible===proposal&&r.mechanisms.map(m=>m.id).join()===(proposal?'rate':'')&&
+    card.innerText.includes('Prevention proposal')===proposal&&links.every(a=>a.offsetHeight>0)&&
+    link===(proposal?'policy.html#policy-performance':''),id+' policy eligibility and visible link');
   }
   check(!errors.length,'checker errors '+errors.join(', '));
   for(const link of [help,policy]){
