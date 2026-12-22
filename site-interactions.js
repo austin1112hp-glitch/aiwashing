@@ -42,6 +42,11 @@ document.addEventListener('click',ev=>{
  '<p>The score measures the gap between a claim and the evidence. Confidence tells you how firmly the sources support that judgment, given their reliability, relevance, scope and corroboration.</p>'+
  '<dl><dt>High</dt><dd>Strong, corroborated evidence directly addresses the claim.</dd><dt>Moderate</dt><dd>Relevant evidence has meaningful limits.</dd><dt>Limited</dt><dd>Evidence is narrow, indirect or contested.</dd><dt>Unrated</dt><dd>No confidence level has been assigned.</dd></dl>'+
  '<p>A narrow claim can score 100 with limited confidence when the evidence covers just one test.</p><p class="rating-context"></p><a href="methodology.html#confidence">How confidence is assigned</a>';
+ if(b.closest('#answer')){
+  tip.querySelector('p').textContent='Confidence describes how well the supplied accounts resolve this point. It is separate from a company score.';
+  tip.querySelector('dd').textContent='Current, direct originals from separate sources agree, or an official finding resolves this narrow point.';
+  tip.querySelector('dl + p').textContent='Source details depend on your verification. Multiple reports can repeat one account.';
+ }
  const context=tip.querySelector('.rating-context');
  const note=b.dataset.note;
  if(!note)context.remove();

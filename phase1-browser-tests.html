@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Claim checker integration checks</title>
+<body><pre id="out">Starting</pre><iframe title="Checker under test" height="840"></iframe>
+<script>
+(async()=>{
+ const f=document.querySelector('iframe'),out=document.querySelector('#out');
+ f.width=Number(new URLSearchParams(location.search).get('width'))||1260;
+ let n=0;
+ function check(v,s){if(!v)throw Error(s); n++}
+ try{
+  await new Promise(resolve=>{f.onload=resolve;f.src='claims.html'});
+  const w=f.contentWindow,d=f.contentDocument,$=s=>d.querySelector(s),click=s=>$(s).click(),form=$('#checker');
+  const fit=()=>check(d.documentElement.scrollWidth<=d.documentElement.clientWidth+1,'overflow');
+  let exported;
+  w.URL.createObjectURL=()=> 'blob:example';
+  w.HTMLAnchorElement.prototype.click=()=>{};
+  const Blob=w.Blob;
+  w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
+  check(w.ClaimEngine.version==='scope-rules-2.0.0','active detector');
+  click('#example');form.requestSubmit();fit();
+  check($('#answer mark').textContent==='98%','highlight');
+  check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
+  check($('#answer .rating-value').textContent.includes('Moderate'),'confidence label');
+  click('#answer .confidence-help');
+  check($('#confidence-panel .rating-context').textContent.includes('Source 1'),'specific confidence help');
+  click('#confidence-panel button');
+  check(!$('#confidence-panel'),'close confidence');
+  click('#answer summary');fit();
+  check($('#answer a[href="policy.html#policy-performance"]'),'policy topic');
+  check($('#answer details').textContent.includes('26 percentage points'),'numeric gap');
+  click('#download');
+  check(exported.results[0].score===null&&exported.results[0].checks[0].rule==='numeric.exact','non-scoring trace');
+  check(JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'replay export');
+  click('input[name=matched]');
+  check(!$('#download'),'invalidate stale evidence');
+  form.requestSubmit();check($('#answer .verdict').textContent.includes('Insufficient'),'unmatched');
+  click('#another');check(d.querySelectorAll('fieldset').length===2,'add source');
+  click('fieldset button');check(d.querySelectorAll('fieldset').length===1&&!$('#answer article'),'remove source');
+  click('#saved');form.requestSubmit();check($('#answer .verdict').textContent.includes('Insufficient'),'library population');
+  $('#claim').value='Our proprietary AI independently processes 95% of customer requests and reduces operating costs by 40%.';
+  $('#sources textarea').value='';form.requestSubmit();
+  check(d.querySelectorAll('#answer article').length===4,'four questions');
+  check(!$('#answer a[href^="policy"]'),'no unsupported proposals');
+  $('#claim').value='AI generates reports <img src=x onerror=alert(1)> '+('z'.repeat(620));
+  $('#sources textarea').value='<svg onload=alert(1)>AI generates reports.';
+  form.requestSubmit();click('#answer summary');fit();
+  check(!$('#answer img,#answer svg'),'escaped content');
+  click('button[type=reset]');await new Promise(resolve=>setTimeout(resolve,20));
+  check(!$('#claim').value&&!$('#answer').textContent&&d.querySelectorAll('fieldset').length===1,'clean reset');
+  check([...d.querySelectorAll('input,textarea,select')].every(x=>x.labels.length),'labels');
+  out.textContent=n+' passed at '+f.width+'px';
+ }catch(e){out.textContent='Failed after '+n+' '+e.stack}
+})();
+</script></body></html>

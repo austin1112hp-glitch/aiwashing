@@ -1,0 +1,15 @@
+#answer { overflow-wrap:anywhere; scroll-margin-top:5rem }
+#answer:empty { display:none }
+#answer article { padding:clamp(1rem,3vw,2rem); border:0; border-radius:0; border-block-start:1px solid var(--line); background:transparent }
+#answer .evidence-pair { display:flex; gap:1rem; justify-content:space-between; align-items:flex-start; flex-wrap:wrap }
+#answer .verdict { font-size:1.26rem; font-weight:700; color:var(--navy) }
+#answer h3 { margin:.25rem 0; font-size:1.07rem; line-height:1.4 }
+#answer .confidence-help { padding:0; min-height:0; border-radius:50% }
+#answer blockquote { margin:1rem 0; padding:.25rem 1rem; border-left:3px solid #197267; max-width:66ch; font:1.2rem/1.5 Georgia,serif }
+#answer mark { background:#f8e4ae; color:inherit }
+#answer .passage { padding-block:.4rem; border-top:1px solid var(--line) }
+#answer .passage p { margin:.35rem 0 }
+#answer summary { line-height:1.4 }
+#checker input[type=checkbox] { accent-color:#14685e }
+#checker fieldset { margin-inline:0 }
+#checker details p { font-size:.96rem }
