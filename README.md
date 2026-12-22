@@ -1,8 +1,10 @@
 # AI Claim Review
 
-## Phase 1 detector
+## Phase 1.1 detector
 
-Open [Check a claim](claims.html) for the local scope-rules-2.0.0 checker. The [implementation report](PHASE1_REPORT.md) links the [method](DETECTION_METHODOLOGY.md), [development results](DEVELOPMENT_ANALYSIS.md) and [pinned versions](development/phase1-manifest.json). The earlier pilot still uses rules-1.1. No independent validation of this revision has been performed.
+Open [Check a claim](claims.html) for the local scope-rules-2.1.0 checker. See the [reliability report and reproduction instructions](PHASE1_1_REPORT.md), [current method](DETECTION_METHODOLOGY.md) and [pinned files](development/phase1_1-manifest.json). The [Phase 1 report](PHASE1_REPORT.md) covers the previous checker. The earlier pilot still uses rules-1.1. No independent validation of this revision has been performed.
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1 -VerifyHistory` in a full checkout containing the Phase 1 commit. The [browser suite](phase1-tests.html) also works without Git. The historical releases are accessible by commit ID without local tags.
 
 ## Current platform
 

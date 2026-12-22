@@ -2,6 +2,8 @@
 
 The deployed unit is a set of ordinary files. The browser does not read staging records, require an API key or contact a server to assemble the case collection. The same edition can run from a local directory. External references and any third-party logo fallbacks require connectivity. Only a maintainer running local scripts can generate a new snapshot.
 
+The [scope-rules-2.1.0 manifest](development/phase1_1-manifest.json) pins four browser scripts. Claims supply aspects, measurement semantics and offsets. Evidence retains separate passages with attribution and attached context, eligibility gates, scope checks and quantitative traces. The engine resolves eligible stances before selecting confidence, mechanisms or proposals. The form invalidates stale comparisons. The downloaded packet can be replayed under the same engine. Research fixtures and historical snapshots are outside the public runtime.
+
 | Responsibility | Current boundary | Replaceable extension |
 |---|---|---|
 | Discovery | Direct research or Read-LocalEvidence in [the importer](scripts/import-evidence.ps1) | Private worker or scheduled adapter returning evidence-1 |

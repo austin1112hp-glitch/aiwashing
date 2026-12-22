@@ -1,5 +1,13 @@
 # Exploratory development analysis
 
+## Phase 1.1 reliability follow-up
+
+The [current report](PHASE1_1_REPORT.md) compares 45 additional exposed probes. The new [checker tests](development/reliability.js) run alongside the original checks. The [current output](development/phase1_1-results.json) and [current version](development/phase1_1-manifest.json) remain separate from the historical files below. All prompts, audit examples, additional edge cases and interface exercises influenced development and are ineligible as unseen material.
+
+## Historical Phase 1 analysis
+
+The remainder describes the checkout at `6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba`. Run historical commands there. The current test page and runner target Phase 1.1.
+
 **Status on 22 December 2026** • Local software QA and exposed examples. Codex developed these rules with access to prior labels, cases, documentation and expected test behavior. No independent human assessment or validation took place. No inference about real-world accuracy follows from these numbers.
 
 ## What changed on identical inputs

@@ -1,5 +1,7 @@
 # AI Claim Review • Phase 1 implementation report
 
+This historical report covers scope-rules-2.0.0. The [Phase 1.1 report](PHASE1_1_REPORT.md) describes the subsequent checker. The two tag names below refer to local history. Use full commit IDs in a new clone.
+
 22 December 2026 • Local branch `phase-1-detector` • [Run the revised checker](claims.html)
 
 The checker can analyze previously unseen English wording against supplied passages. It separates promises, matches evidence, explains disagreements and asks for missing information. It cannot research an unfamiliar company by name, verify a document, decide intent or substitute for an independent assessment. No new company ratings were published. This is AI-assisted development and software QA. There are **no independently validated performance findings** for this revision.
@@ -53,4 +55,4 @@ The checker can analyze previously unseen English wording against supplied passa
 27. **Later infrastructure.** Discovery, source retrieval, independent verification, monitoring, large-scale indexing, private storage and authenticated publication need additional systems. The JSON input boundary allows verified records from future providers. No external retrieval or provider integration was activated.
 28. **Interpretation.** Keep selection, extraction, evidence assessment, materiality and publication distinct. Coverage, incident dependence, historical time windows, translation, consequences of missed and false concerns, reviewer subjectivity and development exposure can all change apparent performance. These are open methodological issues. Phase 1 selects no definitive hypothesis, independent sample, alternative model or statistical procedure.
 
-To reproduce the completed version, use a separate checkout of the final local tag, then run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1`. For a browser-only check open `phase1-tests.html`. The [development record](DEVELOPMENT_ANALYSIS.md) gives the remaining verification commands.
+To reproduce this historical version, use `git worktree add --detach ../ai-claim-phase1 6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba` in a clone containing that commit. From the historical worktree then run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1`. For a browser-only check open `phase1-tests.html`. The [development record](DEVELOPMENT_ANALYSIS.md) gives the remaining verification commands.

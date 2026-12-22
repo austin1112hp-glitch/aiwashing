@@ -1,6 +1,6 @@
 # Detector audit before Phase 1
 
-The recoverable baseline is Git tag **detector-baseline-rules-1.1**, commit 8c2c0898ba31f183bf38a0a2b697304529448abc, tree 6f3aa189684c8538fea855006244eb98ae5e6845. To examine it in a separate directory use `git worktree add --detach ../ai-claim-baseline detector-baseline-rules-1.1`. All baseline files including browser dependencies, data, archived editions and results live in that tree. This account describes that revision. The separate [revised method](DETECTION_METHODOLOGY.md) covers the next implementation.
+The recoverable baseline is commit 8c2c0898ba31f183bf38a0a2b697304529448abc, tree 6f3aa189684c8538fea855006244eb98ae5e6845. To examine it in a separate directory use `git worktree add --detach ../ai-claim-baseline 8c2c0898ba31f183bf38a0a2b697304529448abc`. All baseline files including browser dependencies, data, archived editions and results live in that tree. This account describes that revision. The separate [revised method](DETECTION_METHODOLOGY.md) describes the current implementation. The [Phase 1.1 audit](PHASE1_1_REPORT.md) identifies failures in the intervening scope-rules-2.0.0 release at 6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba. The historical tags are local conveniences. Reproduction uses full commit IDs.
 
 ## What a visitor was actually running
 

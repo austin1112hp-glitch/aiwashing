@@ -1,5 +1,15 @@
 # Detector change log
 
+## scope-rules-2.1.0 • Phase 1.1 • 22 December 2026
+
+* Distinguish task execution from autonomous completion and independent investigation. Scope negation to the evaluated property. Separate model provenance and AI integration.
+* Check repetition and attribution within sources. Keep original observations alongside quoted marketing. Attach local limits and identity information to relevant observations. Exclude mismatches even when a scope declaration is checked.
+* Use directional metrics, explicit bounds and change forms. A shorter processing time and less time saved have opposite interpretations. Store the operator, differences, direction and uncertainty reminder.
+* Evidence-1.1 limits direct votes to eligible outside accounts, extends citation grouping and avoids recommending interventions for mixed, unresolved and reverse-direction overstatement cases. Rubric 2 and all stored assessments remain unchanged.
+* Invalidate affected confirmations on edits. Link checker help to its own explanation. Preserve earlier results, add exposed fixtures, and verify historical traces by commit ID.
+
+[Report](PHASE1_1_REPORT.md) · [Manifest](development/phase1_1-manifest.json) · [Recorded outputs](development/phase1_1-results.json)
+
 ## scope-rules-2.0.0 • Phase 1 • 22 December 2026
 
 The local development branch replaces the checker’s active script path. It retains the previous detector unchanged for the earlier pilot. The [manifest](development/phase1-manifest.json) pins the implementation and data. No published company score, incident, pilot record, original prediction or enforcement status changed.

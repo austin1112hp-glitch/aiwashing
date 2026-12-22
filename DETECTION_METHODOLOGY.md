@@ -1,6 +1,6 @@
 # How the checker evaluates a claim
 
-Phase 1 • scope-rules-2.0.0 • mechanisms-1.0 • evidence-1.0 • directory rubric 2
+Phase 1.1 • scope-rules-2.1.0 • mechanisms-1.0 • evidence-1.1 • directory rubric 2
 
 ## What counts as AI washing
 
@@ -29,6 +29,18 @@ The earlier [audit](DETECTOR_TECHNICAL_AUDIT.md) explains why a textual conflict
 6. **Compare each source passage.** The six stances are support, conflict, partial, indirect, irrelevant and excluded. Partial includes an ambiguous statement, projection, unresolved limitation, absent benchmark or incomplete measure. Indirect includes a possible restriction, a selective series or a review step that might coexist with automation. Irrelevant concerns the wrong task. Excluded fails a prerequisite. The last four stances cannot alone decide a contradiction. Rules also distinguish an available demonstration from shipment, human assistance from necessary approval and component ownership from hosting.
 7. **Decide and explain.** [engine.js](detector/engine.js) returns a label, rule, explanation, checks with source index and passage, possible mechanisms, evidence requests, confidence and prevention options. The checker counts testable points and resolved points separately. Only supported and contradicted points count as resolved. It never averages units into a verdict about a company.
 
+### How Phase 1.1 binds context
+
+**Operation.** The checker looks for independence attached to execution, a system state or completion without a person. Independent verification describes the observer. For a named action with an explicit autonomy promise the checker can show two points on the same text, one for autonomy and another for functionality. Observing invoice processing resolves only the latter unless the record explains the workflow. Mandatory approvals and work performed by staff can conflict with an unassisted promise. Optional quality checks, later auditing and ordinary maintenance leave necessity open. AI assistance and job replacement have separate predicates.
+
+**Negation.** Each facet uses a local polarity rule. A denial of third-party model use suppresses an inference that all AI use was denied. A negative statement about a guarantee cannot be compared as a numerical target. A proprietary interface can coexist with a licensed model. Hosting or training data alone cannot establish ownership. The checker defers when layers or negatives overlap ambiguously. A conflict with a denial of autonomy or availability does not by itself generate an overstatement proposal.
+
+**Attribution.** The source’s role is a declaration. Each passage is checked again for normalized repetition, seller attribution, quotations and dependence on seller-supplied data. An attribution can carry into an adjacent restatement. An identifiable independent test can still count in the same article, including when its measured number matches the advertisement. A quote, a claim about testing and a failed attempt to verify a claim are inadequate by themselves. These text cues do not prove that a speaker actually performed a test.
+
+**Context.** Within one supplied excerpt, nearby statements about versions, samples, measurements, settings, dates or limitations can be attached to an observation. Explicit back references usually attach to the preceding observation. Plural qualifications can apply to multiple results. Separately reported measurements retain their own scopes. The checker can carry identity into a short pronominal continuation. Ambiguous attachment or mismatched metadata can prevent a direct result. The trace includes linked text and original offsets. This is a local heuristic. Distant references, unknown names, shifts in speaker or more complex sequences can still be attached incorrectly. The match declaration cannot override a detected mismatch.
+
+Changing the claim or its context clears comparison confirmations across sources. Editing an individual source clears its own matching and positive verification declarations. A known dependent source remains marked dependent. An export captures the actual declarations used.
+
 ### Decisions in precedence order
 
 | Condition | Result |
@@ -36,18 +48,22 @@ The earlier [audit](DETECTOR_TECHNICAL_AUDIT.md) explains why a textual conflict
 | No specific AI proposition recognized | No testable AI claim |
 | A qualification, stage, context, date or quantity guard applies | Insufficient evidence |
 | Neither direct stance from an eligible outside source | Insufficient evidence |
-| Direct support and direct conflict coexist, even across passages in a single account | Mixed evidence |
-| Direct support plus an outside warning about selective testing, a restriction or oversight | Mixed evidence |
+| Eligible outside support and outside conflict coexist, even across passages in a single account | Mixed evidence |
+| An eligible direct stance plus a separate outside warning about selective testing, a restriction or oversight | Mixed evidence |
 | Only direct conflict remains | Contradicted within scope |
 | Only direct support remains | Supported within scope |
 
-A dependent account alone cannot decide a claim. Its opposing direct observation can still prompt mixed review. There is no majority vote. Mixed claims can show unresolved mechanisms. Only contradictions generate intervention proposals. Both direct stances are provisional textual matches. Warnings do not override the qualification guards. The checker does not authenticate a citation, resolve sarcasm, read a link, infer corporate intent, determine causation or adjudicate disputes.
+Only eligible outside observations can settle the question or create a direct disagreement. Dependent accounts remain visible in the trace. There is no majority vote. A linked material restriction can disqualify the associated result before this decision. Mixed and unresolved results offer verification advice. Only supported discrepancy mechanisms on a contradiction generate intervention proposals. Both direct stances are provisional textual matches. Warnings do not override the qualification guards. The checker does not authenticate a citation, resolve sarcasm, read a link, infer corporate intent, determine causation or adjudicate disputes.
 
 ### Quantities
 
-Require one recognized number on each side, the same named metric and unit, and explicit confirmation of like conditions. The user must also verify population and denominator even when both passages omit them. For a measured benefit require comparable direction, level versus change and a verified baseline. Adequacy, representativeness and uncertainty can be marked unresolved. Bounds on the observation, ambiguous numerical scale, unsupported intervals, percentage-point inputs, negative amounts and many implausible values go to review. The implementation performs no exchange-rate or time-unit conversion.
+Require one recognized number on each side, the same named metric and unit, and explicit confirmation of like conditions. The user must also verify population and denominator even when both passages omit them. For changes and baseline-dependent outcomes require matching definitions and a verified baseline. Absolute elapsed time and cost levels do not generally require a change baseline. Adequacy, representativeness and uncertainty can be marked unresolved. Bounds on the observation, ambiguous numerical scale, unsupported intervals, percentage-point inputs, negative amounts and many implausible values go to review. The implementation performs no exchange-rate or time-unit conversion.
 
-Let a be the advertised value and b the observation. The signed difference is a − b. For percentages express the difference in percentage points. Test “at least” with b ≥ a, “above” with b > a, “at most” with b ≤ a and “below” with b < a. For an exact value equality supports. A worse value conflicts. A better value alone cannot establish an exact number. For error rates and false positive or negative rates smaller is better. A matched 98% versus 72% accuracy produces a 26-point descriptive gap. A 72% recall result cannot decide accuracy. Exact matching has no invented tolerance. Even a one-point shortfall calls for checking rounding, sample design, uncertainty and significance before a deduction. Statistical inference is outside this implementation.
+Let a be the advertised value and b the observation. The signed difference is a − b. For percentages express the difference in percentage points. Test “at least” with b ≥ a, “above” with b > a, “at most” with b ≤ a and “below” with b < a. For an exact value equality supports. A worse value conflicts. A better value alone cannot establish an exact number. Explicit bounds govern even when a different direction usually indicates better performance. “Within” and “at most a” are inclusive upper bounds. “Under” is strict. “Up to”, “approximately” and “as much as” require further interpretation.
+
+The metric registry in [detector/claims.js](detector/claims.js) assigns directions to levels. Accuracy, precision, recall, specificity, success, throughput and productivity generally favor larger values. Error, failure, duration, latency, absolute cost and energy use favor smaller values. A reduction in a lower-is-better measure reverses its direction. A reduction **to** a value describes the resulting level. A reduction **by** a quantity describes the change. Relative speed and time reduction are separate forms. Average, median and maximum can differ. An unequal unbounded user, installation, workforce or transaction count triggers review. Equality or a stated bound can still be tested.
+
+Ten seconds promised versus eight seconds elapsed is a better observation and leaves the exact figure open. Twelve seconds misses that target. Saving eight seconds against ten seconds of promised savings falls short. The trace records the advertised and observed quantities, unit, operator, form, statistic, direction, signed and absolute differences, shortfall (null when direction is unresolved) and limitations. Classification uses the original values before display rounding. A matched 98% versus 72% accuracy produces a 26-point descriptive gap. A 72% recall result cannot decide accuracy. Exact matching has no invented tolerance. Even a one-point shortfall calls for checking rounding, sample design, uncertainty and significance before a deduction. Statistical inference is outside this implementation.
 
 ### Worked decomposition
 
@@ -85,7 +101,7 @@ Interpret the four levels as support for this interpretation. Keep confidence se
 * **Moderate** is the ordinary direct outside comparison when no lower guard applies. Source roles and the user’s declarations are assumptions. The checker does not verify independence. One strongly documented test generally stays here.
 * **High** needs at least two distinct agreeing eligible origin clusters, or one current original official finding explicitly confirmed to resolve a narrow question. Eligible records require a named origin, declared independence, original access, relevance to the period and no declared limitations. Measured results also need adequate representative samples and resolved uncertainty. A settlement or accusation by itself cannot take the official route. High confidence on a specific finding cannot generalize to the enterprise.
 
-Sources sharing a normalized excerpt, host or declared origin are connected transitively. The links prevent multiple votes for the same study. A cluster tied to an issuer or known dependent account is treated as dependent. Invalid and post-cutoff references cannot join other clusters. Common hosts can group genuinely separate work. Rewritten syndicated coverage on distinct hosts can evade grouping. Source dates, cutoff and a current-for-period declaration replace an arbitrary age threshold. Older publications can still describe earlier claims accurately.
+Sources sharing a normalized excerpt, host, declared origin or certain explicit study citations are connected transitively. A publication date or URL cannot establish independent authorship. The links prevent multiple votes for the same study. A cluster tied to an issuer or known dependent account is treated as dependent. Invalid and post-cutoff references cannot join other clusters. Common hosts can group genuinely separate work. Rewritten syndicated coverage on distinct hosts can evade grouping. Source dates, cutoff and a current-for-period declaration replace an arbitrary age threshold. Older publications can still describe earlier claims accurately.
 
 The common interpretation across company, library and findings pages is strength of evidence for a scoped conclusion. Their provenance differs. Company aggregation takes the weakest saved confidence among concerns, otherwise among scored claims, with defaults on historical rows. Library ratings concern an incident’s interpretation. Findings inherit those data. There is no new crosswalk that would falsely equate retrospective ratings with this checker’s stricter origin metadata. Keep original confidence and version visible and review before pooling ratings.
 
@@ -99,7 +115,7 @@ The optional function `ClaimEngine.deductions(result, judgments)` checks a revie
 
 ## Interface and reproducibility
 
-Load the four classic scripts in [manifest](development/phase1-manifest.json) order. In the checker console a reviewer can replay a saved JSON object with `ClaimEngine.review(packet)`. Use the same claim, context, passages and cutoff. Export includes raw inputs, derived results and a compatibility list of claim records. Only share excerpts suitable for the intended recipient.
+Load the four classic scripts in [manifest](development/phase1_1-manifest.json) order. In the checker console a reviewer can replay a saved JSON object with `ClaimEngine.review(packet)`. Use the same claim, context, passages and cutoff. Export includes raw inputs, derived results and a compatibility list of claim records. Only share excerpts suitable for the intended recipient.
 
 ```js
 ClaimEngine.review({
@@ -118,4 +134,4 @@ ClaimEngine.review({
 * The five source roles are test, official, customer, report and issuer. Optional evidence statuses accepted for comparison are observation, test, documentation and finding. Additional fields include origin, independent, original, current, narrow, limitations, limitationsResolved, sampleSize, representative, sampleAdequate and uncertaintyResolved. An explicit false for adequacy, representativeness or resolved uncertainty blocks measured comparisons. A positive sample size alone proves nothing.
 * Limits are 4,000 characters per text, 20 sources, 60 passages per source and 40 units. A dated cutoff is mandatory with evidence. The page defaults to the local day and exports that choice. Logic is deterministic for fixed inputs. No storage, provider credentials or automatic publication are required. Future discovery services can provide these packets after verification. Classification, reviewed scoring and approval remain separate steps.
 
-See the [development analysis](DEVELOPMENT_ANALYSIS.md) for specific errors, prior exposure and test limitations.
+See the [Phase 1.1 audit and report](PHASE1_1_REPORT.md) for adverse examples, coverage and remaining uncertainties. The [earlier development analysis](DEVELOPMENT_ANALYSIS.md) describes the Phase 1 release.
