@@ -440,7 +440,7 @@ function qualitative(c,item,p){
  const code=c.facet==='safety'?'safety':c.facet==='expertise'?'professional':'integration';
  return direct(!neg,'task','The same action is described with '+(neg?'negative':'affirmative')+' wording. Check what the verb refers to.',[code]);
 }
-function check(c,item,cutoff){
+function check(c,item,cutoff,blocked){
  const base={id:item.id,index:item.index,source:item.source,url:item.url,date:item.date,cluster:item.cluster,
    independent:!item.dependent,verifiedOrigin:!!item.origin&&item.independent===true};
  const reject=(rule,reason)=>[{...base,...skip(rule,reason)}];
@@ -452,7 +452,8 @@ function check(c,item,cutoff){
  if(item.sampleSize!=null&&(!Number.isSafeInteger(item.sampleSize)||item.sampleSize<1))return reject('sample','Invalid sample size.');
  if([item.observedFrom,item.observedUntil].some(v=>v&&(!dateOK(v)||v>cutoff))||item.observedUntil&&item.observedFrom>item.observedUntil)return reject('period','Invalid observation period.');
  return item.pieces.map(p=>{
-  const result=attribution(c,p)||linkedScope(c,item,p)||compareScope(c,item,p)||qualitative(c,item,p);
+  const result=attribution(c,p)||linkedScope(c,item,p)||compareScope(c,item,p)||
+    (blocked?partial('claim.'+blocked[1],blocked[2]):qualitative(c,item,p));
   // A denial contradicted by a stronger capability cannot justify an overstatement proposal.
   if(result.stance!=='conflict'||c.negated&&c.facet!=='ownership'||item.dependent)result.codes=[];
   return {...base,...result,independent:base.independent&&!['repeat','quotation','attributed','attribution','issuerTest','funding','dependentData'].includes(result.rule),

@@ -94,11 +94,12 @@ function highlight(r){
 function passage(x){
  const source=esc(x.id)+' · '+esc(x.date||'Date missing');
  const link=E.reference(x.url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">'+source+'</a>':source;
- const stance={support:'Supports',conflict:'Conflicts',partial:'Incomplete',indirect:'Needs review',excluded:'Excluded',irrelevant:'Different task'}[x.stance];
+ const stance={support:'Supports',conflict:'Conflicts',partial:'Incomplete',indirect:'Needs review',excluded:'Excluded',irrelevant:'Outside scope'}[x.stance];
  const metric=x.comparison,diff=metric?.difference;
  return '<div class="passage"><p><strong>'+stance+'</strong> · '+link+' · '+esc(x.source||'unknown source')+'</p>'+
   (x.passage?'<p>“'+esc(x.passage)+'”</p>':'')+'<p>'+esc(x.reason)+'</p>'+
   (x.context||[]).map(c=>'<p><strong>Related context</strong> · “'+esc(c.text)+'”</p>').join('')+
+  (x.interval?'<p>Reported interval · '+esc(x.interval.raw)+'</p>':'')+
   (metric?'<p>Claim minus observation · '+esc(String(diff))+' '+esc(metric.differenceUnit)+'</p>'+
    '<p>Observed '+esc(String(metric.observed))+' · target '+esc(metric.operator)+' '+esc(String(metric.claimed))+' · '+esc(metric.metric)+' ('+esc(metric.unit)+') · '+
    esc(({higher:'higher is better',lower:'lower is better',neutral:'no preferred direction'})[metric.direction])+'</p>':'')+

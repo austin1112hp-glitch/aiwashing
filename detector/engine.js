@@ -2,7 +2,7 @@
 'use strict';
 const unique=a=>[...new Set(a)];
 const direct=x=>x.stance==='support'||x.stance==='conflict';
-function decision(c,checks,cutoff){
+function claimGate(c,cutoff){
  if(c.facet==='none')return ['none','noClaim','No specific AI promise recognized. Try the exact product wording and its context.'];
  if(c.scopeConflict)return ['insufficient','ambiguous','The supplied context disagrees with the wording. Resolve the scope first.'];
  if(c.claimDate&&(!D.dateOK(c.claimDate)||c.claimDate>cutoff))return ['insufficient','timing','The claim needs a valid date within the review period.'];
@@ -10,6 +10,9 @@ function decision(c,checks,cutoff){
  if(c.interval)return ['insufficient','interval','The claim describes an interval. Establish what the endpoints and statistic represent before comparing.'];
  if(c.qualifiers.length)return ['insufficient','qualified','Check the conditions attached to “'+c.qualifiers.join('”, “')+'” before comparing results.'];
  if(c.quantitative&&!c.measurement)return ['insufficient','quantity','Several figures may describe different outcomes. Compare each separately.'];
+ return null;
+}
+function decision(checks){
  const eligible=checks.filter(x=>direct(x)&&x.independent);
  const useful=checks.find(x=>x.context?.length)||checks.find(x=>x.rule!=='context'&&x.stance!=='irrelevant')||checks[0];
  if(!eligible.length)return ['insufficient',checks.some(direct)?'issuer':'unresolved',
@@ -78,8 +81,9 @@ function verification(c,checks){
  return c.requiredEvidence;
 }
 function assess(c,items,cutoff){
- const checks=c.facet==='none'?[]:items.flatMap(x=>D.check(c,x,cutoff));
- const [label,rule,reason]=decision(c,checks,cutoff);
+ const blocked=claimGate(c,cutoff);
+ const checks=c.facet==='none'?[]:items.flatMap(x=>D.check(c,x,cutoff,blocked));
+ const [label,rule,reason]=blocked||decision(checks);
  const conflicts=checks.filter(x=>x.independent&&x.stance==='conflict');
  const mechanisms=label==='contradicted'?unique(conflicts.flatMap(x=>x.codes)).map(id=>({
   ...D.policies[id],evidence:conflicts.filter(x=>x.codes.includes(id)).map(x=>({index:x.index,start:x.start,id:x.id})),
