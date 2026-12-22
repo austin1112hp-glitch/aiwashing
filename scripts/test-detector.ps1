@@ -4,7 +4,7 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $source = [uri](Join-Path $root 'phase1-tests.html')
 $profile = Join-Path ([IO.Path]::GetTempPath()) ('acr-phase1-' + [guid]::NewGuid())
-$target = Join-Path $root 'development\phase1_1-results.json'
+$target = Join-Path $root 'development\phase1_2-results.json'
 $dump = "$profile.html"
 $argsList = @('--headless','--disable-gpu','--no-first-run','--disable-background-networking',
   "--user-data-dir=""$profile""",'--dump-dom',$source.AbsoluteUri)
@@ -66,6 +66,33 @@ document.querySelector('#history').textContent=ClaimEngine.version===audit.versi
     throw "Original verdicts changed. Inspect $work.html"
   }
   Write-Output "Verified $revision original traces and preserved inputs."
+  # Re-run the same semantic probes against the reviewed Phase 1.1 code.
+  $reviewed = '39ec2894e3d75e81ca17d63ad341a5000327c138'
+  git -C $root diff --exit-code --quiet $reviewed -- development/phase1_1-before.json development/phase1_1-results.json development/phase1_1-manifest.json development/reliability.js
+  if ($LASTEXITCODE) { throw 'Missing reviewed revision or changed Phase 1.1 archive' }
+  $work = "$profile-reviewed"
+  git -C $root archive --format=zip --output="$work.zip" $reviewed detector
+  if ($LASTEXITCODE) { throw 'Reviewed detector unavailable in this checkout' }
+  Expand-Archive -LiteralPath "$work.zip" -DestinationPath $work
+  Copy-Item -LiteralPath (Join-Path $root 'development\semantic-consistency.js') -Destination $work
+  $page = @'
+<!doctype html><meta charset="utf-8">
+<script src="detector/config.js"></script><script src="detector/claims.js"></script>
+<script src="detector/evidence.js"></script><script src="detector/engine.js"></script>
+<script src="semantic-consistency.js"></script>
+<script id="before" type="application/json"></script>
+<script>document.getElementById('before').textContent=JSON.stringify(semanticChecks(),null,2);</script>
+'@
+  $auditPath = Join-Path $work 'audit.html'
+  [IO.File]::WriteAllText($auditPath,$page)
+  $argsList[-1] = ([uri]$auditPath).AbsoluteUri
+  $proc = Start-Process -FilePath $Browser -ArgumentList $argsList -Wait -WindowStyle Hidden -PassThru -RedirectStandardOutput "$work.html"
+  $found = [regex]::Match([IO.File]::ReadAllText("$work.html"),'(?s)<script id="before" type="application/json">(.*?)</script>')
+  $expected = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_2-before.json'))
+  if ($proc.ExitCode -or !$found.Success -or $found.Groups[1].Value.Replace("`r",'').TrimEnd() -cne $expected.Replace("`r",'').TrimEnd()) {
+    throw "Reviewed semantic results differ. Inspect $work.html"
+  }
+  Write-Output "Verified $reviewed semantic traces and preserved records."
 }
 if ($Record) {
   [IO.File]::WriteAllText($target,$json + [char]10,(New-Object Text.UTF8Encoding($false)))

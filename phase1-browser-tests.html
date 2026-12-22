@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><title>Claim checker integration checks</title>
 <body><pre id="out">Starting</pre><iframe title="Checker under test" height="840"></iframe>
+<script src="development/semantic-consistency.js"></script>
 <script>
 (async()=>{
  const f=document.querySelector('iframe'),out=document.querySelector('#out');
@@ -16,7 +17,7 @@
   w.HTMLAnchorElement.prototype.click=()=>{};
   const Blob=w.Blob;
   w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
-  check(w.ClaimEngine.version==='scope-rules-2.1.0','active detector');
+  check(w.ClaimEngine.version==='scope-rules-2.2.0','active detector');
   click('#example');form.requestSubmit();fit();
   check($('#answer mark').textContent==='98%','highlight');
   check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
@@ -75,7 +76,7 @@
   check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
   confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
   click('#download');
-  check(exported.version==='scope-rules-2.1.0'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  check(exported.version==='scope-rules-2.2.0'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
   edit('#product','A');
   check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
   click('#example');
@@ -98,6 +99,41 @@
   confirm();click('#answer summary');fit();
   check(result().includes('Contradicted')&&$('#answer details').textContent.includes('lower is better'),'duration reasoning');
   click('#download');check(exported.results[0].checks[0].comparison.difference===-2,'signed gap');
+  // Exercise the public form and inspect the download payload for every critical pair.
+  const labels={s:'Supported within scope',c:'Contradicted within scope',i:'Insufficient evidence'};
+  for(const [id,claim,passage,want,source='test'] of semanticChecks.critical){
+   click('#example');
+   edit('#claim',claim);edit('[name=passage]',passage);edit('[name=source]',source);
+   confirm();
+   const articles=[...d.querySelectorAll('#answer article')];
+   const verdicts=articles.map(a=>a.querySelector('.verdict').textContent);
+   check(verdicts.join()===Array.from(want,k=>labels[k]).join(),id+' displayed verdicts '+verdicts);
+   for(const article of articles)article.querySelector('summary').click();
+   fit();
+   click('#download');
+   const {results,evidence}=exported;
+   check(exported.claim===claim&&evidence[0].source===source&&evidence[0].text===passage&&
+     results.every((r,i)=>w.ClaimEngine.labels[r.label]===verdicts[i]&&r.score===null&&
+      articles[i].textContent.includes(r.confidenceReason))&&
+     JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' download and replay');
+   const target=want.includes('c')?(id.startsWith('negation')?'automation':'performance'):'';
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(a=>a.getAttribute('href'));
+   check(links.join()=== (target?'policy.html#policy-'+target:'')&&
+    articles.slice(1).every(a=>!a.querySelector('a[href^="policy"]')),id+' policy scope '+links);
+   const trace=results[0].checks,details=articles[0].querySelector('details').textContent;
+   if(id.startsWith('range'))check(details.includes('Reported interval')&&trace[0].interval&&!trace[0].comparison,id+' interval');
+   if(id.startsWith('operator'))check(details.includes('target > 95')&&details.includes('Equality')&&trace[0].comparison.difference===0,id+' equality');
+   if(id.startsWith('origin'))check(details.includes('No independent verification here')&&!trace[0].independent&&
+    trace.filter(x=>x.independent&&x.stance==='conflict').length===(target?1:0),id+' publisher and test origin');
+   if(id.startsWith('scope'))check(details.includes('different product version')&&
+     (id==='scope.A'||details.includes('Related context')),id+' scope reason');
+   if(id.startsWith('negation'))check(results[1].checks[0].rule===(target?'manner':'task'),id+' task polarity');
+  }
+  edit('#claim','Our AI achieves <= 95% accuracy.');
+  confirm();click('#answer summary');fit();
+  check(result().includes('Supported')&&$('#answer details').textContent.includes('target <= 95')&&!$('#answer a[href^="policy"]'),'escaped inclusive comparator');
+  edit('[name=source]','issuer');confirm();
+  check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'issuer classification enforced');
   for(const link of [help,policy]){
    await new Promise(resolve=>{f.onload=resolve;f.src=link});
    const page=f.contentDocument,topic=page.getElementById(link.split('#')[1]);

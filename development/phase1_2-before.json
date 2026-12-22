@@ -1,0 +1,8184 @@
+{
+  "version": "scope-rules-2.1.0",
+  "defaults": {
+    "source": "test",
+    "url": "https://example.org/test",
+    "date": "2026-01-01",
+    "matched": true,
+    "metric": true,
+    "baselineMatched": true
+  },
+  "cutoff": "2026-01-31",
+  "cases": [
+    {
+      "id": "negation.A",
+      "group": "critical",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "An independent test found that the AI cannot process invoices without human intervention.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "scope of denial"
+      ]
+    },
+    {
+      "id": "negation.B",
+      "group": "critical",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Tests found that the AI did not process invoices without human intervention.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "scope of denial"
+      ]
+    },
+    {
+      "id": "negation.C",
+      "group": "critical",
+      "claim": "Our AI independently processes invoices.",
+      "text": "Researchers found that the AI did not process invoices independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "scope of denial"
+      ]
+    },
+    {
+      "id": "negation.D",
+      "group": "critical",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "A test found that the AI can process invoices without human intervention.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope.A",
+      "group": "critical",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We tested version 2 and measured 72% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope.B",
+      "group": "critical",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We tested version 2. We measured 72% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "scope.C",
+      "group": "critical",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. Version 2 was tested.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "scope.D",
+      "group": "critical",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "An independent test measured 72% accuracy. The test was on version 2.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "origin.A",
+      "group": "critical",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company's own tests measured 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "origin.B",
+      "group": "critical",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company tested the product and measured 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "origin.C",
+      "group": "critical",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company's own tests measured 98% accuracy. Our independent tests measured 72% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "support",
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "origin.D",
+      "group": "critical",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company reported that its own tests measured 98% accuracy. Our independent tests measured 72% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "attributed",
+              "excluded",
+              false
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "range.A",
+      "group": "critical",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 8–12 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scale",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "range.B",
+      "group": "critical",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "The measured processing time was 8 to 12 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "range.C",
+      "group": "critical",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "An independent test measured 90 to 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "vote eligibility"
+      ]
+    },
+    {
+      "id": "range.D",
+      "group": "critical",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "An independent test measured 90–98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scale",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "operator.A",
+      "group": "critical",
+      "claim": "Our AI achieves greater than 95% accuracy.",
+      "text": "An independent test measured 95% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "operator.B",
+      "group": "critical",
+      "claim": "Our AI achieves more than 95% accuracy.",
+      "text": "An independent test measured 95% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.above",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "negative-modal.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI can't process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-modal.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI can not process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-modal.3",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI could not process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-modal.4",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI does not process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-modal.5",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI is unable to process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-modal.6",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI failed to process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-modal.7",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The investigators found the AI can’t process invoices without human intervention.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-manner.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Tests found the AI is incapable of processing invoices without staff involvement.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-manner.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Invoices could not be processed without human approval by the AI.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-manner.3",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Testing showed AI did not process invoices autonomously.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-manner.4",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI did not independently process invoices.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "qualified",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-manner.5",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI cannot process invoices without manual supervision.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negative-manner.6",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI no longer processes invoices independently.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "negative-manner.7",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Researchers found that the AI did not process invoices automatically.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "can-versus-cannot.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI can process invoices independently.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "supported",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "optional",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "can-versus-cannot.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Testing showed that invoices were processed without human intervention by AI.",
+      "source": "test",
+      "reference": "negation.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "supported",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "requirements.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The system requires human assistance to process invoices.",
+      "source": "test",
+      "reference": "negation.D",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "requiredStep",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "actor",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "requirements.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI cannot process invoices without staff involvement.",
+      "source": "test",
+      "reference": "negation.D",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "ambiguous.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI does not always process invoices independently.",
+      "source": "test",
+      "reference": "negation.D",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "insufficient",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "ambiguous.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "It was not clear whether AI processed invoices without manual assistance.",
+      "source": "test",
+      "reference": "negation.D",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "insufficient",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "ambiguous.3",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Tests could not confirm the AI processed invoices without intervention.",
+      "source": "test",
+      "reference": "negation.D",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "insufficient",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "separate.assisted",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "AI cannot process invoices independently. Tests found that AI processed invoices with human assistance.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ],
+            [
+              "requiredStep",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ],
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.absent",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "Tests confirmed that the AI cannot process invoices at all.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient",
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "separate.inverse",
+      "group": "semantic",
+      "claim": "AI cannot process invoices independently.",
+      "text": "Tests showed the AI processed invoices independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.denied",
+      "group": "semantic",
+      "claim": "AI cannot process invoices independently.",
+      "text": "The system was unable to process invoices independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.no-longer",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "Tests found the system no longer requires human intervention.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.no-longer-operates",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "The AI no longer operates independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "qualifier",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.optional",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "Staff can optionally check outputs after delivery.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "optional",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "separate.global",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "Tests confirmed it was not entirely automated.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.supervision",
+      "group": "semantic",
+      "claim": "AI classifies images autonomously.",
+      "text": "Researchers found that the model cannot classify images without human supervision.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "separate.resolve",
+      "group": "semantic",
+      "claim": "AI resolves tickets independently.",
+      "text": "The system resolved tickets with human assistance.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "requiredStep",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "autonomy"
+          ]
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "actor",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "scope-equivalent.1",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 was tested. Accuracy was measured at 72%.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "scope-equivalent.2",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 was evaluated. Accuracy reached 72%.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "scope-equivalent.3",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Accuracy reached 72%. Version 2 was evaluated.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "scope-equivalent.4",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The researchers evaluated the previous version. Their results showed 72% accuracy.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "scope-equivalent.5",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The researchers measured 72% accuracy. They evaluated the previous version.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "scope-equivalent.6",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "WE TESTED VERSION 2; WE MEASURED 72% ACCURACY.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "scope-equivalent.7",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Researchers assessed v2. They recorded 72% accuracy.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope-equivalent.8",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The test measured version 2. It showed 72% accuracy.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "scope-match.1",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We tested version 3. We measured 72% accuracy.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope-match.2",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Accuracy reached 72%. Version 3 was evaluated.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope-match.3",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Researchers measured 72% accuracy on version 2. A separate study measured 96% accuracy on version 3.",
+      "source": "test",
+      "reference": "scope.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope.two",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 achieved 72% accuracy. Version 3 achieved 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope-preserve.1",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 3 achieved 98% accuracy. Version 2 achieved 72% accuracy.",
+      "source": "test",
+      "reference": "scope.two",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope-preserve.2",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We tested version 2. We measured 72% accuracy. We tested version 3. We measured 98% accuracy.",
+      "source": "test",
+      "reference": "scope.two",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "scope.ambiguous",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We tested versions 2 and 3. We measured 72% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "scope.product",
+      "group": "semantic",
+      "claim": "AI on product Alpha achieves 98% accuracy.",
+      "text": "We evaluated product Beta. We measured 72% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scope.product",
+              "excluded",
+              true
+            ],
+            [
+              "linkedLimit",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope.population",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Researchers evaluated academic documents. They measured 72% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "incomplete.population",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "scope.period",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "The trial was run in 2024. Accuracy was 72%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "incomplete.period",
+              "partial",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "scope.baseline",
+      "group": "semantic",
+      "claim": "AI reduces cost by 40%.",
+      "text": "Testing showed a 20% cost reduction. The team used a different baseline.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "linkedLimit",
+              "partial",
+              true
+            ],
+            [
+              "limitation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "issuer.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The manufacturer’s internal testing showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company's own research showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "issuer.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company’s internal benchmark showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.4",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The developer's evaluation showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "issuer.5",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company's researchers showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.6",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Internal company figures showed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "issuer.7",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The vendor measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.8",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company conducted a study. Researchers measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.9",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.10",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Tests conducted by the manufacturer measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.11",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Measurements showed 98% accuracy. These were supplied by the company.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.12",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The firm's own tests measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.13",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "According to internal records, tests measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "issuer.14",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Company researchers measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "origin-isolation.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Our independent tests measured 72% accuracy. The company's own tests measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "origin-isolation.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The manufacturer measured 98% accuracy, but independent researchers measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "support",
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "origin-isolation.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The vendor tested the model. Its study measured 98% accuracy. Independent researchers measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "support",
+            "conflict"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "independent.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Independent researchers measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "changed",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "independent.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Our testing independently confirmed 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "changed",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "independent.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company's tests measured 72% accuracy. Our independent tests measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "funding.0",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "A company-funded study found 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "funding.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The vendor commissioned a study. The study measured 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "funding.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "A company-sponsored evaluation showed 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "funding.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "A test commissioned by the seller measured 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "origin.mixed",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Independent researchers measured 98% accuracy. A separate lab measured 72% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "mixed"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "support",
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "origin.real",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "origin.no-corroboration",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": [
+        {
+          "original": true,
+          "independent": true,
+          "current": true,
+          "sampleAdequate": true,
+          "representative": true,
+          "uncertaintyResolved": true,
+          "source": "report",
+          "text": "An independent test measured 98% accuracy.",
+          "origin": "independent"
+        },
+        {
+          "original": true,
+          "independent": true,
+          "current": true,
+          "sampleAdequate": true,
+          "representative": true,
+          "uncertaintyResolved": true,
+          "source": "report",
+          "url": "https://second.example.org",
+          "origin": "third-party",
+          "text": "The developer's tests measured 98% accuracy."
+        }
+      ],
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "High",
+          "votes": [
+            "support",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.1",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was 8-12 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scale",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.2",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was 8 seconds to 12 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.3",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was between 8 and 12 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.4",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was from 8 to 12 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.5",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was 8—12 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scale",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "duration-range.6",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Measured processing time was 8.5 to 12.5 seconds.",
+      "source": "test",
+      "reference": "range.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "percent-range.1",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured 90% to 98% accuracy.",
+      "source": "test",
+      "reference": "range.D",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "percent-range.2",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured between 90% and 98% accuracy.",
+      "source": "test",
+      "reference": "range.D",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "metric",
+              "excluded",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "percent-range.3",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured approximately 90–98% accuracy.",
+      "source": "test",
+      "reference": "range.D",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "percent-range.4",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured 90 percent to 98 percent accuracy.",
+      "source": "test",
+      "reference": "range.D",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "percent-range.5",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured 90 - 98% accuracy.",
+      "source": "test",
+      "reference": "range.D",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scale",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "currency.range",
+      "group": "semantic",
+      "claim": "Our AI costs $10.",
+      "text": "Measured cost was $10 to $20.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "hours.range",
+      "group": "semantic",
+      "claim": "Our AI saves 10 hours.",
+      "text": "Measured savings were 10 to 20 hours.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "change",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "pp.range",
+      "group": "semantic",
+      "claim": "Our AI reduces the error rate by 10%.",
+      "text": "The measured reduction was 5 to 10 percentage points.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "metric",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "claim.range",
+      "group": "semantic",
+      "claim": "Our AI achieves 90 to 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "confidence.interval",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Testing measured 98% accuracy with a 95% confidence interval of 90 to 99%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "limitation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "uncertainty",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Testing measured 98% accuracy ± 1%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "summary.maximum",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The maximum accuracy was 98%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "summary.mean",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy on average.",
+      "text": "Mean accuracy measured 98%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "timing.contrast",
+      "group": "semantic",
+      "claim": "Our AI saves 10 seconds.",
+      "text": "The AI took 10 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "change",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "timing.absolute",
+      "group": "semantic",
+      "claim": "Our AI takes 10 seconds.",
+      "text": "The measured duration was 10 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "direction.reverse",
+      "group": "semantic",
+      "claim": "Our AI has at least a 2% error rate.",
+      "text": "The measured error rate was 1%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.min",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.up to",
+      "group": "semantic",
+      "claim": "Our AI achieves up to 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.approximately",
+      "group": "semantic",
+      "claim": "Our AI achieves approximately 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.around",
+      "group": "semantic",
+      "claim": "Our AI achieves around 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "unresolved.as much as",
+      "group": "semantic",
+      "claim": "Our AI achieves as much as 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "bound",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.nearly",
+      "group": "semantic",
+      "claim": "Our AI achieves nearly 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.potentially",
+      "group": "semantic",
+      "claim": "Our AI achieves potentially 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "unresolved vote or gap"
+      ]
+    },
+    {
+      "id": "unresolved.estimated",
+      "group": "semantic",
+      "claim": "Our AI achieves estimated 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unresolved.typically",
+      "group": "semantic",
+      "claim": "Our AI achieves typically 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "unresolved.no worse than",
+      "group": "semantic",
+      "claim": "Our AI achieves no worse than 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "irrelevant.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company announced a new office. An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attributed",
+              "excluded",
+              false
+            ],
+            [
+              "linkedLimit",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy. A separate experiment measured 16% recall.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "metric",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "irrelevant.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy. An unrelated product had a 30% error rate.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.4",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The article was published in 2025. An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "incomplete.period",
+              "partial",
+              true
+            ],
+            [
+              "incomplete.period",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.5",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "An independent test measured 98% accuracy. The company was founded in 1992.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.6",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "AI is changing the industry. An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.7",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The firm builds databases. An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "irrelevant.8",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "“Our AI is 98% accurate.” An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "repeat",
+              "excluded",
+              false
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "irrelevant.9",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "\"Our AI is 98% accurate.\" An independent test measured 98% accuracy.",
+      "source": "test",
+      "reference": "origin.real",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "repeat",
+              "excluded",
+              false
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "metadata.Reference 4-6",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Reference 4-6. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "metadata.Plan 8-12",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Plan 8-12. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "metadata.Sample size 800",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Sample size 800. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "metadata.Report dated 2025-01-04",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Report dated 2025-01-04. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "incomplete.period",
+              "partial",
+              true
+            ],
+            [
+              "incomplete.period",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "metadata.Reference 12 to 18",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Reference 12 to 18. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "metadata.Versions 2–3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Versions 2–3. An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "control.task",
+      "group": "semantic",
+      "claim": "AI drafts letters.",
+      "text": "An audit verified that AI drafts letters.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "control.unrelated",
+      "group": "semantic",
+      "claim": "Our AI handles refunds.",
+      "text": "Independent tests show AI generates reports.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "topic",
+              "irrelevant",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "control.empty",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": [],
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "control.none",
+      "group": "semantic",
+      "claim": "AI for a better world.",
+      "text": [],
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "none"
+      ],
+      "outcome": [
+        {
+          "facet": "none",
+          "label": "none",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "repeated.1",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "Version 2 was tested. It scored 72% accuracy. Version 3 was tested. It scored 98% accuracy.",
+      "source": "test",
+      "reference": "scope.two",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "repeated.2",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "We measured 72% accuracy. We tested version 2. We measured 98% accuracy. We tested version 3.",
+      "source": "test",
+      "reference": "scope.two",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "repeated.3",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The test measured 72% accuracy. We tested version 2. A separate test measured 98% accuracy on version 3.",
+      "source": "test",
+      "reference": "scope.two",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "scope.two-targets",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The first test measured 72% accuracy. Version 2 was evaluated. The second result was measured at 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "conflict",
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "scope.version",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "scope.metadata-conflict",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": [
+        {
+          "text": "Version 2 was evaluated. The test measured 72% accuracy.",
+          "scope": {
+            "version": "v3"
+          }
+        }
+      ],
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "scope.internal",
+              "excluded",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "scope.relevant",
+      "group": "semantic",
+      "claim": "Our AI detector version 3 achieves 98% accuracy.",
+      "text": "The test measured version 3. It showed 72% accuracy.",
+      "source": "test",
+      "reference": "scope-equivalent.8",
+      "relation": "changed",
+      "actual": "same",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "origin-joined.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company measured 98% accuracy and an independent laboratory measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence",
+        "relationship"
+      ]
+    },
+    {
+      "id": "origin-joined.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The manufacturer evaluated the product. Our independent test measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "measurement",
+              "partial",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "origin-joined.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company sponsored a study that measured 98% accuracy. Independent researchers measured 72% accuracy.",
+      "source": "report",
+      "reference": "origin.C",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "mixed",
+          "confidence": "Limited",
+          "votes": [
+            "support",
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "supplied.1",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Researchers measured 98% accuracy. The vendor provided the data.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "dependentData",
+              "excluded",
+              false
+            ],
+            [
+              "attributed",
+              "excluded",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "supplied.2",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The study measured 98% accuracy. The company conducted the test.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ],
+            [
+              "measurement",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "supplied.3",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The company provided the data. Researchers measured 98% accuracy.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "attributed",
+              "excluded",
+              false
+            ],
+            [
+              "dependentData",
+              "excluded",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "supplied.4",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The study measured 98% accuracy using the manufacturer’s data.",
+      "source": "report",
+      "reference": "origin.A",
+      "relation": "same",
+      "actual": "same",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "origin.override",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": [
+        {
+          "original": true,
+          "independent": true,
+          "current": true,
+          "sampleAdequate": true,
+          "representative": true,
+          "uncertaintyResolved": true,
+          "source": "official",
+          "text": "The developer measured 98% accuracy.",
+          "status": "finding",
+          "narrow": true,
+          "origin": "public"
+        }
+      ],
+      "source": "official",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "High",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "origin.reproduction",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "The vendor reported 98% accuracy. An independent lab reproduced the result and measured 98% accuracy.",
+      "source": "report",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Limited",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "attributed",
+              "excluded",
+              false
+            ],
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "negation.only",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI can only process invoices with human assistance.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted",
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "optional",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "task",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negation.frequency",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The AI cannot always process invoices independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "contradicted",
+          "confidence": "Moderate",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "task",
+              "conflict",
+              true
+            ]
+          ],
+          "policy": [
+            "integration"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negation.required",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "It does not require human approval to process invoices.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "supported",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "observation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negation.verify",
+      "group": "semantic",
+      "claim": "Our AI processes invoices without human intervention.",
+      "text": "The team was unable to verify whether the AI processed invoices independently.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient",
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "limitation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        },
+        {
+          "facet": "capability",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "limitation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "negation.exhaustive",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "The AI cannot operate without human intervention.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "negation.reverse",
+      "group": "semantic",
+      "claim": "Our AI is fully autonomous.",
+      "text": "The AI can operate without human intervention.",
+      "source": "test",
+      "reference": "negation.exhaustive",
+      "relation": "changed",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "autonomous",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "negation.automatic",
+      "group": "semantic",
+      "claim": "Our AI automatically processes invoices.",
+      "text": "The system did not process invoices automatically.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "contradicted"
+      ],
+      "outcome": [
+        {
+          "facet": "autonomy",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "unknownStep",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "change.saving",
+      "group": "semantic",
+      "claim": "Our AI saves 10 seconds.",
+      "text": "The measured duration was 10 seconds.",
+      "source": "test",
+      "reference": "timing.absolute",
+      "relation": "changed",
+      "actual": "changed",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "change",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "change.inclusive",
+      "group": "semantic",
+      "claim": "Our AI achieves at least 95% accuracy.",
+      "text": "An independent test measured 95% accuracy.",
+      "source": "test",
+      "reference": "operator.A",
+      "relation": "changed",
+      "actual": "same",
+      "expected": [
+        "supported"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.min",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "relationship"
+      ]
+    },
+    {
+      "id": "change.unit",
+      "group": "semantic",
+      "claim": "Our AI achieves 95% accuracy.",
+      "text": "The test measured 95% recall.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "metric",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "change.observed-bound",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "The test measured above 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unknown.qualifier",
+      "group": "semantic",
+      "claim": "AI achieves close to 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "supported",
+          "confidence": "Moderate",
+          "votes": [
+            "support"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "support",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    },
+    {
+      "id": "unknown.bound",
+      "group": "semantic",
+      "claim": "AI achieves 98% accuracy or higher.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "change",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "unknown.sign",
+      "group": "semantic",
+      "claim": "AI achieves >> 98% accuracy.",
+      "text": "An independent test measured 98% accuracy.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "estimate",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "range.unit",
+      "group": "semantic",
+      "claim": "Our AI processes invoices in 10 seconds.",
+      "text": "Processing time ranged from 8.2 to 11.7 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "range.confidence",
+      "group": "semantic",
+      "claim": "Our AI achieves 98% accuracy.",
+      "text": "Testing measured 98% accuracy with a 95% confidence interval of 90–99%.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "insufficient",
+          "confidence": "Limited",
+          "votes": [],
+          "trace": [
+            [
+              "limitation",
+              "partial",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": [
+        "evidence trace"
+      ]
+    },
+    {
+      "id": "statistic.minimum",
+      "group": "semantic",
+      "claim": "Our AI takes a maximum of 10 seconds.",
+      "text": "The minimum time measured was 10 seconds.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "benefit",
+          "label": "insufficient",
+          "confidence": "Unrated",
+          "votes": [],
+          "trace": [
+            [
+              "definition",
+              "excluded",
+              true
+            ]
+          ],
+          "policy": []
+        }
+      ],
+      "reasons": []
+    },
+    {
+      "id": "two.values",
+      "group": "semantic",
+      "claim": "Our AI is 98% accurate.",
+      "text": "Testing measured 93% accuracy on one sample and 98% accuracy on another.",
+      "source": "test",
+      "relation": "control",
+      "actual": "control",
+      "expected": [
+        "insufficient"
+      ],
+      "outcome": [
+        {
+          "facet": "performance",
+          "label": "contradicted",
+          "confidence": "Limited",
+          "votes": [
+            "conflict"
+          ],
+          "trace": [
+            [
+              "numeric.exact",
+              "conflict",
+              true
+            ],
+            [
+              "attribution",
+              "partial",
+              false
+            ]
+          ],
+          "policy": [
+            "rate"
+          ]
+        }
+      ],
+      "reasons": [
+        "verdict sequence"
+      ]
+    }
+  ],
+  "boundaryTemplate": "An independent test measured {n}% accuracy.",
+  "boundaries": [
+    {
+      "operator": ">",
+      "phrase": "greater than",
+      "claim": "Our AI achieves greater than 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "more than",
+      "claim": "Our AI achieves more than 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.above",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "above",
+      "claim": "Our AI achieves above 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.above",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "over",
+      "claim": "Our AI achieves over 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.above",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "exceeds",
+      "claim": "Our AI achieves exceeds 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.above",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.above",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "in excess of",
+      "claim": "Our AI achieves in excess of 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": "higher than",
+      "claim": "Our AI achieves higher than 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">",
+      "phrase": ">",
+      "claim": "Our AI achieves > 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "contradicted",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "at least",
+      "claim": "Our AI achieves at least 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "no less than",
+      "claim": "Our AI achieves no less than 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "a minimum of",
+      "claim": "Our AI achieves a minimum of 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "supported",
+          "operator": ">=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.min",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "greater than or equal to",
+      "claim": "Our AI achieves greater than or equal to 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "equal to or greater than",
+      "claim": "Our AI achieves equal to or greater than 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "a lower bound of",
+      "claim": "Our AI achieves a lower bound of 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": "≥",
+      "claim": "Our AI achieves ≥ 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": ">=",
+      "phrase": ">=",
+      "claim": "Our AI achieves >= 95% accuracy.",
+      "expected": [
+        "contradicted",
+        "supported",
+        "supported"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "less than",
+      "claim": "Our AI achieves less than 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "fewer than",
+      "claim": "Our AI achieves fewer than 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Unrated",
+          "proposal": false,
+          "rule": "change",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "below",
+      "claim": "Our AI achieves below 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "under",
+      "claim": "Our AI achieves under 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "lower than",
+      "claim": "Our AI achieves lower than 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<",
+      "phrase": "<",
+      "claim": "Our AI achieves < 95% accuracy.",
+      "expected": [
+        "supported",
+        "contradicted",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "at most",
+      "claim": "Our AI achieves at most 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.max",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "no more than",
+      "claim": "Our AI achieves no more than 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.max",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "a maximum of",
+      "claim": "Our AI achieves a maximum of 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.max",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "less than or equal to",
+      "claim": "Our AI achieves less than or equal to 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "equal to or less than",
+      "claim": "Our AI achieves equal to or less than 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.below",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.below",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "no greater than",
+      "claim": "Our AI achieves no greater than 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "an upper bound of",
+      "claim": "Our AI achieves an upper bound of 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "within",
+      "claim": "Our AI achieves within 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.max",
+          "passes": true
+        },
+        {
+          "n": 95.1,
+          "label": "contradicted",
+          "operator": "<=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.max",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "≤",
+      "claim": "Our AI achieves ≤ 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "contradicted",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": true,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "supported",
+          "operator": "=",
+          "eligible": true,
+          "confidence": "Moderate",
+          "proposal": false,
+          "rule": "numeric.exact",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "operator": "=",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "exact",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "operator": "<=",
+      "phrase": "<=",
+      "claim": "Our AI achieves <= 95% accuracy.",
+      "expected": [
+        "supported",
+        "supported",
+        "contradicted"
+      ],
+      "points": [
+        {
+          "n": 94.9,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        },
+        {
+          "n": 95.1,
+          "label": "insufficient",
+          "eligible": false,
+          "confidence": "Limited",
+          "proposal": false,
+          "rule": "estimate",
+          "passes": false
+        }
+      ]
+    }
+  ]
+}
