@@ -8,6 +8,8 @@ Run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.p
 
 ## Current platform
 
+The [claim checker](claims.html) uses scope-rules-2.2.0. The [Phase 1.2 report](PHASE1_2_REPORT.md) explains the semantic corrections, limitations and local replay steps. See the [technical method](DETECTION_METHODOLOGY.md) for the decision rules.
+
 Use [new claim analysis](claims.html), [interactive findings](findings.html), [validation and reproducible experiments](validation.html) or [guided practice](practice.html). See the [prior platform report](platform-report.md) for its snapshot counts, queue, verification limits and rebuild steps. The older implementation and reassessment reports describe previous snapshots.
 
 The [December 20 reassessment report](reassessment-report.md) covers all 28 earlier directory concerns, 100 historical scenarios and 39 additional claim reviews. It includes the prior and revised scores, evidence links and build instructions.

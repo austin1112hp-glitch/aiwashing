@@ -1,5 +1,15 @@
 # Detector change log
 
+## scope-rules-2.2.0 • Phase 1.2 • 22 December 2026
+
+* Separate a denial of autonomy from denial of the underlying task. Carry active and passive test context to the associated observation. Preserve separate measurements.
+* Evidence-1.2 distinguishes the publisher from the operator and supplier of a test. Exclude corporate results from independent votes and ask for verification of funded studies.
+* Recognize intervals before points. Match explicit inequalities before interpreting change or direction. Explain how equality can fail a strict threshold with a zero difference.
+* Apply claim eligibility to evidence details and exported comparisons. Keep all company ratings, data releases, scoring rules and previous runs intact.
+* Replay 178 semantic cases and 96 boundary comparisons against the reviewed and revised engines. Exercise all 18 critical examples through the public form.
+
+[Report](PHASE1_2_REPORT.md) · [Manifest](development/phase1_2-manifest.json) · [Reviewed engine outputs](development/phase1_2-before.json) · [Revised outputs](development/phase1_2-results.json)
+
 ## scope-rules-2.1.0 • Phase 1.1 • 22 December 2026
 
 * Distinguish task execution from autonomous completion and independent investigation. Scope negation to the evaluated property. Separate model provenance and AI integration.
