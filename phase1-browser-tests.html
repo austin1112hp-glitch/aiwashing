@@ -16,13 +16,16 @@
   w.HTMLAnchorElement.prototype.click=()=>{};
   const Blob=w.Blob;
   w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
-  check(w.ClaimEngine.version==='scope-rules-2.0.0','active detector');
+  check(w.ClaimEngine.version==='scope-rules-2.1.0','active detector');
   click('#example');form.requestSubmit();fit();
   check($('#answer mark').textContent==='98%','highlight');
   check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
   check($('#answer .rating-value').textContent.includes('Moderate'),'confidence label');
   click('#answer .confidence-help');
   check($('#confidence-panel .rating-context').textContent.includes('Source 1'),'specific confidence help');
+  const help=$('#confidence-panel a').getAttribute('href');
+  check(help==='methodology.html#checker-confidence','checker confidence destination');
+  const policy=$('#answer a[href^="policy"]').getAttribute('href');
   click('#confidence-panel button');
   check(!$('#confidence-panel'),'close confidence');
   click('#answer summary');fit();
@@ -48,6 +51,64 @@
   click('button[type=reset]');await new Promise(resolve=>setTimeout(resolve,20));
   check(!$('#claim').value&&!$('#answer').textContent&&d.querySelectorAll('fieldset').length===1,'clean reset');
   check([...d.querySelectorAll('input,textarea,select')].every(x=>x.labels.length),'labels');
+  const edit=(sel,value)=>{
+   const field=$(sel);field.value=value;field.dispatchEvent(new w.Event('input',{bubbles:true}));
+  };
+  const confirm=()=>{for(const name of ['matched','metric'])if(!$('[name='+name+']').checked)click('[name='+name+']');form.requestSubmit()};
+  const result=()=>$('#answer .verdict').textContent;
+  click('#example');form.requestSubmit();click('#another');
+  check(!$('#download'),'adding a source invalidates the old comparison');
+  click('fieldset:last-child button');
+  edit('#claim','Our AI detector version 3 achieves 98% accuracy.');
+  check(!$('[name=matched]').checked&&!$('[name=metric]').checked&&$('#recheck').textContent,'changed claim resets declarations');
+  edit('textarea[name=passage]','Testing measured 72% accuracy. The test was on version 2.');
+  confirm();
+  check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'no recommendation on mismatch');
+  click('#answer summary');
+  check($('#answer details').textContent.includes('Related context')&&$('#answer details').textContent.includes('version 2'),'linked mismatch visible');
+  click('#download');
+  check(exported.results[0].checks[0].context[0].text.includes('version 2')&&exported.results[0].score===null,'linked evidence export');
+  click('fieldset summary');click('[name=independent]');click('[name=sample]');
+  click('#another');click('fieldset:last-child [name=matched]');
+  edit('textarea[name=passage]','A test measured 72% accuracy. The test was on version 3.');
+  check(!$('[name=matched]').checked&&!$('[name=metric]').checked&&!$('[name=sample]').checked&&!$('[name=independent]').checked,'source edit clears dependent declarations');
+  check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
+  confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
+  click('#download');
+  check(exported.version==='scope-rules-2.1.0'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  edit('#product','A');
+  check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
+  click('#example');
+  edit('#claim','Our AI processes invoices without human intervention.');
+  edit('[name=passage]','An independent test found the AI processed invoices.');
+  confirm();fit();
+  check(result().includes('Insufficient')&&d.querySelectorAll('#answer .verdict')[1]?.textContent.includes('Supported'),'function separate from autonomy');
+  edit('[name=passage]','An independent test found the AI processed invoices with human intervention.');
+  confirm();check(result().includes('Contradicted')&&$('#answer a[href="policy.html#policy-automation"]'),'autonomy proposal');
+  edit('#claim','Our AI is 98% accurate.');
+  edit('[name=passage]','The CEO stated the following. “Our AI is 98% accurate.”');
+  confirm();check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'quote rejected');
+  edit('[name=passage]','The CEO stated the following. “Our AI is 98% accurate.” Independently measured accuracy was 72%.');
+  confirm();check(result().includes('Contradicted'),'separate observation kept');
+  click('#answer summary');check($('#answer details').textContent.includes('Excluded')&&$('#answer details').textContent.includes('Conflicts'),'attribution trace');
+  edit('#claim','Our AI processes invoices in 10 seconds.');
+  edit('[name=passage]','The measured processing time was 8 seconds.');
+  confirm();check(result().includes('Insufficient'),'no adverse shorter time');
+  edit('[name=passage]','The measured processing time was 12 seconds.');
+  confirm();click('#answer summary');fit();
+  check(result().includes('Contradicted')&&$('#answer details').textContent.includes('lower is better'),'duration reasoning');
+  click('#download');check(exported.results[0].checks[0].comparison.difference===-2,'signed gap');
+  for(const link of [help,policy]){
+   await new Promise(resolve=>{f.onload=resolve;f.src=link});
+   const page=f.contentDocument,topic=page.getElementById(link.split('#')[1]);
+   check(topic?.open&&topic.offsetHeight>0,'linked disclosure visible '+link);
+   check(page.documentElement.scrollWidth<=page.documentElement.clientWidth+1,'destination layout '+link);
+   check(page.querySelector('nav[aria-label] a[href="claims.html"]'),'navigation back to checker');
+   if(link===help){
+    page.querySelector('#worked-confidence .confidence-help').click();
+    check(page.querySelector('#confidence-panel a').getAttribute('href')==='methodology.html#confidence','company confidence destination preserved');
+   }
+  }
   out.textContent=n+' passed at '+f.width+'px';
  }catch(e){out.textContent='Failed after '+n+' '+e.stack}
 })();
