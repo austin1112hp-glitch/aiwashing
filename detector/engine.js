@@ -9,14 +9,15 @@ function decision(c,checks,cutoff){
  if(c.stage!=='present')return ['insufficient','stage','A plan or experiment requires evidence of its own milestones. Delivery cannot be inferred.'];
  if(c.qualifiers.length)return ['insufficient','qualified','Check the conditions attached to “'+c.qualifiers.join('”, “')+'” before comparing results.'];
  if(c.quantitative&&!c.measurement)return ['insufficient','quantity','Several figures may describe different outcomes. Compare each separately.'];
- const eligible=checks.filter(direct);
- if(!eligible.some(x=>x.independent))return ['insufficient',eligible.length?'issuer':'unresolved',
-  eligible.length?'Only interested or dependent sources address this directly. Seek outside verification.':
-   !checks.length?'Wording alone cannot verify this claim.':checks[0].reason+' No direct independent match.'];
+ const eligible=checks.filter(x=>direct(x)&&x.independent);
+ const useful=checks.find(x=>x.context?.length)||checks.find(x=>x.stance!=='irrelevant')||checks[0];
+ if(!eligible.length)return ['insufficient',checks.some(direct)?'issuer':'unresolved',
+  checks.some(direct)?'Only interested or dependent sources address this directly. Seek outside verification.':
+   !checks.length?'Wording alone cannot verify this claim.':useful.reason+' No direct independent match.'];
  const pro=eligible.some(x=>x.stance==='support'),con=eligible.some(x=>x.stance==='conflict');
  if(pro&&con)return ['mixed','divided','Direct accounts disagree. Resolve their scope and origin before relying on either.'];
- if(pro&&checks.some(x=>x.independent&&['selection','restriction','oversight'].includes(x.rule)))
-  return ['mixed','qualifiedSupport','A matching result is materially qualified elsewhere. Check the narrower conditions.'];
+ if((pro||con)&&checks.some(x=>x.independent&&x.stance==='indirect'&&['selection','restriction','oversight'].includes(x.rule)))
+  return ['mixed','qualifiedEvidence','A matched account is materially qualified elsewhere. Check the narrower conditions.'];
  if(con)return ['contradicted','opposed','A matched observation conflicts with this specific promise. Check its significance before drawing a wider conclusion.'];
  return ['supported','aligned','The supplied observation supports this part of the claim under the matched conditions.'];
 }
@@ -25,9 +26,9 @@ function confidence(c,label,checks,items){
  return {confidence:level,confidenceReason:c.kind+' · '+why};
  function grade(){
   const hits=checks.filter(direct);
-  if(label==='none'||!checks.some(x=>!['excluded','irrelevant'].includes(x.stance)))return ['Unrated','No usable evidence on this question.'];
+  if(label==='none'||!checks.some(x=>!['excluded','irrelevant'].includes(x.stance)))return ['Unrated',checks[0]?.reason||'No usable evidence on this question.'];
   if(label==='mixed')return ['Limited','Accounts disagree or the result is materially qualified.'];
-  if(label==='insufficient')return ['Limited','Source independence, scope, timing or substantiation remains unresolved.'];
+  if(label==='insufficient')return ['Limited','The available accounts do not resolve this question. '+(checks.find(x=>x.stance==='partial'||x.stance==='indirect')?.reason||'Check timing, qualifications and source independence.')];
   const primary=hits.filter(x=>x.independent),names=unique(primary.map(x=>x.id)).join(', ');
   const strong=primary.filter(x=>{
    const item=items[x.index];
@@ -65,17 +66,27 @@ function extent(c,label,conflicts){
  return {...unknown,form,observations,documentedOmission:codes.includes('omission')||codes.includes('hidden'),
   description:extent+' '+risk};
 }
+function verification(c,checks){
+ const rules=checks.map(x=>x.rule);
+ if(rules.some(k=>/version|linkedConflict|linkedMismatch|ambiguousContext/i.test(k)))return 'Identify the exact product and version for each result. Obtain a separate observation for the advertised release.';
+ if(rules.some(k=>/population|conditions|denominator|sample|linkedLimit|restriction|definition/i.test(k)))return 'Obtain a comparable observation for the same population, denominator and conditions, including any limitations.';
+ if(rules.some(k=>/attribut|repeat|quotation|dependentData/i.test(k)))return 'Find an original observation independent of the seller. '+c.requiredEvidence;
+ if(rules.some(k=>/baseline|change/i.test(k)))return 'Match the starting value, endpoint and time period. Distinguish savings from the amount consumed.';
+ return c.requiredEvidence;
+}
 function assess(c,items,cutoff){
  const checks=c.facet==='none'?[]:items.flatMap(x=>D.check(c,x,cutoff));
  const [label,rule,reason]=decision(c,checks,cutoff);
- const conflicts=checks.filter(x=>x.stance==='conflict');
- const mechanisms=['mixed','contradicted'].includes(label)?unique(conflicts.flatMap(x=>x.codes)).map(id=>({
+ const conflicts=checks.filter(x=>x.independent&&x.stance==='conflict');
+ const mechanisms=label==='contradicted'?unique(conflicts.flatMap(x=>x.codes)).map(id=>({
   ...D.policies[id],evidence:conflicts.filter(x=>x.codes.includes(id)).map(x=>({index:x.index,start:x.start,id:x.id})),
-  status:label==='mixed'?'unresolved':'possible'
+  status:'possible'
  })):[];
  const gaps=conflicts.filter(x=>x.comparison).map(x=>({index:x.index,...x.comparison}));
  const rating=confidence(c,label,checks,items);
- const prevention=label==='contradicted'&&mechanisms.length?mechanisms[0].proposal:c.requiredEvidence;
+ const prevention=label==='contradicted'&&mechanisms.length?mechanisms[0].proposal:
+  label==='mixed'?'Reconcile the accounts and their qualifications before assessing a discrepancy.':
+  label==='insufficient'?verification(c,checks):c.requiredEvidence;
  const severityAssessment=extent(c,label,conflicts);
  return {...c,label,rule,reason,checks,mechanisms,possibleMechanism:mechanisms.map(x=>x.title).join(' · '),
   gaps,prevention,...rating,severityAssessment,severity:severityAssessment.description,score:null,legalStatus:'Unassessed',reviewRequired:label!=='none'&&label!=='supported'};
