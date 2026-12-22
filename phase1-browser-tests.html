@@ -2,6 +2,7 @@
 <html lang="en"><meta charset="utf-8"><title>Claim checker integration checks</title>
 <body><pre id="out">Starting</pre><iframe title="Checker under test" height="840"></iframe>
 <script src="development/semantic-consistency.js"></script>
+<script src="development/patch-checks.js"></script>
 <script>
 (async()=>{
  const f=document.querySelector('iframe'),out=document.querySelector('#out');
@@ -17,7 +18,7 @@
   w.HTMLAnchorElement.prototype.click=()=>{};
   const Blob=w.Blob;
   w.Blob=class extends Blob{constructor(parts,opt){super(parts,opt);exported=JSON.parse(parts.join(''))}};
-  check(w.ClaimEngine.version==='scope-rules-2.2.0','active detector');
+  check(w.ClaimEngine.version==='scope-rules-2.2.1','active detector');
   click('#example');form.requestSubmit();fit();
   check($('#answer mark').textContent==='98%','highlight');
   check($('#answer .verdict').textContent.includes('Contradicted'),'comparison');
@@ -76,7 +77,7 @@
   check($('fieldset:last-child [name=matched]').checked,'other source unchanged');
   confirm();check(result().includes('Contradicted'),'renewed match on corrected version');
   click('#download');
-  check(exported.version==='scope-rules-2.2.0'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
+  check(exported.version==='scope-rules-2.2.1'&&JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(exported.results),'versioned comparison replay');
   edit('#product','A');
   check(![...d.querySelectorAll('[name=matched]')].some(x=>x.checked)&&!$('#answer article'),'context resets all affected sources');
   click('#example');
@@ -116,7 +117,7 @@
      results.every((r,i)=>w.ClaimEngine.labels[r.label]===verdicts[i]&&r.score===null&&
       articles[i].textContent.includes(r.confidenceReason))&&
      JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' download and replay');
-   const target=want.includes('c')?(id.startsWith('negation')?'automation':'performance'):'';
+   const target=want.includes('c')&&!id.startsWith('operator')?(id.startsWith('negation')?'automation':'performance'):'';
    const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(a=>a.getAttribute('href'));
    check(links.join()=== (target?'policy.html#policy-'+target:'')&&
     articles.slice(1).every(a=>!a.querySelector('a[href^="policy"]')),id+' policy scope '+links);
@@ -134,6 +135,41 @@
   check(result().includes('Supported')&&$('#answer details').textContent.includes('target <= 95')&&!$('#answer a[href^="policy"]'),'escaped inclusive comparator');
   edit('[name=source]','issuer');confirm();
   check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'issuer classification enforced');
+  for(const [id,claim,passage,want,code,performance,company=''] of patchChecks.principal){
+   click('#example');edit('#claim',claim);edit('#company',company);
+   edit('[name=source]',company?'report':'test');edit('[name=passage]',passage);
+   confirm();
+   const articles=[...d.querySelectorAll('#answer article')];
+   check(articles.map(a=>a.querySelector('.verdict').textContent).join()===Array.from(want,k=>labels[k]).join(),id+' public verdict');
+   for(const article of articles)article.querySelector('summary').click();
+   fit();click('#download');
+   const {results,context,evidence}=exported,first=results[0],detail=articles[0].textContent;
+   check(exported.version==='scope-rules-2.2.1'&&context.company===company&&evidence[0].source===(company?'report':'test')&&
+    evidence[0].matched&&evidence[0].metric&&results.every((r,i)=>r.score===null&&articles[i].textContent.includes(r.confidenceReason))&&
+    JSON.stringify(w.ClaimEngine.review(exported).results)===JSON.stringify(results),id+' confirmed company, confidence and replay');
+   const links=[...d.querySelectorAll('#answer a[href^="policy"]')].map(x=>x.getAttribute('href'));
+   const proposal=code?('policy.html#policy-'+(code==='rate'?'performance':'automation')):'';
+   check(links.join()===proposal&&results.flatMap(r=>r.mechanisms.map(m=>m.id)).join()===code&&first.policyEligible===!!code&&
+    detail.includes('Prevention proposal')===!!code,id+' targeted proposal');
+   if(performance){
+    const comparison=first.checks[0].comparison;
+    check(!comparison.satisfied&&comparison.performance===performance&&comparison.adverse===!!code&&detail.includes('Literal comparison · unmet')&&
+     detail.includes(performance==='better'?'better performance':performance==='equivalent'?'difference is zero':'worse than advertised')&&
+     (!!code||detail.includes('mathematical comparison only')&&!first.gaps.length),id+' performance direction');
+   }
+   if(company&&id!=='company.F')check(!first.checks[0].independent&&detail.includes('No independent verification here'),id+' seller disclosed');
+   if(['sample.B','sample.D','sample.E'].includes(id))check(detail.includes('Related context')&&detail.includes('100 invoices')&&
+    first.checks.some(x=>x.context?.some(l=>l.samples?.[0]?.count===100)),id+' sample and scope');
+   if(id==='negation.H'||id==='negation.I')check(detail.includes('did not examine or resolve'),id+' absence of verification');
+  }
+  // Changing the reviewed company changes which source may be independent.
+  click('#example');edit('#claim','Our AI is 98% accurate.');
+  edit('[name=passage]',"Acme's tests measured 72% accuracy.");edit('[name=source]','report');
+  edit('#company','Other Labs');click('fieldset summary');click('[name=independent]');confirm();
+  check(result().includes('Contradicted')&&$('#answer a[href^="policy"]'),'unrelated organization');
+  edit('#company','Acme');
+  check(!$('#answer article')&&!$('#download')&&!$('[name=independent]').checked&&!$('[name=matched]').checked&&!$('[name=metric]').checked,'identity change clears prior proposal and declarations');
+  confirm();check(result().includes('Insufficient')&&!$('#answer a[href^="policy"]'),'identity correction suppresses proposal');
   for(const link of [help,policy]){
    await new Promise(resolve=>{f.onload=resolve;f.src=link});
    const page=f.contentDocument,topic=page.getElementById(link.split('#')[1]);

@@ -199,11 +199,20 @@ function run(check=()=>{}){
    const claim='Our AI achieves '+phrase+' 95% accuracy.';
    const points=[94.9,95,95.1].map((n,i)=>{
     const r=D.analyze(claim,[{...defaults,text:observed(n)}],cutoff)[0],x=r.checks[0];
-    const passes=r.label===labels[pattern[i]]&&x.comparison?.operator===operator&&
-      x.independent&&r.score===null&&x.comparison.shortfall===(pattern[i]==='c')&&
-      (pattern[i]==='c'?r.mechanisms[0]?.id==='rate':!r.mechanisms.length);
+    // The literal truth table above is unchanged. These expectations use the
+    // independent fact that this suite measures accuracy, where higher is better.
+    const satisfied=pattern[i]==='s',performance=['worse','equivalent','better'][i];
+    const adverse=!satisfied&&i===0,boundaryEquality=!satisfied&&i===1;
+    const m=x.comparison;
+    const passes=r.label===labels[pattern[i]]&&m?.operator===operator&&m.satisfied===satisfied&&
+      m.performance===performance&&m.direction==='higher'&&m.boundaryEquality===boundaryEquality&&
+      m.adverse===adverse&&m.shortfall===adverse&&(!boundaryEquality||m.difference===0&&m.absoluteDifference===0)&&
+      x.independent&&r.score===null&&r.mechanismEligible===adverse&&r.policyEligible===adverse&&
+      (adverse?r.mechanisms.length===1&&r.mechanisms[0].id==='rate'&&r.prevention===r.mechanisms[0].proposal:
+       !r.mechanisms.length&&!x.codes.length&&r.prevention!==D.policies.rate.proposal);
     check(passes,'boundary '+phrase+' '+n+' '+r.label+' '+x.rule+' '+x.comparison?.operator);
-    return {n,label:r.label,operator:x.comparison?.operator,eligible:x.independent&&['support','conflict'].includes(x.stance),confidence:r.confidence,proposal:!!r.mechanisms.length,rule:x.rule,passes};
+    return {n,label:r.label,operator:m?.operator,satisfied:m?.satisfied,performance:m?.performance,boundaryEquality:m?.boundaryEquality,
+     adverse:m?.adverse,mechanism:r.mechanisms[0]?.id||null,policyEligible:r.policyEligible,eligible:x.independent&&['support','conflict'].includes(x.stance),confidence:r.confidence,proposal:!!r.mechanisms.length,rule:x.rule,passes};
    });
    boundaries.push({operator,phrase,claim,expected:[...pattern].map(x=>labels[x]),points});
   }

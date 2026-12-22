@@ -4,7 +4,7 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $source = [uri](Join-Path $root 'phase1-tests.html')
 $profile = Join-Path ([IO.Path]::GetTempPath()) ('acr-phase1-' + [guid]::NewGuid())
-$target = Join-Path $root 'development\phase1_2-results.json'
+$target = Join-Path $root 'development\phase1_2_1-results.json'
 $dump = "$profile.html"
 $argsList = @('--headless','--disable-gpu','--no-first-run','--disable-background-networking',
   "--user-data-dir=""$profile""",'--dump-dom',$source.AbsoluteUri)
@@ -28,7 +28,31 @@ foreach ($row in $result.reliability) {
   if ($row.claim -cne $old.claim -or $row.text -cne $old.text) { throw "Different probe $($row.id)" }
 }
 Write-Output "All $($result.reliability.Count) audit inputs and the complete Phase 1 math output match."
+$phase12 = [IO.File]::ReadAllText((Join-Path $root 'development\phase1_2-results.json')).Replace("`r",'').TrimEnd()
+# Keep a single copy of the unchanged math and original development summaries.
+$section = '(?s)  "math": .*?(?=  "reliability": \[)'
+$frozen = [regex]::Match($phase12,$section).Value
+if (!$frozen -or $frozen -cne [regex]::Match($json,$section).Value) { throw 'Phase 1.2 math or development summaries changed' }
+$json = $json.Replace($frozen,'  "mathAndDevelopment": "phase1_2-results.json",' + [char]10)
 if ($VerifyHistory) {
+  # Use the archived expectations as well as the archived detector. The active
+  # boundary suite now tests adverse direction separately from literal truth.
+  $base = 'cd7a0995e4508e5a0ef9e59236037b4d5f365f3b'
+  git -C $root diff --exit-code --quiet $base -- development/phase1_2-before.json development/phase1_2-manifest.json development/phase1_2-results.json PHASE1_2_REPORT.md
+  if ($LASTEXITCODE) { throw 'The reviewed Phase 1.2 record is missing or changed' }
+  $snapshot = "$profile-phase12"
+  $paths = (Get-Content -LiteralPath (Join-Path $root 'development\phase1_2-manifest.json') -Encoding UTF8 -Raw | ConvertFrom-Json).gitBlobs.PSObject.Properties.Name
+  git -C $root archive --format=zip --output="$snapshot.zip" $base -- $paths
+  if ($LASTEXITCODE) { throw 'The reviewed Phase 1.2 tree is unavailable' }
+  Expand-Archive -LiteralPath "$snapshot.zip" -DestinationPath $snapshot
+  $argsList[-1] = ([uri](Join-Path $snapshot 'phase1-tests.html')).AbsoluteUri
+  $proc = Start-Process -FilePath $Browser -ArgumentList $argsList -Wait -WindowStyle Hidden -PassThru -RedirectStandardOutput "$snapshot.html"
+  $archived = [regex]::Match([IO.File]::ReadAllText("$snapshot.html"),'(?s)<script type="application/json" id="report">(.*?)</script>')
+  if ($proc.ExitCode -or !$archived.Success -or $archived.Groups[1].Value.Replace("`r",'').TrimEnd() -cne $phase12) {
+    throw "The archived Phase 1.2 suite did not reproduce. Inspect $snapshot.html"
+  }
+  Write-Output "Verified $base and all 816 original checks with historical expectations."
+
   $revision = '6a4d99b6b1a0470b782baa1d924fe64d7a0f9dba'
   if ($revision -cne $before.commit) { throw 'Unexpected starting commit' }
   $saved = @('development/phase1-manifest.json','development/phase1-results.json','development/math.js','development/checks.js',
@@ -74,7 +98,7 @@ document.querySelector('#history').textContent=ClaimEngine.version===audit.versi
   git -C $root archive --format=zip --output="$work.zip" $reviewed detector
   if ($LASTEXITCODE) { throw 'Reviewed detector unavailable in this checkout' }
   Expand-Archive -LiteralPath "$work.zip" -DestinationPath $work
-  Copy-Item -LiteralPath (Join-Path $root 'development\semantic-consistency.js') -Destination $work
+  Copy-Item -LiteralPath (Join-Path $snapshot 'development\semantic-consistency.js') -Destination $work
   $page = @'
 <!doctype html><meta charset="utf-8">
 <script src="detector/config.js"></script><script src="detector/claims.js"></script>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Local Phase 1.2 development checks</title>
+<html lang="en"><meta charset="utf-8"><title>Local Phase 1.2.1 development checks</title>
 <body><pre id="out">Starting</pre><script type="application/json" id="report"></script>
 <script src="claim-engine.js"></script><script>globalThis.Preserved=ClaimEngine</script>
 <script src="evaluation-data.js"></script><script src="releases/2.1/library.js"></script>
@@ -18,12 +18,13 @@
 <script src="development/checks.js"></script>
 <script src="development/reliability.js"></script>
 <script src="development/semantic-consistency.js"></script>
+<script src="development/patch-checks.js"></script>
 <script>
 let result;
 try{
  const failures=[],check=(v,msg)=>{if(v)result.passed++;else failures.push(msg)};
  result={version:ClaimEngine.version,passed:0,failures};
- check(Preserved.version==='rules-1.1'&&ClaimEngine.version==='scope-rules-2.2.0','versions');
+ check(Preserved.version==='rules-1.1'&&ClaimEngine.version==='scope-rules-2.2.1','versions');
  check(CaseRelease.meta.version==='2.1'&&CaseRelease.cases.length===51&&CaseRelease.meta.rubric==='2','library snapshot');
  check(EvaluationData.version===CaseRelease.meta.validation&&EvaluationData.records.length===6,'exposed pilot');
  check(SP500Data.as_of==='2026-11-22'&&CSI300Data.as_of==='2026-11-25'&&TSXData.as_of==='2026-11-27','market versions');
@@ -31,6 +32,7 @@ try{
  result.development=developmentChecks(check);
  result.reliability=reliability(check);
  result.semantic=semanticChecks(check);
+ result.patch=patchChecks(check);
 }catch(e){result={failures:[e.stack||String(e)]}}
 document.getElementById('report').textContent=JSON.stringify(result,null,2);
 document.getElementById('out').textContent=result.failures.length?result.failures.join('\n'):result.passed+' checks passed. Exploratory development only.';
