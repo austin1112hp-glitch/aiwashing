@@ -1,5 +1,14 @@
 # Detector change log
 
+## scope-rules-2.2.2 • Phase 1.2.2 • 22 December 2026
+
+* Check the original wording for missing investigations. An inquiry alone cannot supply a direct vote. Separately stated findings remain eligible.
+* Identify issuer-owned testing described after the measurement. Preserve independent observations in mixed-origin reporting.
+* Retain experimental scope for counts introduced with “against” or “across.” Distinguish operational counts from sample inputs and denominators.
+* Add 56 development checks and 100 form checks per width. The runner compares the original 900 checks with the archived output. All 96 boundary comparisons and 16 eligible numerical proposals are unchanged.
+
+[Report](PHASE1_2_2_REPORT.md) · [Manifest](development/phase1_2_2-manifest.json) · [Recorded outputs](development/phase1_2_2-results.json)
+
 ## scope-rules-2.2.1 • Final targeted patch • 22 December 2026
 
 * Preserve mathematical contradictions while reserving numerical overstatement proposals for worse performance. Excluded equality has a zero difference. All 96 historical threshold verdicts remain unchanged.

@@ -1,0 +1,210 @@
+{
+  "edition": "Phase 1.2.2",
+  "recorded": "2026-12-22",
+  "branch": "phase-1-detector",
+  "implementation": "9394be11da020c8cddd902df0a81f6b2e84bbf31",
+  "rulesCommit": "cb4b47b9ac51faf23eca4839ea80e1248ef7a425",
+  "previous": {
+    "commit": "038ed9d766f8c5101970c5de8eacfb09a70812f3",
+    "engine": "scope-rules-2.2.1",
+    "manifest": "development/phase1_2_1-manifest.json",
+    "results": "development/phase1_2_1-results.json"
+  },
+  "engine": {
+    "version": "scope-rules-2.2.2",
+    "framework": "mechanisms-1.0",
+    "confidence": "evidence-1.2",
+    "rubric": "directory-2",
+    "limits": {
+      "characters": 4000,
+      "sources": 20,
+      "units": 40,
+      "passages": 60
+    },
+    "factors": [
+      "Gap",
+      "Stakes",
+      "Reach",
+      "Omission"
+    ],
+    "caps": [
+      50,
+      20,
+      15,
+      15
+    ],
+    "sourceTypes": [
+      "official",
+      "test",
+      "customer",
+      "report",
+      "issuer"
+    ],
+    "labels": {
+      "supported": "Supported within scope",
+      "contradicted": "Contradicted within scope",
+      "mixed": "Mixed evidence",
+      "insufficient": "Insufficient evidence",
+      "none": "No testable AI claim"
+    }
+  },
+  "loadOrder": [
+    "detector/config.js",
+    "detector/claims.js",
+    "detector/evidence.js",
+    "detector/engine.js"
+  ],
+  "entry": "ClaimEngine.review({claim, context, evidence, cutoff})",
+  "rules": {
+    "measurement": "Evaluate the literal operator first. An adverse numerical discrepancy requires an unmet requirement and worse performance. No proposal for better, equivalent or indeterminate performance. Preserve better exact observations as unresolved.",
+    "autonomy": "Distinguish negative task counts, absence of required human involvement and absence of investigation.",
+    "origin": "Use the declared company for role matching within each excerpt. Preserve independent testing of the company’s product. Check an issuer acting as the subject of a reported result for subsequent ownership of testing.",
+    "samples": "Explicit experimental sample counts can qualify adjacent measurements. They cannot establish sample adequacy. Recognize inputs tested against or across a sample. Keep counts distinct from rates, completed work, adoption and denominators.",
+    "automaticCompanyScore": null,
+    "inquiry": "Inspect the original inquiry before removing investigative modifiers. Only explicit findings can supply direct votes."
+  },
+  "scoring": {
+    "version": "2",
+    "core": "2.0.0",
+    "mechanismAudit": "2.1",
+    "weights": [
+      50,
+      20,
+      15,
+      15
+    ],
+    "order": [
+      "Gap",
+      "Stakes",
+      "Reach",
+      "Omission"
+    ],
+    "formula": "100 minus integer deductions, positive gap required for adverse results",
+    "aggregate": "Minimum per incident, missing IDs together, worst less ceil(other deduction/4) per additional incident",
+    "extraCap": 20,
+    "floor": 0,
+    "missing": null,
+    "historyScale": 1,
+    "findingsBandLowerBounds": [
+      0,
+      40,
+      60,
+      80,
+      100
+    ]
+  },
+  "environment": {
+    "runtime": "Modern browser, classic JavaScript scripts. No npm or provider dependencies.",
+    "replay": "Windows PowerShell 5.1.26100.10248 with Chrome 159.0.8154.112",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1",
+    "expectedChecks": 956,
+    "serialization": "UTF-8, CRLF normalized to LF, trailing whitespace trimmed",
+    "historyReplay": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-detector.ps1 -VerifyHistory",
+    "interactions": {
+      "page": "phase1-browser-tests.html?width=360",
+      "widths": [
+        360,
+        390,
+        768,
+        1280
+      ],
+      "checksPerWidth": 362
+    }
+  },
+  "exposed": {
+    "caseRelease": "2.1",
+    "incidents": 51,
+    "pilot": "pilot-1.0 P01–P06",
+    "synthetic": "development/checks.js S1–S44 plus inline assertions",
+    "directory": {
+      "sp500": "2026-11-22",
+      "csi300": "2026-11-25",
+      "tsx": "2026-11-27",
+      "entries": 1464,
+      "scored": 270,
+      "concerns": 29,
+      "unscored": 1194
+    },
+    "log": "PHASE1_2_2_REPORT.md",
+    "reliability": "development/phase1_1-before.json contains 45 synthetic audit probes. development/reliability.js adds paired checks. The audit and all new form exercises are development-exposed.",
+    "results": "development/phase1_2_2-results.json",
+    "before": "development/phase1_2_1-results.json",
+    "semantic": {
+      "fixture": "development/semantic-consistency.js",
+      "critical": 18,
+      "other": 160,
+      "boundaryPhrases": 32,
+      "observedPercentages": [
+        94.9,
+        95,
+        95.1
+      ],
+      "checks": 274,
+      "developmentOnly": true
+    },
+    "patch": {
+      "fixture": "development/patch-checks.js",
+      "principal": 25,
+      "other": 59,
+      "developmentOnly": true
+    },
+    "unchanged": "The runner compares the 900 original checks to 2.2.1, including the unchanged math and development summaries in 2.2.0. Only the version field is normalized in the historical semantic output.",
+    "corrective": {
+      "fixture": "development/corrective-checks.js",
+      "principal": 11,
+      "other": 45,
+      "browserCases": 17,
+      "developmentOnly": true
+    }
+  },
+  "gitBlobs": {
+    "aiwashing-company-core.js": "012f200a8d7eec0256e59203b3840c429ded0082",
+    "aiwashing-company-data.js": "63b4d0fd06e180b74e0b2d262c157f3ac3dc11ef",
+    "aiwashing-detector-core.js": "e2fed6b69b07f40eec80226cde2efbb4e1193f41",
+    "claim-engine.js": "281af5a84502702650b3edb246f2fdec0134da8c",
+    "claims.css": "45e1100998dee6109db73884b7beae55d5951fbd",
+    "claims.html": "114bcad079fb9c96adf709a6c6276dcf0f7026cc",
+    "claims.js": "0ac3b161355e9d05548801b8a653fe5f33df1733",
+    "company-logos.js": "6fce679cbe352733bb06c71edf6fbdf38a69d3fb",
+    "company-marks.js": "3f4f1ff86feb9434609c1ad957c1643234c2c20c",
+    "csi300-screening-data.js": "b3c160ad178aaded5067f0456af6ffec0edadb99",
+    "detector/claims.js": "2b2a7b02a32a22bc58ad4df951ab1da6a0fb32af",
+    "detector/config.js": "c0124b6a77eef99fee715e639045d353d2276fe2",
+    "detector/engine.js": "f7affe2e1d6756f81f1c8b9c6c9cad03fe68daac",
+    "detector/evidence.js": "7099067cbdc3d0a66a382bbc04149b0d8263bad1",
+    "development/checks.js": "2d382d160db1f0879a1872cf6605a8a765474528",
+    "development/corrective-checks.js": "d1bce515cb96e224666bf35e61ec5c2b02a93647",
+    "development/math.js": "a1c72f3007f7689fb303a2ffb8857633f3be3f85",
+    "development/patch-checks.js": "7baee73a5dcd23118c4eab534736f76aca5836e3",
+    "development/phase1-manifest.json": "841af8a0eeb82dc8382622ec7223bd9d760a971e",
+    "development/phase1-results.json": "c750c1371f5c2a113dad5aa3b1a8467b225d111e",
+    "development/phase1_1-before.json": "29fe686b9eadb905bcc17c7f635448baffc6c10f",
+    "development/phase1_1-manifest.json": "36a93cb211fc4c34d9d75298d8c4c4cbabaffaa4",
+    "development/phase1_1-results.json": "60abd8e2ce6e5529422d26e965f10a78f4d95514",
+    "development/phase1_2-before.json": "89d0974772210891932890f90d1241ae3e2ea7fa",
+    "development/phase1_2-manifest.json": "8e9cbb9e5855602746bfd642d1e7230123745462",
+    "development/phase1_2-results.json": "5df1d340eaa8093be2685ea0b3ca8c0888e32e2f",
+    "development/phase1_2_1-manifest.json": "0de24e937277ca3e91d2dad7b4be34fe7958540b",
+    "development/phase1_2_1-results.json": "a8e7f7fdee8d71c148cf983553b9532b7910627b",
+    "development/phase1_2_2-results.json": "52476f035af20767448c9eac24f026a2e99d1b2e",
+    "development/reliability.js": "1d3a3869b72ff923420fa874c8c1184d18e2f75e",
+    "development/semantic-consistency.js": "5e8847b30541510c56474dddba3082bc67f24968",
+    "editorial.css": "0ce80acacb843d8b3aebc230fd7ea24e4bbd595a",
+    "evaluation-data.js": "7868364007a81fc5a590377167d10695032bc330",
+    "methodology.html": "5786ab867054fc3ead0c3cbd86d70abc1a28e0b6",
+    "phase1-browser-tests.html": "d701602a109d8101383433b86a6bcba56576b491",
+    "phase1-tests.html": "53949e692f63ce776487d3545a5284d1db2c2dec",
+    "policy.html": "f41fe03c6398b475a29b6d57fc6e57dda46bb3cf",
+    "releases/2.1/library.js": "2e348ac7cac27a539a48e44e6242d9e0e7c40ee0",
+    "research-design.css": "ddcf27e1c9a702c9ec0dcd156acbf7a63f728cc8",
+    "research-visuals.js": "561b52e08f68d24b45be5f9c014fbb0227b13f58",
+    "screening-directory.js": "3782ae0eba44d27d04f6318a98b4c0c501bc4dfc",
+    "scripts/score-rules.ps1": "435b1cb7d9502b9a4c66421db63d517775a17e44",
+    "scripts/test-detector.ps1": "d6a1cf0f7993574384287f4db136d57813b85c39",
+    "sensitivity.js": "465e7e6a37789b2bdfd58d993a32bad11c36b616",
+    "site-interactions.js": "46e067369e319d818e997c92e55481b829f1bb0d",
+    "sp500-screening-data.js": "fc8b2416e026eb5b7a5c5e44b91dc8f9f42f0690",
+    "tsx-screening-data.js": "acb8ae8c0d290105c85c9cf7393e31c808c7f19e",
+    "validation.html": "5f4ef8c4eddd8aa8882d96173330035d25a98469"
+  }
+}
