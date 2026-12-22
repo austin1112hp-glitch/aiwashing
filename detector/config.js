@@ -2,7 +2,7 @@
 (function (root) {
 'use strict';
 const config = {
-  version:'scope-rules-2.2.1', framework:'mechanisms-1.0', confidence:'evidence-1.2',
+  version:'scope-rules-2.2.2', framework:'mechanisms-1.0', confidence:'evidence-1.2',
   rubric:'directory-2', limits:{characters:4000, sources:20, units:40, passages:60},
   factors:['Gap','Stakes','Reach','Omission'], caps:[50,20,15,15],
   sourceTypes:['official','test','customer','report','issuer'],

@@ -24,11 +24,14 @@ const zeroStaff=/\b(?:no|zero|0) (?:human|manual|staff|operator|employee) (?:int
 const inquiry=String.raw`(?:investigat|examin|test|evaluat|assess|check|establish|determin|address|consider|measur|verif|confirm|substantiate|replicat|validat|reproduc|resolv|prov|explor)\w*`;
 const unexamined=new RegExp("\\b(?:(?:not|never|cannot|can't|couldn't|didn't|wasn't|unable to|failed to) (?:independently |actually |directly )?"+inquiry+
  "|(?:remains?|is|was) (?:unknown|unclear|unresolved|outside (?:the )?scope)|no (?:test|study|investigation|evaluation) (?:of|examined|assessed|addressed|determined|established))\\b",'i');
+const inquiryQuestion=new RegExp('\\b'+inquiry+' (?:independently |actually |directly )?whether\\b','i');
 function workflow(text,actions){
+ // Resolve the investigation before removing investigator adverbs from task wording.
+ const untested=unexamined.test(text),question=inquiryQuestion.test(text);
+ const unresolved=untested||question;
  const speech=text.replace(/\bwithout (?:human|manual) (?:label\w*|training|data collection|testing|maintenance|evaluation)\b/ig,'').replace(/\bindependently (?:test|verif|evaluat|assess|confirm|audit|measur|report|investigat|review|publish|develop)\w*/gi,'');
  const noRequirement=requirement.test(speech);
  const noStep=zeroStaff.test(speech),noTasks=zeroTasks.test(speech);
- const untested=unexamined.test(speech);
  const independent=autonomous.test(speech)||noStaff.test(speech)||noStep||noRequirement||Array.from(speech.matchAll(/\bindependently\b/gi)).some(m=>{
   const left=speech.slice(0,m.index).split(/[,:;]/).pop().trim().split(/\s+/).slice(-5).join(' ');
   const right=speech.slice(m.index+m[0].length).trim().split(/\s+/)[0];
@@ -38,15 +41,15 @@ function workflow(text,actions){
  const denied=noTasks||refusal.test(speech.replace(requirement,''));
  const automated=/\bautomat\w*\b/i.test(speech);
  const required=/\b(?:needs?|requires?|needed|required) (?:a |an |any )?(?:human|staff|manual|operator)\b/i.test(speech);
- const uncertain=untested||noRequirement&&denied||/\b(?:(?:not|can't|doesn't|didn't|cannot) (?:always|consistently|reliably|necessarily)|not clear|unclear whether|not necessarily|not every|not consistently|not reliably|not in all|sometimes|not without difficulty)\b/i.test(speech);
- const limited=!untested&&denied&&(independent||automated);
- const autonomy=untested?'unspecified':limited?'qualified':independent?'independent':assisted.test(speech)||required?'assisted':automated?'automated':'unspecified';
+ const uncertain=unresolved||noRequirement&&denied||/\b(?:(?:not|can't|doesn't|didn't|cannot) (?:always|consistently|reliably|necessarily)|not clear|unclear whether|not necessarily|not every|not consistently|not reliably|not in all|sometimes|not without difficulty)\b/i.test(speech);
+ const limited=!unresolved&&denied&&(independent||automated);
+ const autonomy=unresolved?'unspecified':limited?'qualified':independent?'independent':assisted.test(speech)||required?'assisted':automated?'automated':'unspecified';
  const actor=/\b(?:ai|model|system|tool|robot|software|platform)\b/i.exec(speech)?.[0]||null;
  const necessity=uncertain?'uncertain':limited?'independenceDenied':noRequirement||noStep?'notRequired':required?'required':
    /\boptional(?:ly)?\b/i.test(speech)?'optional':independent?'independent':assisted.test(speech)?'assisted':'unspecified';
  // A requirement for doing X is not an observation that the system did X.
  const taskUnresolved=limited||required&&/\bto \w+/i.test(speech)||noRequirement&&actions.length>0;
- return {actor,autonomy,necessity,taskUnresolved,uncertain,noTasks,untested};
+ return {actor,autonomy,necessity,taskUnresolved,uncertain,noTasks,untested,question};
 }
 function component(text){
  if(/\b(?:third.party|external|licensed|proprietary|in.house) (?:cloud |training )?(?:data|infrastructure|hosting)\b/i.test(text))return 'infrastructure';
@@ -140,9 +143,11 @@ function sampleCounts(text){
   const before=text.slice(0,m.index).trimEnd(),after=text.slice(m.index+m[0].length).trimStart();
   if(/^(?:per\b|\/)/i.test(after)||/\b\d+\s+(?:out )?of$/i.test(before))continue;
   const study=/\b(?:test\w*|evaluat\w*|stud\w*|trial|experiment|assess\w*|examined|benchmark\w*|measured|dataset|sample)\b/i.test(text);
+  const across=study&&/\b(?:against|across)$/i.test(before)&&
+   /\b(?:tested|testing|evaluated|evaluating|assessed|examined|benchmarked|conducted|performed)\b/i.test(before);
   const setup=study&&/\b(?:on|with|using|included|involved|used|tested|evaluated|assessed|examined|sample of|dataset of|sample size (?:of|was))$/i.test(before);
   const participant=/^(?:(?:were|are) (?:tested|examined|evaluated|sampled|selected|enrolled)|participated|took part|enrolled)\b/i.test(after);
-  if(setup||participant)samples.push({count:Number(m[1].replace(/,/g,'')),unit:m[2].toLowerCase(),start:m.index,end:m.index+m[0].length});
+  if(setup||across||participant)samples.push({count:Number(m[1].replace(/,/g,'')),unit:m[2].toLowerCase(),start:m.index,end:m.index+m[0].length});
  }
  return samples;
 }
@@ -210,7 +215,7 @@ function describe(text) {
  if(metric==='labour' && !q.length && !labor.test(text) && !/headcount|jobs|employee[s]? replaced/i.test(text)) metric=metricNames.find(k=>k==='coverage'||k==='adoption')||metric;
  const operation=workflow(text,actions),autonomy=operation.autonomy;
  const qualifiers=terms(text,hedges);
- if(operation.uncertain)qualifiers.push(operation.untested?'question not investigated or resolved':'uncertain frequency or scope');
+ if(operation.uncertain)qualifiers.push(operation.untested?'question not investigated or resolved':operation.question?'research question without a finding':'uncertain frequency or scope');
  if(q.length&&/(?:[<>≥≤]|\b(?:no (?:higher|lower|better|fewer|smaller|larger|worse) than|at (?:or|around)|beyond|exceeding|upwards of|in the region of|close to|approach\w*|underneath|approximately|roughly|almost|circa|in the vicinity of|not exceeding|at a minimum|at a maximum|or (?:higher|lower|less|more|better|greater|above|below))\b)/i.test(wording))qualifiers.push('unclear bound');
  if(/\b(?:not|never|cannot|can't|without) (?:not|never|unable|impossible|unavailable|without|fail to)\b/i.test(text))qualifiers.push('ambiguous negation');
  if(/\b(?:not (?:yet |necessarily )?(?:guarantee|in every|available in every)|no guarantee|not yet|previously|formerly|used to|in the past)\b/i.test(text)||/\bno longer\b/i.test(text)&&!['independenceDenied','notRequired'].includes(operation.necessity))qualifiers.push('timing or limited assurance');
