@@ -3,12 +3,12 @@
 const ai = /\b(?:ai|artificial intelligence|machine[- ]learning|deep learning|neural networks?|large language models?|llms?|generative models?|chatbots?|foundation models?)\b/i;
 const future = /\b(?:will|forthcoming|soon|next (?:year|quarter|month)|plans? to|projected|expected to|expects? to|intends? to|roadmap|aims? to|anticipates?|scheduled to|not yet released)\b/i;
 const stage = /\b(?:developing|research(?:ing)?|in development|under development|experimental|experimenting|prototype|proof of concept|pilot(?:ing)?|trial phase|testing phase|beta|demonstration only)\b/i;
-const hedges = /\b(?:may(?!\s+\d)|might|could|would|potentially|potential to|designed to|aimed at|should|if|subject to|approximately|about\s+\d|roughly|around\s+\d|up to|under (?:certain|specific) conditions|in selected markets|where available|depending on)\b/gi;
+const hedges = /\b(?:may(?!\s+\d)|might|could|would|potentially|potential to|designed to|aimed at|should|if|unless|provided that|only when|subject to|approximately|about\s+\d|roughly|around\s+\d|up to|under (?:certain|specific) conditions|in selected markets|when available|where available|depending on)\b/gi;
 const supply = /\b(?:third[- ]party|externally (?:built|developed|provided)|licensed from|external (?:provider|model|vendor)|supplier.s model)\b/i;
 const own = /\b(?:proprietary|in[- ]house|internally (?:built|developed)|developed internally|built (?:entirely )?by us|our own (?:ai|model)|own[s]? the model|trained from scratch)\b/i;
 const autonomous = /\b(?:independent(?:ly)?|without (?:any )?(?:human|manual|staff|operator|employee)|no (?:human|manual|staff|operator|employee)|zero (?:staff|human|manual)|unattended|end.to.end automation|fully automat\w*|completely automat\w*|self[- ]driving|autonom\w*|does not (?:need|require) (?:any )?(?:human|manual)|never requires? (?:a )?human)\b/i;
 const assisted = /\b(?:assist(?:s|ed|ing)?|aids?|helps?|suggested|human[- ](?:assisted|supervised)|subject to (?:human|staff)|with (?:human|manual|staff) (?:oversight|review|approval|supervision)|requires? (?:human|manual)|reviewed by (?:humans?|staff)|(?:employees|staff|analysts|humans?) (?:must )?review\w*)\b/i;
-const labor = /\b(?:replac\w* (?:all |our )?(?:staff|workers?|jobs?|human\w*|agents?|employees?)|eliminat\w* (?:the need for |all )?(?:staff|workers?|jobs?|human\w*)|work of \d+)\b/i;
+const labor = /\b(?:replac\w* (?:all |our |[\d,]+ )?(?:staff|workers?|jobs?|human\w*|agents?|employees?)|eliminat\w* (?:the need for |all |[\d,]+ )?(?:staff|workers?|jobs?|human\w*)|work of \d+)\b/i;
 const availability = /\b(?:available|unavailable|launched?|released?|shipped?|roll(?:ed|ing)? out|live (?:in|on|for)|on the market|access(?:ible)? (?:to|in|now)|customers can now|now includes|on sale|in production)\b/i;
 const comparison = /\b(?:outperform\w*|beats?|better than|superior to|more accurate than|faster than|than (?:humans?|experts?|doctors?|people)|human[- ]level|competitive (?:advantage|edge)|best.performing|exceeds? human)\b/i;
 const negation = /\b(?:never|cannot|can.t|doesn.t|didn.t|isn.t|aren.t|hasn.t|not(?! only)|no (?:ai|model|automation|such)|failed to|unable to|unavailable|nonexistent|absent)\b/i;
@@ -75,7 +75,7 @@ function describe(text) {
   population:text.match(/\b(?:non[- ]academic|academic|general[- ]purpose|positive[- ]only|positive (?:samples|cases|examples)|negative (?:samples|cases|examples)|adult|pediatric|paediatric|children|students|professionals|beginners|mixed (?:texts?|samples?|cases?))\b/i)?.[0],
   denominator:text.match(/\b(?:per|out of|among|of (?:all|the))\s+(?:\d+\s+)?(?:users?|patients?|accounts?|orders?|customers?|sessions?|claims?|requests?|transactions?|documents?|positive cases?|tasks?|cases?)\b/i)?.[0].split(' ').at(-1),
   conditions:text.match(/\b(?:laboratory|lab|real[- ]world|field|production|controlled)\s+(?:test\w*|setting\w*|conditions?|environment|use|data)\b/i)?.[0].split(' ')[0],
-  comparator:text.match(/\b(?:versus|vs\.?|compared (?:to|with)|than)\s+(?:a |the )?(humans?|experts?|doctors?|novices?|previous version|baseline|manual workflow|other models?)\b/i)?.[1],
+  comparator:text.match(/\b(?:versus|vs\.?|compared (?:to|with)|than|outperform\w*|beats?)\s+(?:a |the )?(humans?|experts?|doctors?|novices?|previous version|baseline|manual workflow|other models?)\b/i)?.[1],
   horizon:text.match(/\b(?:daily|weekly|monthly|quarterly|annually|annual|yearly|per (?:day|week|month|year))\b/i)?.[0]
  };
  for(const k of Object.keys(scope))if(!scope[k])delete scope[k];
@@ -97,7 +97,12 @@ function segments(input) {
   const at=start+part.indexOf(text);
   rows.push({text,start:at,end:at+text.length,separator});
  }
- for(const m of input.matchAll(boundary)){take(m.index);start=m.index+m[0].length;separator=m[0]}
+ for(const m of input.matchAll(boundary)){
+  const lead=input.slice(start,m.index).trim();
+  if(!/[.!?;\n]/.test(m[0])&&(/^(?:it|we|our ai|the (?:model|platform|system|tool))$/i.test(lead)||
+    m[0].includes(',')&&/^(?:if|unless|when|where|under|subject to|provided)\b/i.test(lead)))continue;
+  take(m.index);start=m.index+m[0].length;separator=m[0];
+ }
  take(input.length);
  return rows;
 }
@@ -110,10 +115,10 @@ function facets(text,d,related) {
  const kinds=[];
  if(/\b(?:benchmark|test results?|study|evaluation)\b/i.test(text)&&/\b(?:all|every|complete|representative|unselected)\b/i.test(text))kinds.push('testing');
  if(d.proprietary||d.thirdParty)kinds.push('ownership');
- if(d.autonomy!=='unspecified'||d.labour)kinds.push('autonomy');
+ if(d.autonomy!=='unspecified'||d.labour&&!d.q.length)kinds.push('autonomy');
  if(d.q.length && d.metric==='coverage')kinds.push('coverage');
  if(d.metric==='adoption'&&d.q.length)kinds.push('adoption');
- if(d.benefit&&!d.comparison&&!performance.has(d.metric)||d.q.length&&money.has(d.metric))kinds.push('benefit');
+ if(!d.comparison&&(d.benefit&&!performance.has(d.metric)||d.q.length&&money.has(d.metric)))kinds.push('benefit');
  if(!d.comparison&&performance.has(d.metric)||d.q.length&&!d.metric)kinds.push('performance');
  if(d.available)kinds.push('availability');
  if(d.comparison)kinds.push('comparison');

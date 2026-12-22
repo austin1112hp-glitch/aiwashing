@@ -28,14 +28,14 @@ function prepare(evidence){
  }
  return items.map(x=>({...x,cluster:find(x.index)+1}));
 }
-const uncertain=/\b(?:uncertain|inconclusive|no (?:reliable )?evidence|no significant|not statistically|not significant|unconfirmed|not verified|not tested|not evaluated|could not (?:confirm|verify|determine)|insufficient|unclear|unknown|unverified|alleg\w*|disputed|reported by the company|no independent|claimed|promised|advertised|would|may|might|could be|denied|denies)\b/i;
-const mismatch=/\b(?:wrong (?:product|version)|different (?:product|model|version|population|cohort|denominator|period|task|test set|benchmark|time period)|not comparable|obsolete|outdated|superseded)\b/i;
+const uncertain=/\b(?:uncertain|inconclusive|no (?:reliable )?evidence|no significant|not statistically|not significant|unconfirmed|not verified|not tested|not evaluated|could not (?:confirm|verify|determine)|insufficient|unclear|unknown|unverified|alleg\w*|disputed|reported by the company|(?:company|issuer|vendor|seller|manufacturer) (?:stated|said|reported|says|claims|announced|advertised)|no independent|claimed|promised|advertised|would|may|might|could be|denied|denies)\b/i;
+const mismatch=/\b(?:wrong (?:product|version)|different (?:product|model|version|population|cohort|denominator|period|task|test set|benchmark|time period)|not comparable|obsolete|outdated|superseded|last year|previously|old systems?|prior versions?|earlier versions?)\b/i;
 const selective=/\b(?:cherry[- ]picked|selected (?:only|the best)|best (?:run|result|of)|excluded (?:all )?(?:failures|failed|unsuccessful)|only (?:successful|winning)|omitted (?:failed|unsuccessful|losing)|hand[- ]picked|unrepresentative)\b/i;
 const demo=/\b(?:demo(?:nstration)?|simulation|simulated|mock[- ]?up|staged|prerecorded|pre-recorded)\b/i;
-const observed=/\b(?:test(?:s|ed|ing)?|measured|demonstrated|achieved|observed|verified|confirmed|study|reported|found|recorded|audit(?:ed)?|result\w*|registered|averaged|reached|was|were|showed|delivered|detected|produced|reduced|cut|increased|saved|accuracy of|had|is|works?|can|successfully)\b/i;
-const limited=/\b(?:only (?:in|on|for|with|when|after)|limited to|requires? (?:a |an )?(?:paid|separate|additional)|subject to|except (?:for|when)|excluding|subset of)\b/i;
+const observed=/\b(?:test(?:s|ed|ing)?|measured|demonstrated|achieved|observed|verified|confirmed|study|reported|found|recorded|audit(?:ed)?|result\w*|registered|averaged|reached|was|were|showed|delivered|detected|produced|replaced|eliminated|reduced|cut|increased|saved|accuracy of|had|is|works?|can|successfully)\b/i;
+const limited=/\b(?:only (?:in|on|for|with|when|after)|limited to|requires? (?:a |an )?(?:paid|separate|additional)|subject to|except (?:for|when)|excluding|subset of|selected (?:users|customers|markets))\b/i;
 const broad=/\b(?:every\w*|always|any|all|unlimited|worldwide|universally|never|entire\w*|fully|100\s*%)\b/i;
-const missingAI=/\b(?:no (?:ai|machine learning|model|algorithm)|without (?:any )?ai|(?:does|did|do|was|is|were) not (?:actually )?(?:use|using|run|deploy|involve|include|implement|have|powered by|integrate) (?:any |an )?(?:ai|machine learning|model)|never (?:used|implemented|deployed) (?:any )?ai|ai (?:was |is )?(?:not (?:used|deployed|integrated)|absent|nonexistent)|(?:ai |the )?(?:feature|system|model) (?:did |does )?not exist)\b/i;
+const missingAI=/\b(?:no (?:ai|machine learning|model|algorithm)(?! (?:errors?|failures?|bias|risks?|defects?|issues?|problems?))|without (?:any )?ai|(?:does|did|do|was|is|were) not (?:actually )?(?:use|using|run|deploy|involve|include|implement|have|powered by|integrate) (?:any |an )?(?:ai|machine learning|model)|never (?:used|implemented|deployed) (?:any )?ai|ai (?:was |is )?(?:not (?:used|deployed|integrated)|absent|nonexistent)|(?:ai |the )?(?:feature|system|model) (?:did |does )?not exist)\b/i;
 const fixed=/\b(?:only (?:fixed |static |predefined |hard.coded )?(?:rules|scripts|templates)|(?:rules|script|template)[- ]only|(?:fixed|hard.coded|static|predefined) rules (?:alone|only)|entirely rule.based)\b/i;
 const manual=/\b(?:(?:staff|humans?|employees?|agents?|workers?|contractors?|analysts?) (?:were |are )?(?:manually )?(?:must |have to |had to )?(?:approve|review|handle|perform|process|complete|enter|make|decide|resolve|intervene)\w*|(?:requires?|required|needs?|needed|involves?) (?:a |an )?(?:human|staff|manual|employee|operator)|(?:human|staff|manual|employee|operator) (?:review|approval|assistance|intervention|oversight|supervision|sign.off|input|work) (?:is |was )?(?:required|mandatory|necessary)|(?:manually (?:completed|approved|processed|reviewed|entered)|(?:processed|completed|approved|reviewed) (?:by (?:humans?|staff|employees?|contractors?)|manually)))\b/i;
 const positiveAI=/\b(?:uses?|used|deploy\w*|implemented|incorporat\w*|integrat\w*|runs? on|powered by|includes?|enabled|in use)\b/i;
@@ -68,7 +68,7 @@ function compareScope(c,item,p){
   const expected=target[k];
   const found=given[k]??(k==='audience'?f.endUser:f.scope[k]);
   if(expected&&found&&normal(expected)!==normal(found))return skip('scope.'+k,'Different '+k+' · '+expected+' versus '+found+'.');
-  if(!expected&&found&&['product','version','region','tier'].includes(k))return partial('scope.'+k,'The evidence specifies a '+k+' absent from the claim. Confirm this scope in the claim context.');
+  if(!expected&&found&&['product','version','region','tier'].includes(k)&&!(k==='tier'&&c.facet==='availability'&&broad.test(c.text)&&limited.test(t)))return partial('scope.'+k,'The evidence specifies a '+k+' absent from the claim. Confirm this scope in the claim context.');
   if(given[k]&&f.scope[k]&&normal(given[k])!==normal(f.scope[k]))return skip('scope.internal','The passage and its stated '+k+' disagree.');
  }
  for(const k of ['population','denominator','conditions','horizon','period','baseline']){
@@ -79,8 +79,9 @@ function compareScope(c,item,p){
  if(c.claimDate && item.observedUntil && item.observedUntil<c.claimDate)return skip('earlier','The evidence covers an earlier period only.');
  if(c.claimDate && item.date>c.claimDate && item.coversClaimDate!==true && !(item.observedFrom&&item.observedUntil))return skip('later','A later publication needs explicit confirmation that it covers the original claim date.');
  if(c.claimDate && c.facet==='availability' && c.stage==='present' && /\b(?:since then|subsequently|later|now available|new version)\b/i.test(t)&&!item.coversClaimDate)return skip('later','A later release cannot verify availability at the time of advertising.');
+ if(!target.period&&f.scope.period&&!c.quantitative&&!item.coversClaimDate)return partial('period','A dated observation needs a matched claim period.');
  if(c.quantitative && (item.representative===false || item.sampleAdequate===false || item.uncertaintyResolved===false))return partial('sample','The sample, uncertainty or representativeness needs review.');
- if(selective.test(t)&&c.facet!=='testing')return indirect('selection','Selected results may hide failures. Obtain the full test series.');
+ if(selective.test(t)&&c.facet!=='testing'&&!f.negated)return indirect('selection','Selected results may hide failures. Obtain the full test series.');
  if((demo.test(t)||f.stage==='experimental')&&!demo.test(c.text)&&!absentRelease.test(t))return partial('demo','A demonstration or trial does not establish production use.');
  if(f.stage==='planned'&&!absentRelease.test(t))return partial('projection','A prediction or roadmap is not an achieved result.');
  if(uncertain.test(t)||/\b(?:did not|does not|could not|failed to) (?:test|measure|confirm|establish|verify|assess|prove|evaluate|find)\b/i.test(t)||/\b(?:not|never) (?:confirmed|measured|demonstrated|established|proven|verified|tested)\b/i.test(t))return partial('uncertain','Attribution, uncertainty or lack of testing prevents a direct comparison.');
@@ -96,13 +97,16 @@ function comparison(c,item,p){
  if(c.facet==='comparison'&&(!f.comparison||!c.scope.comparator||!f.scope.comparator&&!item.scope?.comparator))return partial('comparator','Match the compared group and task before interpreting the difference.');
  if(!observed.test(t)||f.negated||c.negated||m.bound!=='exact'||f.qualifiers.length||/\b(?:margin|interval|estimate\w*|rounded|nearly|range|between|roughly|approximately|up to|at best|about|plus or minus)\b|±|[<>]/i.test(t+' '+c.text))
    return partial('estimate','An estimate, range, negated figure or bound needs an interval-aware review.');
+ if(/\b(?:thousand|million|billion|trillion)\b|\d(?:k|m|bn|b)\b|\d\s*[–—-]\s*\d|(?:\d|\s)[±~]\s*\d|(?:\s|^)\.\d|[A-Z]{2,3}[$£€]/i.test(c.text+' '+t))
+   return partial('scale','Check currency, numerical scale, range and rounding before comparing.');
  const values=[q.value,m.value];
  if(values.some(v=>!Number.isFinite(v)||v<0||v>Number.MAX_SAFE_INTEGER)||q.unit==='pp'||
    (q.unit==='%'&&values.some(v=>v>100)&&!['revenue','returns','profit','productivity'].includes(c.metric)))
    return skip('range','The unit or numerical range requires manual review.');
  if(c.facet==='benefit'){
+   if(c.metric==='labour'&&(!D.describe(c.text).labour||!f.labour))return partial('staff','Match actual jobs replaced, job equivalents and staff assisted separately.');
    if(!c.scope.baseline&&!item.scope?.baseline&&item.baselineMatched!==true)return partial('baseline','Confirm a like-for-like baseline and time horizon for the reported benefit.');
-   const direction=s=>/\b(?:cut|reduc|lower|sav|decreas|drop|fell|fewer)\w*/i.test(s)?'down':
+   const direction=s=>/\b(?:cut|reduc|lower|sav|decreas|drop|fell|fewer|replac|eliminat)\w*/i.test(s)?'down':
      /\b(?:boost|improv|increas|rais|gain|rose|grew|faster|higher)\w*/i.test(s)?'up':'level';
    if(direction(c.text)!==direction(t)||/\bto\s*\d/i.test(c.text)!==/\bto\s*\d/i.test(t))
     return skip('change','Distinguish the level, change from baseline and direction of change.');
@@ -119,9 +123,9 @@ function comparison(c,item,p){
  return outcome(satisfied?'support':'conflict','numeric.'+q.bound,why,[c.facet==='benefit'?'benefit':c.facet==='comparison'?'comparison':c.facet==='adoption'?'integration':'rate'],{comparison:value});
 }
 function qualitative(c,item,p){
- const t=p.text,f=p.facts,source=D.describe(c.text),human=manual.test(t)&&!optionalHuman.test(t);
+ const t=p.text,f=p.facts,source=D.describe(c.text),human=manual.test(t)&&!optionalHuman.test(t)&&(!f.negated||/undisclosed|not disclosed|without disclosure/i.test(t));
  const neg=f.negated, sameTask=overlaps(c.actions,f.actions), subject=overlaps(objects(c.text),objects(t));
- const absent=missingAI.test(t)||fixed.test(t);
+ const absent=missingAI.test(t)||fixed.test(t)&&!neg;
  const direct=(positive,rule,why,codes)=>outcome(opposite(!c.negated,positive),rule,why,codes);
  if(c.quantitative&&c.facet==='coverage'&&c.actions.length&&!sameTask)return partial('endpoint','The same group may be counted at different steps. Check the action being measured.');
  if(c.quantitative)return comparison(c,item,p);
@@ -155,7 +159,12 @@ function qualitative(c,item,p){
     return partial('assistance','Verify the assistance itself. Human oversight alone does not contradict a qualified promise.');
    }
    if(/\b(?:human|manual|staff) (?:review|approval|assistance|intervention|oversight|supervision) (?:is |was )?(?:not |never )required\b/i.test(t))return outcome('support','noStep','The record explicitly rules out a required human step.');
+   if(f.autonomy==='qualified'&&c.autonomy==='independent')return outcome('conflict','qualified','The account explicitly denies independent operation.',['autonomy']);
    if(human){
+    if(/\b(?:for testing|to evaluate|for quality|audit purposes|optional|occasionally)\b/i.test(t)||
+       /\b(?:humans?|staff|employees?|agents?) (?:review|check|approve)\w*/i.test(t)&&!/\b(?:must|have to|had to|required|necessary|mandatory|every|all|instead)\b/i.test(t))
+     return indirect('oversight','Observing a review does not prove that it is required for delivery.');
+    if(!sameTask&&!subject&&!/\b(?:required|mandatory|manual\w*|must|need\w*|requires?|every|all|by hand|instead)\b/i.test(t))return partial('task','Confirm that staff completed the promised task.');
     if(c.autonomy==='automated'&&!broad.test(c.text)&&!sameTask&&!/\b(?:manually|by hand|instead)\b/i.test(t))return indirect('oversight','A review step can coexist with partial automation. Check the promised endpoint.');
     const hidden=/\b(?:secretly|undisclosed|without disclosure|not disclosed|concealed|unreported|hidden)\b/i.test(t);
     return outcome('conflict','requiredStep','The evidence describes a required staff step. Compare who completes the advertised task.',hidden?['autonomy','hidden']:['autonomy']);
@@ -168,6 +177,7 @@ function qualitative(c,item,p){
    if(broad.test(c.text)&&limited.test(t)&&/\b(?:omitted|failed to disclose|concealed|did not disclose)\b/i.test(t))
     return outcome('conflict','omission','The record explicitly documents a required access condition missing from the broad offer.',['rollout','omission']);
    if(absentRelease.test(t))return direct(false,'notReleased','The record says the feature was unavailable in the matched setting.',demo.test(t)?['rollout','demo']:['rollout']);
+   if(f.available&&broad.test(c.text)&&!broad.test(t))return partial('breadth','A limited release cannot establish universal access.');
    if(f.available&&!neg)return direct(true,'release','Dated evidence describes availability for the compared scope.',['rollout']);
    return partial('release','A working system is not proof of a public release.');
   case 'benefit':
@@ -189,13 +199,15 @@ function qualitative(c,item,p){
   case 'performance':
   case 'adoption':return partial('metric','Specify the result, unit and comparator.');
  }
+ if(/\b(?:by hand|manually|(?:humans?|staff|employees?|workers?) (?:generate|write|draft|process|classif|detect|complete|answer)\w*)\b/i.test(t)&&!D.ai.test(t))
+  return partial('actor','The passage may describe work by a person rather than the AI.');
  if(absent&&c.facet==='capability')return direct(false,'absent','The advertised AI operation is explicitly absent.',[fixed.test(t)?'rules':'absent']);
  if(!sameTask)return irrelevant('No matching action on the claimed task.');
  if(objects(c.text).length&&!subject)return partial('object','The action is similar but its object is unconfirmed.');
  if(f.actions.length>1&&neg)return indirect('negation','Several actions share a negation. Identify its target.');
  if(broad.test(c.text)&&!broad.test(t)&&!neg)return partial('breadth','One successful observation cannot support universal coverage.');
  if(f.qualifiers.length)return partial('qualifier','The report qualifies the action. Check the limits.');
- if(!observed.test(t)&&!neg&&!/\b(?:generates|drafts|summarizes|detects|resolves|analyzes|classifies|diagnoses|prevents|translates|approves|predicts|processes)\b/i.test(t))return partial('observation','Task words alone do not establish an observed result.');
+ if(!observed.test(t)&&!neg&&!/\b(?:generates|drafts|writes|composes|summarizes|detects|resolves|analyzes|classifies|diagnoses|prevents|translates|approves|predicts|processes)\b/i.test(t))return partial('observation','Task words alone do not establish an observed result.');
  const code=c.facet==='safety'?'safety':c.facet==='expertise'?'professional':'integration';
  return direct(!neg,'task','The same action is described with '+(neg?'negative':'affirmative')+' wording. Check what the verb refers to.',[code]);
 }
